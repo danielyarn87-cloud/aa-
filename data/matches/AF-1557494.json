@@ -12,24 +12,34 @@
   "away_en": "Leeds",
   "odds": {
     "line": 2.5,
-    "home": 1.56,
-    "best_home": 1.61,
-    "draw": 4.3,
-    "best_draw": 4.52,
-    "away": 5.22,
-    "best_away": 5.86,
+    "home": 1.58,
+    "best_home": 1.66,
+    "draw": 4.27,
+    "best_draw": 4.6,
+    "away": 5.08,
+    "best_away": 5.6,
     "over": 1.59,
-    "best_over": 1.67,
-    "under": 2.32,
-    "best_under": 2.46,
+    "best_over": 1.65,
+    "under": 2.34,
+    "best_under": 2.5,
+    "totals": {
+      "2.5": {
+        "over": 1.59,
+        "under": 2.34
+      },
+      "3.5": {
+        "over": 2.3,
+        "under": 1.55
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "10abd18165c999264777913e42c9f96c",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.861,
-      "xg_against": 1.258,
+      "xg_for": 1.865,
+      "xg_against": 1.267,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.3,
       "played": 6,
@@ -47,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.191,
-      "xg_against": 1.194,
+      "xg_for": 1.201,
+      "xg_against": 1.199,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.0,
       "played": 6,
       "record": "2승 2무 2패",
-      "form": "DDLWW"
+      "form": "DLWWW"
     }
   },
   "lineup": {
@@ -76,7 +86,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "맨체스터 시티 3위 22점 (7승1무3패, 득실 +8) / 리즈 7위 17점 (4승5무2패, 득실 +5)",
+  "table": "맨체스터 시티 3위 22점 (7승1무3패, 득실 +8) / 리즈 6위 20점 (5승5무2패, 득실 +8)",
   "head_to_head": [
     "2026-02-28 리즈 0-1 맨체스터 시티",
     "2025-11-29 맨체스터 시티 3-2 리즈",
@@ -87,14 +97,14 @@
   "schedule": {
     "home_prev": "2026-11-25 UEFA Champions League",
     "home_days_rest": 7,
-    "away_prev": "2026-11-22 Premier League",
-    "away_days_rest": 11
+    "away_prev": "2026-11-29 Premier League",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.55,

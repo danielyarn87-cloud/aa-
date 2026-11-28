@@ -16,30 +16,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.067,
-    "away_goals": 1.322
+    "home_goals": 2.146,
+    "away_goals": 1.312
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.525,
-      "xg_against": 1.121,
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.555,
+      "xg_against": 1.117,
       "raw_goals_for": 2.8,
       "raw_goals_against": 1.0,
       "played": 5,
-      "record": "4승 0무 1패"
+      "record": "4승 0무 1패",
+      "form": "LLWWW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.121,
-      "xg_against": 2.025,
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.117,
+      "xg_against": 2.055,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.0,
       "played": 5,
-      "record": "1승 0무 4패"
+      "record": "1승 0무 4패",
+      "form": "WWLWL"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Europa-Park Stadion",
   "source_ids": {
     "api_football_fixture": 1575242,
@@ -60,10 +62,23 @@
     "league": 78,
     "season": 2026
   },
-  "table": "프라이부르크 3위 22점 (7승1무2패, 득실 +11) / 호펜하임 11위 12점 (4승0무6패, 득실 -2)",
+  "table": "프라이부르크 3위 22점 (7승1무2패, 득실 +11) / 호펜하임 15위 12점 (4승0무6패, 득실 -2)",
+  "head_to_head": [
+    "2026-02-14 호펜하임 3-0 프라이부르크",
+    "2025-09-28 프라이부르크 1-1 호펜하임",
+    "2025-04-19 프라이부르크 3-2 호펜하임",
+    "2024-12-08 호펜하임 1-1 프라이부르크",
+    "2024-01-20 프라이부르크 3-2 호펜하임"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-27 UEFA Europa Conference League",
+    "home_days_rest": 8,
+    "away_prev": "2026-11-27 UEFA Europa League",
+    "away_days_rest": 8
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST"
+  "collected_at": "2026-11-29 06:04 KST"
 }

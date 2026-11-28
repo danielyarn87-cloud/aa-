@@ -1,0 +1,127 @@
+{
+  "id": "AF-1575243",
+  "sport": "soccer",
+  "league": "분데스리가 Regular Season - 12",
+  "league_id": 78,
+  "league_name": "분데스리가",
+  "kickoff": "2026-12-06 02:30 KST",
+  "kickoff_iso": "2026-12-06T02:30:00+09:00",
+  "home": "프랑크푸르트",
+  "away": "베르더 브레멘",
+  "home_en": "Eintracht Frankfurt",
+  "away_en": "Werder Bremen",
+  "odds": {
+    "line": 3.5,
+    "home": 2.05,
+    "best_home": 2.16,
+    "draw": 3.88,
+    "best_draw": 4.15,
+    "away": 3.05,
+    "best_away": 3.25,
+    "over": 2.05,
+    "best_over": 2.14,
+    "under": 1.73,
+    "best_under": 1.86,
+    "totals": {
+      "3.5": {
+        "over": 2.05,
+        "under": 1.73
+      },
+      "2.5": {
+        "over": 1.36,
+        "under": 3.0
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 9곳 북메이커)",
+    "event_id": "550c0c298df8a95f8c64eba817ec8f55",
+    "sport": "soccer_germany_bundesliga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.146,
+    "away_goals": 1.312
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.805,
+      "xg_against": 1.367,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.4,
+      "played": 5,
+      "record": "3승 1무 1패",
+      "form": "WLWDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.367,
+      "xg_against": 2.055,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 2.0,
+      "played": 5,
+      "record": "1승 2무 2패",
+      "form": "WWLWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Deutsche Bank Park",
+  "source_ids": {
+    "api_football_fixture": 1575243,
+    "home_team": 169,
+    "away_team": 162,
+    "league": 78,
+    "season": 2026
+  },
+  "table": "프랑크푸르트 7위 16점 (4승4무3패, 득실 -4) / 베르더 브레멘 6위 19점 (5승4무2패, 득실 +6)",
+  "head_to_head": [
+    "2026-01-16 베르더 브레멘 3-3 프랑크푸르트",
+    "2025-08-23 프랑크푸르트 4-1 베르더 브레멘",
+    "2025-04-05 베르더 브레멘 2-0 프랑크푸르트",
+    "2024-11-23 프랑크푸르트 1-0 베르더 브레멘",
+    "2024-04-05 프랑크푸르트 1-1 베르더 브레멘"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Bundesliga",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-28 Bundesliga",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.05,
+    "draw": 3.88,
+    "away": 3.05,
+    "over": 2.05,
+    "under": 1.73,
+    "totals": {
+      "3.5": {
+        "over": 2.05,
+        "under": 1.73
+      },
+      "2.5": {
+        "over": 1.36,
+        "under": 3.0
+      }
+    },
+    "event_id": "550c0c298df8a95f8c64eba817ec8f55",
+    "sport": "soccer_germany_bundesliga",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

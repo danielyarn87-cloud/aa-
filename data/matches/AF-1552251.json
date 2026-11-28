@@ -1,0 +1,127 @@
+{
+  "id": "AF-1552251",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 15",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-06 00:30 KST",
+  "kickoff_iso": "2026-12-06T00:30:00+09:00",
+  "home": "빌럼 2세",
+  "away": "페예노르트",
+  "home_en": "Willem II",
+  "away_en": "Feyenoord",
+  "odds": {
+    "line": 3.5,
+    "home": 13.01,
+    "best_home": 16.5,
+    "draw": 7.3,
+    "best_draw": 8.6,
+    "away": 1.14,
+    "best_away": 1.18,
+    "over": 1.72,
+    "best_over": 1.77,
+    "under": 2.03,
+    "best_under": 2.17,
+    "totals": {
+      "3.5": {
+        "over": 1.72,
+        "under": 2.03
+      },
+      "2.5": {
+        "over": 1.25,
+        "under": 3.68
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
+    "event_id": "69aa141b233fae9be6e462098250a8ad",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.825,
+    "away_goals": 2.033
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.142,
+      "xg_against": 2.544,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 2.8,
+      "played": 6,
+      "record": "0승 2무 4패",
+      "form": "LLDLD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.99,
+      "xg_against": 1.738,
+      "raw_goals_for": 3.4,
+      "raw_goals_against": 1.7,
+      "played": 7,
+      "record": "5승 1무 1패",
+      "form": "WDDLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Koning Willem II Stadion",
+  "source_ids": {
+    "api_football_fixture": 1552251,
+    "home_team": 195,
+    "away_team": 209,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "빌럼 2세 18위 4점 (0승4무10패, 득실 -30) / 페예노르트 5위 25점 (7승4무2패, 득실 +18)",
+  "head_to_head": [
+    "2025-01-18 빌럼 2세 1-1 페예노르트",
+    "2024-08-10 페예노르트 1-1 빌럼 2세",
+    "2022-04-02 페예노르트 2-0 빌럼 2세",
+    "2021-08-15 빌럼 2세 0-4 페예노르트",
+    "2021-02-14 페예노르트 5-0 빌럼 2세"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Eredivisie",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-25 UEFA Champions League",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 13.01,
+    "draw": 7.3,
+    "away": 1.14,
+    "over": 1.72,
+    "under": 2.03,
+    "totals": {
+      "3.5": {
+        "over": 1.72,
+        "under": 2.03
+      },
+      "2.5": {
+        "over": 1.25,
+        "under": 3.68
+      }
+    },
+    "event_id": "69aa141b233fae9be6e462098250a8ad",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

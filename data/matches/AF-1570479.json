@@ -14,44 +14,56 @@
     "line": 2.5,
     "home": 2.3,
     "best_home": 2.44,
-    "draw": 3.58,
+    "draw": 3.62,
     "best_draw": 3.95,
-    "away": 2.77,
-    "best_away": 2.91,
-    "over": 1.58,
+    "away": 2.8,
+    "best_away": 2.95,
+    "over": 1.56,
     "best_over": 1.63,
-    "under": 2.35,
+    "under": 2.37,
     "best_under": 2.49,
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 9곳 북메이커)",
+    "totals": {
+      "2.5": {
+        "over": 1.56,
+        "under": 2.37
+      },
+      "3.5": {
+        "over": 2.27,
+        "under": 1.58
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
     "event_id": "48c892928774ec33befa04f76c52cb4a",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.597,
-    "away_goals": 1.279
+    "home_goals": 1.594,
+    "away_goals": 1.323
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.879,
-      "xg_against": 1.684,
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.878,
+      "xg_against": 1.727,
       "raw_goals_for": 2.0,
-      "raw_goals_against": 1.857,
+      "raw_goals_against": 1.9,
       "played": 7,
-      "record": "4승 2무 1패"
+      "record": "4승 2무 1패",
+      "form": "WLWWW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.184,
-      "xg_against": 1.579,
-      "raw_goals_for": 1.143,
-      "raw_goals_against": 1.571,
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.167,
+      "xg_against": 1.598,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 1.6,
       "played": 7,
-      "record": "1승 3무 3패"
+      "record": "1승 3무 3패",
+      "form": "DLWDL"
     }
   },
   "lineup": {
@@ -60,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Estadio El Sardinero",
   "source_ids": {
     "api_football_fixture": 1570479,
@@ -72,12 +84,25 @@
     "league": 140,
     "season": 2026
   },
-  "table": "라싱 산탄데르 7위 17점 (5승2무6패, 득실 -12) / 데포르티보 12위 15점 (3승6무4패, 득실 -1)",
+  "table": "라싱 산탄데르 6위 20점 (6승2무6패, 득실 -10) / 데포르티보 12위 15점 (3승6무4패, 득실 -1)",
+  "head_to_head": [
+    "2026-01-25 데포르티보 0-1 라싱 산탄데르",
+    "2025-10-19 라싱 산탄데르 2-1 데포르티보",
+    "2025-04-27 라싱 산탄데르 2-1 데포르티보",
+    "2024-10-27 데포르티보 1-2 라싱 산탄데르",
+    "2022-02-16 데포르티보 0-1 라싱 산탄데르"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 La Liga",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-21 La Liga",
+    "away_days_rest": 14
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.3,

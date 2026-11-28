@@ -12,24 +12,34 @@
   "away_en": "Galatasaray",
   "odds": {
     "line": 3.5,
-    "home": 2.05,
+    "home": 2.06,
     "best_home": 2.22,
-    "draw": 3.66,
-    "best_draw": 3.91,
-    "away": 3.07,
+    "draw": 3.67,
+    "best_draw": 4.0,
+    "away": 3.06,
     "best_away": 3.25,
-    "over": 2.12,
+    "over": 2.16,
     "best_over": 2.25,
-    "under": 1.64,
+    "under": 1.62,
     "best_under": 1.7,
+    "totals": {
+      "3.5": {
+        "over": 2.16,
+        "under": 1.62
+      },
+      "2.5": {
+        "over": 1.48,
+        "under": 2.51
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
     "event_id": "4106cffbfdc215fb99e5a2e60a1f9f80",
     "sport": "soccer_turkey_super_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.676,
-    "away_goals": 1.333
+    "home_goals": 1.688,
+    "away_goals": 1.348
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.425,
-      "xg_against": 0.778,
+      "xg_for": 2.429,
+      "xg_against": 0.783,
       "raw_goals_for": 2.8,
       "raw_goals_against": 0.5,
       "played": 6,
@@ -47,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.0,
-      "xg_against": 1.378,
+      "xg_for": 2.006,
+      "xg_against": 1.383,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.2,
       "played": 5,
@@ -69,8 +79,7 @@
     ],
     "away_doubtful": [
       "D. Gul (Broken Nose)",
-      "M. Lemina (Injury)",
-      "L. Torreira (Injury)"
+      "M. Lemina (Injury)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -85,7 +94,7 @@
     "league": 203,
     "season": 2026
   },
-  "table": "베식타스 3위 25점 (8승1무3패, 득실 +13) / 갈라타사라이 1위 31점 (10승1무1패, 득실 +13)",
+  "table": "베식타스 4위 25점 (8승1무3패, 득실 +13) / 갈라타사라이 1위 31점 (10승1무1패, 득실 +13)",
   "head_to_head": [
     "2026-03-07 베식타스 0-1 갈라타사라이",
     "2025-10-04 갈라타사라이 1-1 베식타스",
@@ -103,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.97,

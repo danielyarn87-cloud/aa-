@@ -12,24 +12,30 @@
   "away_en": "Everton",
   "odds": {
     "line": 2.5,
-    "home": 1.98,
-    "best_home": 2.06,
-    "draw": 3.62,
+    "home": 1.97,
+    "best_home": 2.04,
+    "draw": 3.61,
     "best_draw": 3.87,
-    "away": 3.53,
-    "best_away": 3.84,
-    "over": 1.7,
+    "away": 3.59,
+    "best_away": 3.85,
+    "over": 1.71,
     "best_over": 1.78,
     "under": 2.12,
     "best_under": 2.2,
+    "totals": {
+      "2.5": {
+        "over": 1.71,
+        "under": 2.12
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
     "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.194,
-      "xg_against": 1.191,
+      "xg_for": 1.199,
+      "xg_against": 1.201,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.2,
       "played": 6,
@@ -47,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.858,
-      "xg_against": 1.527,
+      "xg_for": 0.867,
+      "xg_against": 1.532,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.5,
       "played": 6,
@@ -77,7 +83,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "애스턴 빌라 12위 14점 (3승5무3패, 득실 -3) / 에버턴 9위 16점 (4승4무3패, 득실 -2)",
+  "table": "애스턴 빌라 11위 15점 (3승6무3패, 득실 -3) / 에버턴 9위 16점 (4승4무3패, 득실 -2)",
   "head_to_head": [
     "2026-01-18 애스턴 빌라 0-1 에버턴",
     "2025-09-13 에버턴 0-0 애스턴 빌라",
@@ -86,8 +92,8 @@
     "2024-01-14 에버턴 0-0 애스턴 빌라"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 UEFA Champions League",
-    "home_days_rest": 8,
+    "home_prev": "2026-11-29 Premier League",
+    "home_days_rest": 4,
     "away_prev": "2026-11-24 Premier League",
     "away_days_rest": 9
   },
@@ -95,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.98,

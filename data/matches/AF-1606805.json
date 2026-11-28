@@ -1,0 +1,67 @@
+{
+  "id": "AF-1606805",
+  "sport": "soccer",
+  "league": "J2리그 Regular Season - 21",
+  "league_id": 99,
+  "league_name": "J2리그",
+  "kickoff": "2026-12-06 15:00 KST",
+  "kickoff_iso": "2026-12-06T15:00:00+09:00",
+  "home": "이마바리",
+  "away": "오이타 트리니타",
+  "home_en": "Imabari",
+  "away_en": "Oita Trinita",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.384,
+    "away_goals": 1.168
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.179,
+      "xg_against": 1.875,
+      "raw_goals_for": 1.111,
+      "raw_goals_against": 2.111,
+      "played": 9,
+      "record": "2승 2무 5패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.654,
+      "xg_against": 1.242,
+      "raw_goals_for": 0.5,
+      "raw_goals_against": 1.2,
+      "played": 10,
+      "record": "1승 5무 4패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Arigato Service Dream",
+  "source_ids": {
+    "api_football_fixture": 1606805,
+    "home_team": 10075,
+    "away_team": 298,
+    "league": 99,
+    "season": 2026
+  },
+  "table": "이마바리 18위 18점 (5승3무11패, 득실 -16) / 오이타 트리니타 13위 23점 (5승8무6패, 득실 -4)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-11-29 06:05 KST"
+}

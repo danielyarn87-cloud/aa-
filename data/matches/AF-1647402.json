@@ -12,48 +12,54 @@
   "away_en": "Gwangju FC",
   "odds": {
     "line": 2.5,
-    "home": 1.79,
-    "best_home": 1.81,
-    "draw": 3.36,
-    "best_draw": 3.4,
-    "away": 3.6,
-    "best_away": 3.65,
-    "over": 1.75,
+    "home": 1.78,
+    "best_home": 1.86,
+    "draw": 3.54,
+    "best_draw": 3.83,
+    "away": 3.68,
+    "best_away": 3.98,
+    "over": 1.69,
     "best_over": 1.77,
-    "under": 1.89,
-    "best_under": 1.91,
-    "source": "The Odds API 평균 배당 (승무패 4곳, 언더/오버 4곳 북메이커)",
+    "under": 2.03,
+    "best_under": 2.2,
+    "totals": {
+      "2.5": {
+        "over": 1.69,
+        "under": 2.03
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
     "event_id": "d10ad91d0d614791669843e53973b6d0",
     "sport": "soccer_korea_kleague1"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.227,
-    "away_goals": 1.278
+    "home_goals": 1.241,
+    "away_goals": 1.286
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (17경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.204,
-      "xg_against": 1.637,
+      "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.206,
+      "xg_against": 1.555,
       "raw_goals_for": 1.2,
-      "raw_goals_against": 1.7,
-      "played": 17,
-      "record": "5승 6무 6패",
-      "form": "DDWLD"
+      "raw_goals_against": 1.6,
+      "played": 18,
+      "record": "6승 6무 6패",
+      "form": "DWLDW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (17경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.957,
-      "xg_against": 1.969,
-      "raw_goals_for": 0.9,
+      "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.127,
+      "xg_against": 1.977,
+      "raw_goals_for": 1.1,
       "raw_goals_against": 2.1,
-      "played": 17,
-      "record": "1승 8무 8패",
-      "form": "LWDDW"
+      "played": 18,
+      "record": "2승 8무 8패",
+      "form": "WDDWW"
     }
   },
   "lineup": {
@@ -74,7 +80,7 @@
     "league": 292,
     "season": 2026
   },
-  "table": "FC 안양 파이널B 8위 47점 (11승14무11패, 득실 -8) / 광주 FC 파이널B 12위 26점 (4승14무18패, 득실 -37)",
+  "table": "FC 안양 파이널B 8위 50점 (12승14무11패, 득실 -7) / 광주 FC 파이널B 12위 29점 (5승14무18패, 득실 -35)",
   "head_to_head": [
     "2026-09-13 광주 FC 1-1 FC 안양",
     "2026-07-19 FC 안양 1-1 광주 FC",
@@ -83,16 +89,16 @@
     "2025-09-28 FC 안양 0-0 광주 FC"
   ],
   "schedule": {
-    "home_prev": "2026-11-21 K League 1",
-    "home_days_rest": 14,
-    "away_prev": "2026-11-22 K League 1",
-    "away_days_rest": 13
+    "home_prev": "2026-11-28 K League 1",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-28 K League 1",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST",
+  "collected_at": "2026-11-29 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

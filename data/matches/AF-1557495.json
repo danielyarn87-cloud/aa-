@@ -12,24 +12,34 @@
   "away_en": "Manchester United",
   "odds": {
     "line": 3.5,
-    "home": 2.58,
-    "best_home": 2.76,
-    "draw": 3.75,
-    "best_draw": 4.0,
-    "away": 2.45,
-    "best_away": 2.62,
-    "over": 2.19,
-    "best_over": 2.28,
-    "under": 1.65,
+    "home": 2.33,
+    "best_home": 2.49,
+    "draw": 3.78,
+    "best_draw": 4.1,
+    "away": 2.73,
+    "best_away": 2.89,
+    "over": 2.17,
+    "best_over": 2.25,
+    "under": 1.66,
     "best_under": 1.76,
+    "totals": {
+      "2.5": {
+        "over": 1.45,
+        "under": 2.7
+      },
+      "3.5": {
+        "over": 2.17,
+        "under": 1.66
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
     "event_id": "0c405290d0f977236962e55ba90c2c04",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.394,
-      "xg_against": 1.391,
+      "xg_for": 1.399,
+      "xg_against": 1.401,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.5,
       "played": 6,
@@ -47,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.858,
-      "xg_against": 1.861,
+      "xg_for": 0.867,
+      "xg_against": 1.865,
       "raw_goals_for": 0.7,
       "raw_goals_against": 2.0,
       "played": 6,
@@ -77,7 +87,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "뉴캐슬 13위 13점 (3승4무4패, 득실 -3) / 맨체스터 유나이티드 19위 8점 (1승5무5패, 득실 -9)",
+  "table": "뉴캐슬 13위 13점 (3승4무4패, 득실 -3) / 맨체스터 유나이티드 19위 8점 (1승5무6패, 득실 -13)",
   "head_to_head": [
     "2026-03-04 뉴캐슬 2-1 맨체스터 유나이티드",
     "2025-12-26 맨체스터 유나이티드 1-0 뉴캐슬",
@@ -88,14 +98,14 @@
   "schedule": {
     "home_prev": "2026-11-22 Premier League",
     "home_days_rest": 11,
-    "away_prev": "2026-11-26 UEFA Champions League",
-    "away_days_rest": 7
+    "away_prev": "2026-11-29 Premier League",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.57,

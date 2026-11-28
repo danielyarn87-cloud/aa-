@@ -1,0 +1,104 @@
+{
+  "id": "AF-1575246",
+  "sport": "soccer",
+  "league": "분데스리가 Regular Season - 12",
+  "league_id": 78,
+  "league_name": "분데스리가",
+  "kickoff": "2026-12-06 23:30 KST",
+  "kickoff_iso": "2026-12-06T23:30:00+09:00",
+  "home": "샬케",
+  "away": "도르트문트",
+  "home_en": "FC Schalke 04",
+  "away_en": "Borussia Dortmund",
+  "odds": {
+    "line": 2.5,
+    "home": 4.5,
+    "best_home": 5.1,
+    "draw": 4.03,
+    "best_draw": 4.31,
+    "away": 1.65,
+    "best_away": 1.76,
+    "over": 1.58,
+    "best_over": 1.66,
+    "under": 2.32,
+    "best_under": 2.42,
+    "totals": {
+      "2.5": {
+        "over": 1.58,
+        "under": 2.32
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 9곳 북메이커)",
+    "event_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+    "sport": "soccer_germany_bundesliga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.146,
+    "away_goals": 1.312
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.805,
+      "xg_against": 0.867,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 0.6,
+      "played": 5,
+      "record": "0승 3무 2패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.367,
+      "xg_against": 1.305,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 0.8,
+      "played": 5,
+      "record": "3승 2무 0패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Veltins Arena",
+  "source_ids": {
+    "api_football_fixture": 1575246,
+    "home_team": 174,
+    "away_team": 165,
+    "league": 78,
+    "season": 2026
+  },
+  "table": "샬케 16위 7점 (1승4무6패, 득실 -13) / 도르트문트 1위 24점 (7승3무0패, 득실 +10)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 4.5,
+    "draw": 4.03,
+    "away": 1.65,
+    "over": 1.58,
+    "under": 2.32,
+    "totals": {
+      "2.5": {
+        "over": 1.58,
+        "under": 2.32
+      }
+    },
+    "event_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+    "sport": "soccer_germany_bundesliga",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

@@ -11,8 +11,30 @@
   "home_en": "Middlesbrough",
   "away_en": "Derby",
   "odds": {
-    "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "line": 3.5,
+    "home": 1.21,
+    "best_home": 1.25,
+    "draw": 6.17,
+    "best_draw": 7.0,
+    "away": 10.44,
+    "best_away": 13.0,
+    "over": 1.97,
+    "best_over": 2.03,
+    "under": 1.76,
+    "best_under": 1.82,
+    "totals": {
+      "3.5": {
+        "over": 1.97,
+        "under": 1.76
+      },
+      "2.5": {
+        "over": 1.38,
+        "under": 2.98
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
+    "event_id": "1cebdfac10276220d4f277893d8399dd",
+    "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -24,22 +46,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.158,
-      "xg_against": 1.149,
-      "raw_goals_for": 2.333,
-      "raw_goals_against": 1.111,
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.133,
+      "xg_against": 1.141,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 1.1,
       "played": 9,
-      "record": "7승 2무 0패"
+      "record": "7승 2무 0패",
+      "form": "LDWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.899,
-      "xg_against": 2.075,
-      "raw_goals_for": 0.778,
-      "raw_goals_against": 2.222,
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.916,
+      "xg_against": 2.058,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 2.2,
       "played": 9,
-      "record": "1승 2무 6패"
+      "record": "1승 2무 6패",
+      "form": "LLWLL"
     }
   },
   "lineup": {
@@ -48,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Riverside Stadium",
   "source_ids": {
     "api_football_fixture": 1563304,
@@ -61,9 +85,43 @@
     "season": 2026
   },
   "table": "미들즈브러 1위 35점 (10승5무3패, 득실 +12) / 더비 24위 10점 (2승4무11패, 득실 -21)",
+  "head_to_head": [
+    "2026-01-01 더비 1-0 미들즈브러",
+    "2025-11-29 미들즈브러 2-1 더비",
+    "2025-03-01 미들즈브러 1-0 더비",
+    "2024-08-17 더비 1-0 미들즈브러",
+    "2022-02-12 미들즈브러 4-1 더비"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-25 Championship",
+    "away_days_rest": 10
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST"
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.21,
+    "draw": 6.17,
+    "away": 10.44,
+    "over": 1.97,
+    "under": 1.76,
+    "totals": {
+      "3.5": {
+        "over": 1.97,
+        "under": 1.76
+      },
+      "2.5": {
+        "over": 1.38,
+        "under": 2.98
+      }
+    },
+    "event_id": "1cebdfac10276220d4f277893d8399dd",
+    "sport": "soccer_efl_champ",
+    "at": "2026-11-29 06:04 KST"
+  }
 }

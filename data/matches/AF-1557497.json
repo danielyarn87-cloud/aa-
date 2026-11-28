@@ -1,0 +1,90 @@
+{
+  "id": "AF-1557497",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 14",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-06 00:00 KST",
+  "kickoff_iso": "2026-12-06T00:00:00+09:00",
+  "home": "애스턴 빌라",
+  "away": "크리스털 팰리스",
+  "home_en": "Aston Villa",
+  "away_en": "Crystal Palace",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.596,
+    "away_goals": 1.202
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.199,
+      "xg_against": 1.201,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.2,
+      "played": 6,
+      "record": "1승 3무 2패",
+      "form": "WWDDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.934,
+      "xg_against": 2.065,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 2.3,
+      "played": 6,
+      "record": "1승 1무 4패",
+      "form": "LLLLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "A. Onana (Jumpers Knee)",
+      "M. Ruggeri (Muscle Bruise)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [
+      "T. Tomiyasu (Calf Injury)",
+      "C. Riad (Jumpers Knee)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Villa Park",
+  "source_ids": {
+    "api_football_fixture": 1557497,
+    "home_team": 66,
+    "away_team": 52,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "애스턴 빌라 11위 15점 (3승6무3패, 득실 -3) / 크리스털 팰리스 20위 7점 (2승1무8패, 득실 -15)",
+  "head_to_head": [
+    "2026-01-07 크리스털 팰리스 0-0 애스턴 빌라",
+    "2025-08-31 애스턴 빌라 0-3 크리스털 팰리스",
+    "2025-04-26 크리스털 팰리스 3-0 애스턴 빌라",
+    "2025-02-25 크리스털 팰리스 4-1 애스턴 빌라",
+    "2024-11-23 애스턴 빌라 2-2 크리스털 팰리스"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Premier League",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-27 UEFA Europa League",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST"
+}

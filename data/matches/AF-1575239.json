@@ -11,25 +11,39 @@
   "home_en": "Bayern München",
   "away_en": "SC Paderborn 07",
   "odds": {
-    "line": 4.5,
-    "home": 1.07,
-    "best_home": 1.09,
-    "draw": 12.84,
-    "best_draw": 18.0,
-    "away": 22.14,
-    "best_away": 31.0,
-    "over": 2.0,
-    "best_over": 2.1,
-    "under": 1.77,
-    "best_under": 1.86,
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "line": 3.5,
+    "home": 1.16,
+    "best_home": 1.2,
+    "draw": 8.36,
+    "best_draw": 10.0,
+    "away": 11.77,
+    "best_away": 17.0,
+    "over": 1.62,
+    "best_over": 1.74,
+    "under": 2.23,
+    "best_under": 2.31,
+    "totals": {
+      "4.5": {
+        "over": 2.22,
+        "under": 1.56
+      },
+      "3.5": {
+        "over": 1.62,
+        "under": 2.23
+      },
+      "2.5": {
+        "over": 1.22,
+        "under": 4.0
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
     "event_id": "4535d59d6670cc8342d5e6b40ce76fb4",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.067,
-    "away_goals": 1.322
+    "home_goals": 2.146,
+    "away_goals": 1.312
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +51,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 3.4,
-      "xg_against": 1.121,
+      "xg_for": 3.43,
+      "xg_against": 1.117,
       "raw_goals_for": 4.2,
       "raw_goals_against": 1.0,
       "played": 5,
@@ -47,13 +61,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.746,
-      "xg_against": 1.9,
+      "xg_for": 0.742,
+      "xg_against": 1.93,
       "raw_goals_for": 0.4,
       "raw_goals_against": 1.8,
       "played": 5,
       "record": "0승 3무 2패",
-      "form": "DWDDL"
+      "form": "WDDLW"
     }
   },
   "lineup": {
@@ -74,7 +88,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "바이에른 뮌헨 2위 22점 (6승4무0패, 득실 +20) / 파더보른 15위 10점 (2승4무4패, 득실 -7)",
+  "table": "바이에른 뮌헨 2위 23점 (6승5무0패, 득실 +20) / 파더보른 10위 13점 (3승4무4패, 득실 +0)",
   "head_to_head": [
     "2020-02-21 바이에른 뮌헨 3-2 파더보른",
     "2019-09-28 파더보른 2-3 바이에른 뮌헨",
@@ -85,14 +99,14 @@
   "schedule": {
     "home_prev": "2026-11-26 UEFA Champions League",
     "home_days_rest": 8,
-    "away_prev": "2026-11-21 Bundesliga",
-    "away_days_rest": 13
+    "away_prev": "2026-11-28 Bundesliga",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.07,

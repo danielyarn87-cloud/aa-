@@ -14,22 +14,32 @@
     "line": 3.5,
     "home": 1.62,
     "best_home": 1.69,
-    "draw": 4.31,
-    "best_draw": 4.51,
+    "draw": 4.32,
+    "best_draw": 4.7,
     "away": 4.62,
     "best_away": 4.92,
-    "over": 2.28,
+    "over": 2.26,
     "best_over": 2.36,
-    "under": 1.6,
+    "under": 1.61,
     "best_under": 1.69,
+    "totals": {
+      "3.5": {
+        "over": 2.26,
+        "under": 1.61
+      },
+      "2.5": {
+        "over": 1.48,
+        "under": 2.6
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
     "event_id": "836ad618789e171f7357649ce8e62b49",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.061,
-      "xg_against": 1.724,
+      "xg_for": 2.065,
+      "xg_against": 1.734,
       "raw_goals_for": 2.3,
       "raw_goals_against": 2.0,
       "played": 6,
       "record": "3승 1무 2패",
-      "form": "WLWLL"
+      "form": "LWLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.924,
-      "xg_against": 2.061,
+      "xg_for": 0.934,
+      "xg_against": 2.065,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.3,
       "played": 6,
@@ -77,7 +87,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "첼시 8위 16점 (5승1무5패, 득실 +0) / 크리스털 팰리스 20위 7점 (2승1무8패, 득실 -15)",
+  "table": "첼시 8위 16점 (5승1무6패, 득실 -1) / 크리스털 팰리스 20위 7점 (2승1무8패, 득실 -15)",
   "head_to_head": [
     "2026-01-25 크리스털 팰리스 1-3 첼시",
     "2025-08-17 첼시 0-0 크리스털 팰리스",
@@ -95,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.62,

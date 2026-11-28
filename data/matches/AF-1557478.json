@@ -12,24 +12,34 @@
   "away_en": "Newcastle",
   "odds": {
     "line": 3.5,
-    "home": 1.54,
+    "home": 1.55,
     "best_home": 1.61,
-    "draw": 4.47,
-    "best_draw": 4.8,
-    "away": 5.36,
-    "best_away": 6.0,
-    "over": 2.33,
-    "best_over": 2.42,
+    "draw": 4.45,
+    "best_draw": 4.72,
+    "away": 5.34,
+    "best_away": 5.9,
+    "over": 2.32,
+    "best_over": 2.44,
     "under": 1.59,
     "best_under": 1.67,
+    "totals": {
+      "3.5": {
+        "over": 2.32,
+        "under": 1.59
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.55
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 11곳 북메이커)",
     "event_id": "e9c2b74ecaafd494e3b2d8521b52216a",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.468,
-      "xg_against": 0.565,
+      "xg_for": 2.474,
+      "xg_against": 0.576,
       "raw_goals_for": 3.0,
       "raw_goals_against": 0.2,
       "played": 5,
@@ -47,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.315,
-      "xg_against": 1.718,
+      "xg_for": 1.326,
+      "xg_against": 1.724,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.8,
       "played": 5,
@@ -104,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.54,

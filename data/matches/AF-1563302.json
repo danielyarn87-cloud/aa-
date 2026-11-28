@@ -1,0 +1,124 @@
+{
+  "id": "AF-1563302",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 19",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-06 00:00 KST",
+  "kickoff_iso": "2026-12-06T00:00:00+09:00",
+  "home": "카디프",
+  "away": "링컨 시티",
+  "home_en": "Cardiff",
+  "away_en": "Lincoln",
+  "odds": {
+    "line": 3.5,
+    "home": 1.8,
+    "best_home": 1.9,
+    "draw": 3.74,
+    "best_draw": 4.0,
+    "away": 3.68,
+    "best_away": 4.3,
+    "over": 2.3,
+    "best_over": 2.35,
+    "under": 1.54,
+    "best_under": 1.59,
+    "totals": {
+      "3.5": {
+        "over": 2.3,
+        "under": 1.54
+      },
+      "2.5": {
+        "over": 1.52,
+        "under": 2.49
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
+    "event_id": "66e6aff88c4b9266f79311633a888b57",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.634,
+    "away_goals": 1.263
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.133,
+      "xg_against": 1.741,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 1.9,
+      "played": 9,
+      "record": "4승 4무 1패",
+      "form": "LDWLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.916,
+      "xg_against": 1.609,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 1.6,
+      "played": 9,
+      "record": "3승 1무 5패",
+      "form": "LLLLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Cardiff City Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563302,
+    "home_team": 43,
+    "away_team": 1379,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "카디프 17위 18점 (4승6무7패, 득실 -5) / 링컨 시티 21위 15점 (4승3무10패, 득실 -16)",
+  "head_to_head": [
+    "2026-03-07 카디프 0-2 링컨 시티",
+    "2025-12-20 링컨 시티 2-1 카디프"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-25 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-11-25 Championship",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.8,
+    "draw": 3.74,
+    "away": 3.68,
+    "over": 2.3,
+    "under": 1.54,
+    "totals": {
+      "3.5": {
+        "over": 2.3,
+        "under": 1.54
+      },
+      "2.5": {
+        "over": 1.52,
+        "under": 2.49
+      }
+    },
+    "event_id": "66e6aff88c4b9266f79311633a888b57",
+    "sport": "soccer_efl_champ",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

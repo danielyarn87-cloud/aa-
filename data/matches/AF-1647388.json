@@ -1,0 +1,69 @@
+{
+  "id": "AF-1647388",
+  "sport": "soccer",
+  "league": "K리그1 Championship Group - 38",
+  "league_id": 292,
+  "league_name": "K리그1",
+  "kickoff": "2026-12-06 14:00 KST",
+  "kickoff_iso": "2026-12-06T14:00:00+09:00",
+  "home": "강원 FC",
+  "away": "FC 서울",
+  "home_en": "Gangwon FC",
+  "away_en": "FC Seoul",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.241,
+    "away_goals": 1.286
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (19경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.26,
+      "xg_against": 1.039,
+      "raw_goals_for": 1.263,
+      "raw_goals_against": 1.0,
+      "played": 19,
+      "record": "6승 9무 4패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (18경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.85,
+      "xg_against": 0.891,
+      "raw_goals_for": 1.944,
+      "raw_goals_against": 0.833,
+      "played": 18,
+      "record": "12승 3무 3패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Chuncheon Songam Stadium",
+  "source_ids": {
+    "api_football_fixture": 1647388,
+    "home_team": 2746,
+    "away_team": 2766,
+    "league": 292,
+    "season": 2026
+  },
+  "table": "강원 FC 파이널A 5위 51점 (12승15무9패, 득실 +8) / FC 서울 파이널A 1위 73점 (22승7무8패, 득실 +34)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:05 KST"
+}

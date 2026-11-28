@@ -1,0 +1,87 @@
+{
+  "id": "AF-1557498",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 14",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-06 00:00 KST",
+  "kickoff_iso": "2026-12-06T00:00:00+09:00",
+  "home": "본머스",
+  "away": "헐 시티",
+  "home_en": "Bournemouth",
+  "away_en": "Hull City",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.596,
+    "away_goals": 1.202
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.532,
+      "xg_against": 0.867,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 0.7,
+      "played": 6,
+      "record": "3승 2무 1패",
+      "form": "WWWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.951,
+      "xg_against": 1.349,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 1.2,
+      "played": 5,
+      "record": "1승 1무 3패",
+      "form": "LDDLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "J. Araujo (Thigh Problems)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [
+      "C. Hughes (Groin Injury)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Vitality Stadium",
+  "source_ids": {
+    "api_football_fixture": 1557498,
+    "home_team": 35,
+    "away_team": 64,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "본머스 7위 18점 (5승3무3패, 득실 +4) / 헐 시티 12위 14점 (3승5무3패, 득실 +2)",
+  "head_to_head": [
+    "2022-01-22 본머스 0-1 헐 시티",
+    "2021-08-28 헐 시티 0-0 본머스",
+    "2017-01-14 헐 시티 3-1 본머스",
+    "2016-10-15 본머스 6-1 헐 시티"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-27 UEFA Europa League",
+    "home_days_rest": 8,
+    "away_prev": "2026-11-22 Premier League",
+    "away_days_rest": 13
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST"
+}

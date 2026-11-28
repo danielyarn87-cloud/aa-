@@ -1,0 +1,127 @@
+{
+  "id": "AF-1552244",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 15",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-06 04:00 KST",
+  "kickoff_iso": "2026-12-06T04:00:00+09:00",
+  "home": "AZ 알크마르",
+  "away": "PSV 에인트호번",
+  "home_en": "AZ Alkmaar",
+  "away_en": "PSV Eindhoven",
+  "odds": {
+    "line": 3.5,
+    "home": 3.02,
+    "best_home": 3.3,
+    "draw": 3.97,
+    "best_draw": 4.35,
+    "away": 1.95,
+    "best_away": 2.1,
+    "over": 1.76,
+    "best_over": 1.83,
+    "under": 1.97,
+    "best_under": 2.17,
+    "totals": {
+      "3.5": {
+        "over": 1.76,
+        "under": 1.97
+      },
+      "2.5": {
+        "over": 1.27,
+        "under": 3.58
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
+    "event_id": "ecfbbd9537f81d25746539e719d015a0",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.825,
+    "away_goals": 2.033
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.075,
+      "xg_against": 1.544,
+      "raw_goals_for": 2.2,
+      "raw_goals_against": 1.3,
+      "played": 6,
+      "record": "4승 1무 1패",
+      "form": "DLLWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.92,
+      "xg_against": 1.667,
+      "raw_goals_for": 3.3,
+      "raw_goals_against": 1.6,
+      "played": 7,
+      "record": "5승 0무 2패",
+      "form": "LDWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "AFAS Stadion",
+  "source_ids": {
+    "api_football_fixture": 1552244,
+    "home_team": 201,
+    "away_team": 197,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "AZ 알크마르 4위 26점 (8승2무3패, 득실 +12) / PSV 에인트호번 1위 32점 (10승2무2패, 득실 +32)",
+  "head_to_head": [
+    "2026-08-02 PSV 에인트호번 0-4 AZ 알크마르",
+    "2026-03-07 PSV 에인트호번 2-1 AZ 알크마르",
+    "2025-11-09 AZ 알크마르 1-5 PSV 에인트호번",
+    "2025-01-11 PSV 에인트호번 2-2 AZ 알크마르",
+    "2024-10-19 AZ 알크마르 1-2 PSV 에인트호번"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-27 UEFA Europa League",
+    "home_days_rest": 8,
+    "away_prev": "2026-11-25 UEFA Champions League",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 3.02,
+    "draw": 3.97,
+    "away": 1.95,
+    "over": 1.76,
+    "under": 1.97,
+    "totals": {
+      "3.5": {
+        "over": 1.76,
+        "under": 1.97
+      },
+      "2.5": {
+        "over": 1.27,
+        "under": 3.58
+      }
+    },
+    "event_id": "ecfbbd9537f81d25746539e719d015a0",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

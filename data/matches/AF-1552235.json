@@ -12,24 +12,34 @@
   "away_en": "Utrecht",
   "odds": {
     "line": 2.5,
-    "home": 2.66,
+    "home": 2.68,
     "best_home": 2.9,
-    "draw": 3.56,
-    "best_draw": 3.8,
+    "draw": 3.55,
+    "best_draw": 3.81,
     "away": 2.36,
-    "best_away": 2.56,
-    "over": 1.59,
-    "best_over": 1.63,
-    "under": 2.25,
-    "best_under": 2.35,
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "best_away": 2.5,
+    "over": 1.6,
+    "best_over": 1.66,
+    "under": 2.24,
+    "best_under": 2.4,
+    "totals": {
+      "2.5": {
+        "over": 1.6,
+        "under": 2.24
+      },
+      "3.5": {
+        "over": 2.3,
+        "under": 1.55
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 11곳 북메이커)",
     "event_id": "d77c244bd9dd91534c40b863e44cf905",
     "sport": "soccer_netherlands_eredivisie"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.821,
-    "away_goals": 2.077
+    "home_goals": 1.825,
+    "away_goals": 2.033
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.807,
-      "xg_against": 2.159,
+      "xg_for": 1.808,
+      "xg_against": 2.144,
       "raw_goals_for": 1.8,
       "raw_goals_against": 2.2,
       "played": 6,
@@ -47,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.826,
-      "xg_against": 2.407,
+      "xg_for": 1.811,
+      "xg_against": 2.408,
       "raw_goals_for": 1.7,
       "raw_goals_against": 2.7,
       "played": 6,
@@ -101,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.65,

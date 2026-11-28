@@ -16,30 +16,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.676,
-    "away_goals": 1.333
+    "home_goals": 1.688,
+    "away_goals": 1.348
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.103,
-      "xg_against": 1.5,
-      "raw_goals_for": 0.857,
-      "raw_goals_against": 1.571,
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.136,
+      "xg_against": 1.524,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.6,
       "played": 7,
-      "record": "2승 1무 4패"
+      "record": "2승 1무 4패",
+      "form": "WLLLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.111,
-      "xg_against": 1.559,
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.116,
+      "xg_against": 1.563,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 6,
-      "record": "2승 0무 4패"
+      "record": "2승 0무 4패",
+      "form": "LLLLL"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Konya Buyuksehir Belediye Stadium",
   "source_ids": {
     "api_football_fixture": 1584491,
@@ -60,10 +62,23 @@
     "league": 203,
     "season": 2026
   },
-  "table": "코니아스포르 15위 8점 (2승2무8패, 득실 -10) / 가지안테프 16위 8점 (2승2무8패, 득실 -11)",
+  "table": "코니아스포르 15위 11점 (3승2무8패, 득실 -9) / 가지안테프 17위 8점 (2승2무9패, 득실 -12)",
+  "head_to_head": [
+    "2026-01-25 가지안테프 1-1 코니아스포르",
+    "2025-08-17 코니아스포르 3-0 가지안테프",
+    "2025-03-28 코니아스포르 1-0 가지안테프",
+    "2024-10-27 가지안테프 3-1 코니아스포르",
+    "2024-01-24 가지안테프 1-1 코니아스포르"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Süper Lig",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-29 Süper Lig",
+    "away_days_rest": 6
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST"
+  "collected_at": "2026-11-29 06:04 KST"
 }

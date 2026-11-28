@@ -1,0 +1,119 @@
+{
+  "id": "AF-1563303",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 19",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-06 00:00 KST",
+  "kickoff_iso": "2026-12-06T00:00:00+09:00",
+  "home": "찰턴",
+  "away": "버밍엄",
+  "home_en": "Charlton",
+  "away_en": "Birmingham",
+  "odds": {
+    "line": 2.5,
+    "home": 3.84,
+    "best_home": 4.2,
+    "draw": 3.45,
+    "best_draw": 3.65,
+    "away": 1.85,
+    "best_away": 1.95,
+    "over": 1.87,
+    "best_over": 1.93,
+    "under": 1.86,
+    "best_under": 1.95,
+    "totals": {
+      "2.5": {
+        "over": 1.87,
+        "under": 1.86
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 11곳 북메이커)",
+    "event_id": "7a1cb61ea8f8e0a94c96605c8e4cd82e",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.634,
+    "away_goals": 1.263
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.308,
+      "xg_against": 0.916,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 0.8,
+      "played": 9,
+      "record": "4승 3무 2패",
+      "form": "LLWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.216,
+      "xg_against": 1.008,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 0.8,
+      "played": 9,
+      "record": "5승 1무 3패",
+      "form": "WWWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "The Valley",
+  "source_ids": {
+    "api_football_fixture": 1563303,
+    "home_team": 1335,
+    "away_team": 54,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "찰턴 15위 20점 (5승5무7패, 득실 -7) / 버밍엄 4위 32점 (9승5무3패, 득실 +15)",
+  "head_to_head": [
+    "2026-03-07 찰턴 1-0 버밍엄",
+    "2025-12-13 버밍엄 1-1 찰턴",
+    "2025-02-15 버밍엄 1-0 찰턴",
+    "2024-10-05 찰턴 1-0 버밍엄",
+    "2024-08-13 찰턴 0-1 버밍엄"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-25 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-11-26 Championship",
+    "away_days_rest": 9
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.84,
+    "draw": 3.45,
+    "away": 1.85,
+    "over": 1.87,
+    "under": 1.86,
+    "totals": {
+      "2.5": {
+        "over": 1.87,
+        "under": 1.86
+      }
+    },
+    "event_id": "7a1cb61ea8f8e0a94c96605c8e4cd82e",
+    "sport": "soccer_efl_champ",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

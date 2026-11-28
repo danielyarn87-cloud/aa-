@@ -12,17 +12,27 @@
   "away_en": "Nashville SC",
   "odds": {
     "line": 3.5,
-    "home": 3.22,
-    "best_home": 3.51,
-    "draw": 3.7,
-    "best_draw": 4.0,
-    "away": 2.04,
-    "best_away": 2.2,
-    "over": 2.16,
-    "best_over": 2.36,
-    "under": 1.66,
-    "best_under": 1.76,
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
+    "home": 3.28,
+    "best_home": 3.5,
+    "draw": 3.68,
+    "best_draw": 3.95,
+    "away": 2.02,
+    "best_away": 2.12,
+    "over": 2.33,
+    "best_over": 2.56,
+    "under": 1.59,
+    "best_under": 1.72,
+    "totals": {
+      "3.5": {
+        "over": 2.33,
+        "under": 1.59
+      },
+      "2.5": {
+        "over": 1.54,
+        "under": 2.36
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 8곳 북메이커)",
     "event_id": "b44740574e1eeefbada9e7ac3bbadafe",
     "sport": "soccer_usa_mls"
   },
@@ -98,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST",
+  "collected_at": "2026-11-29 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.09,

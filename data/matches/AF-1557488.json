@@ -14,22 +14,28 @@
     "line": 2.5,
     "home": 2.42,
     "best_home": 2.58,
-    "draw": 3.53,
+    "draw": 3.52,
     "best_draw": 3.7,
-    "away": 2.71,
-    "best_away": 2.86,
+    "away": 2.72,
+    "best_away": 2.88,
     "over": 1.7,
     "best_over": 1.78,
     "under": 2.13,
-    "best_under": 2.21,
+    "best_under": 2.22,
+    "totals": {
+      "2.5": {
+        "over": 1.7,
+        "under": 2.13
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
     "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.527,
-      "xg_against": 0.858,
+      "xg_for": 1.532,
+      "xg_against": 0.867,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.7,
       "played": 6,
@@ -47,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.591,
-      "xg_against": 1.394,
+      "xg_for": 1.601,
+      "xg_against": 1.399,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.3,
       "played": 6,
@@ -84,7 +90,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "본머스 5위 18점 (5승3무3패, 득실 +4) / 브라이턴 2위 22점 (7승1무3패, 득실 +17)",
+  "table": "본머스 7위 18점 (5승3무3패, 득실 +4) / 브라이턴 2위 22점 (7승1무3패, 득실 +17)",
   "head_to_head": [
     "2026-01-19 브라이턴 1-1 본머스",
     "2025-09-13 본머스 2-1 브라이턴",
@@ -102,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.42,

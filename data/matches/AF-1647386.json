@@ -13,23 +13,29 @@
   "odds": {
     "line": 2.5,
     "home": 2.42,
-    "best_home": 2.56,
-    "draw": 2.97,
-    "best_draw": 3.15,
-    "away": 2.83,
-    "best_away": 3.15,
-    "over": 2.31,
-    "best_over": 2.35,
-    "under": 1.53,
-    "best_under": 1.6,
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "best_home": 2.55,
+    "draw": 2.99,
+    "best_draw": 3.17,
+    "away": 2.88,
+    "best_away": 3.25,
+    "over": 2.32,
+    "best_over": 2.44,
+    "under": 1.54,
+    "best_under": 1.61,
+    "totals": {
+      "2.5": {
+        "over": 2.32,
+        "under": 1.54
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "195f17182804ec350a8583eda29ff533",
     "sport": "soccer_korea_kleague1"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.227,
-    "away_goals": 1.278
+    "home_goals": 1.241,
+    "away_goals": 1.286
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.375,
-      "xg_against": 1.04,
+      "xg_for": 1.377,
+      "xg_against": 1.041,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.0,
       "played": 18,
@@ -47,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (17경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.212,
-      "xg_against": 1.119,
+      "xg_for": 1.213,
+      "xg_against": 1.121,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.1,
       "played": 17,
@@ -92,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST",
+  "collected_at": "2026-11-29 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.43,

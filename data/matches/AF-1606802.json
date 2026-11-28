@@ -1,0 +1,67 @@
+{
+  "id": "AF-1606802",
+  "sport": "soccer",
+  "league": "J2리그 Regular Season - 21",
+  "league_id": 99,
+  "league_name": "J2리그",
+  "kickoff": "2026-12-06 13:00 KST",
+  "kickoff_iso": "2026-12-06T13:00:00+09:00",
+  "home": "몬테디오 야마가타",
+  "away": "이와키 FC",
+  "home_en": "Montedio Yamagata",
+  "away_en": "Iwaki",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.384,
+    "away_goals": 1.168
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.012,
+      "xg_against": 0.962,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 0.9,
+      "played": 10,
+      "record": "5승 0무 5패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.346,
+      "xg_against": 1.704,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.8,
+      "played": 10,
+      "record": "2승 3무 5패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "ND Soft Stadium Yamagata",
+  "source_ids": {
+    "api_football_fixture": 1606802,
+    "home_team": 312,
+    "away_team": 7127,
+    "league": 99,
+    "season": 2026
+  },
+  "table": "몬테디오 야마가타 15위 22점 (7승1무11패, 득실 -4) / 이와키 FC 11위 25점 (7승4무8패, 득실 +3)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-11-29 06:05 KST"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "AF-1557502",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 14",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-06 00:00 KST",
+  "kickoff_iso": "2026-12-06T00:00:00+09:00",
+  "home": "리즈",
+  "away": "입스위치",
+  "home_en": "Leeds",
+  "away_en": "Ipswich",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.596,
+    "away_goals": 1.202
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.665,
+      "xg_against": 0.734,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 0.5,
+      "played": 6,
+      "record": "3승 3무 0패",
+      "form": "DLWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.401,
+      "xg_against": 2.199,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 2.5,
+      "played": 6,
+      "record": "1승 1무 4패",
+      "form": "LDDLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Elland Road",
+  "source_ids": {
+    "api_football_fixture": 1557502,
+    "home_team": 63,
+    "away_team": 57,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "리즈 6위 20점 (5승5무2패, 득실 +8) / 입스위치 15위 12점 (3승3무6패, 득실 -7)",
+  "head_to_head": [
+    "2023-12-23 리즈 4-0 입스위치",
+    "2023-08-26 입스위치 3-4 리즈",
+    "2019-05-05 입스위치 3-2 리즈",
+    "2018-10-24 리즈 2-0 입스위치",
+    "2018-01-13 입스위치 1-0 리즈"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-29 Premier League",
+    "away_days_rest": 6
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST"
+}

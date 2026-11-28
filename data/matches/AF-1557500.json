@@ -16,42 +16,47 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.083,
-      "xg_against": 1.724,
-      "raw_goals_for": 2.333,
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.065,
+      "xg_against": 1.734,
+      "raw_goals_for": 2.3,
       "raw_goals_against": 2.0,
       "played": 6,
-      "record": "3승 1무 2패"
+      "record": "3승 1무 2패",
+      "form": "LWLLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.69,
-      "xg_against": 1.093,
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.701,
+      "xg_against": 1.099,
       "raw_goals_for": 2.0,
       "raw_goals_against": 0.8,
       "played": 5,
-      "record": "4승 1무 0패"
+      "record": "4승 1무 0패",
+      "form": "WWLWW"
     }
   },
   "lineup": {
     "home_absent": [],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "G. Leoni (Jumpers Knee)",
+      "C. Bradley (Jumpers Knee)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Stamford Bridge",
   "source_ids": {
     "api_football_fixture": 1557500,
@@ -60,10 +65,23 @@
     "league": 39,
     "season": 2026
   },
-  "table": "첼시 8위 16점 (5승1무5패, 득실 +0) / 리버풀 4위 21점 (6승3무2패, 득실 +8)",
+  "table": "첼시 8위 16점 (5승1무6패, 득실 -1) / 리버풀 4위 21점 (6승3무2패, 득실 +8)",
+  "head_to_head": [
+    "2026-10-28 리버풀 1-1 첼시",
+    "2026-05-09 리버풀 1-1 첼시",
+    "2025-10-04 첼시 2-1 리버풀",
+    "2025-05-04 첼시 3-1 리버풀",
+    "2024-10-20 리버풀 2-1 첼시"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-26 UEFA Champions League",
+    "away_days_rest": 9
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST"
+  "collected_at": "2026-11-29 06:04 KST"
 }

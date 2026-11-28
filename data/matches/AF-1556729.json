@@ -1,0 +1,84 @@
+{
+  "id": "AF-1556729",
+  "sport": "soccer",
+  "league": "스코틀랜드 프리미어십 Regular Season - 17",
+  "league_id": 179,
+  "league_name": "스코틀랜드 프리미어십",
+  "kickoff": "2026-12-06 02:30 KST",
+  "kickoff_iso": "2026-12-06T02:30:00+09:00",
+  "home": "세인트 미렌",
+  "away": "하츠",
+  "home_en": "ST Mirren",
+  "away_en": "Heart Of Midlothian",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.506,
+    "away_goals": 1.518
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.222,
+      "xg_against": 1.645,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 1.7,
+      "played": 7,
+      "record": "2승 2무 3패",
+      "form": "WDLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.135,
+      "xg_against": 1.782,
+      "raw_goals_for": 2.4,
+      "raw_goals_against": 1.9,
+      "played": 7,
+      "record": "3승 1무 3패",
+      "form": "LWDLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "The SMISA Stadium",
+  "source_ids": {
+    "api_football_fixture": 1556729,
+    "home_team": 251,
+    "away_team": 254,
+    "league": 179,
+    "season": 2026
+  },
+  "table": "세인트 미렌 10위 14점 (4승2무8패, 득실 -13) / 하츠 4위 23점 (7승2무4패, 득실 +12)",
+  "head_to_head": [
+    "2026-10-10 하츠 5-0 세인트 미렌",
+    "2026-02-03 세인트 미렌 1-0 하츠",
+    "2026-01-14 하츠 2-0 세인트 미렌",
+    "2025-10-29 세인트 미렌 2-2 하츠",
+    "2025-08-16 세인트 미렌 1-1 하츠"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Premiership",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-27 UEFA Europa Conference League",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:05 KST"
+}

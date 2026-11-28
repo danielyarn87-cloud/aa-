@@ -68,13 +68,13 @@
     "2020-02-18 FC 서울 1-0 멜버른 빅토리"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 AFC Champions League Two",
-    "home_days_rest": 6,
+    "home_prev": "2026-11-28 K League 1",
+    "home_days_rest": 4,
     "away_prev": "2026-11-25 AFC Champions League Two",
     "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-28 14:19 KST"
+  "collected_at": "2026-11-29 06:05 KST"
 }

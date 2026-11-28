@@ -1,0 +1,84 @@
+{
+  "id": "AF-1557499",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 14",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-06 05:00 KST",
+  "kickoff_iso": "2026-12-06T05:00:00+09:00",
+  "home": "브렌트퍼드",
+  "away": "맨체스터 시티",
+  "home_en": "Brentford",
+  "away_en": "Manchester City",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.596,
+    "away_goals": 1.202
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.065,
+      "xg_against": 0.734,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 0.5,
+      "played": 6,
+      "record": "4승 1무 1패",
+      "form": "LDWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.701,
+      "xg_against": 1.349,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.2,
+      "played": 5,
+      "record": "3승 0무 2패",
+      "form": "WLLLD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Brentford Community Stadium",
+  "source_ids": {
+    "api_football_fixture": 1557499,
+    "home_team": 55,
+    "away_team": 50,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "브렌트퍼드 5위 20점 (5승5무2패, 득실 +13) / 맨체스터 시티 3위 22점 (7승1무3패, 득실 +8)",
+  "head_to_head": [
+    "2026-05-09 맨체스터 시티 3-0 브렌트퍼드",
+    "2025-12-17 맨체스터 시티 2-0 브렌트퍼드",
+    "2025-10-05 브렌트퍼드 0-1 맨체스터 시티",
+    "2025-01-14 브렌트퍼드 2-2 맨체스터 시티",
+    "2024-09-14 맨체스터 시티 2-1 브렌트퍼드"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-25 UEFA Champions League",
+    "away_days_rest": 11
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST"
+}

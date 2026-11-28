@@ -12,24 +12,30 @@
   "away_en": "Tottenham",
   "odds": {
     "line": 2.5,
-    "home": 3.86,
-    "best_home": 4.17,
-    "draw": 3.43,
-    "best_draw": 3.7,
-    "away": 1.98,
-    "best_away": 2.1,
-    "over": 1.98,
-    "best_over": 2.1,
+    "home": 4.05,
+    "best_home": 4.4,
+    "draw": 3.49,
+    "best_draw": 3.75,
+    "away": 1.92,
+    "best_away": 2.04,
+    "over": 1.97,
+    "best_over": 2.08,
     "under": 1.83,
     "best_under": 1.91,
+    "totals": {
+      "2.5": {
+        "over": 1.97,
+        "under": 1.83
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 18곳 북메이커)",
     "event_id": "09bb0ba9a9025d64fed410375c0c8f80",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.843,
-      "xg_against": 0.94,
+      "xg_for": 0.849,
+      "xg_against": 0.951,
       "raw_goals_for": 0.4,
       "raw_goals_against": 0.8,
       "played": 5,
@@ -47,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.815,
-      "xg_against": 1.218,
+      "xg_for": 0.826,
+      "xg_against": 1.224,
       "raw_goals_for": 0.6,
       "raw_goals_against": 1.0,
       "played": 5,
@@ -76,7 +82,9 @@
       "X. Simons (Knee Injury)",
       "M. Tel (Achilles Tendon Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "L. Bergvall (Illness)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -108,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.65,

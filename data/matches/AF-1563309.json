@@ -12,7 +12,25 @@
   "away_en": "Millwall",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.83,
+    "best_home": 3.0,
+    "draw": 3.36,
+    "best_draw": 3.55,
+    "away": 2.28,
+    "best_away": 2.42,
+    "over": 1.74,
+    "best_over": 1.78,
+    "under": 2.0,
+    "best_under": 2.09,
+    "totals": {
+      "2.5": {
+        "over": 1.74,
+        "under": 2.0
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 10곳 북메이커)",
+    "event_id": "e49121e6a96f140ee8b4381766962f61",
+    "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -24,22 +42,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.158,
-      "xg_against": 1.149,
+      "xg_against": 1.141,
       "raw_goals_for": 1.0,
-      "raw_goals_against": 1.111,
+      "raw_goals_against": 1.1,
       "played": 9,
-      "record": "4승 2무 3패"
+      "record": "4승 2무 3패",
+      "form": "LWDLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.066,
-      "xg_against": 2.075,
+      "xg_against": 2.058,
       "raw_goals_for": 1.0,
-      "raw_goals_against": 2.222,
+      "raw_goals_against": 2.2,
       "played": 9,
-      "record": "2승 1무 6패"
+      "record": "2승 1무 6패",
+      "form": "WLLLL"
     }
   },
   "lineup": {
@@ -48,10 +68,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Vicarage Road",
   "source_ids": {
     "api_football_fixture": 1563309,
@@ -61,9 +81,39 @@
     "season": 2026
   },
   "table": "왓퍼드 20위 15점 (4승3무10패, 득실 -15) / 밀월 18위 18점 (5승3무9패, 득실 -6)",
+  "head_to_head": [
+    "2026-01-17 왓퍼드 0-2 밀월",
+    "2025-09-22 밀월 1-0 왓퍼드",
+    "2025-03-08 왓퍼드 1-2 밀월",
+    "2024-08-10 밀월 2-3 왓퍼드",
+    "2024-03-02 밀월 1-0 왓퍼드"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-26 Championship",
+    "home_days_rest": 9,
+    "away_prev": "2026-11-26 Championship",
+    "away_days_rest": 9
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:19 KST"
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.83,
+    "draw": 3.36,
+    "away": 2.28,
+    "over": 1.74,
+    "under": 2.0,
+    "totals": {
+      "2.5": {
+        "over": 1.74,
+        "under": 2.0
+      }
+    },
+    "event_id": "e49121e6a96f140ee8b4381766962f61",
+    "sport": "soccer_efl_champ",
+    "at": "2026-11-29 06:04 KST"
+  }
 }

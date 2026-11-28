@@ -1,0 +1,104 @@
+{
+  "id": "AF-1570478",
+  "sport": "soccer",
+  "league": "라리가 Regular Season - 15",
+  "league_id": 140,
+  "league_name": "라리가",
+  "kickoff": "2026-12-06 22:00 KST",
+  "kickoff_iso": "2026-12-06T22:00:00+09:00",
+  "home": "오사수나",
+  "away": "엘체",
+  "home_en": "Osasuna",
+  "away_en": "Elche",
+  "odds": {
+    "line": 2.5,
+    "home": 2.03,
+    "best_home": 2.14,
+    "draw": 3.48,
+    "best_draw": 3.7,
+    "away": 3.41,
+    "best_away": 3.62,
+    "over": 1.87,
+    "best_over": 1.98,
+    "under": 1.9,
+    "best_under": 1.96,
+    "totals": {
+      "2.5": {
+        "over": 1.87,
+        "under": 1.9
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 12곳 북메이커)",
+    "event_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+    "sport": "soccer_spain_la_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.594,
+    "away_goals": 1.323
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.078,
+      "xg_against": 0.797,
+      "raw_goals_for": 0.857,
+      "raw_goals_against": 0.571,
+      "played": 7,
+      "record": "3승 3무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.497,
+      "xg_against": 1.178,
+      "raw_goals_for": 1.571,
+      "raw_goals_against": 1.0,
+      "played": 7,
+      "record": "2승 4무 1패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Estadio El Sadar",
+  "source_ids": {
+    "api_football_fixture": 1570478,
+    "home_team": 727,
+    "away_team": 797,
+    "league": 140,
+    "season": 2026
+  },
+  "table": "오사수나 14위 15점 (4승3무6패, 득실 -10) / 엘체 19위 11점 (2승5무7패, 득실 -7)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.03,
+    "draw": 3.48,
+    "away": 3.41,
+    "over": 1.87,
+    "under": 1.9,
+    "totals": {
+      "2.5": {
+        "over": 1.87,
+        "under": 1.9
+      }
+    },
+    "event_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+    "sport": "soccer_spain_la_liga",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

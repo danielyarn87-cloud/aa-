@@ -1,0 +1,119 @@
+{
+  "id": "AF-1575555",
+  "sport": "soccer",
+  "league": "프리메이라리가 Regular Season - 13",
+  "league_id": 94,
+  "league_name": "프리메이라리가",
+  "kickoff": "2026-12-06 05:30 KST",
+  "kickoff_iso": "2026-12-06T05:30:00+09:00",
+  "home": "브라가",
+  "away": "아로카",
+  "home_en": "SC Braga",
+  "away_en": "Arouca",
+  "odds": {
+    "line": 2.5,
+    "home": 1.43,
+    "best_home": 1.45,
+    "draw": 3.99,
+    "best_draw": 4.1,
+    "away": 5.68,
+    "best_away": 6.0,
+    "over": 1.72,
+    "best_over": 1.74,
+    "under": 1.92,
+    "best_under": 1.94,
+    "totals": {
+      "2.5": {
+        "over": 1.72,
+        "under": 1.92
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 4곳 북메이커)",
+    "event_id": "d643fda3f3e74054baee44caef13047b",
+    "sport": "soccer_portugal_primeira_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.238,
+    "away_goals": 1.366
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.339,
+      "xg_against": 1.137,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.0,
+      "played": 5,
+      "record": "3승 0무 2패",
+      "form": "LLLWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.922,
+      "xg_against": 0.946,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 0.8,
+      "played": 6,
+      "record": "2승 2무 2패",
+      "form": "DWWWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1575555,
+    "home_team": 217,
+    "away_team": 240,
+    "league": 94,
+    "season": 2026
+  },
+  "table": "브라가 8위 17점 (5승2무4패, 득실 +2) / 아로카 5위 21점 (6승3무3패, 득실 +5)",
+  "head_to_head": [
+    "2026-04-12 브라가 1-0 아로카",
+    "2025-12-01 아로카 0-4 브라가",
+    "2025-03-29 브라가 2-1 아로카",
+    "2024-11-03 아로카 1-2 브라가",
+    "2024-04-06 브라가 0-3 아로카"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-27 UEFA Europa Conference League",
+    "home_days_rest": 9,
+    "away_prev": "2026-11-29 Primeira Liga",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.43,
+    "draw": 3.99,
+    "away": 5.68,
+    "over": 1.72,
+    "under": 1.92,
+    "totals": {
+      "2.5": {
+        "over": 1.72,
+        "under": 1.92
+      }
+    },
+    "event_id": "d643fda3f3e74054baee44caef13047b",
+    "sport": "soccer_portugal_primeira_liga",
+    "at": "2026-11-29 06:04 KST"
+  }
+}

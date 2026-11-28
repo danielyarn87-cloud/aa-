@@ -12,9 +12,9 @@
   "away_en": "FSV Mainz 05",
   "odds": {
     "line": 3.5,
-    "home": 1.53,
+    "home": 1.54,
     "best_home": 1.61,
-    "draw": 4.62,
+    "draw": 4.67,
     "best_draw": 5.0,
     "away": 4.79,
     "best_away": 5.5,
@@ -22,36 +22,48 @@
     "best_over": 1.93,
     "under": 1.95,
     "best_under": 2.01,
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 9곳 북메이커)",
+    "totals": {
+      "3.5": {
+        "over": 1.82,
+        "under": 1.95
+      },
+      "2.5": {
+        "over": 1.3,
+        "under": 3.4
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
     "event_id": "cd71180a378c01105112f52d2764b922",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.067,
-    "away_goals": 1.322
+    "home_goals": 2.146,
+    "away_goals": 1.312
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 3.65,
-      "xg_against": 0.746,
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 3.68,
+      "xg_against": 0.742,
       "raw_goals_for": 4.6,
       "raw_goals_against": 0.4,
       "played": 5,
-      "record": "5승 0무 0패"
+      "record": "5승 0무 0패",
+      "form": "LWWWW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.996,
-      "xg_against": 2.025,
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.992,
+      "xg_against": 2.055,
       "raw_goals_for": 2.4,
       "raw_goals_against": 2.0,
       "played": 5,
-      "record": "3승 0무 2패"
+      "record": "3승 0무 2패",
+      "form": "LLLLW"
     }
   },
   "lineup": {
@@ -60,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Red Bull Arena",
   "source_ids": {
     "api_football_fixture": 1575240,
@@ -72,12 +84,25 @@
     "league": 78,
     "season": 2026
   },
-  "table": "라이프치히 4위 21점 (7승0무3패, 득실 +18) / 마인츠 13위 10점 (3승1무6패, 득실 -3)",
+  "table": "라이프치히 4위 21점 (7승0무3패, 득실 +18) / 마인츠 11위 13점 (4승1무6패, 득실 -2)",
+  "head_to_head": [
+    "2026-01-31 라이프치히 1-2 마인츠",
+    "2025-09-13 마인츠 0-1 라이프치히",
+    "2025-03-01 라이프치히 1-2 마인츠",
+    "2024-10-19 마인츠 0-2 라이프치히",
+    "2024-03-30 라이프치히 0-0 마인츠"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-25 UEFA Champions League",
+    "home_days_rest": 10,
+    "away_prev": "2026-11-28 Bundesliga",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.53,

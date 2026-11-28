@@ -1,0 +1,69 @@
+{
+  "id": "AF-1584489",
+  "sport": "soccer",
+  "league": "쉬페르리그 Regular Season - 14",
+  "league_id": 203,
+  "league_name": "쉬페르리그",
+  "kickoff": "2026-12-06 22:00 KST",
+  "kickoff_iso": "2026-12-06T22:00:00+09:00",
+  "home": "겐칠레르비를리이",
+  "away": "에위프스포르",
+  "home_en": "Gençlerbirliği S.K.",
+  "away_en": "Eyüpspor",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.688,
+    "away_goals": 1.348
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.706,
+      "xg_against": 1.104,
+      "raw_goals_for": 1.714,
+      "raw_goals_against": 1.0,
+      "played": 7,
+      "record": "3승 2무 2패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.561,
+      "xg_against": 2.785,
+      "raw_goals_for": 0.167,
+      "raw_goals_against": 3.333,
+      "played": 6,
+      "record": "0승 0무 6패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Eryaman Stadium",
+  "source_ids": {
+    "api_football_fixture": 1584489,
+    "home_team": 997,
+    "away_team": 3588,
+    "league": 203,
+    "season": 2026
+  },
+  "table": "겐칠레르비를리이 13위 14점 (4승2무7패, 득실 -10) / 에위프스포르 18위 3점 (1승0무11패, 득실 -28)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST"
+}

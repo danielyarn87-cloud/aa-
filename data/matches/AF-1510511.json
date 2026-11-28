@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.451,
-    "away_goals": 1.292
+    "home_goals": 1.444,
+    "away_goals": 1.297
   },
   "stats": {
     "basis": "venue",
@@ -24,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (15경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.492,
-      "xg_against": 1.132,
+      "xg_for": 1.491,
+      "xg_against": 1.133,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.1,
       "played": 15,
@@ -34,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (15경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.465,
-      "xg_against": 1.159,
+      "xg_for": 1.466,
+      "xg_against": 1.157,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.1,
       "played": 15,
@@ -61,7 +61,7 @@
     "league": 293,
     "season": 2026
   },
-  "table": "경남 FC 9위 38점 (9승11무11패, 득실 -6) / 서울 이랜드 4위 58점 (17승7무7패, 득실 +19)",
+  "table": "경남 FC 10위 38점 (9승11무11패, 득실 -6) / 서울 이랜드 4위 58점 (17승7무7패, 득실 +19)",
   "head_to_head": [
     "2026-03-07 서울 이랜드 1-0 경남 FC",
     "2025-11-01 경남 FC 0-0 서울 이랜드",
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-28 14:19 KST"
+  "collected_at": "2026-11-29 06:05 KST"
 }

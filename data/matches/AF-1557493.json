@@ -14,22 +14,32 @@
     "line": 2.5,
     "home": 1.41,
     "best_home": 1.5,
-    "draw": 4.79,
-    "best_draw": 5.2,
-    "away": 6.69,
-    "best_away": 7.6,
+    "draw": 4.83,
+    "best_draw": 5.3,
+    "away": 6.77,
+    "best_away": 8.0,
     "over": 1.57,
-    "best_over": 1.63,
+    "best_over": 1.65,
     "under": 2.37,
     "best_under": 2.49,
+    "totals": {
+      "2.5": {
+        "over": 1.57,
+        "under": 2.37
+      },
+      "3.5": {
+        "over": 2.3,
+        "under": 1.55
+      }
+    },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "9629fcc970336d106d144eaa25cec853",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.582,
-    "away_goals": 1.173
+    "home_goals": 1.596,
+    "away_goals": 1.202
   },
   "stats": {
     "basis": "venue",
@@ -37,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.394,
-      "xg_against": 1.058,
+      "xg_for": 1.399,
+      "xg_against": 1.067,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -47,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.058,
-      "xg_against": 1.994,
+      "xg_for": 1.067,
+      "xg_against": 1.999,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.2,
       "played": 6,
@@ -99,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-28 14:18 KST",
+  "collected_at": "2026-11-29 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.43,

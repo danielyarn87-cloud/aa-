@@ -1,0 +1,119 @@
+{
+  "id": "AF-1575561",
+  "sport": "soccer",
+  "league": "프리메이라리가 Regular Season - 13",
+  "league_id": 94,
+  "league_name": "프리메이라리가",
+  "kickoff": "2026-12-06 03:00 KST",
+  "kickoff_iso": "2026-12-06T03:00:00+09:00",
+  "home": "산타 클라라",
+  "away": "포르투",
+  "home_en": "Santa Clara",
+  "away_en": "FC Porto",
+  "odds": {
+    "line": 2.5,
+    "home": 6.62,
+    "best_home": 7.0,
+    "draw": 3.85,
+    "best_draw": 3.95,
+    "away": 1.4,
+    "best_away": 1.41,
+    "over": 1.92,
+    "best_over": 1.94,
+    "under": 1.72,
+    "best_under": 1.74,
+    "totals": {
+      "2.5": {
+        "over": 1.92,
+        "under": 1.72
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 4곳 북메이커)",
+    "event_id": "215201a5d9c8850949b82127fcb6f441",
+    "sport": "soccer_portugal_primeira_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.238,
+    "away_goals": 1.366
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.413,
+      "xg_against": 1.122,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 6,
+      "record": "2승 2무 2패",
+      "form": "WLWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.989,
+      "xg_against": 0.746,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 0.5,
+      "played": 6,
+      "record": "6승 0무 0패",
+      "form": "WWWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1575561,
+    "home_team": 227,
+    "away_team": 212,
+    "league": 94,
+    "season": 2026
+  },
+  "table": "산타 클라라 4위 24점 (7승3무2패, 득실 +10) / 포르투 1위 33점 (11승0무0패, 득실 +22)",
+  "head_to_head": [
+    "2026-05-16 포르투 1-0 산타 클라라",
+    "2026-01-04 산타 클라라 0-1 포르투",
+    "2025-01-26 포르투 1-1 산타 클라라",
+    "2024-08-16 산타 클라라 0-2 포르투",
+    "2024-02-29 산타 클라라 1-2 포르투"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Primeira Liga",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-25 UEFA Champions League",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-29 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 6.62,
+    "draw": 3.85,
+    "away": 1.4,
+    "over": 1.92,
+    "under": 1.72,
+    "totals": {
+      "2.5": {
+        "over": 1.92,
+        "under": 1.72
+      }
+    },
+    "event_id": "215201a5d9c8850949b82127fcb6f441",
+    "sport": "soccer_portugal_primeira_liga",
+    "at": "2026-11-29 06:04 KST"
+  }
+}
