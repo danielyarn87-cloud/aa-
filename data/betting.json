@@ -11,7 +11,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 798000
+      "bankroll": 793000
     },
     "hogu": {
       "name": "호구형",
@@ -8810,11 +8810,12 @@
           "prob": 0.49,
           "ev": 0.0094,
           "reason": "비야레알 원정 경기는 평균 3.2골(1.6득점·1.6실점)이 났고 최근 5번 맞대결은 4경기가 3골 이상이었습니다. 총 득점은 오버를 아주 근소하게 봅니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 04:47 KST"
     },
     {
       "id": "202611292347-lee_contra-g6",
@@ -9244,7 +9245,7 @@
           "prob": 0.55,
           "ev": 0.133,
           "reason": "두 팀의 득점 합계 예상이 2.5골 근처이고 셀타 비고 홈 득점도 1.3골 수준이라 2.5골 이상은 근거가 약합니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1575230",
@@ -9261,8 +9262,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 04:47 KST"
     },
     {
       "id": "202611300247-kim_data-g1",
@@ -9434,6 +9436,52 @@
           "ev": -0.0265,
           "reason": "총 득점 2.5골 초과는 세비야 원정 합계 3.7골과 모델 예상 3.1골이 근거입니다. 다만 레알 소시에다드 홈 합계가 2.5골이라 55%로만 봅니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202611300447-lee_contra-g3",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-11",
+      "game": 3,
+      "size": 2,
+      "days": [
+        "2026-12-01"
+      ],
+      "placed_at": "2026-11-30 04:47 KST",
+      "stake": 5000,
+      "combined_odds": 3.25,
+      "prob": 0.2907,
+      "expected": -276,
+      "legs": [
+        {
+          "match_id": "AF-1570467",
+          "title": "에스파뇰 vs 헤타페",
+          "kickoff": "2026-12-01 05:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "에스파뇰 승",
+          "line": null,
+          "odds": 2.02,
+          "prob": 0.51,
+          "ev": 0.0302,
+          "reason": "에스파뇰도 자기 경기장에서 1승 2무 3패, 경기당 1.0골이라 크게 이기기는 어렵고, 최근 맞대결 5경기가 모두 1골 차였습니다."
+        },
+        {
+          "match_id": "AF-1550212",
+          "title": "레체 vs 아탈란타",
+          "kickoff": "2026-12-01 02:30 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.61,
+          "prob": 0.57,
+          "ev": -0.0823,
+          "reason": "오버는 모델 60.3%, 시장 58.6%로 방향은 맞지만 레체의 낮은 득점력 때문에 57%로 조금 낮춰 봤습니다."
         }
       ],
       "status": "open",
