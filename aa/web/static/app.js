@@ -209,6 +209,11 @@ async function renderList() {
   const recent = [];
   const shown = isRes ? [] : [...ms, ...recent].sort((a, b) => kickMs(a) - kickMs(b)).filter(m => !favOnly || FAVS.has(m.id)).filter(m => listFilter === 'all' || (listFilter === 'analyzed' ? m.status === 'analyzed' : listFilter === 'pending' ? m.status === 'pending' : (m.value_alerts || []).length));
   const days = [...new Set(shown.map(m => dayOf(m.kickoff)))];
+  /* 끝난 관심 경기: 회원이 별을 풀 때까지 관심 경기 아래 칸에 남긴다 (11/29) */
+  const favEnded = favOnly && !isRes ? inLg.filter(m => FAVS.has(m.id) && !ms.includes(m)).sort((x, y) => (x.kickoff < y.kickoff ? 1 : -1)) : [];
+  const favEndedHtml = favEnded.length ? `<div class="fav-ended"><div class="fe-head"><h2 class="day">끝난 관심 경기 <span class="num">${favEnded.length}</span></h2>
+      <button type="button" class="btn ghost sm" id="favclear">끝난 경기 별 모두 풀기</button></div>
+      ${[...new Set(favEnded.map(m => dayOf(m.kickoff)))].map(d => `<h3 class="fe-day">${esc(dayLabel(d))}</h3>${favEnded.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')}</div>` : '';
   const chip = (k, t, cls = '') => `<button class="seg ${cls}" data-f="${k}" aria-pressed="${listFilter === k}">${t}</button>`;
   parkAd();
   view.innerHTML = `<section class="band"><div class="wrap">
@@ -229,7 +234,8 @@ async function renderList() {
         <input type="date" id="rd" value="${esc(resDate)}" title="날짜">
         <select id="rh"><option value="all">적중 여부 전체</option><option value="hit">승무패 맞힌 경기</option><option value="miss">승무패 틀린 경기</option></select>
         <button type="button" class="btn ghost sm" id="rclear">초기화</button></div><div id="reslist"></div>`
-      : shown.length ? days.map(d => `<h2 class="day">${esc(dayLabel(d))}</h2>${shown.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')
+      : shown.length ? days.map(d => `<h2 class="day">${esc(dayLabel(d))}</h2>${shown.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('') + favEndedHtml
+      : favEnded.length ? `<p class="empty">다가올 관심 경기는 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>${favEndedHtml}`
       : favOnly ? `<p class="empty">아직 관심 경기가 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>`
       : `<p class="empty">조건에 맞는 경기가 없습니다.${STATIC ? ' <a href="#run">분석 요청</a>에서 리그를 골라 경기를 가져오세요.' : ''}</p>`}
   </div></section>`;
@@ -262,6 +268,19 @@ async function renderList() {
   const lt = document.getElementById('lgtoggle');
   if (lt) lt.onclick = () => { lgOpen = !lgOpen; store.set('aa_lg_open', lgOpen ? '1' : ''); renderList(); };
   const fo = document.getElementById('favonly');
+  const fc = document.getElementById('favclear');
+  if (fc) fc.onclick = async () => {
+    if (fc.dataset.sure !== '1') { fc.dataset.sure = '1'; fc.textContent = `${favEnded.length}경기 별 풀기 · 한 번 더 누르기`; return; }
+    const ids = favEnded.map(m => m.id);
+    fc.disabled = true;
+    try {
+      const r = await fetch('/api/fav', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({ids, on: false})});
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || '저장하지 못했어요');
+      ids.forEach(id => FAVS.delete(id));
+      toast(`끝난 관심 경기 ${ids.length}개를 정리했어요`, 1600);
+    } catch (err) { toast(err.message); }
+    renderList();
+  };
   if (fo) fo.onclick = () => { if (!ME.user) return openLogin('관심 경기는 회원 전용 기능이에요'); favOnly = !favOnly; renderList(); };
   view.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => {
     const s = pickSet(); const id = b.dataset.pick;

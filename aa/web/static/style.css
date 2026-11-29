@@ -974,3 +974,6 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .suit-legend{display:inline-block;font-size:13px;color:#666;white-space:nowrap;margin-bottom:8px}.suit-legend .suit-chip{font-size:13px;line-height:18px;padding:0 3px;margin:0 1px}
 .ps-row .nw{white-space:nowrap}
 .mres .seg{white-space:nowrap}
+.fav-ended{margin-top:22px}.fav-ended .fe-head{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.fav-ended .fe-head .day{flex:1 1 auto}.fav-ended .fe-head .btn{white-space:nowrap}
+.fe-day{font-size:15px;color:#666;margin:12px 0 0;font-weight:700}
