@@ -104,6 +104,7 @@ members:
     department: soccer
     role: analyst          # analyst = 투표 참여 / lead = 최종 요약 작성(투표 참여 여부는 votes 로)
     persona: personas/kim_data.md
+    view: model               # 1차 분석 자료: 기초 득점 모델·시즌 기록 위주 (아래 넷이 서로 다른 눈으로 본 뒤 토론에서 합침)
     color: "#2563eb"          # 화면에서 쓰는 이 사람의 색
     base_weight: 1.0
     active: true
@@ -115,6 +116,7 @@ members:
     department: soccer
     role: analyst
     persona: personas/park_field.md
+    view: field               # 1차 분석 자료: 기초 모델 숫자 없이 결장자·라인업·뉴스·최근 경기 내용으로
     color: "#15803d"          # 화면에서 쓰는 이 사람의 색
     base_weight: 1.0
     active: true
@@ -126,6 +128,7 @@ members:
     department: soccer
     role: analyst
     persona: personas/lee_contra.md
+    view: contra              # 1차 분석 자료: 시장 확률·맞대결·이변 기록, 반대 시나리오를 반드시 따져 봄
     color: "#ea580c"          # 화면에서 쓰는 이 사람의 색
     sees_market: true         # 1차 분석부터 배당을 본다 (시장이 과하게 쏠린 곳을 찾는 역할). 나머지는 배당 없이 자료만 보고 먼저 판단
     base_weight: 1.0
@@ -139,6 +142,7 @@ members:
     votes: false              # 팀 결론 투표에는 들어가지 않는다. 분석·토론·배팅·인사평가는 똑같이 해서 3명과 실력 비교
     model: claude-haiku-5-5   # 싸고 빠른 모델 (다른 3명은 Sonnet 5.5)
     persona: personas/hogu.md
+    view: common              # 1차 분석 자료: 기초 모델 숫자 없이 순위표·최근 흐름으로 상식적으로
     color: "#9333ea"          # 화면에서 쓰는 이 사람의 색 (보라)
     base_weight: 1.0
     active: true

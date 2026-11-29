@@ -88,6 +88,20 @@ def _market_text(match: Match, m1: dict, margin: float, mou: dict, line: float) 
     return "\n".join(parts)
 
 
+# 1차 분석 때 분석가마다 다른 눈으로 보게 하는 지시 (11/29: 4명이 90% 같은 선택 → 보는 자료와 초점을 나눔).
+# model 만 기초 모델 숫자를 보고, field·common 은 숫자 없이 자기 근거로 먼저 판단한다. 토론 때는 모두 같은 자료를 본다.
+VIEWS = {
+    "model": "당신은 기초 득점 모델과 시즌 기록(득실점·홈원정 성적)을 중심으로 판단하는 역할입니다.",
+    "field": ("당신은 숫자 모델 대신 현장 정보로 판단하는 역할입니다. 결장자·예상 라인업·관련 뉴스·최근 경기 내용과 흐름을 "
+              "가장 무겁게 보세요. 기초 모델 숫자는 일부러 보여 주지 않습니다. 모델이 놓치는 변수를 찾아 당신만의 가능성을 내세요."),
+    "contra": ("당신은 반대 시나리오 담당입니다. 시장과 모델이 가장 유력하게 보는 결과가 60% 미만이면, 그 결과가 안 나올 경로"
+               "(무승부·이변)를 구체적 근거(맞대결, 이변 기록, 일정, 동기)로 반드시 따져 key_reasons 에 쓰세요. "
+               "근거가 약하면 다수와 같은 쪽을 골라도 되지만, 그 경우에도 반대 결과의 가능성을 얼마로 봤는지 밝히세요."),
+    "common": ("당신은 일반 팬의 상식으로 판단하는 역할입니다. 순위표와 최근 5경기 흐름, 홈·원정 정도만 보고 판단하세요. "
+               "기초 모델 숫자는 일부러 보여 주지 않습니다."),
+}
+NO_MODEL = "(이 분석가에게는 기초 모델 숫자를 보여 주지 않습니다. 경기 자료만으로 당신의 관점에서 가능성을 내세요. 숫자는 토론 때 동료 의견으로 보게 됩니다.)"
+
 BLIND_MARKET = ("(1차 분석에서는 배당을 일부러 보여 주지 않습니다. 시장이 누구를 밀고 있는지 짐작해 맞추지 말고, "
                 "자료와 당신의 관점만으로 가능성을 내세요. 배당은 토론 때 공개됩니다.)")
 
@@ -149,9 +163,11 @@ def analyze(company: Company, match: Match, client, ledger: Ledger, dept_id: str
     t_init = _template(company, "analysis")
 
     def initial(member: Member) -> Opinion:
+        view = member.view if member.view in VIEWS else "model"
         prompt = t_init.safe_substitute(
             member_name=member.name, member_title=member.title, match_brief=brief,
-            base_model=base["detail"], market=market if member.sees_market else BLIND_MARKET, line=line,
+            base_model=base["detail"] if view in ("model", "contra") else NO_MODEL,
+            market=market if member.sees_market else BLIND_MARKET, line=line, view=VIEWS[view],
         )
         return Opinion.from_dict(member.id, member.name, "initial",
                                  {**_ask(client, company, member, "initial", prompt, ctx), "_line": line})
@@ -212,9 +228,11 @@ def join_member(company: Company, run: dict, member: Member, client) -> tuple[Op
     market = _market_text(match, m1, margin, mou, line)
     ctx = {"base_probs": base["probs"], "base_over": base["over_prob"], "market_probs": m1, "odds": match.odds,
            "data": match.data}
+    view = member.view if member.view in VIEWS else "model"
     prompt = _template(company, "analysis").safe_substitute(
-        member_name=member.name, member_title=member.title, match_brief=brief,
-        base_model=base["detail"], market=market if member.sees_market else BLIND_MARKET, line=line,
+        member_name=member.name, member_title=member.title, match_brief=brief, view=VIEWS[view],
+        base_model=base["detail"] if view in ("model", "contra") else NO_MODEL,
+        market=market if member.sees_market else BLIND_MARKET, line=line,
     )
     own = Opinion.from_dict(member.id, member.name, "initial",
                             {**_ask(client, company, member, "initial", prompt, ctx), "_line": line})

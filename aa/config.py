@@ -46,6 +46,7 @@ class Member:
     color: str | None = None
     former_names: list = field(default_factory=list)  # 예전 이름 (화면에서 지금 이름으로 바꿔 보여 줌)
     sees_market: bool = False  # 1차(독립) 분석 때 배당을 볼지. 기본은 가림 (시장 숫자에 끌려가지 않게)
+    view: str = "model"        # 1차 분석 때 보는 자료 (11/29, 4명이 90% 같은 선택을 해서 나눔): model·field·contra·common (aa/pipeline.py VIEWS)
 
     def persona(self) -> str:
         return self.persona_path.read_text(encoding="utf-8")
@@ -146,6 +147,7 @@ def load_company(path: str | Path) -> Company:
                 model=m.get("model"),
                 color=m.get("color"),
                 sees_market=bool(m.get("sees_market", False)),
+                view=str(m.get("view", "model")),
                 former_names=list(m.get("former_names") or []),
             )
         )
