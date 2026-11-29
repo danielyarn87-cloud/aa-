@@ -69,7 +69,18 @@ export class ChatRoom {
     }
   }
 
-  online() { this.broadcast(() => ({ t: "online", n: this.ctx.getWebSockets().length })); }
+  // 접속 인원: 운영자 화면 연결은 빼고, 같은 회원(또는 같은 비회원 브라우저)의 여러 탭은 1명으로 센다 (11/29)
+  people() {
+    const seen = new Set();
+    for (const ws of this.ctx.getWebSockets()) {
+      const w = this.who(ws);
+      if (w.role === "admin") continue;
+      seen.add(w.uid ? "u:" + w.uid : w.gid ? "g:" + w.gid : "s:" + Math.random());
+    }
+    return seen.size;
+  }
+
+  online() { const n = this.people(); this.broadcast(() => ({ t: "online", n })); }
 
   async ensureAlarm() {
     if ((await this.ctx.storage.getAlarm()) == null) await this.ctx.storage.setAlarm(Date.now() + SWEEP_MS);
@@ -78,7 +89,8 @@ export class ChatRoom {
   async fetch(request) {
     const url = new URL(request.url);
     const role = request.headers.get("X-Chat-Role") || "guest";
-    const me = { role, uid: request.headers.get("X-Chat-Uid") || null, nick: request.headers.get("X-Chat-Nick") || null };
+    const me = { role, uid: request.headers.get("X-Chat-Uid") || null, nick: request.headers.get("X-Chat-Nick") || null,
+                 gid: request.headers.get("X-Chat-Gid") || null };
 
     // 운영자 전용: 신고·차단 기록 (30일)
     if (url.pathname.endsWith("/reports")) {
@@ -171,7 +183,7 @@ export class ChatRoom {
       for (const b of this.rows(`SELECT * FROM bans WHERE until > ?`, now)) if (!ids.length || ids.includes(b.uid)) bans[b.uid] = { until: b.until, reason: b.reason };
       const today = this.rows(`SELECT n FROM daily WHERE day = ?`, kday(now))[0];
       const open = this.rows(`SELECT COUNT(*) AS n FROM reports WHERE done = 0 AND reporter NOT LIKE 'admin-%'`)[0].n;
-      return Response.json({ bans, chatsToday: today ? today.n : 0, openReports: open, online: this.ctx.getWebSockets().length });
+      return Response.json({ bans, chatsToday: today ? today.n : 0, openReports: open, online: this.people() });
     }
     if (op === "ban") {
       const uid = String(d.uid || ""); if (!uid) return Response.json({ error: "uid" }, { status: 400 });

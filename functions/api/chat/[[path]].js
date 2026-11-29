@@ -14,7 +14,13 @@ export async function onRequestGet({ request, env, params }) {
   else {
     const me = await currentUser(env, request).catch(() => null);
     if (me) { h.set("X-Chat-Role", "member"); h.set("X-Chat-Uid", String(me.id)); h.set("X-Chat-Nick", me.nick); }
-    else h.set("X-Chat-Role", "guest");
+    else {
+      h.set("X-Chat-Role", "guest");
+      // 비회원은 접속 인원에서 같은 사람을 한 번만 세려고 IP+브라우저로 만든 짧은 표시값만 넘긴다 (저장 안 함)
+      const raw = (request.headers.get("CF-Connecting-IP") || "") + "|" + (request.headers.get("User-Agent") || "");
+      const dg = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(raw)));
+      h.set("X-Chat-Gid", [...dg.slice(0, 8)].map((b) => b.toString(16).padStart(2, "0")).join(""));
+    }
   }
   const room = env.CHAT.get(env.CHAT.idFromName("main"));
   if (sub === "reports") {
