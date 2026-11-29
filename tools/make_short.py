@@ -384,16 +384,38 @@ def scene_goals(img, D, t):
             text(img, ln, "Medium", 40, CHALK, LEFT, 1250 + j * 60, d)
 
 
+def heart(img, x, y, s, col, alpha=1.0):
+    """좋아요 버튼 하트 (가운데 x, 위쪽 y, 폭 s)."""
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    r = s // 4
+    d.ellipse((x - 2 * r, y - r, x, y + r), fill=col)
+    d.ellipse((x, y - r, x + 2 * r, y + r), fill=col)
+    d.polygon([(x - 2 * r + 2, y + r // 3), (x + 2 * r - 2, y + r // 3), (x, y + 2 * r + r // 2)], fill=col)
+    if alpha < 1:
+        lay.putalpha(lay.getchannel("A").point(lambda v: int(v * alpha)))
+    img.alpha_composite(lay)
+
+
 def scene_end(img, D, t):
+    """마지막 장면: 감사 인사 + 구독·좋아요 버튼 모양 + 사이트 (11/29 A안)."""
+    C = W // 2
     a = prog(t, 0.0, 0.5)
-    put(img, logo(200), W // 2, 380 - 30 * (1 - a), a, "c")
-    b = prog(t, 0.25)
-    text(img, "전체 분석은", "Bold", 52, MUTED, W // 2, 660, b, "c")
-    c = prog(t, 0.45)
-    sz = fit_size(SITE, "Black", 92, RIGHT - LEFT + 40)
-    text(img, SITE, "Black", sz, GOLD, W // 2, 740, c, "c")
-    e = prog(t, 0.8)
-    text(img, "▶ 구독하고 다음 경기 예측도 받아보세요", "Bold", 40, GOLD, W // 2, 920, e, "c")
+    put(img, logo(170), C, 330 - 30 * (1 - a), a, "c")
+    b = prog(t, 0.2)
+    text(img, "끝까지 봐주셔서", "Bold", 60, CHALK, C, 560, b, "c", rise=20)
+    text(img, "감사합니다", "Black", 96, CHALK, C, 650, b, "c", rise=20)
+    c = prog(t, 0.5)
+    dy = int(24 * (1 - c))
+    rrect(img, (150, 830 + dy, 520, 950 + dy), 60, RED + (255,), c)
+    text(img, "구독", "Black", 56, (255, 255, 255), 335, 852 + dy, c, "c")
+    e = prog(t, 0.7)
+    dy = int(24 * (1 - e))
+    rrect(img, (560, 830 + dy, 930, 950 + dy), 60, (255, 255, 255, 255), e)
+    heart(img, 640, 880 + dy, 52, RED + (255,), e)
+    text(img, "좋아요", "Black", 56, INK, 775, 852 + dy, e, "c")
+    f = prog(t, 1.0)
+    text(img, "전체 분석은 " + SITE, "Bold", 40, GOLD, C, 1040, f, "c")
 
 
 SCENES = [
