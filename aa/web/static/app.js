@@ -1513,13 +1513,14 @@ const shortTags = it => {
   const lg = String(it.league || '');
   const base = [...k.map(x => hTag(x.name)), ...k.map(x => hTag(KR_TEAM_TAG[x.team])), hTag(lg), DOMESTIC.test(lg) ? '#국내축구' : '#해외축구', '#축구', '#승부예측', '#축구분석'];
   if (k.length) base.push('#코리안리거');
+  base.push('#레이즈풀타임');   /* 유튜브에서 한글 '레이즈풀타임'으로도 찾히게 (11/29) */
   return [...new Set(base)].join(' ');
 };
 /* 유튜브 '태그' 칸용 (쉼표로 구분, # 없이) */
 const ytTagList = it => {
   const k = krOf(it);
   const lg = String(it.league || '');
-  return [...new Set([...k.map(x => x.name), ...k.map(x => x.name + ' 경기'), ...k.map(x => x.team), it.home, it.away, `${it.home} ${it.away}`, lg, DOMESTIC.test(lg) ? '국내축구' : '해외축구', '축구 예측', '승부 예측', 'RAISE'].filter(Boolean))].join(', ');
+  return [...new Set([...k.map(x => x.name), ...k.map(x => x.name + ' 경기'), ...k.map(x => x.team), it.home, it.away, `${it.home} ${it.away}`, lg, DOMESTIC.test(lg) ? '국내축구' : '해외축구', '축구 예측', '승부 예측', 'RAISE', '레이즈풀타임', '레이즈 풀타임'].filter(Boolean))].join(', ');
 };
 const shortDesc = it => `${krNames(it).length ? '🇰🇷 ' + krOf(it).map(k => `${k.name}(${k.team})`).join(' · ') + '\n' : ''}${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`;
 const instaCap = it => `${krNames(it).length ? '🇰🇷 ' + krNames(it).join('·') + ' 소속팀 경기\n' : ''}${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n🔗 분석 전체는 프로필 링크에서\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
