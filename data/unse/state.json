@@ -1,11 +1,5 @@
 {
- "pending": {
-  "msgbatch_01Q1n9Wph6F5gRkNzMT8yqqG": {
-   "date": "2026-12-01",
-   "count": 12,
-   "submitted_at": "2026-11-29T03:12:03.701562+00:00"
-  }
- },
+ "pending": {},
  "attempts": {
   "2026-11-26": 3,
   "2026-11-27": 3,
