@@ -117,6 +117,18 @@ section{scroll-margin-top:48px;padding-top:18px}
 .luck span{font-size:12px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--ink2)}
 .row-btns{display:flex;gap:8px;margin-top:14px}
 .btn{flex:1;border-radius:12px;padding:12px 10px;font-weight:800;font-size:15px;background:var(--accent);color:var(--on-accent)}
+.carry{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--chip);text-align:left;border:2px solid transparent}
+.carry .sw{flex:none;width:42px;height:24px;border-radius:99px;background:var(--exc);position:relative;transition:background .15s}
+.carry .sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:transform .15s}
+.carry[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-soft)}
+.carry[aria-pressed="true"] .sw{background:var(--gold)}
+.carry[aria-pressed="true"] .sw::after{transform:translateX(18px)}
+.carry-txt b{display:block;font-size:14px}
+.carry-txt small{display:block;font-size:12px;color:var(--ink2);line-height:1.4}
+.carry-nums{justify-content:center;gap:4px;margin-top:8px}
+.ball.carry-hit{box-shadow:inset 0 -3px 0 rgba(0,0,0,.12),0 0 0 2px var(--card),0 0 0 4px var(--gold);margin:0 2px}
+.carry-legend{font-size:12px;color:var(--ink2);margin-top:6px}
+.carry-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid var(--gold);margin-right:4px;vertical-align:-1px}
 .gen-btns{gap:6px}.gen-btns .btn{padding:12px 4px;font-size:14px;white-space:nowrap}
 .btn.ghost{background:var(--chip);color:var(--ink)}
 .btn:active{opacity:.85}
@@ -261,6 +273,11 @@ html:not(.cp-on) .cp-sec{display:none}
         <span><i style="background:var(--exc)"></i>제외 <b id="exc-n">0</b></span>
         <button class="tiny" id="pick-reset" style="margin-left:auto;text-decoration:underline">선택 초기화</button>
       </div>
+      <button class="carry" id="carry" aria-pressed="false" hidden>
+        <span class="sw" aria-hidden="true"></span>
+        <span class="carry-txt"><b>전회차 번호 1~2개 포함</b><small id="carry-sub"></small></span>
+      </button>
+      <div class="balls carry-nums" id="carry-nums" hidden></div>
       <div class="row-btns gen-btns">
         <button class="btn" data-games="5">5게임</button>
         <button class="btn" data-games="10">10게임</button>
@@ -268,6 +285,7 @@ html:not(.cp-on) .cp-sec{display:none}
         <button class="btn" data-games="20">20게임</button>
       </div>
       <div class="games" id="games"></div>
+      <div class="carry-legend" id="carry-legend" hidden><i></i>테두리 있는 번호 = 전회차 당첨번호</div>
       <div class="status" id="gen-status"></div>
       <button class="btn ghost" id="copy-games" hidden style="width:100%;margin-top:6px">전체 복사</button>
       <p class="disc">무작위로 뽑습니다 · <span class="disclaimer-text">재미용 · 통계 참고, 당첨 확률을 높이지 않습니다</span></p>
@@ -533,7 +551,22 @@ function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;'
 
 /* ---------- 3. 번호 생성기 ---------- */
 const fixed = new Set(), excluded = new Set();
-let lastGames = [];
+let lastGames = [], lastCarry = [], carryOn = false;
+function prevDraw() { return DRAWS.length ? DRAWS[DRAWS.length - 1] : null; }
+function renderCarry() {
+  const P = prevDraw(), btn = $('carry');
+  if (!P) { btn.hidden = true; return; }
+  btn.hidden = false;
+  btn.setAttribute('aria-pressed', String(carryOn));
+  $('carry-sub').textContent = `${P.no}회 당첨번호 중에서 게임마다 1~2개를 무작위로 넣어요`;
+  $('carry-nums').innerHTML = P.nums.map(n => ball(n, 'xs')).join('');
+  $('carry-nums').hidden = !carryOn;
+}
+function shuffled(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = randInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
 function renderPick() {
   $('pick').innerHTML = ALL.map(n => `<button data-n="${n}" aria-label="${n}번">${n}</button>`).join('');
   $('pick').addEventListener('click', e => {
@@ -565,16 +598,35 @@ function generate(count) {
   const pool = ALL.filter(n => !fixed.has(n) && !excluded.has(n));
   const need = 6 - fixed.size;
   if (pool.length < need) { status('남은 번호가 부족해요. 제외를 줄여 주세요.'); return; }
-  lastGames = [];
+  const P = carryOn ? prevDraw() : null;
+  const prevSet = new Set(P ? P.nums : []);
+  const fixedCarry = [...fixed].filter(n => prevSet.has(n)).length;
+  const carryPool = P ? P.nums.filter(n => !fixed.has(n) && !excluded.has(n)) : [];
+  if (P && !fixedCarry && !carryPool.length) { status('전회차 번호를 모두 제외해서 넣을 수 없어요. 제외를 풀어 주세요.'); return; }
+  lastGames = []; lastCarry = [];
   for (let g = 0; g < count; g++) {
-    const a = pool.slice();
-    for (let i = 0; i < need; i++) { const j = i + randInt(a.length - i); [a[i], a[j]] = [a[j], a[i]]; }
-    lastGames.push([...fixed, ...a.slice(0, need)].sort((x, y) => x - y));
+    let picks;
+    if (P) {
+      // 게임마다 1개 또는 2개 (고정 번호에 전회차 번호가 있으면 그만큼 이미 들어간 것으로 셈)
+      const k = 1 + randInt(2);
+      const add = Math.min(Math.max(0, k - fixedCarry), carryPool.length, need);
+      const carry = shuffled(carryPool).slice(0, add);
+      // 나머지는 전회차 번호를 빼고 뽑아서, 들어가는 전회차 번호 개수를 정확히 1~2개로 맞춤
+      let rest = pool.filter(n => !prevSet.has(n));
+      if (rest.length < need - add) rest = pool.filter(n => !carry.includes(n));
+      picks = [...carry, ...shuffled(rest).slice(0, need - add)];
+    } else {
+      picks = shuffled(pool).slice(0, need);
+    }
+    const game = [...fixed, ...picks].sort((x, y) => x - y);
+    lastGames.push(game);
+    lastCarry.push(new Set(game.filter(n => prevSet.has(n))));
   }
   $('games').innerHTML = lastGames.map((g, i) =>
-    `<div class="game"><span class="lbl">${i + 1}</span><div class="balls">${g.map(n => ball(n, 'sm')).join('')}</div></div>`).join('');
+    `<div class="game"><span class="lbl">${i + 1}</span><div class="balls">${g.map(n => ball(n, 'sm' + (lastCarry[i].has(n) ? ' carry-hit' : ''))).join('')}</div></div>`).join('');
   $('copy-games').hidden = false;
-  status(`${count}게임 · ${new Date().toLocaleTimeString('ko-KR', {hour:'2-digit', minute:'2-digit'})}에 뽑았어요${fixed.size ? ` · 고정 ${fixed.size}개` : ''}${excluded.size ? ` · 제외 ${excluded.size}개` : ''}`);
+  $('carry-legend').hidden = !P;
+  status(`${count}게임 · ${new Date().toLocaleTimeString('ko-KR', {hour:'2-digit', minute:'2-digit'})}에 뽑았어요${P ? ` · ${P.no}회 번호 1~2개 포함` : ''}${fixed.size ? ` · 고정 ${fixed.size}개` : ''}${excluded.size ? ` · 제외 ${excluded.size}개` : ''}`);
 }
 
 /* ---------- 4. 통계 ---------- */
@@ -676,9 +728,14 @@ async function init() {
     if (navigator.share) { try { await navigator.share({title: '오늘의 행운 번호', text}); return; } catch (e) { if (e.name === 'AbortError') return; } }
     copyText(text);
   });
+  carryOn = store.get('lotto_carry') === '1';
+  $('carry').addEventListener('click', () => {
+    carryOn = !carryOn; store.set('lotto_carry', carryOn ? '1' : '0'); renderCarry();
+  });
   document.querySelectorAll('[data-games]').forEach(b => b.addEventListener('click', () => generate(+b.dataset.games)));
   $('copy-games').addEventListener('click', () =>
-    copyText(lastGames.map((g, i) => `${pad(i + 1)}  ${g.map(pad).join(' ')}`).join('\n') + `\n(${DISCLAIMER})`));
+    copyText(lastGames.map((g, i) => `${pad(i + 1)}  ${g.map(n => pad(n) + (lastCarry[i] && lastCarry[i].has(n) ? '*' : '')).join(' ')}`).join('\n')
+      + (lastCarry.some(c => c.size) ? '\n(* 전회차 당첨번호)' : '') + `\n(${DISCLAIMER})`));
 
   if (!dj || !dj.draws || !dj.draws.length) {
     $('l-no').textContent = '당첨번호를 불러오지 못했어요';
@@ -687,6 +744,7 @@ async function init() {
   }
   DRAWS = dj.draws.slice().sort((a, b) => a.no - b.no);
   renderLatest(DRAWS, dj.updated);
+  renderCarry();
   range = DRAWS.length >= 100 ? 100 : 10;
   $('seg').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
