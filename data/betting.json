@@ -11,7 +11,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 793000
+      "bankroll": 787000
     },
     "hogu": {
       "name": "호구형",
@@ -7885,11 +7885,12 @@
           "prob": 0.5,
           "ev": 0.165,
           "reason": "리옹이 순위 4위로 모나코 8위보다 위이고 홈 5경기 4승 1무로 최근 흐름이 좋습니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 06:47 KST"
     },
     {
       "id": "202611290447-lee_contra-g1",
@@ -8198,7 +8199,7 @@
           "prob": 0.6,
           "ev": 0.206,
           "reason": "두 팀 경기당 득점 예상 합계가 2.9골 안팎이라 2.5골 기준에서 언더가 근소하게 앞섭니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1550208",
@@ -8229,8 +8230,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 06:47 KST"
     },
     {
       "id": "202611292347-kim_data-g4",
@@ -8480,7 +8482,7 @@
           "prob": 0.56,
           "ev": 0.1256,
           "reason": "양 팀 예상 득점 합이 2.1~2.2골 안팎이라 2.5골 이하가 조금 더 가능성이 높습니다. 다만 리그 평균 득점이 높아 오버 가능성도 44%로 가볍지 않습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1552833",
@@ -8494,11 +8496,12 @@
           "prob": 0.48,
           "ev": 0.1184,
           "reason": "리옹은 안방 5경기에서 4승 1무 0패, 경기당 2.4골 득점에 0.6골 실점으로 수비가 단단합니다. 모나코는 원정 최근 5경기에서 1승도 없고(LDLDD) 원정 득점도 경기당 1.0골입니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 06:47 KST"
     },
     {
       "id": "202611292347-park_field-g5",
@@ -9213,11 +9216,12 @@
           "prob": 0.54,
           "ev": 0.0854,
           "reason": "보정한 득점·실점으로 계산한 두 팀 예상 득점 합계는 약 2.5골입니다. 시장(오버 52.9%)보다는 낮고 동료들(38~42%)보다는 높은 46%로 보았습니다. 근소하게 언더입니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 06:47 KST"
     },
     {
       "id": "202611300217-hogu-g1",
@@ -9297,7 +9301,7 @@
           "prob": 0.52,
           "ev": 0.2116,
           "reason": "기초 득점 모델의 예상 득점은 리옹 1.74골, 모나코 0.73골입니다. 리옹 홈 수치는 5경기라 표본이 작아서 모델의 61.6%에서 52%로 크게 낮췄습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1550208",
@@ -9328,8 +9332,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 06:47 KST"
     },
     {
       "id": "202611300247-park_field-g1",
@@ -9423,7 +9428,7 @@
           "prob": 0.45,
           "ev": 0.0485,
           "reason": "리옹은 홈 5경기에서 4승 1무 0패, 경기당 0.6실점으로 안정적이고 모나코는 원정 최근 5경기 무승(LDLDD)이라 리옹 승리를 앞에 둡니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1570471",
@@ -9440,8 +9445,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-11-30 06:47 KST"
     },
     {
       "id": "202611300447-lee_contra-g3",
@@ -9633,6 +9639,53 @@
           "ev": -0.0481,
           "reason": "코번트리는 홈 6경기에서 3승을 거두고 홈 득점 1.7골로 입스위치보다 조금 앞섭니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202611300647-lee_contra-g1",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-11",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "placed_at": "2026-11-30 06:47 KST",
+      "stake": 6000,
+      "combined_odds": 3.24,
+      "prob": 0.3306,
+      "expected": 427,
+      "legs": [
+        {
+          "match_id": "AF-1550208",
+          "title": "칼리아리 vs AC 밀란",
+          "kickoff": "2026-12-01 04:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.94,
+          "prob": 0.57,
+          "ev": 0.1058,
+          "reason": "칼리아리는 홈 득점이 경기당 0.6골로 낮고 AC 밀란은 Modric 결장 소식이 있습니다. 득점이 많지 않은 경기가 될 가능성이 있어 2.5 언더를 약하게 봅니다."
+        },
+        {
+          "match_id": "AF-1557491",
+          "title": "코번트리 vs 입스위치",
+          "kickoff": "2026-12-02 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.67,
+          "prob": 0.58,
+          "ev": -0.0314,
+          "reason": "코번트리는 홈에서 경기당 1.8실점, 입스위치는 원정에서 경기당 2.5실점으로 두 팀 모두 수비가 불안합니다. 시장의 2.5 오버(56.5%)와 회사 기록(평균 약 2.9골)도 오버 쪽을 받쳐 줍니다."
         }
       ],
       "status": "open",
