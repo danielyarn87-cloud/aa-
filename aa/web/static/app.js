@@ -212,6 +212,7 @@ async function renderList() {
   const chip = (k, t, cls = '') => `<button class="seg ${cls}" data-f="${k}" aria-pressed="${listFilter === k}">${t}</button>`;
   parkAd();
   view.innerHTML = `<section class="band"><div class="wrap">
+    ${MEMBER ? `<div class="listhead mres"><div class="segbar" role="group" aria-label="예정·결과">${chip('all', '예정 경기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}</div></div>` : ''}
     ${isBoss() ? `<div class="listhead"><div><h1>누적 적중률 · 전체</h1></div>
       <div class="segbar" role="group" aria-label="경기 거르기">${chip('all', '전체')}${chip('analyzed', '분석 완료')}${chip('value', '이득 신호')}${chip('pending', '분석 대기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}</div></div>
     ${kpiCards(all, ms.length - done.length, done.length, vals, credit, lgInfo)}` : ''}
@@ -246,7 +247,7 @@ async function renderList() {
       const ds = [...new Set(list.map(m => dayOf(m.kickoff)))];
       const h1 = list.filter(m => m.result.hit_1x2 != null), ho = list.filter(m => m.result.hit_ou != null);
       document.getElementById('reslist').innerHTML = list.length
-        ? `<p class="small" style="margin:6px 0 0"><b>${list.length}</b>경기 · 승무패 ${rate(h1.filter(m => m.result.hit_1x2).length, h1.length)} · 언더/오버 ${rate(ho.filter(m => m.result.hit_ou).length, ho.length)}</p>`
+        ? (MEMBER ? '' : `<p class="small" style="margin:6px 0 0"><b>${list.length}</b>경기 · 승무패 ${rate(h1.filter(m => m.result.hit_1x2).length, h1.length)} · 언더/오버 ${rate(ho.filter(m => m.result.hit_ou).length, ho.length)}</p>`)
           + ds.map(d => `<h2 class="day">${esc(dayLabel(d))}</h2>${list.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')
         : '<p class="empty">조건에 맞는 경기 결과가 없습니다.</p>';
     };
