@@ -12,7 +12,7 @@
   "away_en": "Millwall",
   "odds": {
     "line": 2.5,
-    "home": 2.83,
+    "home": 2.84,
     "best_home": 3.0,
     "draw": 3.36,
     "best_draw": 3.55,
@@ -28,14 +28,14 @@
         "under": 2.0
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 11곳 북메이커)",
     "event_id": "e49121e6a96f140ee8b4381766962f61",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.634,
-    "away_goals": 1.263
+    "home_goals": 1.595,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.158,
-      "xg_against": 1.141,
+      "xg_for": 1.149,
+      "xg_against": 1.134,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.1,
       "played": 9,
       "record": "4승 2무 3패",
-      "form": "LWDLL"
+      "form": "WDLLD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.066,
-      "xg_against": 2.058,
+      "xg_for": 1.059,
+      "xg_against": 2.049,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.2,
       "played": 9,
       "record": "2승 1무 6패",
-      "form": "WLLLL"
+      "form": "LLLLL"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "왓퍼드 20위 15점 (4승3무10패, 득실 -15) / 밀월 18위 18점 (5승3무9패, 득실 -6)",
+  "table": "왓퍼드 20위 16점 (4승4무10패, 득실 -15) / 밀월 19위 18점 (5승3무10패, 득실 -7)",
   "head_to_head": [
     "2026-01-17 왓퍼드 0-2 밀월",
     "2025-09-22 밀월 1-0 왓퍼드",
@@ -89,16 +89,16 @@
     "2024-03-02 밀월 1-0 왓퍼드"
   ],
   "schedule": {
-    "home_prev": "2026-11-26 Championship",
-    "home_days_rest": 9,
-    "away_prev": "2026-11-26 Championship",
-    "away_days_rest": 9
+    "home_prev": "2026-11-29 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.83,

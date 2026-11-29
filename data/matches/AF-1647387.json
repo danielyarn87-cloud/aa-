@@ -24,22 +24,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (18경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.415,
-      "xg_against": 1.231,
-      "raw_goals_for": 1.444,
-      "raw_goals_against": 1.222,
+      "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.377,
+      "xg_against": 1.212,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.2,
       "played": 18,
-      "record": "7승 6무 5패"
+      "record": "7승 6무 5패",
+      "form": "WDWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (18경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.374,
-      "xg_against": 1.32,
-      "raw_goals_for": 1.389,
-      "raw_goals_against": 1.333,
+      "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.384,
+      "xg_against": 1.292,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.3,
       "played": 18,
-      "record": "7승 4무 7패"
+      "record": "7승 4무 7패",
+      "form": "WDWWL"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Daejeon World Cup Stadium",
   "source_ids": {
     "api_football_fixture": 1647387,
@@ -61,9 +63,22 @@
     "season": 2026
   },
   "table": "대전 하나시티즌 파이널A 3위 56점 (15승11무11패, 득실 +13) / 울산 HD 파이널A 2위 57점 (17승6무13패, 득실 +6)",
+  "head_to_head": [
+    "2026-08-26 대전 하나시티즌 2-1 울산 HD",
+    "2026-07-18 대전 하나시티즌 2-2 울산 HD",
+    "2026-04-26 울산 HD 1-4 대전 하나시티즌",
+    "2025-07-23 울산 HD 1-2 대전 하나시티즌",
+    "2025-04-01 울산 HD 2-3 대전 하나시티즌"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 K League 1",
+    "home_days_rest": 8,
+    "away_prev": "2026-11-21 K League 1",
+    "away_days_rest": 14
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

@@ -12,19 +12,19 @@
   "away_en": "Villarreal",
   "odds": {
     "line": 2.5,
-    "home": 2.72,
-    "best_home": 2.88,
-    "draw": 3.41,
+    "home": 2.69,
+    "best_home": 2.83,
+    "draw": 3.42,
     "best_draw": 3.63,
-    "away": 2.51,
-    "best_away": 2.65,
-    "over": 1.78,
-    "best_over": 1.86,
+    "away": 2.53,
+    "best_away": 2.68,
+    "over": 1.77,
+    "best_over": 1.84,
     "under": 2.04,
-    "best_under": 2.14,
+    "best_under": 2.16,
     "totals": {
       "2.5": {
-        "over": 1.78,
+        "over": 1.77,
         "under": 2.04
       }
     },
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.71,

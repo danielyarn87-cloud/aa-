@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.21,
     "best_home": 1.25,
-    "draw": 6.17,
+    "draw": 6.18,
     "best_draw": 7.0,
-    "away": 10.44,
+    "away": 10.43,
     "best_away": 13.0,
     "over": 1.97,
     "best_over": 2.03,
@@ -32,14 +32,14 @@
         "under": 2.98
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 9곳 북메이커)",
     "event_id": "1cebdfac10276220d4f277893d8399dd",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.634,
-    "away_goals": 1.263
+    "home_goals": 1.595,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.133,
-      "xg_against": 1.141,
+      "xg_for": 2.124,
+      "xg_against": 1.134,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.1,
       "played": 9,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.916,
-      "xg_against": 2.058,
+      "xg_for": 0.909,
+      "xg_against": 2.049,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.2,
       "played": 9,
       "record": "1승 2무 6패",
-      "form": "LLWLL"
+      "form": "LWLLD"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "미들즈브러 1위 35점 (10승5무3패, 득실 +12) / 더비 24위 10점 (2승4무11패, 득실 -21)",
+  "table": "미들즈브러 1위 35점 (10승5무3패, 득실 +12) / 더비 24위 11점 (2승5무11패, 득실 -21)",
   "head_to_head": [
     "2026-01-01 더비 1-0 미들즈브러",
     "2025-11-29 미들즈브러 2-1 더비",
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-28 Championship",
     "home_days_rest": 7,
-    "away_prev": "2026-11-25 Championship",
-    "away_days_rest": 10
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.21,

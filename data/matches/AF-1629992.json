@@ -66,13 +66,13 @@
     "2024-10-01 포항 스틸러스 3-0 상하이 포트"
   ],
   "schedule": {
-    "home_prev": "2026-11-24 AFC Champions League Elite",
-    "home_days_rest": 7,
+    "home_prev": "2026-11-28 K League 1",
+    "home_days_rest": 3,
     "away_prev": "2026-11-24 AFC Champions League Elite",
     "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

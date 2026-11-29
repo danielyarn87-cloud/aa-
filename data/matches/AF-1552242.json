@@ -12,11 +12,11 @@
   "away_en": "AZ Alkmaar",
   "odds": {
     "line": 3.5,
-    "home": 5.31,
+    "home": 5.44,
     "best_home": 6.4,
-    "draw": 4.47,
-    "best_draw": 4.8,
-    "away": 1.5,
+    "draw": 4.51,
+    "best_draw": 4.81,
+    "away": 1.49,
     "best_away": 1.57,
     "over": 2.12,
     "best_over": 2.2,
@@ -28,8 +28,8 @@
         "under": 1.67
       },
       "2.5": {
-        "over": 1.43,
-        "under": 2.68
+        "over": 1.42,
+        "under": 2.74
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.19,

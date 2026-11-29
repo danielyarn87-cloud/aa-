@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.384,
-    "away_goals": 1.168
+    "home_goals": 1.393,
+    "away_goals": 1.173
   },
   "stats": {
     "basis": "venue",
@@ -24,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.621,
-      "xg_against": 0.967,
+      "xg_for": 1.623,
+      "xg_against": 0.968,
       "raw_goals_for": 1.7,
       "raw_goals_against": 0.9,
       "played": 9,
@@ -34,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.423,
-      "xg_against": 1.012,
+      "xg_for": 1.425,
+      "xg_against": 1.014,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.9,
       "played": 10,
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

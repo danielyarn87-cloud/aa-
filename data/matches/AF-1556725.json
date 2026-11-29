@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.506,
-    "away_goals": 1.518
+    "home_goals": 1.534,
+    "away_goals": 1.568
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.229,
-      "xg_against": 0.996,
+      "xg_for": 2.237,
+      "xg_against": 1.009,
       "raw_goals_for": 2.5,
       "raw_goals_against": 0.8,
       "played": 8,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.578,
-      "xg_against": 1.72,
+      "xg_for": 1.591,
+      "xg_against": 1.727,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.8,
       "played": 8,
@@ -84,7 +84,7 @@
     "league": 179,
     "season": 2026
   },
-  "table": "셀틱 1위 34점 (11승1무2패, 득실 +21) / 세인트 존스톤 6위 17점 (4승5무5패, 득실 -4)",
+  "table": "셀틱 2위 34점 (11승1무2패, 득실 +21) / 세인트 존스톤 5위 20점 (5승5무5패, 득실 +1)",
   "head_to_head": [
     "2026-09-09 세인트 존스톤 0-1 셀틱",
     "2025-04-20 세인트 존스톤 0-5 셀틱",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST",
+  "collected_at": "2026-11-29 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.15,

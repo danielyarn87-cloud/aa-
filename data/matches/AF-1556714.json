@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.506,
-    "away_goals": 1.518
+    "home_goals": 1.534,
+    "away_goals": 1.568
   },
   "stats": {
     "basis": "venue",
@@ -25,8 +25,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.369,
-      "xg_against": 1.506,
+      "xg_for": 2.378,
+      "xg_against": 1.523,
       "raw_goals_for": 2.8,
       "raw_goals_against": 1.5,
       "played": 6,
@@ -35,8 +35,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.839,
-      "xg_against": 1.035,
+      "xg_for": 1.856,
+      "xg_against": 1.045,
       "raw_goals_for": 2.0,
       "raw_goals_against": 0.8,
       "played": 6,
@@ -62,7 +62,7 @@
     "league": 179,
     "season": 2026
   },
-  "table": "하츠 4위 23점 (7승2무4패, 득실 +12) / 셀틱 1위 34점 (11승1무2패, 득실 +21)",
+  "table": "하츠 4위 23점 (7승2무4패, 득실 +12) / 셀틱 2위 34점 (11승1무2패, 득실 +21)",
   "head_to_head": [
     "2026-10-18 셀틱 7-1 하츠",
     "2026-05-16 셀틱 3-1 하츠",
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:04 KST"
 }

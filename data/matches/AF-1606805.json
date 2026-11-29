@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.384,
-    "away_goals": 1.168
+    "home_goals": 1.393,
+    "away_goals": 1.173
   },
   "stats": {
     "basis": "venue",
@@ -24,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.179,
-      "xg_against": 1.875,
+      "xg_for": 1.181,
+      "xg_against": 1.877,
       "raw_goals_for": 1.111,
       "raw_goals_against": 2.111,
       "played": 9,
@@ -33,8 +33,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.654,
-      "xg_against": 1.242,
+      "xg_for": 0.655,
+      "xg_against": 1.245,
       "raw_goals_for": 0.5,
       "raw_goals_against": 1.2,
       "played": 10,
@@ -59,9 +59,9 @@
     "league": 99,
     "season": 2026
   },
-  "table": "이마바리 18위 18점 (5승3무11패, 득실 -16) / 오이타 트리니타 13위 23점 (5승8무6패, 득실 -4)",
+  "table": "이마바리 18위 18점 (5승3무12패, 득실 -17) / 오이타 트리니타 13위 23점 (5승8무6패, 득실 -4)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

@@ -12,30 +12,30 @@
   "away_en": "Blackburn",
   "odds": {
     "line": 2.5,
-    "home": 2.33,
-    "best_home": 2.45,
-    "draw": 3.41,
+    "home": 2.34,
+    "best_home": 2.47,
+    "draw": 3.42,
     "best_draw": 3.62,
-    "away": 2.72,
+    "away": 2.71,
     "best_away": 2.96,
-    "over": 1.69,
-    "best_over": 1.74,
-    "under": 2.08,
+    "over": 1.68,
+    "best_over": 1.72,
+    "under": 2.09,
     "best_under": 2.19,
     "totals": {
       "2.5": {
-        "over": 1.69,
-        "under": 2.08
+        "over": 1.68,
+        "under": 2.09
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
     "event_id": "9473461a334be2eeb784cd2bf45636ca",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.634,
-    "away_goals": 1.263
+    "home_goals": 1.595,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.308,
-      "xg_against": 1.891,
+      "xg_for": 1.299,
+      "xg_against": 1.884,
       "raw_goals_for": 1.2,
       "raw_goals_against": 2.1,
       "played": 9,
       "record": "2승 1무 6패",
-      "form": "LWLDL"
+      "form": "WLDLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.216,
-      "xg_against": 1.683,
+      "xg_for": 1.209,
+      "xg_against": 1.674,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.7,
       "played": 9,
       "record": "2승 4무 3패",
-      "form": "LLWDW"
+      "form": "LWDWW"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "볼턴 19위 18점 (5승3무9패, 득실 -11) / 블랙번 12위 25점 (7승4무6패, 득실 +0)",
+  "table": "볼턴 15위 21점 (6승3무9패, 득실 -9) / 블랙번 8위 28점 (8승4무6패, 득실 +1)",
   "head_to_head": [
     "2021-07-31 볼턴 2-2 블랙번",
     "2020-08-29 볼턴 None-None 블랙번",
@@ -89,16 +89,16 @@
     "2015-12-28 볼턴 1-0 블랙번"
   ],
   "schedule": {
-    "home_prev": "2026-11-26 Championship",
-    "home_days_rest": 9,
-    "away_prev": "2026-11-26 Championship",
-    "away_days_rest": 9
+    "home_prev": "2026-11-29 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-28 Championship",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.33,

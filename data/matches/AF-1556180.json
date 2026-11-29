@@ -71,8 +71,8 @@
     "2024-03-10 V-바렌 나가사키 4-1 시미즈 S펄스"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 J1 League",
-    "home_days_rest": 9,
+    "home_prev": "2026-11-29 J1 League",
+    "home_days_rest": 6,
     "away_prev": "2026-11-28 J1 League",
     "away_days_rest": 7
   },
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

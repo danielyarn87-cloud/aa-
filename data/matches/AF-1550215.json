@@ -12,23 +12,23 @@
   "away_en": "Fiorentina",
   "odds": {
     "line": 2.5,
-    "home": 3.09,
-    "best_home": 3.35,
-    "draw": 3.53,
-    "best_draw": 3.81,
+    "home": 3.13,
+    "best_home": 3.4,
+    "draw": 3.48,
+    "best_draw": 3.75,
     "away": 2.21,
-    "best_away": 2.3,
-    "over": 1.7,
-    "best_over": 1.79,
-    "under": 2.12,
-    "best_under": 2.2,
+    "best_away": 2.32,
+    "over": 1.78,
+    "best_over": 1.92,
+    "under": 2.02,
+    "best_under": 2.14,
     "totals": {
       "2.5": {
-        "over": 1.7,
-        "under": 2.12
+        "over": 1.78,
+        "under": 2.02
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 17곳 북메이커)",
     "event_id": "d3d47b94324eb7cde85bd93993437d1c",
     "sport": "soccer_italy_serie_a"
   },
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.07,

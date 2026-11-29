@@ -12,11 +12,11 @@
   "away_en": "Marseille",
   "odds": {
     "line": 2.5,
-    "home": 3.56,
-    "best_home": 3.8,
-    "draw": 3.76,
+    "home": 3.58,
+    "best_home": 3.85,
+    "draw": 3.75,
     "best_draw": 4.0,
-    "away": 1.95,
+    "away": 1.96,
     "best_away": 2.06,
     "over": 1.61,
     "best_over": 1.68,
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.77,

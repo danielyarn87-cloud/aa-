@@ -16,27 +16,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.506,
-    "away_goals": 1.518
+    "home_goals": 1.534,
+    "away_goals": 1.568
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.942,
-      "xg_against": 1.365,
-      "raw_goals_for": 0.7,
-      "raw_goals_against": 1.3,
-      "played": 7,
-      "record": "2승 1무 4패",
-      "form": "LLLWL"
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.073,
+      "xg_against": 1.228,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.1,
+      "played": 8,
+      "record": "3승 1무 4패",
+      "form": "LLWLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.855,
-      "xg_against": 1.432,
+      "xg_for": 1.87,
+      "xg_against": 1.44,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.4,
       "played": 7,
@@ -62,7 +62,7 @@
     "league": 179,
     "season": 2026
   },
-  "table": "애버딘 8위 14점 (4승2무8패, 득실 -5) / 던디 유나이티드 5위 20점 (5승5무3패, 득실 +4)",
+  "table": "애버딘 7위 17점 (5승2무8패, 득실 -3) / 던디 유나이티드 6위 20점 (5승5무4패, 득실 -1)",
   "head_to_head": [
     "2026-10-24 던디 유나이티드 3-2 애버딘",
     "2026-05-09 애버딘 2-0 던디 유나이티드",
@@ -71,8 +71,8 @@
     "2025-09-23 던디 유나이티드 2-0 애버딘"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 Premiership",
-    "home_days_rest": 10,
+    "home_prev": "2026-11-29 Premiership",
+    "home_days_rest": 7,
     "away_prev": "2026-11-29 Premiership",
     "away_days_rest": 7
   },
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

@@ -14,10 +14,10 @@
     "line": 2.5,
     "home": 1.79,
     "best_home": 1.92,
-    "draw": 3.59,
-    "best_draw": 3.8,
-    "away": 3.9,
-    "best_away": 4.27,
+    "draw": 3.62,
+    "best_draw": 3.85,
+    "away": 3.94,
+    "best_away": 4.46,
     "over": 1.72,
     "best_over": 1.77,
     "under": 2.02,
@@ -28,14 +28,14 @@
         "under": 2.02
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
     "event_id": "4fe42abedc03cbb553ba2ed8d9983b29",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.634,
-    "away_goals": 1.263
+    "home_goals": 1.595,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.758,
-      "xg_against": 1.516,
+      "xg_for": 1.749,
+      "xg_against": 1.509,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.6,
       "played": 9,
       "record": "4승 1무 4패",
-      "form": "WWWWD"
+      "form": "WWWDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.916,
-      "xg_against": 1.383,
+      "xg_for": 0.909,
+      "xg_against": 1.374,
       "raw_goals_for": 0.8,
       "raw_goals_against": 1.3,
       "played": 9,
       "record": "2승 4무 3패",
-      "form": "LWDWD"
+      "form": "WDWDW"
     }
   },
   "lineup": {
@@ -80,22 +80,22 @@
     "league": 40,
     "season": 2026
   },
-  "table": "노리치 11위 25점 (8승1무8패, 득실 +9) / 렉섬 14위 22점 (5승7무5패, 득실 -1)",
+  "table": "노리치 12위 26점 (8승2무8패, 득실 +9) / 렉섬 14위 25점 (6승7무5패, 득실 +0)",
   "head_to_head": [
     "2026-01-17 렉섬 1-2 노리치",
     "2025-09-20 노리치 2-3 렉섬"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 Championship",
-    "home_days_rest": 10,
-    "away_prev": "2026-11-25 Championship",
-    "away_days_rest": 10
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

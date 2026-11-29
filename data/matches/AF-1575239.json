@@ -12,11 +12,11 @@
   "away_en": "SC Paderborn 07",
   "odds": {
     "line": 3.5,
-    "home": 1.17,
-    "best_home": 1.21,
-    "draw": 8.34,
+    "home": 1.16,
+    "best_home": 1.2,
+    "draw": 8.5,
     "best_draw": 10.0,
-    "away": 11.58,
+    "away": 12.16,
     "best_away": 17.0,
     "over": 1.62,
     "best_over": 1.74,
@@ -93,8 +93,8 @@
     "2014-09-23 바이에른 뮌헨 4-0 파더보른"
   ],
   "schedule": {
-    "home_prev": "2026-11-26 UEFA Champions League",
-    "home_days_rest": 8,
+    "home_prev": "2026-11-28 Bundesliga",
+    "home_days_rest": 6,
     "away_prev": "2026-11-28 Bundesliga",
     "away_days_rest": 6
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.07,

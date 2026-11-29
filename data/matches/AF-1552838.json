@@ -16,7 +16,7 @@
     "best_home": 1.58,
     "draw": 4.17,
     "best_draw": 4.5,
-    "away": 5.98,
+    "away": 5.99,
     "best_away": 6.75,
     "over": 1.8,
     "best_over": 1.89,
@@ -95,8 +95,8 @@
     "2023-04-22 오세르 1-1 릴"
   ],
   "schedule": {
-    "home_prev": "2026-11-26 UEFA Champions League",
-    "home_days_rest": 9,
+    "home_prev": "2026-11-29 Ligue 1",
+    "home_days_rest": 6,
     "away_prev": "2026-11-22 Ligue 1",
     "away_days_rest": 13
   },
@@ -104,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.49,

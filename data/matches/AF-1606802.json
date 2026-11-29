@@ -15,30 +15,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.384,
-    "away_goals": 1.168
+    "home_goals": 1.393,
+    "away_goals": 1.173
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.012,
-      "xg_against": 0.962,
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.014,
+      "xg_against": 0.963,
       "raw_goals_for": 0.9,
       "raw_goals_against": 0.9,
       "played": 10,
-      "record": "5승 0무 5패"
+      "record": "5승 0무 5패",
+      "form": "WLLLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.346,
-      "xg_against": 1.704,
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.348,
+      "xg_against": 1.706,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.8,
       "played": 10,
-      "record": "2승 3무 5패"
+      "record": "2승 3무 5패",
+      "form": "LWDDL"
     }
   },
   "lineup": {
@@ -47,10 +49,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "ND Soft Stadium Yamagata",
   "source_ids": {
     "api_football_fixture": 1606802,
@@ -60,8 +62,21 @@
     "season": 2026
   },
   "table": "몬테디오 야마가타 15위 22점 (7승1무11패, 득실 -4) / 이와키 FC 11위 25점 (7승4무8패, 득실 +3)",
+  "head_to_head": [
+    "2026-11-07 이와키 FC 2-0 몬테디오 야마가타",
+    "2025-08-16 몬테디오 야마가타 1-0 이와키 FC",
+    "2025-04-12 이와키 FC 0-1 몬테디오 야마가타",
+    "2024-07-14 몬테디오 야마가타 1-2 이와키 FC",
+    "2024-03-24 이와키 FC 0-0 몬테디오 야마가타"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 J2 League",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-25 J2 League",
+    "away_days_rest": 10
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

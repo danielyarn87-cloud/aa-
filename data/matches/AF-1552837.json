@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 1.42,
     "best_home": 1.48,
-    "draw": 4.73,
+    "draw": 4.72,
     "best_draw": 5.2,
-    "away": 6.51,
-    "best_away": 7.4,
+    "away": 6.54,
+    "best_away": 7.6,
     "over": 2.4,
     "best_over": 2.45,
     "under": 1.58,
@@ -99,8 +99,8 @@
     "2024-04-06 랑스 1-1 르아브르"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 UEFA Champions League",
-    "home_days_rest": 10,
+    "home_prev": "2026-11-29 Ligue 1",
+    "home_days_rest": 7,
     "away_prev": "2026-11-29 Ligue 1",
     "away_days_rest": 7
   },
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.42,

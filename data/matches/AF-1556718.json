@@ -17,7 +17,7 @@
     "draw": 4.78,
     "best_draw": 5.5,
     "away": 1.32,
-    "best_away": 1.43,
+    "best_away": 1.38,
     "over": 2.04,
     "best_over": 2.1,
     "under": 1.68,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.506,
-    "away_goals": 1.518
+    "home_goals": 1.534,
+    "away_goals": 1.568
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.572,
-      "xg_against": 1.925,
+      "xg_for": 1.58,
+      "xg_against": 1.94,
       "raw_goals_for": 1.6,
       "raw_goals_against": 2.1,
       "played": 7,
       "record": "3승 2무 2패",
-      "form": "LWLLL"
+      "form": "WLLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.839,
-      "xg_against": 1.035,
+      "xg_for": 1.856,
+      "xg_against": 1.045,
       "raw_goals_for": 2.0,
       "raw_goals_against": 0.8,
       "played": 6,
@@ -84,7 +84,7 @@
     "league": 179,
     "season": 2026
   },
-  "table": "던디 7위 17점 (5승2무7패, 득실 -6) / 셀틱 1위 34점 (11승1무2패, 득실 +21)",
+  "table": "던디 8위 17점 (5승2무8패, 득실 -8) / 셀틱 2위 34점 (11승1무2패, 득실 +21)",
   "head_to_head": [
     "2026-08-03 셀틱 1-0 던디",
     "2026-04-05 던디 1-2 셀틱",
@@ -93,8 +93,8 @@
     "2025-10-19 던디 2-0 셀틱"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 Premiership",
-    "home_days_rest": 8,
+    "home_prev": "2026-11-29 Premiership",
+    "home_days_rest": 4,
     "away_prev": "2026-11-27 UEFA Europa League",
     "away_days_rest": 5
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 6.94,

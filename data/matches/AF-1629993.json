@@ -64,13 +64,13 @@
   "table": "비셀 고베 동아시아 2위 12점 (4승0무1패, 득실 +3) / 뉴캐슬 제츠 동아시아 16위 0점 (0승0무5패, 득실 -14)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-24 AFC Champions League Elite",
-    "home_days_rest": 6,
+    "home_prev": "2026-11-28 J1 League",
+    "home_days_rest": 3,
     "away_prev": "2026-11-24 AFC Champions League Elite",
     "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

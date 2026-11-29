@@ -71,8 +71,8 @@
     "2024-08-11 FC 도쿄 0-3 가와사키 프론탈레"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 J1 League",
-    "home_days_rest": 8,
+    "home_prev": "2026-11-29 J1 League",
+    "home_days_rest": 5,
     "away_prev": "2026-11-25 J1 League",
     "away_days_rest": 8
   },
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

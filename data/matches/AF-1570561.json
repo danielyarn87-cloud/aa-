@@ -12,24 +12,24 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 6.07,
-    "best_home": 7.0,
-    "draw": 5.13,
-    "best_draw": 5.8,
-    "away": 1.42,
+    "home": 5.76,
+    "best_home": 6.6,
+    "draw": 5.0,
+    "best_draw": 5.39,
+    "away": 1.45,
     "best_away": 1.5,
-    "over": 1.74,
-    "best_over": 1.84,
-    "under": 2.04,
-    "best_under": 2.11,
+    "over": 1.77,
+    "best_over": 1.86,
+    "under": 2.01,
+    "best_under": 2.1,
     "totals": {
       "3.5": {
-        "over": 1.74,
-        "under": 2.04
+        "over": 1.77,
+        "under": 2.01
       },
       "2.5": {
-        "over": 1.29,
-        "under": 3.52
+        "over": 1.31,
+        "under": 3.42
       }
     },
     "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-27 UEFA Europa League",
     "home_days_rest": 5,
-    "away_prev": "2026-11-25 UEFA Champions League",
-    "away_days_rest": 7
+    "away_prev": "2026-11-29 La Liga",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.97,

@@ -12,11 +12,11 @@
   "away_en": "RB Leipzig",
   "odds": {
     "line": 3.5,
-    "home": 2.7,
+    "home": 2.69,
     "best_home": 2.88,
     "draw": 3.76,
     "best_draw": 4.0,
-    "away": 2.35,
+    "away": 2.37,
     "best_away": 2.5,
     "over": 2.12,
     "best_over": 2.27,
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.69,

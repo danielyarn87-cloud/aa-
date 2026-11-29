@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.634,
-    "away_goals": 1.263
+    "home_goals": 1.595,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -25,23 +25,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.609,
-      "xg_against": 0.991,
+      "xg_for": 1.599,
+      "xg_against": 0.984,
       "raw_goals_for": 1.6,
       "raw_goals_against": 0.9,
       "played": 9,
       "record": "4승 3무 2패",
-      "form": "WWLWD"
+      "form": "WLWDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.891,
-      "xg_against": 1.458,
+      "xg_for": 1.884,
+      "xg_against": 1.449,
       "raw_goals_for": 2.1,
       "raw_goals_against": 1.4,
       "played": 9,
       "record": "3승 4무 2패",
-      "form": "LDLDL"
+      "form": "DLDLW"
     }
   },
   "lineup": {
@@ -62,7 +62,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "셰필드 유나이티드 9위 26점 (7승5무5패, 득실 +6) / 웨스트햄 13위 24점 (6승6무5패, 득실 +13)",
+  "table": "셰필드 유나이티드 10위 27점 (7승6무5패, 득실 +6) / 웨스트햄 9위 27점 (7승6무5패, 득실 +14)",
   "head_to_head": [
     "2024-01-21 셰필드 유나이티드 2-2 웨스트햄",
     "2023-09-30 웨스트햄 2-0 셰필드 유나이티드",
@@ -71,14 +71,14 @@
     "2020-01-10 셰필드 유나이티드 1-0 웨스트햄"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 Championship",
-    "home_days_rest": 10,
-    "away_prev": "2026-11-25 Championship",
-    "away_days_rest": 10
+    "home_prev": "2026-11-29 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST"
+  "collected_at": "2026-11-29 14:04 KST"
 }

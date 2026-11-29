@@ -24,22 +24,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (18경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.415,
-      "xg_against": 1.136,
-      "raw_goals_for": 1.444,
-      "raw_goals_against": 1.111,
+      "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.377,
+      "xg_against": 1.127,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.1,
       "played": 18,
-      "record": "8승 4무 6패"
+      "record": "8승 4무 6패",
+      "form": "WDDLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (18경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.184,
-      "xg_against": 1.13,
-      "raw_goals_for": 1.167,
-      "raw_goals_against": 1.111,
+      "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.212,
+      "xg_against": 1.12,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 1.1,
       "played": 18,
-      "record": "6승 6무 6패"
+      "record": "6승 6무 6패",
+      "form": "DWWLW"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Jeonju World Cup Stadium",
   "source_ids": {
     "api_football_fixture": 1647389,
@@ -61,9 +63,22 @@
     "season": 2026
   },
   "table": "전북 현대 파이널A 6위 49점 (12승13무11패, 득실 +8) / 인천 유나이티드 파이널A 4위 52점 (14승10무12패, 득실 +8)",
+  "head_to_head": [
+    "2026-08-30 인천 유나이티드 1-1 전북 현대",
+    "2026-07-18 인천 유나이티드 1-0 전북 현대",
+    "2026-04-21 전북 현대 1-2 인천 유나이티드",
+    "2024-11-02 전북 현대 0-0 인천 유나이티드",
+    "2024-08-24 인천 유나이티드 0-1 전북 현대"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 K League 1",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-21 K League 1",
+    "away_days_rest": 14
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

@@ -12,11 +12,11 @@
   "away_en": "PSV Eindhoven",
   "odds": {
     "line": 3.5,
-    "home": 3.02,
+    "home": 2.98,
     "best_home": 3.3,
-    "draw": 3.97,
+    "draw": 3.95,
     "best_draw": 4.35,
-    "away": 1.95,
+    "away": 1.97,
     "best_away": 2.1,
     "over": 1.76,
     "best_over": 1.83,
@@ -28,8 +28,8 @@
         "under": 1.97
       },
       "2.5": {
-        "over": 1.27,
-        "under": 3.58
+        "over": 1.25,
+        "under": 3.68
       }
     },
     "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-27 UEFA Europa League",
     "home_days_rest": 8,
-    "away_prev": "2026-11-25 UEFA Champions League",
-    "away_days_rest": 10
+    "away_prev": "2026-11-29 Eredivisie",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.02,

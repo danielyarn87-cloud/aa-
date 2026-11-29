@@ -16,27 +16,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.506,
-    "away_goals": 1.518
+    "home_goals": 1.534,
+    "away_goals": 1.568
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.969,
-      "xg_against": 1.039,
-      "raw_goals_for": 2.2,
-      "raw_goals_against": 0.8,
-      "played": 6,
-      "record": "5승 0무 1패",
-      "form": "WDWWW"
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.93,
+      "xg_against": 1.1,
+      "raw_goals_for": 2.1,
+      "raw_goals_against": 0.9,
+      "played": 7,
+      "record": "6승 0무 1패",
+      "form": "DWWWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.855,
-      "xg_against": 1.432,
+      "xg_for": 1.87,
+      "xg_against": 1.44,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.4,
       "played": 7,
@@ -62,7 +62,7 @@
     "league": 179,
     "season": 2026
   },
-  "table": "레인저스 2위 33점 (10승3무1패, 득실 +14) / 던디 유나이티드 5위 20점 (5승5무3패, 득실 +4)",
+  "table": "레인저스 1위 36점 (11승3무1패, 득실 +15) / 던디 유나이티드 6위 20점 (5승5무4패, 득실 -1)",
   "head_to_head": [
     "2026-07-31 던디 유나이티드 1-1 레인저스",
     "2026-04-04 레인저스 4-2 던디 유나이티드",
@@ -71,8 +71,8 @@
     "2025-05-14 레인저스 3-1 던디 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 Premiership",
-    "home_days_rest": 7,
+    "home_prev": "2026-11-29 Premiership",
+    "home_days_rest": 4,
     "away_prev": "2026-11-29 Premiership",
     "away_days_rest": 4
   },
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST"
+  "collected_at": "2026-11-29 14:05 KST"
 }

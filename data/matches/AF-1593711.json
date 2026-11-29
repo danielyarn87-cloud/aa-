@@ -11,28 +11,28 @@
   "home_en": "Wellington Phoenix",
   "away_en": "Adelaide United",
   "odds": {
-    "line": 3.5,
-    "home": 1.78,
-    "best_home": 1.87,
-    "draw": 3.79,
+    "line": 2.5,
+    "home": 1.81,
+    "best_home": 1.91,
+    "draw": 3.75,
     "best_draw": 4.14,
-    "away": 3.63,
+    "away": 3.58,
     "best_away": 3.95,
-    "over": 2.24,
-    "best_over": 2.29,
-    "under": 1.58,
-    "best_under": 1.58,
+    "over": 1.52,
+    "best_over": 1.54,
+    "under": 2.35,
+    "best_under": 2.5,
     "totals": {
       "2.5": {
-        "over": 1.51,
-        "under": 2.45
+        "over": 1.52,
+        "under": 2.35
       },
       "3.5": {
         "over": 2.24,
         "under": 1.58
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 2곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
     "event_id": "daa2d8e38f345b1acfa782fe1b6bb2e2",
     "sport": "soccer_australia_aleague"
   },
@@ -46,22 +46,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.683,
+      "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.7,
       "xg_against": 1.033,
-      "raw_goals_for": 1.667,
+      "raw_goals_for": 1.7,
       "raw_goals_against": 1.0,
       "played": 3,
-      "record": "2승 0무 1패"
+      "record": "2승 0무 1패",
+      "form": "WWWDL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.033,
-      "xg_against": 2.517,
+      "xg_against": 2.5,
       "raw_goals_for": 1.0,
-      "raw_goals_against": 3.333,
+      "raw_goals_against": 3.3,
       "played": 3,
-      "record": "0승 0무 3패"
+      "record": "0승 0무 3패",
+      "form": "LLDL"
     }
   },
   "lineup": {
@@ -70,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Sky Stadium",
   "source_ids": {
     "api_football_fixture": 1593711,
@@ -83,11 +85,24 @@
     "season": 2026
   },
   "table": "웰링턴 피닉스 2위 10점 (3승1무1패, 득실 +5) / 애들레이드 유나이티드 12위 1점 (0승1무3패, 득실 -7)",
+  "head_to_head": [
+    "2026-03-06 애들레이드 유나이티드 1-1 웰링턴 피닉스",
+    "2026-01-11 웰링턴 피닉스 2-2 애들레이드 유나이티드",
+    "2025-11-29 웰링턴 피닉스 2-1 애들레이드 유나이티드",
+    "2025-04-18 애들레이드 유나이티드 3-2 웰링턴 피닉스",
+    "2025-01-11 웰링턴 피닉스 1-2 애들레이드 유나이티드"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-22 A-League",
+    "home_days_rest": 14,
+    "away_prev": "2026-11-26 AFC Champions League Two",
+    "away_days_rest": 9
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST",
+  "collected_at": "2026-11-29 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.78,

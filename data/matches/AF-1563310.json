@@ -28,14 +28,14 @@
         "under": 2.14
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 12곳 북메이커)",
     "event_id": "63464fd06ff621c032eee43679a0acc7",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.634,
-    "away_goals": 1.263
+    "home_goals": 1.595,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -43,18 +43,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.909,
-      "xg_against": 0.991,
+      "xg_for": 1.899,
+      "xg_against": 0.984,
       "raw_goals_for": 2.0,
       "raw_goals_against": 0.9,
       "played": 9,
       "record": "6승 2무 1패",
-      "form": "WWDWW"
+      "form": "WDWWD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.141,
-      "xg_against": 1.308,
+      "xg_for": 1.134,
+      "xg_against": 1.299,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.2,
       "played": 9,
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "울버햄프턴 3위 34점 (10승4무3패, 득실 +12) / 사우샘프턴 6위 31점 (10승5무3패, 득실 +18)",
+  "table": "울버햄프턴 2위 35점 (10승5무3패, 득실 +12) / 사우샘프턴 6위 31점 (10승5무3패, 득실 +18)",
   "head_to_head": [
     "2025-03-15 사우샘프턴 1-2 울버햄프턴",
     "2024-11-09 울버햄프턴 2-0 사우샘프턴",
@@ -89,8 +89,8 @@
     "2022-01-15 울버햄프턴 3-1 사우샘프턴"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 Championship",
-    "home_days_rest": 10,
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 7,
     "away_prev": "2026-11-28 Championship",
     "away_days_rest": 7
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:09 KST",
+  "collected_at": "2026-11-29 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.71,

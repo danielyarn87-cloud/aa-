@@ -87,16 +87,16 @@
     "2012-12-23 제프 유나이티드 지바 0-1 가시마 앤틀러스"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 J1 League",
-    "home_days_rest": 9,
-    "away_prev": "2026-11-25 AFC Champions League Elite",
-    "away_days_rest": 9
+    "home_prev": "2026-11-28 J1 League",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-28 J1 League",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 09:10 KST",
+  "collected_at": "2026-11-29 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.91,
