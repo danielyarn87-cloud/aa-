@@ -3,11 +3,11 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 784250
+      "bankroll": 779250
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 823600
+      "bankroll": 818600
     },
     "lee_contra": {
       "name": "이역발",
@@ -15,7 +15,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 643000
+      "bankroll": 638000
     }
   },
   "slips": [
@@ -9468,7 +9468,8 @@
           "odds": 2.02,
           "prob": 0.51,
           "ev": 0.0302,
-          "reason": "에스파뇰도 자기 경기장에서 1승 2무 3패, 경기당 1.0골이라 크게 이기기는 어렵고, 최근 맞대결 5경기가 모두 1골 차였습니다."
+          "reason": "에스파뇰도 자기 경기장에서 1승 2무 3패, 경기당 1.0골이라 크게 이기기는 어렵고, 최근 맞대결 5경기가 모두 1골 차였습니다.",
+          "hit": null
         },
         {
           "match_id": "AF-1550212",
@@ -9481,7 +9482,149 @@
           "odds": 1.61,
           "prob": 0.57,
           "ev": -0.0823,
-          "reason": "오버는 모델 60.3%, 시장 58.6%로 방향은 맞지만 레체의 낮은 득점력 때문에 57%로 조금 낮춰 봤습니다."
+          "reason": "오버는 모델 60.3%, 시장 58.6%로 방향은 맞지만 레체의 낮은 득점력 때문에 57%로 조금 낮춰 봤습니다.",
+          "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202611300517-kim_data-g3",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-11",
+      "game": 3,
+      "size": 2,
+      "days": [
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "placed_at": "2026-11-30 05:17 KST",
+      "stake": 5000,
+      "combined_odds": 4.5,
+      "prob": 0.243,
+      "expected": 468,
+      "legs": [
+        {
+          "match_id": "AF-1570467",
+          "title": "에스파뇰 vs 헤타페",
+          "kickoff": "2026-12-01 05:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "에스파뇰 승",
+          "line": null,
+          "odds": 2.02,
+          "prob": 0.54,
+          "ev": 0.0908,
+          "reason": "보정 후 득점 기대값은 에스파뇰 1.2골, 헤타페 0.44골이고 실점 기대값은 에스파뇰 1.24골, 헤타페 2.07골입니다. 같은 득점 모델에서 에스파뇰 승리 가능성이 가장 높게 나옵니다."
+        },
+        {
+          "match_id": "AF-1557491",
+          "title": "코번트리 vs 입스위치",
+          "kickoff": "2026-12-02 05:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "코번트리 승",
+          "line": null,
+          "odds": 2.23,
+          "prob": 0.45,
+          "ev": 0.0035,
+          "reason": "보정한 득점 기대치(코번트리 약 1.7골, 입스위치 약 1.3골)로 계산하면 코번트리 승리 약 47%, 무승부 약 24%, 입스위치 승리 약 29%입니다. 결장 가능성을 조금 반영해 코번트리 승리를 45%로 낮췄습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202611300517-park_field-g2",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-11",
+      "game": 2,
+      "size": 2,
+      "days": [
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "placed_at": "2026-11-30 05:17 KST",
+      "stake": 5000,
+      "combined_odds": 3.37,
+      "prob": 0.3074,
+      "expected": 180,
+      "legs": [
+        {
+          "match_id": "AF-1570467",
+          "title": "에스파뇰 vs 헤타페",
+          "kickoff": "2026-12-01 05:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "에스파뇰 승",
+          "line": null,
+          "odds": 2.02,
+          "prob": 0.53,
+          "ev": 0.0706,
+          "reason": "무승부는 두 팀 모두 득점이 낮아 1-1, 0-0 가능성이 있어 27%로 둡니다."
+        },
+        {
+          "match_id": "AF-1557491",
+          "title": "코번트리 vs 입스위치",
+          "kickoff": "2026-12-02 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.67,
+          "prob": 0.58,
+          "ev": -0.0314,
+          "reason": "두 팀 모두 수비가 불안해 합계 약 3.0골이 예상됩니다. 그래서 2.5골 이상이 조금 더 유리하고, 3.5골 이상부터는 가능성이 빠르게 낮아집니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202611300517-hogu-g1",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-11",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "placed_at": "2026-11-30 05:17 KST",
+      "stake": 5000,
+      "combined_odds": 3.37,
+      "prob": 0.285,
+      "expected": -198,
+      "legs": [
+        {
+          "match_id": "AF-1570467",
+          "title": "에스파뇰 vs 헤타페",
+          "kickoff": "2026-12-01 05:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "에스파뇰 승",
+          "line": null,
+          "odds": 2.02,
+          "prob": 0.5,
+          "ev": 0.01,
+          "reason": "최근 맞대결 5경기가 모두 1골 차 승부였습니다."
+        },
+        {
+          "match_id": "AF-1557491",
+          "title": "코번트리 vs 입스위치",
+          "kickoff": "2026-12-02 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.67,
+          "prob": 0.57,
+          "ev": -0.0481,
+          "reason": "코번트리는 홈 6경기에서 3승을 거두고 홈 득점 1.7골로 입스위치보다 조금 앞섭니다."
         }
       ],
       "status": "open",
