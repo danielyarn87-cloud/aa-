@@ -16,30 +16,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.688,
-    "away_goals": 1.348
+    "home_goals": 1.678,
+    "away_goals": 1.365
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.118,
-      "xg_against": 1.338,
-      "raw_goals_for": 0.833,
-      "raw_goals_against": 1.333,
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.093,
+      "xg_against": 1.322,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 1.3,
       "played": 6,
-      "record": "3승 0무 3패"
+      "record": "3승 0무 3패",
+      "form": "WWLLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.227,
-      "xg_against": 1.341,
-      "raw_goals_for": 1.167,
-      "raw_goals_against": 1.167,
-      "played": 6,
-      "record": "3승 0무 3패"
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.18,
+      "xg_against": 1.203,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 1.0,
+      "played": 7,
+      "record": "4승 0무 3패",
+      "form": "WDWDW"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": null,
   "source_ids": {
     "api_football_fixture": 1584487,
@@ -60,10 +62,23 @@
     "league": 203,
     "season": 2026
   },
-  "table": "에르주룸스포르 12위 14점 (4승2무6패, 득실 -8) / 코자엘리스포르 8위 20점 (6승2무4패, 득실 +4)",
+  "table": "에르주룸스포르 13위 14점 (4승2무7패, 득실 -11) / 코자엘리스포르 8위 23점 (7승2무4패, 득실 +5)",
+  "head_to_head": [
+    "2025-12-23 코자엘리스포르 3-1 에르주룸스포르",
+    "2025-02-01 에르주룸스포르 1-1 코자엘리스포르",
+    "2024-08-23 코자엘리스포르 1-0 에르주룸스포르",
+    "2024-03-02 에르주룸스포르 0-0 코자엘리스포르",
+    "2023-10-06 코자엘리스포르 1-1 에르주룸스포르"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-30 Süper Lig",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-29 Süper Lig",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST"
+  "collected_at": "2026-11-30 06:05 KST"
 }

@@ -1,0 +1,119 @@
+{
+  "id": "AF-1575556",
+  "sport": "soccer",
+  "league": "프리메이라리가 Regular Season - 13",
+  "league_id": 94,
+  "league_name": "프리메이라리가",
+  "kickoff": "2026-12-07 03:00 KST",
+  "kickoff_iso": "2026-12-07T03:00:00+09:00",
+  "home": "이스토릴",
+  "away": "비토리아 기마랑이스",
+  "home_en": "Estoril",
+  "away_en": "Vitória SC",
+  "odds": {
+    "line": 2.5,
+    "home": 3.26,
+    "best_home": 3.54,
+    "draw": 3.45,
+    "best_draw": 3.75,
+    "away": 1.98,
+    "best_away": 2.08,
+    "over": 1.7,
+    "best_over": 1.76,
+    "under": 2.01,
+    "best_under": 2.2,
+    "totals": {
+      "2.5": {
+        "over": 1.7,
+        "under": 2.01
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 7곳 북메이커)",
+    "event_id": "65e3e0b887e4d44cd4a1eb7bbaa3c722",
+    "sport": "soccer_portugal_primeira_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.26,
+    "away_goals": 1.365
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.848,
+      "xg_against": 1.512,
+      "raw_goals_for": 0.6,
+      "raw_goals_against": 1.6,
+      "played": 5,
+      "record": "0승 2무 3패",
+      "form": "LLLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.887,
+      "xg_against": 1.473,
+      "raw_goals_for": 0.6,
+      "raw_goals_against": 1.6,
+      "played": 5,
+      "record": "0승 1무 4패",
+      "form": "LWDLD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Estadio Antonio Coimbra da Mota",
+  "source_ids": {
+    "api_football_fixture": 1575556,
+    "home_team": 230,
+    "away_team": 224,
+    "league": 94,
+    "season": 2026
+  },
+  "table": "이스토릴 18위 2점 (0승2무9패, 득실 -17) / 비토리아 기마랑이스 14위 10점 (2승4무6패, 득실 -1)",
+  "head_to_head": [
+    "2026-01-24 이스토릴 4-2 비토리아 기마랑이스",
+    "2025-08-16 비토리아 기마랑이스 3-2 이스토릴",
+    "2025-01-26 이스토릴 1-0 비토리아 기마랑이스",
+    "2024-08-18 비토리아 기마랑이스 1-0 이스토릴",
+    "2024-03-02 이스토릴 1-3 비토리아 기마랑이스"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-30 Primeira Liga",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-29 Primeira Liga",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-30 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.26,
+    "draw": 3.45,
+    "away": 1.98,
+    "over": 1.7,
+    "under": 2.01,
+    "totals": {
+      "2.5": {
+        "over": 1.7,
+        "under": 2.01
+      }
+    },
+    "event_id": "65e3e0b887e4d44cd4a1eb7bbaa3c722",
+    "sport": "soccer_portugal_primeira_liga",
+    "at": "2026-11-30 06:05 KST"
+  }
+}

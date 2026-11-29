@@ -12,34 +12,34 @@
   "away_en": "FSV Mainz 05",
   "odds": {
     "line": 3.5,
-    "home": 1.54,
+    "home": 1.55,
     "best_home": 1.61,
     "draw": 4.68,
-    "best_draw": 5.1,
-    "away": 4.81,
+    "best_draw": 5.0,
+    "away": 4.82,
     "best_away": 5.5,
     "over": 1.83,
     "best_over": 1.93,
-    "under": 1.96,
+    "under": 1.95,
     "best_under": 2.01,
     "totals": {
       "3.5": {
         "over": 1.83,
-        "under": 1.96
+        "under": 1.95
       },
       "2.5": {
         "over": 1.3,
         "under": 3.4
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
     "event_id": "cd71180a378c01105112f52d2764b922",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.146,
-    "away_goals": 1.312
+    "home_goals": 2.122,
+    "away_goals": 1.347
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 3.68,
-      "xg_against": 0.742,
+      "xg_for": 3.671,
+      "xg_against": 0.755,
       "raw_goals_for": 4.6,
       "raw_goals_against": 0.4,
       "played": 5,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.992,
-      "xg_against": 2.055,
+      "xg_for": 2.005,
+      "xg_against": 2.046,
       "raw_goals_for": 2.4,
       "raw_goals_against": 2.0,
       "played": 5,
@@ -84,7 +84,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "라이프치히 4위 21점 (7승0무3패, 득실 +18) / 마인츠 11위 13점 (4승1무6패, 득실 -2)",
+  "table": "라이프치히 4위 22점 (7승1무3패, 득실 +18) / 마인츠 12위 13점 (4승1무6패, 득실 -2)",
   "head_to_head": [
     "2026-01-31 라이프치히 1-2 마인츠",
     "2025-09-13 마인츠 0-1 라이프치히",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST",
+  "collected_at": "2026-11-30 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.53,

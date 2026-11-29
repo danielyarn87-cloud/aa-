@@ -12,11 +12,11 @@
   "away_en": "Famalicao",
   "odds": {
     "line": 3.5,
-    "home": 1.16,
-    "best_home": 1.2,
-    "draw": 7.13,
-    "best_draw": 8.0,
-    "away": 13.34,
+    "home": 1.15,
+    "best_home": 1.18,
+    "draw": 7.31,
+    "best_draw": 8.6,
+    "away": 13.7,
     "best_away": 17.5,
     "over": 2.04,
     "best_over": 2.18,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.238,
-    "away_goals": 1.366
+    "home_goals": 1.26,
+    "away_goals": 1.365
   },
   "stats": {
     "basis": "venue",
@@ -47,7 +47,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.714,
+      "xg_for": 1.723,
       "xg_against": 1.012,
       "raw_goals_for": 2.0,
       "raw_goals_against": 0.8,
@@ -58,7 +58,7 @@
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.655,
-      "xg_against": 1.213,
+      "xg_against": 1.22,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.2,
       "played": 6,
@@ -84,7 +84,7 @@
     "league": 94,
     "season": 2026
   },
-  "table": "벤피카 2위 28점 (9승1무1패, 득실 +20) / 파말리캉 10위 13점 (3승4무4패, 득실 +1)",
+  "table": "벤피카 2위 28점 (9승1무1패, 득실 +20) / 파말리캉 11위 13점 (3승4무4패, 득실 +1)",
   "head_to_head": [
     "2026-05-02 파말리캉 2-2 벤피카",
     "2025-12-22 벤피카 1-0 파말리캉",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST",
+  "collected_at": "2026-11-30 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.15,

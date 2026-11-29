@@ -12,12 +12,30 @@
   "away_en": "FC Seoul",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.39,
+    "best_home": 2.5,
+    "draw": 3.14,
+    "best_draw": 3.41,
+    "away": 2.64,
+    "best_away": 2.93,
+    "over": 1.94,
+    "best_over": 1.99,
+    "under": 1.77,
+    "best_under": 1.85,
+    "totals": {
+      "2.5": {
+        "over": 1.94,
+        "under": 1.77
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 11곳 북메이커)",
+    "event_id": "215eae1339cce61b89b72ce4c487fc4c",
+    "sport": "soccer_korea_kleague1"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.241,
-    "away_goals": 1.286
+    "home_goals": 1.239,
+    "away_goals": 1.302
   },
   "stats": {
     "basis": "venue",
@@ -26,16 +44,16 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (19경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.292,
-      "xg_against": 1.039,
+      "xg_against": 1.041,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.0,
       "played": 19,
       "record": "6승 9무 4패",
-      "form": "DDLWL"
+      "form": "DLWLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.812,
+      "xg_for": 1.815,
       "xg_against": 0.863,
       "raw_goals_for": 1.9,
       "raw_goals_against": 0.8,
@@ -62,7 +80,7 @@
     "league": 292,
     "season": 2026
   },
-  "table": "강원 FC 파이널A 5위 51점 (12승15무9패, 득실 +8) / FC 서울 파이널A 1위 73점 (22승7무8패, 득실 +34)",
+  "table": "강원 FC 파이널A 4위 54점 (13승15무9패, 득실 +11) / FC 서울 파이널A 1위 73점 (22승7무8패, 득실 +34)",
   "head_to_head": [
     "2026-10-24 FC 서울 1-1 강원 FC",
     "2026-07-12 FC 서울 0-0 강원 FC",
@@ -71,8 +89,8 @@
     "2025-09-13 강원 FC 3-2 FC 서울"
   ],
   "schedule": {
-    "home_prev": "2026-11-26 AFC Champions League Two",
-    "home_days_rest": 9,
+    "home_prev": "2026-11-29 K League 1",
+    "home_days_rest": 6,
     "away_prev": "2026-11-28 K League 1",
     "away_days_rest": 8
   },
@@ -80,5 +98,22 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:05 KST"
+  "collected_at": "2026-11-30 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.39,
+    "draw": 3.14,
+    "away": 2.64,
+    "over": 1.94,
+    "under": 1.77,
+    "totals": {
+      "2.5": {
+        "over": 1.94,
+        "under": 1.77
+      }
+    },
+    "event_id": "215eae1339cce61b89b72ce4c487fc4c",
+    "sport": "soccer_korea_kleague1",
+    "at": "2026-11-30 06:05 KST"
+  }
 }

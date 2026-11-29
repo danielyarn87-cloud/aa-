@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.596,
-    "away_goals": 1.202
+    "home_goals": 1.567,
+    "away_goals": 1.233
   },
   "stats": {
     "basis": "venue",
@@ -25,18 +25,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.065,
-      "xg_against": 0.734,
+      "xg_for": 2.056,
+      "xg_against": 0.744,
       "raw_goals_for": 2.3,
       "raw_goals_against": 0.5,
       "played": 6,
       "record": "4승 1무 1패",
-      "form": "LDWLW"
+      "form": "DWLWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.701,
-      "xg_against": 1.349,
+      "xg_for": 1.712,
+      "xg_against": 1.338,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.2,
       "played": 5,
@@ -62,7 +62,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "브렌트퍼드 5위 20점 (5승5무2패, 득실 +13) / 맨체스터 시티 3위 22점 (7승1무3패, 득실 +8)",
+  "table": "브렌트퍼드 6위 20점 (5승5무2패, 득실 +13) / 맨체스터 시티 2위 23점 (7승2무3패, 득실 +8)",
   "head_to_head": [
     "2026-05-09 맨체스터 시티 3-0 브렌트퍼드",
     "2025-12-17 맨체스터 시티 2-0 브렌트퍼드",
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST"
+  "collected_at": "2026-11-30 06:04 KST"
 }

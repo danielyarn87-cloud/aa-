@@ -1,0 +1,67 @@
+{
+  "id": "AF-1629999",
+  "sport": "soccer",
+  "league": "AFC챔피언스리그 엘리트 League Phase - 6",
+  "league_id": 17,
+  "league_name": "AFC챔피언스리그 엘리트",
+  "kickoff": "2026-12-07 22:45 KST",
+  "kickoff_iso": "2026-12-07T22:45:00+09:00",
+  "home": "파흐타코르",
+  "away": "트랙터",
+  "home_en": "Pakhtakor",
+  "away_en": "Tractor Sazi",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.848,
+    "away_goals": 1.43
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.709,
+      "xg_against": 2.258,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 3.5,
+      "played": 2,
+      "record": "0승 1무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.058,
+      "xg_against": 1.709,
+      "raw_goals_for": 0.5,
+      "raw_goals_against": 1.5,
+      "played": 2,
+      "record": "0승 0무 2패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Pakhtakor Markaziy Stadium",
+  "source_ids": {
+    "api_football_fixture": 1629999,
+    "home_team": 4220,
+    "away_team": 2737,
+    "league": 17,
+    "season": 2026
+  },
+  "table": "파흐타코르 서아시아 15위 2점 (0승2무3패, 득실 -7) / 트랙터 서아시아 13위 2점 (0승2무3패, 득실 -6)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-11-30 06:05 KST"
+}

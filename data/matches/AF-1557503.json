@@ -16,27 +16,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.596,
-    "away_goals": 1.202
+    "home_goals": 1.567,
+    "away_goals": 1.233
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.849,
-      "xg_against": 1.826,
-      "raw_goals_for": 2.0,
-      "raw_goals_against": 2.2,
-      "played": 5,
-      "record": "1승 2무 2패",
-      "form": "DLLDL"
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.656,
+      "xg_against": 2.078,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 2.5,
+      "played": 6,
+      "record": "1승 2무 3패",
+      "form": "LLDLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.734,
-      "xg_against": 1.999,
+      "xg_for": 0.744,
+      "xg_against": 1.989,
       "raw_goals_for": 0.5,
       "raw_goals_against": 2.2,
       "played": 6,
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST"
+  "collected_at": "2026-11-30 06:04 KST"
 }

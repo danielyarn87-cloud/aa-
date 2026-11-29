@@ -1,0 +1,127 @@
+{
+  "id": "AF-1552245",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 15",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-07 00:45 KST",
+  "kickoff_iso": "2026-12-07T00:45:00+09:00",
+  "home": "ADO 덴하흐",
+  "away": "엑셀시오르",
+  "home_en": "ADO Den Haag",
+  "away_en": "Excelsior",
+  "odds": {
+    "line": 2.5,
+    "home": 2.22,
+    "best_home": 2.43,
+    "draw": 3.45,
+    "best_draw": 3.65,
+    "away": 2.86,
+    "best_away": 3.01,
+    "over": 1.63,
+    "best_over": 1.66,
+    "under": 2.17,
+    "best_under": 2.28,
+    "totals": {
+      "2.5": {
+        "over": 1.63,
+        "under": 2.17
+      },
+      "3.5": {
+        "over": 2.48,
+        "under": 1.5
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "event_id": "545246609841359c1d1f16568aa9b32a",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.816,
+    "away_goals": 2.032
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.945,
+      "xg_against": 2.29,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 2.4,
+      "played": 7,
+      "record": "2승 1무 4패",
+      "form": "LLWLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.01,
+      "xg_against": 1.665,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.6,
+      "played": 7,
+      "record": "3승 2무 2패",
+      "form": "LLLWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "WerkTalent Stadion",
+  "source_ids": {
+    "api_football_fixture": 1552245,
+    "home_team": 198,
+    "away_team": 196,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "ADO 덴하흐 17위 9점 (2승3무9패, 득실 -13) / 엑셀시오르 10위 17점 (5승2무7패, 득실 -11)",
+  "head_to_head": [
+    "2025-01-26 엑셀시오르 1-0 ADO 덴하흐",
+    "2024-08-30 ADO 덴하흐 0-5 엑셀시오르",
+    "2024-05-25 엑셀시오르 7-1 ADO 덴하흐",
+    "2024-05-22 ADO 덴하흐 1-2 엑셀시오르",
+    "2022-05-29 ADO 덴하흐 4-4 엑셀시오르"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Eredivisie",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-29 Eredivisie",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-30 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.22,
+    "draw": 3.45,
+    "away": 2.86,
+    "over": 1.63,
+    "under": 2.17,
+    "totals": {
+      "2.5": {
+        "over": 1.63,
+        "under": 2.17
+      },
+      "3.5": {
+        "over": 2.48,
+        "under": 1.5
+      }
+    },
+    "event_id": "545246609841359c1d1f16568aa9b32a",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-11-30 06:05 KST"
+  }
+}

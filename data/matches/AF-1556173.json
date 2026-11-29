@@ -12,23 +12,23 @@
   "away_en": "Kashima",
   "odds": {
     "line": 2.5,
-    "home": 4.91,
+    "home": 4.92,
     "best_home": 5.5,
-    "draw": 3.82,
+    "draw": 3.83,
     "best_draw": 4.08,
     "away": 1.58,
     "best_away": 1.64,
     "over": 1.76,
     "best_over": 1.8,
-    "under": 2.0,
+    "under": 1.99,
     "best_under": 2.04,
     "totals": {
       "2.5": {
         "over": 1.76,
-        "under": 2.0
+        "under": 1.99
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 7곳 북메이커)",
     "event_id": "c32e8794ff5142bb271408a42d6bc6a8",
     "sport": "soccer_japan_j_league"
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:05 KST",
+  "collected_at": "2026-11-30 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.91,

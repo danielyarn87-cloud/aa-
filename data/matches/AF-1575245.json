@@ -12,30 +12,30 @@
   "away_en": "Hamburger SV",
   "odds": {
     "line": 2.5,
-    "home": 2.44,
+    "home": 2.47,
     "best_home": 2.62,
     "draw": 3.45,
-    "best_draw": 3.65,
-    "away": 2.69,
+    "best_draw": 3.63,
+    "away": 2.7,
     "best_away": 2.95,
     "over": 1.72,
-    "best_over": 1.78,
-    "under": 2.12,
+    "best_over": 1.8,
+    "under": 2.09,
     "best_under": 2.23,
     "totals": {
       "2.5": {
         "over": 1.72,
-        "under": 2.12
+        "under": 2.09
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
     "event_id": "08bc048e18105e5b3e41fae5d67a0500",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.146,
-    "away_goals": 1.312
+    "home_goals": 2.122,
+    "away_goals": 1.347
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.515,
-      "xg_against": 1.771,
+      "xg_for": 1.507,
+      "xg_against": 1.782,
       "raw_goals_for": 1.2,
       "raw_goals_against": 2.0,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.904,
-      "xg_against": 2.582,
+      "xg_for": 0.916,
+      "xg_against": 2.574,
       "raw_goals_for": 0.7,
       "raw_goals_against": 2.8,
       "played": 6,
@@ -80,7 +80,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "우니온 베를린 17위 7점 (1승4무6패, 득실 -19) / 함부르크 13위 13점 (4승1무6패, 득실 -14)",
+  "table": "우니온 베를린 17위 7점 (1승4무6패, 득실 -19) / 함부르크 14위 13점 (4승1무6패, 득실 -14)",
   "head_to_head": [
     "2026-02-14 함부르크 3-2 우니온 베를린",
     "2025-09-28 우니온 베를린 0-0 함부르크",
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST",
+  "collected_at": "2026-11-30 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.4,

@@ -12,30 +12,30 @@
   "away_en": "Lorient",
   "odds": {
     "line": 2.5,
-    "home": 2.04,
+    "home": 2.05,
     "best_home": 2.19,
     "draw": 3.38,
     "best_draw": 3.6,
-    "away": 3.5,
-    "best_away": 3.75,
+    "away": 3.52,
+    "best_away": 3.78,
     "over": 1.97,
     "best_over": 2.07,
-    "under": 1.82,
-    "best_under": 1.91,
+    "under": 1.81,
+    "best_under": 1.88,
     "totals": {
       "2.5": {
         "over": 1.97,
-        "under": 1.82
+        "under": 1.81
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 15곳 북메이커)",
     "event_id": "219b1f7a6a968c14cb9777d7b994cdb9",
     "sport": "soccer_france_ligue_one"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.624,
-    "away_goals": 1.347
+    "home_goals": 1.645,
+    "away_goals": 1.355
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.734,
-      "xg_against": 1.38,
+      "xg_for": 1.742,
+      "xg_against": 1.383,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.4,
       "played": 5,
       "record": "2승 1무 2패",
-      "form": "LLWLL"
+      "form": "LWLLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.005,
-      "xg_against": 0.859,
-      "raw_goals_for": 0.8,
-      "raw_goals_against": 0.4,
-      "played": 5,
-      "record": "2승 2무 1패",
-      "form": "WDLWD"
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.918,
+      "xg_against": 1.015,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 0.7,
+      "played": 6,
+      "record": "2승 2무 2패",
+      "form": "DLWDL"
     }
   },
   "lineup": {
@@ -82,7 +82,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "스트라스부르 16위 10점 (3승1무7패, 득실 -5) / 로리앙 11위 16점 (4승4무3패, 득실 +1)",
+  "table": "스트라스부르 14위 13점 (4승1무7패, 득실 -3) / 로리앙 12위 16점 (4승4무4패, 득실 -1)",
   "head_to_head": [
     "2026-04-26 로리앙 2-3 스트라스부르",
     "2025-12-14 스트라스부르 0-0 로리앙",
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST",
+  "collected_at": "2026-11-30 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.03,

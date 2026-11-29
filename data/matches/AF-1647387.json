@@ -12,12 +12,34 @@
   "away_en": "Ulsan Hyundai FC",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.1,
+    "best_home": 2.19,
+    "draw": 3.49,
+    "best_draw": 3.78,
+    "away": 2.8,
+    "best_away": 3.06,
+    "over": 1.56,
+    "best_over": 1.61,
+    "under": 2.24,
+    "best_under": 2.5,
+    "totals": {
+      "2.5": {
+        "over": 1.56,
+        "under": 2.24
+      },
+      "3.5": {
+        "over": 2.27,
+        "under": 1.59
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 7곳 북메이커)",
+    "event_id": "93a0b6d4f6358a9dc7795c940bacc0f7",
+    "sport": "soccer_korea_kleague1"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.241,
-    "away_goals": 1.286
+    "home_goals": 1.239,
+    "away_goals": 1.302
   },
   "stats": {
     "basis": "venue",
@@ -26,7 +48,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.377,
-      "xg_against": 1.212,
+      "xg_against": 1.215,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.2,
       "played": 18,
@@ -35,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.384,
-      "xg_against": 1.292,
+      "xg_for": 1.386,
+      "xg_against": 1.291,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.3,
       "played": 18,
       "record": "7승 4무 7패",
-      "form": "WDWWL"
+      "form": "DWWLL"
     }
   },
   "lineup": {
@@ -62,7 +84,7 @@
     "league": 292,
     "season": 2026
   },
-  "table": "대전 하나시티즌 파이널A 3위 56점 (15승11무11패, 득실 +13) / 울산 HD 파이널A 2위 57점 (17승6무13패, 득실 +6)",
+  "table": "대전 하나시티즌 파이널A 3위 56점 (15승11무11패, 득실 +13) / 울산 HD 파이널A 2위 57점 (17승6무14패, 득실 +5)",
   "head_to_head": [
     "2026-08-26 대전 하나시티즌 2-1 울산 HD",
     "2026-07-18 대전 하나시티즌 2-2 울산 HD",
@@ -73,12 +95,33 @@
   "schedule": {
     "home_prev": "2026-11-28 K League 1",
     "home_days_rest": 8,
-    "away_prev": "2026-11-21 K League 1",
-    "away_days_rest": 14
+    "away_prev": "2026-11-29 K League 1",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:05 KST"
+  "collected_at": "2026-11-30 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.1,
+    "draw": 3.49,
+    "away": 2.8,
+    "over": 1.56,
+    "under": 2.24,
+    "totals": {
+      "2.5": {
+        "over": 1.56,
+        "under": 2.24
+      },
+      "3.5": {
+        "over": 2.27,
+        "under": 1.59
+      }
+    },
+    "event_id": "93a0b6d4f6358a9dc7795c940bacc0f7",
+    "sport": "soccer_korea_kleague1",
+    "at": "2026-11-30 06:05 KST"
+  }
 }

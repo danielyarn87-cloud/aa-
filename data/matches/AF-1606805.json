@@ -23,22 +23,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.181,
-      "xg_against": 1.877,
-      "raw_goals_for": 1.111,
-      "raw_goals_against": 2.111,
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.173,
+      "xg_against": 1.868,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 2.1,
       "played": 9,
-      "record": "2승 2무 5패"
+      "record": "2승 2무 5패",
+      "form": "LLWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.655,
       "xg_against": 1.245,
       "raw_goals_for": 0.5,
       "raw_goals_against": 1.2,
       "played": 10,
-      "record": "1승 5무 4패"
+      "record": "1승 5무 4패",
+      "form": "LLDLL"
     }
   },
   "lineup": {
@@ -47,10 +49,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Arigato Service Dream",
   "source_ids": {
     "api_football_fixture": 1606805,
@@ -60,8 +62,19 @@
     "season": 2026
   },
   "table": "이마바리 18위 18점 (5승3무12패, 득실 -17) / 오이타 트리니타 13위 23점 (5승8무6패, 득실 -4)",
+  "head_to_head": [
+    "2026-09-06 오이타 트리니타 1-1 이마바리",
+    "2025-08-02 오이타 트리니타 0-1 이마바리",
+    "2025-06-07 이마바리 1-1 오이타 트리니타"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 J2 League",
+    "home_days_rest": 8,
+    "away_prev": "2026-11-29 J2 League",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-29 14:05 KST"
+  "collected_at": "2026-11-30 06:05 KST"
 }

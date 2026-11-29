@@ -1,0 +1,125 @@
+{
+  "id": "AF-1584492",
+  "sport": "soccer",
+  "league": "쉬페르리그 Regular Season - 14",
+  "league_id": 203,
+  "league_name": "쉬페르리그",
+  "kickoff": "2026-12-07 01:00 KST",
+  "kickoff_iso": "2026-12-07T01:00:00+09:00",
+  "home": "트라브존스포르",
+  "away": "초룸 FK",
+  "home_en": "Trabzonspor",
+  "away_en": "Çorum FK",
+  "odds": {
+    "line": 3.5,
+    "home": 1.43,
+    "best_home": 1.66,
+    "draw": 4.46,
+    "best_draw": 5.0,
+    "away": 5.76,
+    "best_away": 6.69,
+    "over": 2.02,
+    "best_over": 2.04,
+    "under": 1.66,
+    "best_under": 1.68,
+    "totals": {
+      "3.5": {
+        "over": 2.02,
+        "under": 1.66
+      },
+      "2.5": {
+        "over": 1.4,
+        "under": 2.77
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 4곳 북메이커)",
+    "event_id": "0dc487aae976fbb79c150de91847dfad",
+    "sport": "soccer_turkey_super_league"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.678,
+    "away_goals": 1.365
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.359,
+      "xg_against": 0.588,
+      "raw_goals_for": 2.7,
+      "raw_goals_against": 0.2,
+      "played": 6,
+      "record": "6승 0무 0패",
+      "form": "WWWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.09,
+      "xg_against": 2.113,
+      "raw_goals_for": 2.4,
+      "raw_goals_against": 2.3,
+      "played": 7,
+      "record": "3승 1무 3패",
+      "form": "LWLLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Papara Park",
+  "source_ids": {
+    "api_football_fixture": 1584492,
+    "home_team": 998,
+    "away_team": 6343,
+    "league": 203,
+    "season": 2026
+  },
+  "table": "트라브존스포르 2위 28점 (9승1무2패, 득실 +19) / 초룸 FK 11위 16점 (5승1무7패, 득실 -3)",
+  "head_to_head": [
+    "2023-12-06 트라브존스포르 3-1 초룸 FK",
+    "2017-10-25 초룸 FK 0-6 트라브존스포르",
+    "2016-10-26 초룸 FK 1-2 트라브존스포르"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-27 UEFA Europa Conference League",
+    "home_days_rest": 9,
+    "away_prev": "2026-11-29 Süper Lig",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-30 06:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.43,
+    "draw": 4.46,
+    "away": 5.76,
+    "over": 2.02,
+    "under": 1.66,
+    "totals": {
+      "3.5": {
+        "over": 2.02,
+        "under": 1.66
+      },
+      "2.5": {
+        "over": 1.4,
+        "under": 2.77
+      }
+    },
+    "event_id": "0dc487aae976fbb79c150de91847dfad",
+    "sport": "soccer_turkey_super_league",
+    "at": "2026-11-30 06:05 KST"
+  }
+}

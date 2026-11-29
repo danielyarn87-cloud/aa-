@@ -12,64 +12,69 @@
   "away_en": "Lyon",
   "odds": {
     "line": 2.5,
-    "home": 3.91,
+    "home": 3.92,
     "best_home": 4.3,
-    "draw": 3.6,
+    "draw": 3.61,
     "best_draw": 3.85,
-    "away": 1.85,
+    "away": 1.86,
     "best_away": 1.97,
-    "over": 1.79,
+    "over": 1.78,
     "best_over": 1.89,
     "under": 1.99,
     "best_under": 2.06,
     "totals": {
       "2.5": {
-        "over": 1.79,
+        "over": 1.78,
         "under": 1.99
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
     "event_id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
     "sport": "soccer_france_ligue_one"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.624,
-    "away_goals": 1.347
+    "home_goals": 1.645,
+    "away_goals": 1.355
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.43,
-      "xg_against": 1.782,
-      "raw_goals_for": 1.333,
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.415,
+      "xg_against": 1.785,
+      "raw_goals_for": 1.3,
       "raw_goals_against": 2.0,
       "played": 6,
-      "record": "2승 1무 3패"
+      "record": "2승 1무 3패",
+      "form": "DWLWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.894,
-      "xg_against": 1.208,
-      "raw_goals_for": 0.667,
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.918,
+      "xg_against": 1.215,
+      "raw_goals_for": 0.7,
       "raw_goals_against": 1.0,
       "played": 6,
-      "record": "2승 1무 3패"
+      "record": "2승 1무 3패",
+      "form": "WLWLW"
     }
   },
   "lineup": {
     "home_absent": [],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "L. Openda (Leg Injury)",
+      "M. Ouédraogo (Jumpers Knee)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Stade de l'Aube",
   "source_ids": {
     "api_football_fixture": 1552845,
@@ -78,12 +83,25 @@
     "league": 61,
     "season": 2026
   },
-  "table": "트루아 14위 11점 (3승2무6패, 득실 -8) / 리옹 5위 20점 (6승2무3패, 득실 +7)",
+  "table": "트루아 15위 11점 (3승2무7패, 득실 -11) / 리옹 6위 20점 (6승2무3패, 득실 +7)",
+  "head_to_head": [
+    "2023-02-04 트루아 1-3 리옹",
+    "2022-08-19 리옹 4-1 트루아",
+    "2022-01-16 트루아 0-1 리옹",
+    "2021-09-22 리옹 3-1 트루아",
+    "2018-05-06 리옹 3-0 트루아"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Ligue 1",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-27 UEFA Europa League",
+    "away_days_rest": 9
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST",
+  "collected_at": "2026-11-30 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.9,

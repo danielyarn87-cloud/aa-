@@ -24,14 +24,14 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.23,
-      "xg_against": 1.66,
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.218,
+      "xg_against": 1.882,
       "raw_goals_for": 1.1,
-      "raw_goals_against": 1.7,
-      "played": 7,
-      "record": "2승 2무 3패",
-      "form": "WDLLL"
+      "raw_goals_against": 2.0,
+      "played": 8,
+      "record": "2승 2무 4패",
+      "form": "DLLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
@@ -41,7 +41,7 @@
       "raw_goals_against": 1.9,
       "played": 7,
       "record": "3승 1무 3패",
-      "form": "LWDLW"
+      "form": "WDLWW"
     }
   },
   "lineup": {
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:05 KST"
+  "collected_at": "2026-11-30 06:05 KST"
 }

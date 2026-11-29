@@ -1,0 +1,84 @@
+{
+  "id": "AF-1557506",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 14",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-07 01:30 KST",
+  "kickoff_iso": "2026-12-07T01:30:00+09:00",
+  "home": "토트넘",
+  "away": "아스널",
+  "home_en": "Tottenham",
+  "away_en": "Arsenal",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.567,
+    "away_goals": 1.233
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.522,
+      "xg_against": 1.078,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 6,
+      "record": "3승 1무 2패",
+      "form": "WWWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.211,
+      "xg_against": 1.056,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 0.8,
+      "played": 6,
+      "record": "4승 1무 1패",
+      "form": "WWWWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Tottenham Hotspur Stadium",
+  "source_ids": {
+    "api_football_fixture": 1557506,
+    "home_team": 47,
+    "away_team": 42,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "토트넘 8위 18점 (5승3무4패, 득실 +3) / 아스널 1위 29점 (9승2무1패, 득실 +10)",
+  "head_to_head": [
+    "2026-02-22 토트넘 1-4 아스널",
+    "2025-11-23 아스널 4-1 토트넘",
+    "2025-07-31 아스널 0-1 토트넘",
+    "2025-01-15 아스널 2-1 토트넘",
+    "2024-09-15 토트넘 0-1 아스널"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-25 UEFA Champions League",
+    "away_days_rest": 11
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-11-30 06:04 KST"
+}

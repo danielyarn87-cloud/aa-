@@ -12,30 +12,30 @@
   "away_en": "Gwangju FC",
   "odds": {
     "line": 2.5,
-    "home": 1.78,
+    "home": 1.76,
     "best_home": 1.86,
-    "draw": 3.54,
-    "best_draw": 3.86,
-    "away": 3.68,
-    "best_away": 4.0,
-    "over": 1.69,
+    "draw": 3.34,
+    "best_draw": 3.78,
+    "away": 3.49,
+    "best_away": 4.04,
+    "over": 1.71,
     "best_over": 1.77,
-    "under": 2.03,
+    "under": 2.0,
     "best_under": 2.2,
     "totals": {
       "2.5": {
-        "over": 1.69,
-        "under": 2.03
+        "over": 1.71,
+        "under": 2.0
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 9곳 북메이커)",
     "event_id": "d10ad91d0d614791669843e53973b6d0",
     "sport": "soccer_korea_kleague1"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.241,
-    "away_goals": 1.286
+    "home_goals": 1.239,
+    "away_goals": 1.302
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.206,
-      "xg_against": 1.555,
+      "xg_against": 1.557,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.6,
       "played": 18,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.127,
+      "xg_for": 1.129,
       "xg_against": 1.977,
       "raw_goals_for": 1.1,
       "raw_goals_against": 2.1,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:05 KST",
+  "collected_at": "2026-11-30 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

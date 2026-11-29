@@ -12,52 +12,54 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 2.03,
+    "home": 2.05,
     "best_home": 2.14,
-    "draw": 3.49,
-    "best_draw": 3.7,
-    "away": 3.41,
+    "draw": 3.52,
+    "best_draw": 3.71,
+    "away": 3.39,
     "best_away": 3.62,
-    "over": 1.87,
+    "over": 1.88,
     "best_over": 1.98,
     "under": 1.9,
     "best_under": 1.96,
     "totals": {
       "2.5": {
-        "over": 1.87,
+        "over": 1.88,
         "under": 1.9
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 13곳 북메이커)",
     "event_id": "b3ecf4f05571a5c613459857c9b3f7b0",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.594,
-    "away_goals": 1.323
+    "home_goals": 1.577,
+    "away_goals": 1.358
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.078,
-      "xg_against": 0.797,
-      "raw_goals_for": 0.857,
-      "raw_goals_against": 0.571,
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.103,
+      "xg_against": 0.827,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 0.6,
       "played": 7,
-      "record": "3승 3무 1패"
+      "record": "3승 3무 1패",
+      "form": "LLDWD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.497,
-      "xg_against": 1.178,
-      "raw_goals_for": 1.571,
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.527,
+      "xg_against": 1.173,
+      "raw_goals_for": 1.6,
       "raw_goals_against": 1.0,
       "played": 7,
-      "record": "2승 4무 1패"
+      "record": "2승 4무 1패",
+      "form": "WLLDL"
     }
   },
   "lineup": {
@@ -66,10 +68,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Estadio El Sadar",
   "source_ids": {
     "api_football_fixture": 1570478,
@@ -78,12 +80,25 @@
     "league": 140,
     "season": 2026
   },
-  "table": "오사수나 14위 15점 (4승3무6패, 득실 -10) / 엘체 19위 11점 (2승5무7패, 득실 -7)",
+  "table": "오사수나 11위 16점 (4승4무6패, 득실 -10) / 엘체 19위 11점 (2승5무7패, 득실 -7)",
+  "head_to_head": [
+    "2026-02-13 엘체 0-0 오사수나",
+    "2025-09-25 오사수나 1-1 엘체",
+    "2023-04-08 오사수나 2-1 엘체",
+    "2023-01-22 엘체 1-1 오사수나",
+    "2022-05-01 엘체 1-1 오사수나"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 La Liga",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-29 La Liga",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 14:04 KST",
+  "collected_at": "2026-11-30 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.03,
