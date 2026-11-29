@@ -93,7 +93,10 @@ def build_picks(matches: list, details: dict) -> dict:
             pass
         o = m.get("odds") or {}
         fav = min(("home", "draw", "away"), key=lambda k: o.get(k) or 99) if o.get("home") else None
-        for x in d.get("final") or []:
+        # 적중률은 토론 전 1차(처음 판단) 기준 (11/29: 분석가마다 보는 자료를 나눠서 처음 판단의 실력 차이가 드러나게)
+        for x in (d.get("initial") or d.get("final") or []):
+            if not isinstance(x, dict):
+                continue
             mid = x["member_id"]
             names[mid] = x.get("member_name", mid)
             s = stats.setdefault(mid, {"n": 0, "hit": 0, "ou": 0, "fav": 0, "fav_n": 0,

@@ -958,3 +958,5 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 @media (max-width:420px){.bd-r{grid-template-columns:minmax(0,1fr);gap:4px}.bd-e{grid-column:1}.bd-l small{display:inline;margin-left:6px}.bd-bar em{display:none}}
 .bd-sub{flex-basis:100%;font-size:12px;color:var(--mute);word-break:keep-all}
 .bd-mem{margin:14px 0 18px}
+.ap-h{position:relative}
+.ap-rk{margin-left:auto;align-self:flex-start;font-size:14px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--c,var(--pitch));color:#fff;white-space:nowrap}

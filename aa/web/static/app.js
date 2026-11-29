@@ -1115,14 +1115,18 @@ async function renderPicks() {
   const [d, co] = await Promise.all([api('/api/picks'), api('/api/company').catch(() => null)]);
   const ppl = Object.fromEntries(((co && co.departments) || []).flatMap(x => x.members).map(p => [p.id || p.member_id, p]));
   const order = Object.keys(PERSONA);
-  const mem = [...d.members].sort((a, b) => (order.indexOf(a.id) + 1 || 99) - (order.indexOf(b.id) + 1 || 99));
+  /* 토론 전 1차 적중률 순서로 (11/29). 같으면 언더·오버, 그다음 원래 순서 */
+  const rate = m => m.n ? m.hit / m.n : -1, rate2 = m => m.n ? m.ou / m.n : -1;
+  const mem = [...d.members].sort((a, b) => (rate(b) - rate(a)) || (rate2(b) - rate2(a)) || ((order.indexOf(a.id) + 1 || 99) - (order.indexOf(b.id) + 1 || 99)));
+  const rkey = m => Math.round(rate(m) * 1000) + ':' + Math.round(rate2(m) * 1000);
+  const rankOf = m => mem.findIndex(x => rkey(x) === rkey(m)) + 1, tied = m => mem.filter(x => rkey(x) === rkey(m)).length > 1;
   const col = (m, i) => (ppl[m.id] && ppl[m.id].color) || PAL[i % PAL.length];
   const pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
   const LAB = {home: '홈 승', draw: '무', away: '원정 승'};
   const oc = (m, k) => m.pick[k] ? `<div class="ap-oc"><span>${LAB[k]} 픽</span><b class="num">${pc(m.pick_hit[k], m.pick[k])}</b><small class="num">${m.pick_hit[k]}/${m.pick[k]}</small></div>`
     : `<div class="ap-oc mute"><span>${LAB[k]} 픽</span><b>-</b><small>고른 적 없음</small></div>`;
   const cards = mem.map((m, i) => { const [ty, ds] = PERSONA[m.id] || ['', '']; return `<article class="ap-card" style="--c:${esc(col(m, i))}">
-    <div class="ap-h"><span class="avatar">${esc(m.name.slice(0, 1))}</span><div><h3>${esc(m.name)}</h3><span class="ap-ty">${esc(ty)}</span></div></div>
+    <div class="ap-h"><span class="avatar">${esc(m.name.slice(0, 1))}</span><div><h3>${esc(m.name)}</h3><span class="ap-ty">${esc(ty)}</span></div>${m.n ? `<span class="ap-rk num">${tied(m) ? '공동 ' : ''}${rankOf(m)}위</span>` : ''}</div>
     <p class="ap-ds">${esc(ds)}</p>
     <div class="ap-big"><div><span>승무패 적중률</span><b class="num">${pc(m.hit, m.n)}</b><small class="num">${m.hit} / ${m.n}경기</small></div>
       <div><span>언더·오버 적중률</span><b class="num">${pc(m.ou, m.n)}</b><small class="num">${m.ou} / ${m.n}경기</small></div></div>
@@ -1147,7 +1151,7 @@ async function renderPicks() {
     ${up.length ? `<div class="scroll"><table class="stack ap-tb"><thead><tr><th>경기</th>${mem.map((m, i) => `<th><span class="dot" style="background:${esc(col(m, i))}"></span>${esc(m.name)}<small>${esc((PERSONA[m.id] || [''])[0])}</small></th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`
       : '<p class="empty">분석이 끝난 다가오는 경기가 아직 없습니다.</p>'}
     <div id="ap-adslot"></div>
-    <p class="small mute" style="margin-top:14px">적중률은 결과가 나온 경기만 셉니다. 강팀(시장 1순위)은 여러 해외 업체가 가장 유력하게 본 결과입니다. 분석 참고용이며 결과를 보장하지 않습니다.</p>
+    <p class="small mute" style="margin-top:14px">적중률과 순위는 토론 전 각자 처음 낸 판단 기준이에요. 결과가 나온 경기만 셉니다. 강팀(시장 1순위)은 여러 해외 업체가 가장 유력하게 본 결과입니다. 분석 참고용이며 결과를 보장하지 않습니다.</p>
   </div></section>`;
   placeAd(document.getElementById('ap-adslot'));
 }
