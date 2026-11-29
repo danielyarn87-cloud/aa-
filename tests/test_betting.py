@@ -113,3 +113,32 @@ def test_topups_are_added_once_and_not_counted_as_profit(company):
     assert book["accounts"]["hogu"]["bankroll"] == 1_500_000
     acc = next(a for a in betting.summary(company)["accounts"] if a["member_id"] == "hogu")
     assert acc["value"] == 1_500_000 and acc["profit"] == 0 and acc["deposited"] == 500_000
+
+
+def test_monthly_season_rollover(company):
+    """매달 1일 모두 시작 금액으로. 지난달 표는 지난 시즌 계좌로 정산되고, 다 끝나면 우승자."""
+    now = datetime(2026, 11, 30, 18, 0, tzinfo=KST)
+    runs = [_run(f"M{i}", 30, 22, (0.6, 0.25, 0.15), 0.55, ODDS) for i in range(7)]
+    book = {"start_bankroll": 1_000_000, "accounts": {}, "slips": []}
+    betting.rollover(book, now, log=lambda *_: None)
+    betting.place(company, book, runs, now, log=lambda *_: None)
+    assert book["season"] == "2026-11" and all(s["season"] == "2026-11" for s in book["slips"])
+    nov_kim = book["accounts"]["kim_data"]["bankroll"]
+    dec = datetime(2026, 12, 1, 14, 0, tzinfo=KST)
+    assert betting.rollover(book, dec, log=lambda *_: None)
+    assert book["season"] == "2026-12" and all(a["bankroll"] == 1_000_000 for a in book["accounts"].values())
+    assert not betting.rollover(book, dec, log=lambda *_: None)          # 같은 달엔 다시 안 함
+    # 지난달 kim 게임 1이 맞으면 11월 계좌로 들어가고 12월 계좌는 그대로
+    s = next(x for x in book["slips"] if x["member_id"] == "kim_data" and x["game"] == 1)
+    win = {l["match_id"]: {"home_goals": 2, "away_goals": 1} if l["pick"] in ("home", "over") else {"home_goals": 0, "away_goals": 0}
+           for l in s["legs"]}
+    betting.settle(book, win, dec, log=lambda *_: None)
+    nov = book["seasons"][0]
+    assert nov["accounts"]["kim_data"]["bankroll"] == nov_kim + s["payout"]
+    assert book["accounts"]["kim_data"]["bankroll"] == 1_000_000
+    assert not nov["final"]                                              # 아직 안 끝난 11월 표가 있음
+    lose = {l["match_id"]: {"home_goals": 0, "away_goals": 9} for x in book["slips"] for l in x["legs"]}
+    betting.settle(book, lose, dec, log=lambda *_: None)
+    assert nov["final"] and "kim_data" in nov["winners"]                 # 셋이 같은 표를 맞혀 공동 우승도 가능
+    prof = {m: a["bankroll"] - 1_000_000 for m, a in nov["accounts"].items()}
+    assert set(nov["winners"]) == {m for m, v in prof.items() if v == max(prof.values())}
