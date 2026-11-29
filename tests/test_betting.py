@@ -29,7 +29,7 @@ def test_slips_follow_rules(company):
     runs.append(_run("MOCK", 24, 23, (0.9, 0.05, 0.05), 0.5, ODDS, engine="모의"))    # 모의 → 못 씀
     runs.append(_run("NOODDS", 24, 23, (0.9, 0.05, 0.05), 0.5, {}))                  # 배당 없음 → 못 씀
     book = {"start_bankroll": 1_000_000, "accounts": {}, "slips": []}
-    assert betting.place(company, book, runs, now, log=lambda *_: None) == 9         # 3명 × 배팅표 3장
+    assert betting.place(company, book, runs, now, log=lambda *_: None) == 9         # 3명 × 3장 (쓸 수 있는 경기가 적어 3장까지만)
     for s in book["slips"]:
         assert 5_000 <= s["stake"] <= 100_000 and s["stake"] % 1000 == 0
         ids = [l["match_id"] for l in s["legs"]]
@@ -42,7 +42,7 @@ def test_slips_follow_rules(company):
         mine = [s for s in book["slips"] if s["member_id"] == m]
         assert sorted(s["game"] for s in mine) == [1, 2, 3]
         ids = [l["match_id"] for s in mine for l in s["legs"]]
-        assert len(ids) == len(set(ids))                                              # 세 장끼리 경기 안 겹침
+        assert len(ids) == len(set(ids))                                              # 장끼리 경기 안 겹침
     acc = book["accounts"]["kim_data"]
     spent = sum(s["stake"] for s in book["slips"] if s["member_id"] == "kim_data")
     assert acc["bankroll"] == 1_000_000 - spent
@@ -142,3 +142,20 @@ def test_monthly_season_rollover(company):
     assert nov["final"] and "kim_data" in nov["winners"]                 # 셋이 같은 표를 맞혀 공동 우승도 가능
     prof = {m: a["bankroll"] - 1_000_000 for m, a in nov["accounts"].items()}
     assert set(nov["winners"]) == {m for m, v in prof.items() if v == max(prof.values())}
+
+
+def test_up_to_ten_slips_and_early_loss_frees_slot(company):
+    """경기가 많으면 한 사람이 10장까지. 한 경기라도 틀리면 바로 실패로 정산돼 빈자리에 새로 건다."""
+    now = datetime(2026, 11, 5, 12, 0, tzinfo=KST)
+    runs = [_run(f"T{i}", 5, 20 + (i % 3), (0.62, 0.22, 0.16), 0.55, ODDS) for i in range(40)]
+    book = {"start_bankroll": 1_000_000, "accounts": {}, "slips": []}
+    betting.place(company, book, runs, now, log=lambda *_: None)
+    kim = [s for s in book["slips"] if s["member_id"] == "kim_data"]
+    assert len(kim) == betting.GAMES == 10
+    s = kim[0]
+    first = s["legs"][0]
+    lose = {first["match_id"]: {"home_goals": 0, "away_goals": 3}}   # 첫 경기만 끝났고 틀림
+    betting.settle(book, lose, now, log=lambda *_: None)
+    assert s["status"] == "lost"
+    assert betting.place(company, book, runs, now, log=lambda *_: None) >= 1
+    assert len([x for x in book["slips"] if x["member_id"] == "kim_data" and x["status"] == "open"]) == 10
