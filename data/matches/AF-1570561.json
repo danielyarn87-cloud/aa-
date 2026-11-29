@@ -12,12 +12,12 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 6.34,
+    "home": 6.07,
     "best_home": 7.0,
-    "draw": 5.34,
+    "draw": 5.13,
     "best_draw": 5.8,
-    "away": 1.39,
-    "best_away": 1.47,
+    "away": 1.42,
+    "best_away": 1.5,
     "over": 1.74,
     "best_over": 1.84,
     "under": 2.04,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.97,

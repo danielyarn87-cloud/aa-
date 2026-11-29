@@ -12,12 +12,12 @@
   "away_en": "Başakşehir",
   "odds": {
     "line": 2.5,
-    "home": 6.69,
-    "best_home": 7.6,
+    "home": 6.67,
+    "best_home": 7.4,
     "draw": 4.7,
-    "best_draw": 5.4,
+    "best_draw": 5.21,
     "away": 1.39,
-    "best_away": 1.45,
+    "best_away": 1.46,
     "over": 1.55,
     "best_over": 1.61,
     "under": 2.32,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 5.89,

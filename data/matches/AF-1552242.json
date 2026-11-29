@@ -13,18 +13,18 @@
   "odds": {
     "line": 3.5,
     "home": 5.31,
-    "best_home": 6.5,
-    "draw": 4.48,
-    "best_draw": 4.9,
+    "best_home": 6.4,
+    "draw": 4.47,
+    "best_draw": 4.8,
     "away": 1.5,
     "best_away": 1.57,
-    "over": 2.1,
+    "over": 2.12,
     "best_over": 2.2,
     "under": 1.67,
     "best_under": 1.72,
     "totals": {
       "3.5": {
-        "over": 2.1,
+        "over": 2.12,
         "under": 1.67
       },
       "2.5": {
@@ -74,9 +74,7 @@
     ],
     "home_doubtful": [],
     "away_absent": [
-      "E. Dijkstra (Inactive)",
       "J. Hornkamp (Injury)",
-      "M. Meerdink (Inactive)",
       "S. Resink (Knee Injury)",
       "L. Schouten (Injury)",
       "K. Smit (Groin Injury)",
@@ -114,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.19,

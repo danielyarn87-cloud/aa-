@@ -12,20 +12,20 @@
   "away_en": "Ajax",
   "odds": {
     "line": 3.5,
-    "home": 2.18,
-    "best_home": 2.3,
+    "home": 2.19,
+    "best_home": 2.33,
     "draw": 3.84,
-    "best_draw": 4.2,
-    "away": 2.8,
-    "best_away": 3.0,
-    "over": 1.93,
+    "best_draw": 4.1,
+    "away": 2.79,
+    "best_away": 3.05,
+    "over": 1.91,
     "best_over": 2.02,
-    "under": 1.81,
-    "best_under": 1.87,
+    "under": 1.83,
+    "best_under": 1.88,
     "totals": {
       "3.5": {
-        "over": 1.93,
-        "under": 1.81
+        "over": 1.91,
+        "under": 1.83
       },
       "2.5": {
         "over": 1.36,
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.11,

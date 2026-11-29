@@ -13,11 +13,11 @@
   "odds": {
     "line": 2.5,
     "home": 2.33,
-    "best_home": 2.46,
+    "best_home": 2.48,
     "draw": 3.35,
     "best_draw": 3.6,
-    "away": 3.0,
-    "best_away": 3.17,
+    "away": 3.01,
+    "best_away": 3.2,
     "over": 1.91,
     "best_over": 2.01,
     "under": 1.87,
@@ -64,26 +64,25 @@
   },
   "lineup": {
     "home_absent": [
+      "M. Bidstrup (Foot Injury)",
       "L. Diarra (Injury)",
+      "C. Mata (Muscle Injury)",
       "T. Morton (Groin Injury)",
       "M. Ouedraogo (Knee Injury)",
       "P. Sulc (Knee Injury)"
     ],
-    "home_doubtful": [
-      "C. Mata (Muscle Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
+      "P. Brunner (Muscle Injury)",
       "M. Coulibaly (Suspended)",
+      "E. Diop (Ankle Injury)",
       "A. Fati (Hamstring Injury)",
       "A. Golovin (Calf Injury)",
       "S. Idumbo (Groin Injury)",
-      "P. Kohn (Inactive)"
-    ],
-    "away_doubtful": [
-      "P. Brunner (Injury)",
-      "E. Diop (Injury)",
+      "P. Kohn (Muscle Injury)",
       "M. Salisu (Knee Injury)"
     ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -115,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.33,

@@ -14,25 +14,21 @@
     "line": 2.5,
     "home": 1.41,
     "best_home": 1.5,
-    "draw": 4.83,
+    "draw": 4.82,
     "best_draw": 5.3,
     "away": 6.77,
     "best_away": 8.0,
     "over": 1.57,
-    "best_over": 1.65,
+    "best_over": 1.66,
     "under": 2.37,
     "best_under": 2.49,
     "totals": {
       "2.5": {
         "over": 1.57,
         "under": 2.37
-      },
-      "3.5": {
-        "over": 2.3,
-        "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
     "event_id": "9629fcc970336d106d144eaa25cec853",
     "sport": "soccer_epl"
   },
@@ -109,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.43,

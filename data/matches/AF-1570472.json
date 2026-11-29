@@ -14,12 +14,12 @@
     "line": 2.5,
     "home": 2.13,
     "best_home": 2.23,
-    "draw": 3.23,
+    "draw": 3.22,
     "best_draw": 3.45,
     "away": 3.59,
     "best_away": 3.95,
     "over": 2.21,
-    "best_over": 2.38,
+    "best_over": 2.4,
     "under": 1.65,
     "best_under": 1.7,
     "totals": {
@@ -69,9 +69,7 @@
       "D. Lopez (Knee Injury)",
       "J. Vazquez (Muscle Injury)"
     ],
-    "home_doubtful": [
-      "G. Rodriguez (Muscle Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "A. Bretones (Calf Injury)",
       "A. Catena (Red Card)",
@@ -110,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.14,

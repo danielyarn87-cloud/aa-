@@ -12,14 +12,14 @@
   "away_en": "Juventus",
   "odds": {
     "line": 2.5,
-    "home": 1.97,
+    "home": 1.98,
     "best_home": 2.06,
-    "draw": 3.55,
+    "draw": 3.54,
     "best_draw": 3.88,
-    "away": 3.69,
-    "best_away": 4.1,
+    "away": 3.68,
+    "best_away": 4.0,
     "over": 1.79,
-    "best_over": 1.88,
+    "best_over": 1.89,
     "under": 2.01,
     "best_under": 2.07,
     "totals": {
@@ -80,6 +80,7 @@
       "K. Yildiz (Foot Injury)"
     ],
     "away_doubtful": [
+      "J. Ekhator (Muscle Injury)",
       "N. Gonzalez (Calf Injury)"
     ],
     "confirmed": false,
@@ -112,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.05,

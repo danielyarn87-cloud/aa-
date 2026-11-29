@@ -12,20 +12,20 @@
   "away_en": "Marseille",
   "odds": {
     "line": 2.5,
-    "home": 3.57,
+    "home": 3.56,
     "best_home": 3.8,
-    "draw": 3.75,
+    "draw": 3.76,
     "best_draw": 4.0,
     "away": 1.95,
     "best_away": 2.06,
-    "over": 1.6,
+    "over": 1.61,
     "best_over": 1.68,
-    "under": 2.27,
+    "under": 2.26,
     "best_under": 2.38,
     "totals": {
       "2.5": {
-        "over": 1.6,
-        "under": 2.27
+        "over": 1.61,
+        "under": 2.26
       },
       "3.5": {
         "over": 2.54,
@@ -80,7 +80,9 @@
       "D. Cornelius (Hip Injury)",
       "Emerson (Knee Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "G. Kondogbia (Tendon Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -112,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.77,

@@ -12,12 +12,12 @@
   "away_en": "Napoli",
   "odds": {
     "line": 3.5,
-    "home": 4.64,
+    "home": 4.66,
     "best_home": 5.0,
-    "draw": 4.22,
+    "draw": 4.2,
     "best_draw": 4.5,
     "away": 1.65,
-    "best_away": 1.72,
+    "best_away": 1.73,
     "over": 2.33,
     "best_over": 2.43,
     "under": 1.59,
@@ -71,24 +71,20 @@
       "V. Adzic (Knee Injury)",
       "D. Boloca (Muscle Injury)",
       "I. Kone (Broken Leg)",
-      "F. Leysen (Knee Injury)",
-      "C. Volpato (Muscle Injury)"
+      "F. Leysen (Knee Injury)"
     ],
-    "home_doubtful": [
-      "D. Bakola (Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "Alisson Santos (Muscle Injury)",
       "B. Badiashile (Muscle Injury)",
       "A. Buongiorno (Knee Injury)",
+      "K. De Bruyne (Muscle Injury)",
       "G. Di Lorenzo (Muscle Injury)",
       "S. Lobotka (Ankle Injury)",
       "A. Meret (Back Injury)",
       "A. Vergara (Injury)"
     ],
-    "away_doubtful": [
-      "K. De Bruyne (Muscle Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -120,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.6,

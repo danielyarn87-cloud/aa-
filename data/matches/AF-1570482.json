@@ -12,27 +12,27 @@
   "away_en": "Real Sociedad",
   "odds": {
     "line": 3.5,
-    "home": 1.7,
+    "home": 1.69,
     "best_home": 1.77,
-    "draw": 4.26,
-    "best_draw": 4.6,
+    "draw": 4.27,
+    "best_draw": 4.51,
     "away": 4.1,
     "best_away": 4.4,
     "over": 1.98,
     "best_over": 2.11,
-    "under": 1.78,
+    "under": 1.79,
     "best_under": 1.84,
     "totals": {
       "3.5": {
         "over": 1.98,
-        "under": 1.78
+        "under": 1.79
       },
       "2.5": {
         "over": 1.4,
         "under": 2.92
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 8곳 북메이커)",
     "event_id": "378d4432ce400c83859123281c1189de",
     "sport": "soccer_spain_la_liga"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,

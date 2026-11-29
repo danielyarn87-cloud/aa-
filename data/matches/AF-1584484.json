@@ -12,12 +12,12 @@
   "away_en": "Alanyaspor",
   "odds": {
     "line": 2.5,
-    "home": 1.53,
+    "home": 1.54,
     "best_home": 1.77,
-    "draw": 3.98,
-    "best_draw": 4.53,
-    "away": 5.34,
-    "best_away": 6.5,
+    "draw": 3.97,
+    "best_draw": 4.46,
+    "away": 5.22,
+    "best_away": 6.11,
     "over": 1.73,
     "best_over": 1.8,
     "under": 1.99,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.53,

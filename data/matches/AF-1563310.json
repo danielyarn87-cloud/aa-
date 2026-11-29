@@ -12,11 +12,11 @@
   "away_en": "Southampton",
   "odds": {
     "line": 2.5,
-    "home": 1.71,
+    "home": 1.69,
     "best_home": 1.82,
-    "draw": 3.76,
+    "draw": 3.78,
     "best_draw": 4.0,
-    "away": 4.21,
+    "away": 4.28,
     "best_away": 4.69,
     "over": 1.65,
     "best_over": 1.71,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.71,

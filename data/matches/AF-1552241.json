@@ -12,19 +12,19 @@
   "away_en": "Heerenveen",
   "odds": {
     "line": 3.5,
-    "home": 3.58,
+    "home": 3.59,
     "best_home": 3.95,
     "draw": 3.67,
-    "best_draw": 4.1,
+    "best_draw": 4.0,
     "away": 1.89,
     "best_away": 2.0,
-    "over": 2.39,
+    "over": 2.4,
     "best_over": 2.55,
     "under": 1.53,
     "best_under": 1.62,
     "totals": {
       "3.5": {
-        "over": 2.39,
+        "over": 2.4,
         "under": 1.53
       },
       "2.5": {
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.51,

@@ -12,12 +12,12 @@
   "away_en": "Utrecht",
   "odds": {
     "line": 2.5,
-    "home": 2.68,
+    "home": 2.67,
     "best_home": 2.9,
-    "draw": 3.55,
+    "draw": 3.56,
     "best_draw": 3.81,
     "away": 2.36,
-    "best_away": 2.5,
+    "best_away": 2.52,
     "over": 1.6,
     "best_over": 1.66,
     "under": 2.24,
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-29 06:04 KST",
+  "collected_at": "2026-11-29 09:09 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.65,
