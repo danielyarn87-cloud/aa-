@@ -335,12 +335,15 @@ async function renderCand() {
   const save = () => { try { store.set('aa_proto', JSON.stringify(saved)); } catch (e) {} };
   const allLegs = candLegs(all);
   const off = new Set();
-  /* 기간 (11/30): 시작일~끝일, 기본 오늘~3일 뒤. 프로토는 보통 1~2일 앞 경기만 발매 */
+  /* 기간 (11/30): 시작일~끝일. 프로토는 보통 2일 앞까지만 발매, 3일 앞은 주말(금·토·일) 경기 정도라
+     기본은 오늘~2일 뒤, 목·금요일엔 일요일까지 */
   const kst = d => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
   let from = store.get('aa_cand_from') || '', to = store.get('aa_cand_to') || '', protoOnly = store.get('aa_cand_proto') === '1';
   const today = kst(new Date());
   if (!from || from < today) from = today;
-  if (!to || to < from) to = kst(new Date(Date.now() + 3 * 864e5));
+  const dow = new Date(Date.now() + 9 * 3600e3).getUTCDay();          // 0=일 … 4=목 5=금
+  const defDays = dow === 4 ? 3 : dow === 5 ? 2 : 2;                   // 목→일, 금→일, 그 밖엔 2일 뒤
+  if (!to || to < from) to = kst(new Date(Date.now() + defDays * 864e5));
   /* 지난 후보 성적: 끝난 경기에 같은 규칙(분석 때 배당) 적용 */
   const pastLegs = all.filter(m => m.result).flatMap(m => candLegsOf(m, x => x.odds || {}).map(l => ({...l, win: l.kind === 'ou' ? m.result.hit_ou : m.result.hit_1x2})))
     .filter(l => l.win != null);
@@ -372,7 +375,7 @@ async function renderCand() {
       <div class="cd-rule"><span>4명 일치</span><span>이득 5~40%</span><span>배당 3.5 이하</span><span>조합은 2~4경기</span><span>한 경기에서 1개만</span></div>
       <div class="cd-range"><label>시작일 <input type="date" id="cdFrom" value="${esc(from)}" min="${esc(today)}"></label><span>~</span>
         <label>끝일 <input type="date" id="cdTo" value="${esc(to)}" min="${esc(from)}"></label>
-        <span class="cd-q">${[['오늘', 0], ['내일까지', 1], ['3일', 3], ['7일', 7]].map(([t, n]) => `<button type="button" data-rg="${n}">${t}</button>`).join('')}</span>
+        <span class="cd-q">${[['오늘', 0], ['내일까지', 1], ['2일', 2], ['3일(주말)', 3]].map(([t, n]) => `<button type="button" data-rg="${n}">${t}</button>`).join('')}</span>
         <label class="cd-po"><input type="checkbox" id="cdProto" ${protoOnly ? 'checked' : ''}> 프로토 배당 넣은 것만 조합</label>
         <span class="cd-cnt">후보 <b class="num">${legs.length}</b>개 (전체 ${allLegs.length}개)</span></div>
       ${legs.length ? legs.map(l => { const sv = saved[l.key] || {}, ops = l.kind === 'ou' ? Object.keys(l.m.over_probs || {[l.line]: 1}) : [];
