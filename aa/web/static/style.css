@@ -1039,3 +1039,17 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .cd-range label{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.cd-range input[type=date]{font:inherit;font-weight:700;border:1px solid #d8d4c8;border-radius:8px;padding:4px 6px;background:#fff7e0}
 .cd-q{display:inline-flex;gap:4px}.cd-q button{border:1px solid #0d5c35;background:#fff;color:#0d5c35;border-radius:999px;padding:4px 10px;font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap}
 .cd-po{font-weight:700}.cd-cnt{margin-left:auto;white-space:nowrap;color:#555}
+.cd-t2{display:inline-block;margin-left:6px;font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:#e5e7eb;color:#4b5563;white-space:nowrap;vertical-align:middle}
+.cd-cb .cd-t2{background:rgba(255,255,255,.18);color:#fff;font-size:11px}
+.cd-cb.mix{background:#3f5c4c}.cd-cb i{font-style:normal;opacity:.8}
+.cd-note.mid{color:#6b7280}
+.cd-short{background:#f3f4f6;border:1px solid #d1d5db;border-radius:10px;padding:8px 12px;font-size:13.5px;color:#374151;margin:0 0 10px}
+.cd-past{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+/* 11/30: 1등급 조합 = 초록 바탕 노란 글씨, 차선 섞인 조합 = 흰 바탕 검은 글씨, 차선 표시 = 노란 네모 빨간 글씨 */
+.cd-t2,.cd-cb .cd-t2{display:inline-block;margin-left:6px;font-size:12px;font-weight:900;padding:1px 7px;border-radius:4px;background:#FFD54A;color:#c8102e;border:1px solid #e0b400;white-space:nowrap;vertical-align:middle;line-height:1.5}
+.cd-cb{color:#FFD54A}.cd-cb ul,.cd-cb li,.cd-cb b,.cd-cb small{color:#FFD54A}.cd-cb .cd-nums div{background:rgba(255,213,74,.12)}
+.cd-cb.mix{background:#fff;color:#1f2a24;border:1.5px solid #1f2a24}.cd-cb.mix h3,.cd-cb.mix ul,.cd-cb.mix li,.cd-cb.mix b,.cd-cb.mix small{color:#1f2a24}
+.cd-cb.mix .cd-nums div{background:#f3f2ec}.cd-cb.mix h3 .cd-t2{color:#c8102e}
+.cd-cb.off,.cd-cb.off h3,.cd-cb.off p{color:#888}
+.cd-cb:not(.mix):not(.off),.cd-cb:not(.mix):not(.off) h3,.cd-cb:not(.mix):not(.off) ul,.cd-cb:not(.mix):not(.off) li,.cd-cb:not(.mix):not(.off) b,.cd-cb:not(.mix):not(.off) small{color:#fff}
+.cd-cb:not(.mix):not(.off) .cd-nums div{background:rgba(255,255,255,.12)}
