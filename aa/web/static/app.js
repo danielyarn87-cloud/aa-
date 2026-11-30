@@ -204,10 +204,10 @@ async function renderList() {
   const ms = inLg.filter(m => !m.result && (m.status === 'analyzed' || !(kickMs(m) <= Date.now())) && !(kickMs(m) + 4 * 3600e3 < Date.now()));   /* 킥오프 4시간 지난 경기는 끝난 것으로 보고 뺀다 */
   const done = ms.filter(m => m.status === 'analyzed');
   const vals = done.filter(m => m.value_alerts && m.value_alerts.length).length;
-  const isRes = listFilter === 'results';
+  const isRes = listFilter === 'results', isReq = listFilter === 'lgreq';   // lgreq = 리그 신청 (11/30)
   /* 끝난 경기는 회원·운영자 모두 바로 목록에서 뺀다 (11/28). 결과는 '경기 결과' 탭에서 */
   const recent = [];
-  const shown = isRes ? [] : [...ms, ...recent].sort((a, b) => kickMs(a) - kickMs(b)).filter(m => !favOnly || FAVS.has(m.id)).filter(m => listFilter === 'all' || (listFilter === 'analyzed' ? m.status === 'analyzed' : listFilter === 'pending' ? m.status === 'pending' : (m.value_alerts || []).length));
+  const shown = isRes || isReq ? [] : [...ms, ...recent].sort((a, b) => kickMs(a) - kickMs(b)).filter(m => !favOnly || FAVS.has(m.id)).filter(m => listFilter === 'all' || (listFilter === 'analyzed' ? m.status === 'analyzed' : listFilter === 'pending' ? m.status === 'pending' : (m.value_alerts || []).length));
   const days = [...new Set(shown.map(m => dayOf(m.kickoff)))];
   /* 끝난 관심 경기: 회원이 별을 풀 때까지 관심 경기 아래 칸에 남긴다 (11/29) */
   const favEnded = favOnly && !isRes ? inLg.filter(m => FAVS.has(m.id) && !ms.includes(m)).sort((x, y) => (x.kickoff < y.kickoff ? 1 : -1)) : [];
@@ -217,10 +217,11 @@ async function renderList() {
   const chip = (k, t, cls = '') => `<button class="seg ${cls}" data-f="${k}" aria-pressed="${listFilter === k}">${t}</button>`;
   parkAd();
   view.innerHTML = `<section class="band"><div class="wrap">
-    ${MEMBER ? `<div class="listhead mres"><div class="segbar" role="group" aria-label="예정·결과">${chip('all', '예정 경기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}</div></div>` : ''}
+    ${MEMBER ? `<div class="listhead mres"><div class="segbar" role="group" aria-label="예정·결과">${chip('all', '예정 경기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}${chip('lgreq', '＋ 리그 신청', 'lgreq')}</div></div>` : ''}
     ${isBoss() ? `<div class="listhead"><div><h1>누적 적중률 · 전체</h1></div>
       <div class="segbar" role="group" aria-label="경기 거르기">${chip('all', '전체')}${chip('analyzed', '분석 완료')}${chip('value', '이득 신호')}${chip('pending', '분석 대기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}</div></div>
     ${kpiCards(all, ms.length - done.length, done.length, vals, credit, lgInfo)}` : ''}
+    ${isReq ? '<div id="lgreqBox" class="lgreq-box"><p class="empty">불러오는 중…</p></div>' : `${isBoss() ? '<div id="lgreqOp"></div>' : ''}
     ${Object.keys(lgCount).length > 1 ? `<button type="button" class="lgtoggle" id="lgtoggle" aria-expanded="${lgOpen}"><span><b>리그</b> · ${leagueFilter === 'all' ? `모든 리그 (${all.length})` : `${esc(leagueFilter)} (${lgCount[leagueFilter]})`}</span><span>${lgOpen ? '접기 ▴' : '펼치기 ▾'}</span></button>
     <div class="chips lgchips" role="group" aria-label="리그 거르기" ${lgOpen ? '' : 'hidden'}>
       <button class="chip" data-lg="all" aria-pressed="${leagueFilter === 'all'}">모든 리그 <span class="num">${all.length}</span></button>
@@ -237,8 +238,9 @@ async function renderList() {
       : shown.length ? days.map(d => `<h2 class="day">${esc(dayLabel(d))}</h2>${shown.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('') + favEndedHtml
       : favEnded.length ? `<p class="empty">다가올 관심 경기는 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>${favEndedHtml}`
       : favOnly ? `<p class="empty">아직 관심 경기가 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>`
-      : `<p class="empty">조건에 맞는 경기가 없습니다.${STATIC ? ' <a href="#run">분석 요청</a>에서 리그를 골라 경기를 가져오세요.' : ''}</p>`}
+      : `<p class="empty">조건에 맞는 경기가 없습니다.${STATIC ? ' <a href="#run">분석 요청</a>에서 리그를 골라 경기를 가져오세요.' : ''}</p>`}`}
   </div></section>`;
+  if (isReq) leagueReqPanel(); else if (isBoss()) leagueReqOp();
   { const rs = view.querySelectorAll('.row'); placeAd(rs[5] || rs[rs.length - 1]); }
   if (isRes) {
     const rq = document.getElementById('rq'), rd = document.getElementById('rd'), rh = document.getElementById('rh');
@@ -262,7 +264,7 @@ async function renderList() {
     draw();
   }
   noticeBar();   // 목록을 다시 그려도 공지 띠 유지
-  if (STATIC && !isRes) mountShortsList(shown);
+  if (STATIC && !isRes && !isReq) mountShortsList(shown);
   view.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { listFilter = b.dataset.f; renderList(); });
   view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { leagueFilter = b.dataset.lg; store.set('aa_league', leagueFilter); renderList(); });
   const lt = document.getElementById('lgtoggle');
@@ -294,6 +296,66 @@ async function renderList() {
   wireCredit();
   wireApiCard();
   wireKpi();
+}
+
+/* ---------- 보고 싶은 리그 신청 (11/30) ----------
+   회원이 리그마다 한 번 신청. 100명이 모이면 운영자 화면에 알림 → 비용 보고 사장님이 추가 여부를 정한다(자동 추가 없음).
+   목록은 functions/api/leaguereq.js 의 LEAGUES 와 같게 (배당 데이터가 있는 리그만) */
+const LEAGUE_REQ = [
+  {id: 'tur1', flag: '🇹🇷', name: '쉬페르리그', sub: '튀르키예 1부'},
+  {id: 'sco1', flag: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', name: '스코틀랜드 프리미어십', sub: '스코틀랜드 1부'},
+  {id: 'sau1', flag: '🇸🇦', name: '사우디 프로리그', sub: '사우디아라비아 1부'},
+  {id: 'bra1', flag: '🇧🇷', name: '브라질 세리에 A', sub: '브라질 1부'},
+  {id: 'chn1', flag: '🇨🇳', name: '중국 슈퍼리그', sub: '중국 1부'},
+  {id: 'den1', flag: '🇩🇰', name: '덴마크 수페르리가', sub: '덴마크 1부'},
+];
+async function leagueReqData() {
+  const r = await fetch('/api/leaguereq', {cache: 'no-store'});
+  if (!r.ok) throw new Error('신청 현황을 불러오지 못했어요');
+  return r.json();
+}
+async function leagueReqPanel() {
+  const box = document.getElementById('lgreqBox'); if (!box) return;
+  let d;
+  try { d = await leagueReqData(); } catch (e) { box.innerHTML = `<p class="empty">${esc(e.message)}</p>`; return; }
+  const goal = d.goal || 100, mine = new Set(d.mine || []);
+  const draw = () => {
+    box.innerHTML = `<h2 class="lr-h">보고 싶은 리그 신청</h2>
+      <p class="lr-lead">신청이 <b>${goal}명</b> 모인 리그는 추가를 검토해요. 추가 여부와 시기는 운영 상황에 따라 정해져요.</p>
+      <div class="lr-rule"><span>로그인 회원만</span><span>리그마다 1번</span><span>여러 리그 신청 가능</span><span>언제든 취소 가능</span></div>
+      <div class="lr-grid">${LEAGUE_REQ.map(l => { const n = d.counts[l.id] || 0, on = mine.has(l.id); return `<div class="lr-card">
+        <div class="lr-top"><span class="lr-fl" aria-hidden="true">${l.flag}</span><div class="lr-nm">${esc(l.name)}<small>${esc(l.sub)}</small></div>
+          <button type="button" class="lr-btn" data-lr="${l.id}" aria-pressed="${on}">${on ? '✓ 신청함' : '＋ 신청'}</button></div>
+        <div class="lr-pg"><span class="lr-tr"><i style="width:${Math.min(100, n / goal * 100)}%"></i></span><span class="lr-cnt num">${n} <small>/ ${goal}명</small></span></div>
+        ${on ? '<div class="lr-me">내가 신청한 리그예요 · 다시 누르면 취소</div>' : ''}</div>`; }).join('')}</div>
+      <p class="lr-note">${goal}명이 모여도 바로 추가되지 않을 수 있어요.</p>`;
+    box.querySelectorAll('[data-lr]').forEach(b => b.onclick = async () => {
+      if (!ME.user) return openLogin('리그 신청은 회원 전용이에요');
+      const id = b.dataset.lr, on = !mine.has(id);
+      b.disabled = true;
+      try {
+        const r = await fetch('/api/leaguereq', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({league: id, on})});
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || '저장하지 못했어요');
+        on ? mine.add(id) : mine.delete(id);
+        d.counts[id] = j.n;
+        toast(on ? '신청했어요' : '신청을 취소했어요', 1400);
+      } catch (e) { toast(e.message); }
+      draw();
+    });
+  };
+  draw();
+}
+/* 운영자: 신청 현황 한 줄 + 100명 넘은 리그는 빨간 알림 */
+async function leagueReqOp() {
+  const box = document.getElementById('lgreqOp'); if (!box) return;
+  let d; try { d = await leagueReqData(); } catch (e) { return; }
+  const goal = d.goal || 100;
+  const rows = LEAGUE_REQ.map(l => ({...l, n: d.counts[l.id] || 0})).sort((a, b) => b.n - a.n);
+  const hit = rows.filter(r => r.n >= goal);
+  box.innerHTML = `<div class="lr-op${hit.length ? ' hot' : ''}"><b>리그 신청</b>
+    ${hit.map(r => `<span class="lr-alert">${goal}명 달성 · ${esc(r.name)} ${r.n}명 — 추가하려면 말씀해 주세요</span>`).join('')}
+    <span class="lr-list">${rows.map(r => `<span class="nw">${esc(r.name)} <b class="num">${r.n}</b></span>`).join(' · ')}</span></div>`;
 }
 
 /* ---------- 누적 적중률 카드 → 자세히 보기 (운영자 화면) ---------- */

@@ -46,7 +46,7 @@ async function raise(ctx, url) {
     //   갱신은 몇 번 불러도 정해진 간격을 넘는 호출을 하지 않게 만들어져 있다.
     const oddsRefresh = url.pathname === "/api/odds/refresh" && ctx.request.method === "POST";
     // 회원 기능(로그인·가입·탈퇴·관심 경기)은 POST 허용
-    const memberPost = /^\/api\/(auth\/(join|logout|delete)|fav|inquiry(\/seen)?)$/.test(url.pathname) && ctx.request.method === "POST";
+    const memberPost = /^\/api\/(auth\/(join|logout|delete)|fav|leaguereq|inquiry(\/seen)?)$/.test(url.pathname) && ctx.request.method === "POST";
     if (MEMBER_BLOCK.test(url.pathname) || (!oddsRefresh && !memberPost && url.pathname.startsWith("/api/") && !["GET", "HEAD"].includes(ctx.request.method)))
       return new Response("Not Found", {status: 404});
     if (isPage) return page(ctx, url);

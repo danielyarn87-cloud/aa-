@@ -992,3 +992,22 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .kd-bar.good .kd-t i{background:#16a34a}
 .kd-bar:not(.good) .kd-t i{background:#9aa7a0}
 .kd-bar:not(.good) .kd-v{color:#888}
+/* 리그 신청 (11/30) */
+.mres .lgreq{background:#FFD54A!important;color:#3a2a00!important;font-weight:800}
+.mres .lgreq[aria-pressed=true]{box-shadow:inset 0 -3px 0 #b88a00}
+.lgreq-box{margin-top:14px;word-break:keep-all}
+.lr-h{font-size:22px;margin:0 0 6px}.lr-lead{color:#555;font-size:15px;line-height:1.6;margin:0 0 12px}
+.lr-rule{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.lr-rule span{background:#fff;border:1px solid #e5e1d6;border-radius:999px;padding:5px 12px;font-size:13px;white-space:nowrap}
+.lr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.lr-card{background:#fff;border:1px solid #e5e1d6;border-radius:14px;padding:14px}
+.lr-top{display:flex;align-items:center;gap:10px}.lr-fl{font-size:24px;line-height:1}
+.lr-nm{font-weight:800;font-size:16px;min-width:0}.lr-nm small{display:block;font-weight:400;color:#888;font-size:12px}
+.lr-btn{margin-left:auto;border:1.5px solid #0d5c35;background:#fff;color:#0d5c35;font-weight:800;font-size:14px;padding:7px 14px;border-radius:999px;white-space:nowrap;cursor:pointer}
+.lr-btn[aria-pressed=true]{background:#0d5c35;color:#fff}
+.lr-pg{margin-top:12px;display:flex;align-items:center;gap:10px}.lr-tr{flex:1;height:10px;border-radius:99px;background:#eef0ec;overflow:hidden}.lr-tr i{display:block;height:100%;background:#16a34a;border-radius:99px}
+.lr-cnt{font-weight:900;font-size:15px;white-space:nowrap}.lr-cnt small{font-weight:600;color:#999}
+.lr-me{margin-top:8px;font-size:12px;color:#15803d;font-weight:700}
+.lr-note{margin-top:14px;font-size:13px;color:#777}
+.lr-op{margin:10px 0;padding:8px 12px;border-radius:10px;background:#fff;border:1px solid #e5e1d6;font-size:13px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.lr-op.hot{border-color:#c8102e;background:#fff5f5}.lr-alert{color:#b91c1c;font-weight:800}
+.lr-op .nw{white-space:nowrap}
