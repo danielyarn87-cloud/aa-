@@ -21,8 +21,8 @@ const MEMBER_BLOCK = /^\/api\/(run|admin|topup|members|shorts|lines)(\/|$)/;   /
 
 // 안내 페이지(소개·약관·개인정보)는 진짜 주소로도 열린다: 화면은 index.html 하나, app.js 가 주소를 보고 그린다
 const PAGE = /^\/(about|terms|privacy|help|notice(\/\d+)?)\/?$/;   // help = 고객센터, notice = 공지사항
-// 유입 표시 주소 (/yt 쇼츠 · /ig 인스타 · /tt 틱톡): 주소는 그대로 두고 첫 화면 또는 경기 화면을 보여 준다
-const SRC = /^\/(yt|ig|tt)(?:\/(.+?))?\/?$/;
+// 유입 표시 주소 (/yt 쇼츠 · /ig 인스타 · /tt 틱톡 · /lt 로또 사이트 배너 · /fx 운세 사이트 배너): 주소는 그대로 두고 첫 화면 또는 경기 화면을 보여 준다
+const SRC = /^\/(yt|ig|tt|lt|fx)(?:\/(.+?))?\/?$/;
 const page = (ctx, url) => ctx.env.ASSETS.fetch(new Request(new URL("/", url).toString(), {headers: ctx.request.headers}));
 
 async function raise(ctx, url) {

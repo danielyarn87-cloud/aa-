@@ -1693,11 +1693,11 @@ async function renderShorts() {
 /* ---------- 길찾기 ---------- */
 const PAGES = ['about', 'terms', 'privacy'];
 const SUBS = /^(about|terms|privacy|help|notice(\/\d+)?)$/;   // 진짜 주소로 열리는 화면 (help 고객센터, notice 공지)
-// 유입 표시 주소: /yt·/ig·/tt (쇼츠·릴스·틱톡에서 온 방문을 Web Analytics 경로로 구분). /yt/<경기주소> = 그 경기 화면
-const SRC_PATH = /^\/(yt|ig|tt)(\/|$)/;
+// 유입 표시 주소: /yt·/ig·/tt·/lt·/fx (쇼츠·릴스·틱톡·로또·운세 배너에서 온 방문을 Web Analytics 경로로 구분). /yt/<경기주소> = 그 경기 화면
+const SRC_PATH = /^\/(yt|ig|tt|lt|fx)(\/|$)/;
 const subPath = () => {
   const p = location.pathname.replace(/^\/+|\/+$/g, '');
-  const m = p.match(/^(yt|ig|tt)(?:\/(.+))?$/);
+  const m = p.match(/^(yt|ig|tt|lt|fx)(?:\/(.+))?$/);
   return m ? (m[2] ? 'match/' + m[2] : '') : p;
 };
 const onSubPage = () => { const p = subPath(); return SUBS.test(p) || p.startsWith('match/'); };   // 첫 주소(/)가 아닌 화면

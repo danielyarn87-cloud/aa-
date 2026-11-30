@@ -199,6 +199,15 @@ html:not(.cp-on) .cp-sec{display:none}
 }
 /* 폰·좁은 화면: 번호 생성 아래에 B 하나만 (A 는 넓은 PC 오른쪽에서만) */
 @media(max-width:1219px){.cp-sec #cp-ad{display:none}}
+/* RAISE(축구 승부예측) 배너 (11/30): 당첨번호 위 */
+.rzb{display:flex;align-items:center;gap:12px;margin:14px 0 18px;padding:14px 16px;border-radius:14px;background:#0d5c35;color:#fff;text-decoration:none}
+.rzb .rz-ic{flex:0 0 auto;width:44px;height:44px;border-radius:10px;background:#0b4a2b;display:grid;place-items:center;font-size:24px;line-height:1}
+.rzb .rz-tx{flex:1 1 auto;min-width:0}
+.rzb b{display:block;font-size:17px;line-height:1.35}
+.rzb .rz-sub{display:block;font-size:14px;opacity:.9;line-height:1.4}
+.rzb .rz-go{flex:0 0 auto;background:#FFD54A;color:#0b3d22;font-weight:800;font-size:14px;padding:7px 12px;border-radius:999px}
+.rzb .nw{white-space:nowrap}
+.rzb:hover .rz-go,.rzb:focus-visible .rz-go{background:#fff}
 </style>
 </head>
 <body>
@@ -223,6 +232,11 @@ html:not(.cp-on) .cp-sec{display:none}
 <main class="wrap">
 
   <!-- 1. 이번 회차 정보 -->
+  <a class="rzb" href="https://raise-fulltime.com/lt" target="_blank" rel="noopener" aria-label="RAISE 축구 승부예측 무료로 보기 (새 창)">
+    <span class="rz-ic" aria-hidden="true">⚽</span>
+    <span class="rz-tx"><b><span class="nw">오늘 밤 축구,</span> <span class="nw">누가 이길까?</span></b>
+      <span class="rz-sub"><span class="nw">분석가 4명의 승부예측</span> <span class="nw">무료로 보기</span></span></span>
+    <span class="rz-go nw">RAISE →</span></a>
   <section id="latest">
     <div class="sec-title"><h2>이번 회차 당첨번호</h2><small id="src-updated"></small></div>
     <div class="card">
