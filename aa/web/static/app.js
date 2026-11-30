@@ -333,7 +333,7 @@ function bandHtml(list, member = false) {
     ${bands.map(one).join('')}
     <details class="bd-more"><summary>40%대 · 70% 이상 구간 보기</summary>${more.map(one).join('') || '<p class="small mute">아직 없음</p>'}</details></div>`;
 }
-let KPI_DONE = [], kpiOpen = null, kpiAll = false;
+let KPI_DONE = [], kpiOpen = null, kpiAll = false, kdSort = 'n';   // kdSort: 리그별 정렬 n=경기 많은 순, rate=적중률 높은 순 (11/30)
 const PK = {home: '홈 승', draw: '무', away: '원정 승', over: '오버', under: '언더'};
 const goalsOf = m => { const g = String((m.result || {}).score || '').match(/(\d+)\s*[-:]\s*(\d+)/); return g ? [+g[1], +g[2]] : null; };
 const wonTxt = v => (v >= 0 ? '+' : '−') + Math.abs(Math.round(v)).toLocaleString('ko-KR') + '원';
@@ -413,6 +413,9 @@ function kpiDetail() {
   const pct = (h, n) => n ? (h / n * 100).toFixed(1) + '%' : '-';
   const group = (arr, key, hit) => { const g = {}; arr.forEach(x => { const k = key(x); (g[k] = g[k] || [0, 0])[1]++; if (hit(x)) g[k][0]++; }); return Object.entries(g).sort((a, b) => b[1][1] - a[1][1]); };
   const bars = (rows, lab = k => k) => `<div class="kd-bars">${rows.map(([k, [h, n]]) => `<div class="kd-bar"><span class="kd-k">${esc(lab(k))}</span><span class="kd-t"><i style="width:${n ? h / n * 100 : 0}%"></i></span><span class="kd-v num">${h}/${n} · ${pct(h, n)}</span></div>`).join('')}</div>`;
+  /* 리그별 정렬 바꾸기 (적중률 같으면 경기 많은 쪽 먼저) */
+  const lgSort = rows => kdSort === 'rate' ? [...rows].sort((a, b) => (b[1][0] / b[1][1] - a[1][0] / a[1][1]) || (b[1][1] - a[1][1])) : rows;
+  const lgHead = t => `<div class="kd-hd"><h3>${t}</h3><div class="kd-sort" role="group" aria-label="리그별 정렬"><button type="button" data-kds="n" aria-pressed="${kdSort === 'n'}">경기 많은 순</button><button type="button" data-kds="rate" aria-pressed="${kdSort === 'rate'}">적중률 높은 순</button></div></div>`;
   const N = 8;
   const rows = (items, f) => `<div class="kd-rows">${(kpiAll ? items : items.slice(0, N)).map(f).join('')}</div>${items.length > N ? `<button type="button" class="btn ghost sm kd-more">${kpiAll ? '접기' : `전부 보기 (${items.length})`}</button>` : ''}`;
   const head = m => `<a class="kd-m" href="${matchHref(m.id, m.slug)}"><b>${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}</b><small>${esc(m.kickoff.slice(5, 16).replace('-', '/'))} · ${esc(lgName(m))}`;
@@ -420,7 +423,7 @@ function kpiDetail() {
   let body = '';
   if (kpiOpen === '1x2') {
     const p = byNew.filter(m => m.result.hit_1x2 != null);
-    body = `${nineChart('1x2')}<h3>리그별</h3>${bars(group(p, lgName, m => m.result.hit_1x2))}
+    body = `${nineChart('1x2')}${lgHead('리그별')}${bars(lgSort(group(p, lgName, m => m.result.hit_1x2)))}
       <h3>예측별</h3>${bars(group(p, m => m.pick_1x2 || '-', m => m.result.hit_1x2), k => PK[k] || k)}
       <h3>경기 (최근 순)</h3>${rows(p, m => `<div class="kd-row">${head(m)} · 예측 ${esc(PK[m.pick_1x2] || '-')}</small></a><span class="kd-r num">${esc(m.result.score)} ${ok(m.result.hit_1x2)}</span></div>`)}`;
   } else if (kpiOpen === 'ou') {
@@ -436,7 +439,7 @@ function kpiDetail() {
     body = `${chart}<h3>종류별</h3><div class="kd-bars">${byK.map(([k, [h, n], pl]) => `<div class="kd-bar"><span class="kd-k">${esc(PK[k] || k)}</span><span class="kd-t"><i style="width:${n ? h / n * 100 : 0}%"></i></span><span class="kd-v num">${h}/${n} · <b class="${pl >= 0 ? 'kd-ok' : 'kd-no'}">${wonTxt(pl)}</b></span></div>`).join('')}</div>
       <h3>한 장씩 (최근 순)</h3>${rows(V, v => `<div class="kd-row">${head(v.m)} · ${esc(PK[v.k])} @ ${esc(v.o)} · 결과 ${esc(v.m.result.score)}</small></a><span class="kd-r num ${v.w ? 'kd-ok' : 'kd-no'}">${wonTxt(v.pl)}</span></div>`)}`;
   } else {
-    body = `<h3>리그별 경기 수 · 승무패 적중</h3>${bars(group(byNew, lgName, m => m.result.hit_1x2))}
+    body = `${lgHead('리그별 경기 수 · 승무패 적중')}${bars(lgSort(group(byNew, lgName, m => m.result.hit_1x2)))}
       <h3>경기 (최근 순 · 누르면 분석 페이지)</h3>${rows(byNew, m => `<div class="kd-row">${head(m)} · ${esc(m.result.score)}</small></a><span class="kd-r">승무패 ${ok(m.result.hit_1x2)} · U/O ${ok(m.result.hit_ou)}</span></div>`)}`;
   }
   return `<section class="kd" aria-label="자세한 기록">${body}</section>`;
@@ -448,7 +451,11 @@ function wireKpi() {
     view.querySelectorAll('.kpi-btn').forEach(x => { const on = x.dataset.kd === kpiOpen; x.setAttribute('aria-expanded', on); x.querySelector('.kl i').textContent = on ? '▴' : '▾'; });
     box.innerHTML = kpiDetail();
   });
-  box.onclick = e => { if (e.target.closest('.kd-more')) { kpiAll = !kpiAll; box.innerHTML = kpiDetail(); } };
+  box.onclick = e => {
+    if (e.target.closest('.kd-more')) { kpiAll = !kpiAll; box.innerHTML = kpiDetail(); return; }
+    const so = e.target.closest('[data-kds]');
+    if (so && so.dataset.kds !== kdSort) { kdSort = so.dataset.kds; box.innerHTML = kpiDetail(); }
+  };
 }
 
 function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {

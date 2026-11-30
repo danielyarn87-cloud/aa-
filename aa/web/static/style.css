@@ -982,3 +982,7 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .acc-rates .acc-sizes{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin-top:6px;padding-top:6px;border-top:1px dashed rgba(0,0,0,.12);font-size:13px;color:#666}
 .acc-rates .acc-sizes span{display:flex;justify-content:space-between;white-space:nowrap;gap:6px;font-size:13px;color:#666}.acc-rates .acc-sizes span b{margin:0}.acc-sizes i{font-style:normal}.acc-sizes b{color:#333}
 .acc-card .nw{white-space:nowrap}
+.kd-hd{display:flex;align-items:center;justify-content:space-between;gap:6px 10px;flex-wrap:wrap;margin:12px 0 8px}.kd-hd h3{margin:0}
+.kd-sort{display:inline-flex;border:1px solid #d8d4c8;border-radius:999px;overflow:hidden}
+.kd-sort button{border:0;background:#fff;padding:5px 12px;font-size:13px;font-weight:700;color:#555;white-space:nowrap;cursor:pointer}
+.kd-sort button[aria-pressed=true]{background:#0d5c35;color:#fff}
