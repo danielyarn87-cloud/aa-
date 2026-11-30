@@ -979,3 +979,6 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .fe-day{font-size:15px;color:#666;margin:12px 0 0;font-weight:700}
 .kpi .nw{white-space:nowrap}
 .roi{display:inline-block;white-space:nowrap;font-weight:800;padding:0 6px;border-radius:6px;background:#e8f5ec;color:#15803d}.roi.minus{background:#fdecec;color:#b91c1c}
+.acc-rates .acc-sizes{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin-top:6px;padding-top:6px;border-top:1px dashed rgba(0,0,0,.12);font-size:13px;color:#666}
+.acc-rates .acc-sizes span{display:flex;justify-content:space-between;white-space:nowrap;gap:6px;font-size:13px;color:#666}.acc-rates .acc-sizes span b{margin:0}.acc-sizes i{font-style:normal}.acc-sizes b{color:#333}
+.acc-card .nw{white-space:nowrap}

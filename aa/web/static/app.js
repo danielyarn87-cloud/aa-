@@ -1295,9 +1295,9 @@ async function renderBets() {
       <div class="acc-rates">
         <div><span>배팅 적중</span><b class="num">${rate(a.won, a.settled)}</b></div>
         <div><span>경기별 적중</span><b class="num">${rate(a.legs_hit || 0, a.legs_settled || 0)}</b></div>
-        <div class="small mute">${Object.keys(bs).filter(k => bs[k].settled).map(k => `${k}폴더 ${bs[k].won}/${bs[k].settled}`).join(' · ') || '아직 끝난 배팅 없음'}</div>
+        ${(ks => ks.length ? `<div class="acc-sizes">${ks.map(k => `<span><i>${k}폴더</i><b class="num">${bs[k].won}/${bs[k].settled}</b></span>`).join('')}</div>` : '<div class="small mute">아직 끝난 배팅 없음</div>')(Object.keys(bs).filter(k => bs[k].settled).sort((x, y) => x - y))}
       </div>
-      <span class="small mute" style="display:block">남은 돈 ${W(a.bankroll)} · 걸어 둔 돈 ${W(a.at_risk)}</span>
+      <span class="small mute" style="display:block"><span class="nw">남은 돈 ${W(a.bankroll)}</span> · <span class="nw">걸어 둔 돈 ${W(a.at_risk)}</span></span>
       <div class="acc-actions"><button type="button" class="btn ghost sm" data-who="${esc(a.member_id)}">${pick === a.member_id ? '모두 보기' : '이 사람 배팅만'}</button>
         ${STATIC ? `<button type="button" class="btn ghost sm" data-topup="${esc(a.member_id)}">＋ 금액 넣기</button>` : ''}</div>
       <div class="topup" id="tu-${esc(a.member_id)}" hidden>
