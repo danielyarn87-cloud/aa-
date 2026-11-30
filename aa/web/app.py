@@ -103,6 +103,15 @@ def _summary(run: dict, result: dict | None, policy=None) -> dict:
         "reline": can_reline(run),   # 운영자가 기준점(2.5·3.5·4.5)을 바꿀 수 있는 분석인지 (aa/lines.py)
         "kickoff_iso": (run["match"].get("data") or {}).get("kickoff_iso"),
     }
+    # 운영자 '오늘의 후보'(11/30): 토론 뒤 최종 선택이 팀 결론과 같은 분석가 수, 기준점별 오버 확률(분석가 평균)
+    fin = [x for x in (run.get("final") or []) if isinstance(x, dict)]
+    out["agree"] = {"n": len(fin),
+                    "1x2": sum(1 for x in fin if x.get("pick_1x2") == one["pick"]),
+                    "ou": sum(1 for x in fin if x.get("pick_ou") == ou["pick"])}
+    ops = [x["over_probs"] for x in fin if isinstance(x.get("over_probs"), dict)]
+    if ops:
+        out["over_probs"] = {k: round(sum(float(o[k]) for o in ops if k in o) / max(1, sum(1 for o in ops if k in o)), 4)
+                             for k in sorted({k for o in ops for k in o})}
     if result:
         res = outcome_of(result["home_goals"], result["away_goals"])
         total = result["home_goals"] + result["away_goals"]
