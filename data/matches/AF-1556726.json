@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.534,
-    "away_goals": 1.568
+    "home_goals": 1.551,
+    "away_goals": 1.562
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.58,
-      "xg_against": 1.94,
+      "xg_for": 1.585,
+      "xg_against": 1.939,
       "raw_goals_for": 1.6,
       "raw_goals_against": 2.1,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.519,
-      "xg_against": 1.218,
+      "xg_for": 1.517,
+      "xg_against": 1.223,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.1,
       "played": 8,
@@ -80,7 +80,7 @@
     "league": 179,
     "season": 2026
   },
-  "table": "던디 8위 17점 (5승2무8패, 득실 -8) / 폴커크 3위 24점 (7승3무5패, 득실 +6)",
+  "table": "던디 8위 17점 (5승2무8패, 득실 -8) / 폴커크 4위 24점 (7승3무5패, 득실 +6)",
   "head_to_head": [
     "2026-10-10 폴커크 1-2 던디",
     "2026-02-11 폴커크 1-0 던디",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.69,

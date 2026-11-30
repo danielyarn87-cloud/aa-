@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.245,
-      "xg_against": 1.809,
+      "xg_for": 1.248,
+      "xg_against": 1.808,
       "raw_goals_for": 1.2,
       "raw_goals_against": 2.0,
       "played": 10,
       "record": "1승 3무 6패",
-      "form": "LLWLD"
+      "form": "LWLDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.568,
-      "xg_against": 1.323,
+      "xg_for": 1.567,
+      "xg_against": 1.327,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.3,
       "played": 9,
       "record": "4승 2무 3패",
-      "form": "WWWDL"
+      "form": "WWDLL"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "도치기 시티 19위 16점 (4승4무11패, 득실 -8) / 테게바자로 미야자키 6위 33점 (9승6무4패, 득실 +10)",
+  "table": "도치기 시티 19위 16점 (4승4무12패, 득실 -9) / 테게바자로 미야자키 6위 33점 (9승6무5패, 득실 +9)",
   "head_to_head": [
     "2026-11-03 테게바자로 미야자키 3-0 도치기 시티",
     "2025-10-19 테게바자로 미야자키 1-1 도치기 시티",
@@ -76,5 +76,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

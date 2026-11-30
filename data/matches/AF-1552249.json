@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 2.88,
     "best_home": 3.17,
-    "draw": 3.74,
+    "draw": 3.75,
     "best_draw": 4.0,
-    "away": 2.11,
-    "best_away": 2.3,
+    "away": 2.1,
+    "best_away": 2.32,
     "over": 2.0,
     "best_over": 2.05,
     "under": 1.75,
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Eredivisie",
     "home_days_rest": 6,
-    "away_prev": "2026-11-27 UEFA Europa League",
-    "away_days_rest": 8
+    "away_prev": "2026-11-30 Eredivisie",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.56,

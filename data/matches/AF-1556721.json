@@ -12,12 +12,12 @@
   "away_en": "Hibernian",
   "odds": {
     "line": 3.5,
-    "home": 3.2,
+    "home": 3.21,
     "best_home": 3.35,
-    "draw": 3.63,
-    "best_draw": 3.9,
+    "draw": 3.62,
+    "best_draw": 3.85,
     "away": 2.0,
-    "best_away": 2.14,
+    "best_away": 2.2,
     "over": 2.25,
     "best_over": 2.34,
     "under": 1.58,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.534,
-    "away_goals": 1.568
+    "home_goals": 1.551,
+    "away_goals": 1.562
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.37,
-      "xg_against": 2.36,
+      "xg_for": 1.375,
+      "xg_against": 2.359,
       "raw_goals_for": 1.3,
       "raw_goals_against": 2.7,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.45,
-      "xg_against": 1.37,
+      "xg_for": 1.449,
+      "xg_against": 1.375,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.3,
       "played": 7,
@@ -76,7 +76,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Rugby Park",
+  "venue": "The BBSP Stadium Rugby Park",
   "source_ids": {
     "api_football_fixture": 1556721,
     "home_team": 250,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.4,

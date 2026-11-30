@@ -53,7 +53,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Thammasat Stadium",
+  "venue": "True BG Stadium",
   "source_ids": {
     "api_football_fixture": 1629998,
     "home_team": 2789,
@@ -64,13 +64,13 @@
   "table": "포트 FC 동아시아 13위 3점 (1승0무4패, 득실 -7) / 가시마 앤틀러스 동아시아 1위 13점 (4승1무0패, 득실 +13)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-25 AFC Champions League Elite",
-    "home_days_rest": 7,
+    "home_prev": "2026-11-29 Thai League 1",
+    "home_days_rest": 3,
     "away_prev": "2026-11-28 J1 League",
     "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

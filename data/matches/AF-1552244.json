@@ -93,8 +93,8 @@
     "2024-10-19 AZ 알크마르 1-2 PSV 에인트호번"
   ],
   "schedule": {
-    "home_prev": "2026-11-27 UEFA Europa League",
-    "home_days_rest": 8,
+    "home_prev": "2026-11-30 Eredivisie",
+    "home_days_rest": 6,
     "away_prev": "2026-11-29 Eredivisie",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.02,

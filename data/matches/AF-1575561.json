@@ -12,23 +12,23 @@
   "away_en": "FC Porto",
   "odds": {
     "line": 2.5,
-    "home": 6.63,
+    "home": 6.72,
     "best_home": 7.5,
-    "draw": 4.01,
-    "best_draw": 4.4,
-    "away": 1.43,
+    "draw": 4.07,
+    "best_draw": 4.5,
+    "away": 1.42,
     "best_away": 1.49,
-    "over": 1.94,
+    "over": 1.93,
     "best_over": 1.98,
-    "under": 1.77,
-    "best_under": 1.83,
+    "under": 1.8,
+    "best_under": 1.91,
     "totals": {
       "2.5": {
-        "over": 1.94,
-        "under": 1.77
+        "over": 1.93,
+        "under": 1.8
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 11곳 북메이커)",
     "event_id": "215201a5d9c8850949b82127fcb6f441",
     "sport": "soccer_portugal_primeira_liga"
   },
@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Primeira Liga",
     "home_days_rest": 7,
-    "away_prev": "2026-11-25 UEFA Champions League",
-    "away_days_rest": 10
+    "away_prev": "2026-11-30 Primeira Liga",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 6.62,

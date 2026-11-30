@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.534,
-    "away_goals": 1.568
+    "home_goals": 1.551,
+    "away_goals": 1.562
   },
   "stats": {
     "basis": "venue",
@@ -25,8 +25,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.218,
-      "xg_against": 1.882,
+      "xg_for": 1.223,
+      "xg_against": 1.881,
       "raw_goals_for": 1.1,
       "raw_goals_against": 2.0,
       "played": 8,
@@ -35,8 +35,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.15,
-      "xg_against": 1.79,
+      "xg_for": 2.149,
+      "xg_against": 1.795,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.9,
       "played": 7,
@@ -62,7 +62,7 @@
     "league": 179,
     "season": 2026
   },
-  "table": "세인트 미렌 11위 14점 (4승2무9패, 득실 -16) / 하츠 4위 23점 (7승2무4패, 득실 +12)",
+  "table": "세인트 미렌 11위 14점 (4승2무9패, 득실 -16) / 하츠 3위 26점 (8승2무4패, 득실 +14)",
   "head_to_head": [
     "2026-10-10 하츠 5-0 세인트 미렌",
     "2026-02-03 세인트 미렌 1-0 하츠",
@@ -73,12 +73,12 @@
   "schedule": {
     "home_prev": "2026-11-29 Premiership",
     "home_days_rest": 7,
-    "away_prev": "2026-11-27 UEFA Europa Conference League",
-    "away_days_rest": 8
+    "away_prev": "2026-11-30 Premiership",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

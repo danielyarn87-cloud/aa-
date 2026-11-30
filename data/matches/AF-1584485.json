@@ -12,23 +12,23 @@
   "away_en": "Fenerbahçe",
   "odds": {
     "line": 3.5,
-    "home": 3.39,
-    "best_home": 3.65,
-    "draw": 3.84,
-    "best_draw": 4.2,
-    "away": 1.86,
-    "best_away": 1.96,
-    "over": 2.21,
-    "best_over": 2.27,
+    "home": 3.52,
+    "best_home": 3.86,
+    "draw": 3.85,
+    "best_draw": 4.26,
+    "away": 1.82,
+    "best_away": 1.89,
+    "over": 2.18,
+    "best_over": 2.23,
     "under": 1.6,
-    "best_under": 1.69,
+    "best_under": 1.71,
     "totals": {
       "2.5": {
         "over": 1.44,
         "under": 2.61
       },
       "3.5": {
-        "over": 2.21,
+        "over": 2.18,
         "under": 1.6
       }
     },
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Süper Lig",
     "home_days_rest": 6,
-    "away_prev": "2026-11-26 UEFA Champions League",
-    "away_days_rest": 9
+    "away_prev": "2026-11-30 Süper Lig",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.53,

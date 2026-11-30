@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.014,
-      "xg_against": 0.809,
+      "xg_for": 1.018,
+      "xg_against": 0.808,
       "raw_goals_for": 0.9,
       "raw_goals_against": 0.7,
       "played": 10,
       "record": "3승 4무 3패",
-      "form": "LLWLL"
+      "form": "LWLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.593,
-      "xg_against": 1.398,
+      "xg_for": 0.592,
+      "xg_against": 1.402,
       "raw_goals_for": 0.4,
       "raw_goals_against": 1.4,
       "played": 9,
       "record": "0승 3무 6패",
-      "form": "LWLWD"
+      "form": "WLWDD"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "후지에다 MYFC 16위 19점 (4승7무8패, 득실 -5) / 블라우블리츠 아키타 12위 24점 (6승6무7패, 득실 -2)",
+  "table": "후지에다 MYFC 17위 19점 (4승7무9패, 득실 -6) / 블라우블리츠 아키타 13위 25점 (6승7무7패, 득실 -2)",
   "head_to_head": [
     "2026-10-31 블라우블리츠 아키타 1-1 후지에다 MYFC",
     "2025-08-09 블라우블리츠 아키타 0-0 후지에다 MYFC",
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

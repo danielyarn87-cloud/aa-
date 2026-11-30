@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.323,
+      "xg_for": 1.327,
       "xg_against": 1.343,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.4,
       "played": 9,
       "record": "5승 1무 3패",
-      "form": "WWLWW"
+      "form": "WLWWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.268,
-      "xg_against": 1.698,
+      "xg_against": 1.702,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.8,
       "played": 9,
       "record": "4승 2무 3패",
-      "form": "WWLWW"
+      "form": "WLWWW"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "콘사도레 삿포로 7위 32점 (10승2무7패, 득실 +5) / 알비렉스 니가타 1위 38점 (12승2무5패, 득실 +1)",
+  "table": "콘사도레 삿포로 9위 32점 (10승2무8패, 득실 +3) / 알비렉스 니가타 1위 41점 (13승2무5패, 득실 +3)",
   "head_to_head": [
     "2026-08-15 알비렉스 니가타 2-1 콘사도레 삿포로",
     "2026-06-06 알비렉스 니가타 0-0 콘사도레 삿포로",
@@ -70,13 +70,13 @@
     "2023-07-15 콘사도레 삿포로 0-1 알비렉스 니가타"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 J2 League",
-    "home_days_rest": 9,
+    "home_prev": "2026-11-29 J2 League",
+    "home_days_rest": 5,
     "away_prev": "2026-11-29 J2 League",
     "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

@@ -12,11 +12,11 @@
   "away_en": "Cambuur",
   "odds": {
     "line": 3.5,
-    "home": 1.53,
+    "home": 1.54,
     "best_home": 1.62,
-    "draw": 4.45,
+    "draw": 4.42,
     "best_draw": 5.0,
-    "away": 4.76,
+    "away": 4.69,
     "best_away": 5.8,
     "over": 1.84,
     "best_over": 1.91,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,

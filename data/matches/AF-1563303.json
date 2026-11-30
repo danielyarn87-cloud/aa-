@@ -12,11 +12,11 @@
   "away_en": "Birmingham",
   "odds": {
     "line": 2.5,
-    "home": 3.8,
+    "home": 3.73,
     "best_home": 4.1,
-    "draw": 3.45,
-    "best_draw": 3.6,
-    "away": 1.86,
+    "draw": 3.44,
+    "best_draw": 3.61,
+    "away": 1.89,
     "best_away": 1.95,
     "over": 1.86,
     "best_over": 1.92,
@@ -28,14 +28,14 @@
         "under": 1.86
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 15곳 북메이커)",
     "event_id": "7a1cb61ea8f8e0a94c96605c8e4cd82e",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.595,
-    "away_goals": 1.237
+    "home_goals": 1.602,
+    "away_goals": 1.231
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.299,
-      "xg_against": 0.909,
+      "xg_for": 1.3,
+      "xg_against": 0.908,
       "raw_goals_for": 1.2,
       "raw_goals_against": 0.8,
       "played": 9,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.209,
-      "xg_against": 0.999,
+      "xg_for": 1.208,
+      "xg_against": 1.0,
       "raw_goals_for": 1.2,
       "raw_goals_against": 0.8,
       "played": 9,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:04 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.84,

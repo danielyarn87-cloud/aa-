@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.023,
-      "xg_against": 0.968,
+      "xg_for": 1.027,
+      "xg_against": 0.967,
       "raw_goals_for": 0.9,
       "raw_goals_against": 0.9,
       "played": 9,
       "record": "3승 1무 5패",
-      "form": "LLWLW"
+      "form": "LWLWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.271,
-      "xg_against": 1.245,
+      "xg_for": 1.27,
+      "xg_against": 1.248,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.2,
       "played": 10,
       "record": "4승 2무 4패",
-      "form": "WDWWL"
+      "form": "DWWLW"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "도쿠시마 보르티스 14위 23점 (7승2무10패, 득실 -4) / 주빌로 이와타 9위 29점 (8승5무6패, 득실 +5)",
+  "table": "도쿠시마 보르티스 12위 26점 (8승2무10패, 득실 -3) / 주빌로 이와타 7위 32점 (9승5무6패, 득실 +6)",
   "head_to_head": [
     "2026-08-22 주빌로 이와타 2-1 도쿠시마 보르티스",
     "2025-12-07 도쿠시마 보르티스 1-1 주빌로 이와타",
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

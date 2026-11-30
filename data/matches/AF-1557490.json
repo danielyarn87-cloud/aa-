@@ -12,19 +12,19 @@
   "away_en": "Crystal Palace",
   "odds": {
     "line": 3.5,
-    "home": 1.58,
+    "home": 1.57,
     "best_home": 1.65,
-    "draw": 4.43,
+    "draw": 4.45,
     "best_draw": 4.8,
-    "away": 4.96,
+    "away": 5.04,
     "best_away": 5.5,
-    "over": 2.25,
-    "best_over": 2.38,
+    "over": 2.23,
+    "best_over": 2.36,
     "under": 1.62,
     "best_under": 1.7,
     "totals": {
       "3.5": {
-        "over": 2.25,
+        "over": 2.23,
         "under": 1.62
       },
       "2.5": {
@@ -67,11 +67,18 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Gittens (Ankle Injury)",
+      "J. Hato (Back Injury)",
+      "R. James (Knee Injury)",
+      "Joao Pedro (Thigh Injury)",
+      "M. Lacroix (Muscle Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "T. Tomiyasu (Calf Injury)",
-      "C. Riad (Jumpers Knee)"
+      "C. Riad (Knee Injury)",
+      "I. Sarr (Groin Injury)",
+      "T. Tomiyasu (Calf Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -105,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:04 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.62,

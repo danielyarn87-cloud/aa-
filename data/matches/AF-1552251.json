@@ -12,24 +12,24 @@
   "away_en": "Feyenoord",
   "odds": {
     "line": 3.5,
-    "home": 12.06,
-    "best_home": 16.0,
-    "draw": 7.25,
-    "best_draw": 8.0,
-    "away": 1.16,
-    "best_away": 1.22,
-    "over": 1.76,
-    "best_over": 1.85,
-    "under": 1.98,
-    "best_under": 2.05,
+    "home": 11.45,
+    "best_home": 17.0,
+    "draw": 7.03,
+    "best_draw": 8.5,
+    "away": 1.18,
+    "best_away": 1.25,
+    "over": 1.78,
+    "best_over": 1.88,
+    "under": 1.96,
+    "best_under": 2.01,
     "totals": {
       "3.5": {
-        "over": 1.76,
-        "under": 1.98
+        "over": 1.78,
+        "under": 1.96
       },
       "2.5": {
-        "over": 1.27,
-        "under": 3.58
+        "over": 1.29,
+        "under": 3.47
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-28 Eredivisie",
     "home_days_rest": 7,
-    "away_prev": "2026-11-25 UEFA Champions League",
-    "away_days_rest": 10
+    "away_prev": "2026-11-29 Eredivisie",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 13.01,

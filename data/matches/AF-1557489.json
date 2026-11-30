@@ -12,20 +12,20 @@
   "away_en": "Arsenal",
   "odds": {
     "line": 2.5,
-    "home": 3.95,
-    "best_home": 4.4,
-    "draw": 3.62,
-    "best_draw": 3.8,
-    "away": 1.88,
+    "home": 3.92,
+    "best_home": 4.35,
+    "draw": 3.64,
+    "best_draw": 3.83,
+    "away": 1.89,
     "best_away": 1.99,
-    "over": 1.78,
+    "over": 1.77,
     "best_over": 1.88,
-    "under": 2.01,
-    "best_under": 2.1,
+    "under": 2.02,
+    "best_under": 2.16,
     "totals": {
       "2.5": {
-        "over": 1.78,
-        "under": 2.01
+        "over": 1.77,
+        "under": 2.02
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 16곳 북메이커)",
@@ -63,10 +63,19 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
+    "home_absent": [
+      "N. Collins (Knee Injury)",
+      "K. Furo (Surgery)",
+      "R. Henry (Hip Injury)",
+      "A. Hickey (Hamstring Injury)",
+      "I. Thiago (Red Card)"
+    ],
+    "home_doubtful": [
+      "C. Wilson (Foot Injury)"
+    ],
     "away_absent": [
-      "B. Saka (Thigh Problems)"
+      "B. Saka (Thigh Injury)",
+      "M. Zubimendi (Muscle Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -74,7 +83,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Brentford Community Stadium",
+  "venue": "Gtech Community Stadium",
   "source_ids": {
     "api_football_fixture": 1557489,
     "home_team": 55,
@@ -93,14 +102,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Premier League",
     "home_days_rest": 4,
-    "away_prev": "2026-11-25 UEFA Champions League",
-    "away_days_rest": 8
+    "away_prev": "2026-11-30 Premier League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:04 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.21,

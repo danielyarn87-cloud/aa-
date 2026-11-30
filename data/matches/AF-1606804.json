@@ -15,32 +15,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.998,
-      "xg_against": 0.968,
-      "raw_goals_for": 2.2,
-      "raw_goals_against": 0.9,
-      "played": 9,
-      "record": "5승 3무 1패",
-      "form": "LWWDL"
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.095,
+      "xg_against": 0.885,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 0.8,
+      "played": 10,
+      "record": "6승 3무 1패",
+      "form": "WWDLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.117,
-      "xg_against": 0.937,
+      "xg_for": 1.116,
+      "xg_against": 0.941,
       "raw_goals_for": 1.1,
       "raw_goals_against": 0.8,
       "played": 10,
       "record": "4승 5무 1패",
-      "form": "LDWWW"
+      "form": "DWWWL"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "베갈타 센다이 4위 34점 (10승4무5패, 득실 +16) / 쇼난 벨마레 8위 32점 (8승8무3패, 득실 +5)",
+  "table": "베갈타 센다이 3위 37점 (11승4무5패, 득실 +19) / 쇼난 벨마레 8위 32점 (8승8무4패, 득실 +4)",
   "head_to_head": [
     "2026-09-05 쇼난 벨마레 1-3 베갈타 센다이",
     "2026-05-16 쇼난 벨마레 0-2 베갈타 센다이",
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

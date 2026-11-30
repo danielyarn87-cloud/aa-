@@ -12,27 +12,27 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 5.77,
+    "home": 5.78,
     "best_home": 6.6,
-    "draw": 5.06,
-    "best_draw": 5.6,
+    "draw": 5.04,
+    "best_draw": 5.4,
     "away": 1.45,
     "best_away": 1.5,
-    "over": 1.76,
-    "best_over": 1.86,
+    "over": 1.77,
+    "best_over": 1.87,
     "under": 2.02,
     "best_under": 2.1,
     "totals": {
       "3.5": {
-        "over": 1.76,
+        "over": 1.77,
         "under": 2.02
       },
       "2.5": {
         "over": 1.31,
-        "under": 3.45
+        "under": 3.42
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
     "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
     "sport": "soccer_spain_la_liga"
   },
@@ -67,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Aramburu (Yellow Cards)",
+      "A. Barrenetxea (Hamstring Injury)",
+      "Y. Herrera (Foot Injury)",
+      "A. Odriozola (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "T. Alexander-Arnold (Illness)",
+      "R. Asencio (Broken Leg)",
+      "J. Bellingham (Red Card)",
+      "Endrick (Groin Injury)",
+      "I. Konate (Yellow Cards)",
+      "Rodrygo (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Anoeta",
@@ -93,8 +105,8 @@
     "2025-04-01 레알 마드리드 4-4 레알 소시에다드"
   ],
   "schedule": {
-    "home_prev": "2026-11-27 UEFA Europa League",
-    "home_days_rest": 5,
+    "home_prev": "2026-11-30 La Liga",
+    "home_days_rest": 2,
     "away_prev": "2026-11-29 La Liga",
     "away_days_rest": 3
   },
@@ -102,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:04 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.97,

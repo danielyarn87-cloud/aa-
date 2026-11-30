@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.014,
-      "xg_against": 0.963,
+      "xg_for": 1.018,
+      "xg_against": 0.962,
       "raw_goals_for": 0.9,
       "raw_goals_against": 0.9,
       "played": 10,
       "record": "5승 0무 5패",
-      "form": "WLLLW"
+      "form": "LLLWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.348,
-      "xg_against": 1.706,
+      "xg_for": 1.347,
+      "xg_against": 1.71,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.8,
       "played": 10,
       "record": "2승 3무 5패",
-      "form": "LWDDL"
+      "form": "WDDLW"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "몬테디오 야마가타 15위 22점 (7승1무11패, 득실 -4) / 이와키 FC 11위 25점 (7승4무8패, 득실 +3)",
+  "table": "몬테디오 야마가타 15위 22점 (7승1무12패, 득실 -7) / 이와키 FC 11위 28점 (8승4무8패, 득실 +5)",
   "head_to_head": [
     "2026-11-07 이와키 FC 2-0 몬테디오 야마가타",
     "2025-08-16 몬테디오 야마가타 1-0 이와키 FC",
@@ -72,11 +72,11 @@
   "schedule": {
     "home_prev": "2026-11-29 J2 League",
     "home_days_rest": 6,
-    "away_prev": "2026-11-25 J2 League",
-    "away_days_rest": 10
+    "away_prev": "2026-11-29 J2 League",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

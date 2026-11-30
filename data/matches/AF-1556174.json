@@ -16,7 +16,7 @@
     "best_home": 2.24,
     "draw": 3.42,
     "best_draw": 3.73,
-    "away": 2.93,
+    "away": 2.92,
     "best_away": 3.11,
     "over": 1.63,
     "best_over": 1.67,
@@ -89,8 +89,8 @@
     "2024-04-10 요코하마 F. 마리노스 2-0 감바 오사카"
   ],
   "schedule": {
-    "home_prev": "2026-11-25 AFC Champions League Elite",
-    "home_days_rest": 10,
+    "home_prev": "2026-11-29 J1 League",
+    "home_days_rest": 7,
     "away_prev": "2026-11-29 J1 League",
     "away_days_rest": 7
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.15,

@@ -14,17 +14,17 @@
     "line": 2.5,
     "home": 1.96,
     "best_home": 2.06,
-    "draw": 3.64,
+    "draw": 3.66,
     "best_draw": 3.87,
     "away": 3.64,
     "best_away": 3.9,
-    "over": 1.71,
+    "over": 1.7,
     "best_over": 1.78,
     "under": 2.12,
     "best_under": 2.24,
     "totals": {
       "2.5": {
-        "over": 1.71,
+        "over": 1.7,
         "under": 2.12
       }
     },
@@ -64,8 +64,8 @@
   },
   "lineup": {
     "home_absent": [
-      "A. Onana (Jumpers Knee)",
-      "M. Ruggeri (Muscle Bruise)"
+      "A. Onana (Knee Injury - ACL)",
+      "M. Ruggeri (Muscle Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [],
@@ -101,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:04 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.98,

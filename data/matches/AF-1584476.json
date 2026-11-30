@@ -12,24 +12,24 @@
   "away_en": "Galatasaray",
   "odds": {
     "line": 3.5,
-    "home": 2.08,
-    "best_home": 2.22,
-    "draw": 3.68,
-    "best_draw": 4.0,
+    "home": 2.09,
+    "best_home": 2.24,
+    "draw": 3.69,
+    "best_draw": 3.91,
     "away": 3.02,
-    "best_away": 3.25,
-    "over": 2.18,
-    "best_over": 2.36,
-    "under": 1.63,
-    "best_under": 1.7,
+    "best_away": 3.3,
+    "over": 2.27,
+    "best_over": 2.42,
+    "under": 1.57,
+    "best_under": 1.65,
     "totals": {
       "3.5": {
-        "over": 2.18,
-        "under": 1.63
+        "over": 2.27,
+        "under": 1.57
       },
       "2.5": {
-        "over": 1.48,
-        "under": 2.51
+        "over": 1.53,
+        "under": 2.38
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.97,

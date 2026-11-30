@@ -69,11 +69,11 @@
   "schedule": {
     "home_prev": "2026-11-29 K League 1",
     "home_days_rest": 3,
-    "away_prev": "2026-11-25 AFC Champions League Elite",
-    "away_days_rest": 7
+    "away_prev": "2026-11-29 J1 League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

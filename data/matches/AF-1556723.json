@@ -12,16 +12,16 @@
   "away_en": "ST Mirren",
   "odds": {
     "line": 2.5,
-    "home": 2.05,
+    "home": 2.04,
     "best_home": 2.12,
-    "draw": 3.52,
-    "best_draw": 3.8,
-    "away": 3.16,
+    "draw": 3.54,
+    "best_draw": 3.9,
+    "away": 3.17,
     "best_away": 3.45,
     "over": 1.67,
     "best_over": 1.72,
     "under": 2.08,
-    "best_under": 2.18,
+    "best_under": 2.2,
     "totals": {
       "2.5": {
         "over": 1.67,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.534,
-    "away_goals": 1.568
+    "home_goals": 1.551,
+    "away_goals": 1.562
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.65,
-      "xg_against": 1.45,
+      "xg_for": 1.655,
+      "xg_against": 1.449,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.4,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.96,
-      "xg_against": 1.86,
+      "xg_for": 0.959,
+      "xg_against": 1.865,
       "raw_goals_for": 0.7,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.0,

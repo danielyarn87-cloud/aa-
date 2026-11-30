@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
@@ -24,7 +24,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.873,
+      "xg_for": 0.877,
       "xg_against": 1.343,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.4,
@@ -33,14 +33,14 @@
       "form": "LLLLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.818,
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.885,
       "xg_against": 1.248,
-      "raw_goals_for": 0.7,
+      "raw_goals_for": 0.8,
       "raw_goals_against": 1.2,
-      "played": 9,
-      "record": "2승 2무 5패",
-      "form": "WLWDW"
+      "played": 10,
+      "record": "3승 2무 5패",
+      "form": "LWDWW"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "반포레 고후 20위 12점 (3승3무13패, 득실 -26) / 사간 도스 10위 27점 (8승3무8패, 득실 +2)",
+  "table": "반포레 고후 20위 12점 (3승3무14패, 득실 -28) / 사간 도스 10위 30점 (9승3무8패, 득실 +3)",
   "head_to_head": [
     "2026-08-08 사간 도스 2-0 반포레 고후",
     "2025-09-13 반포레 고후 2-3 사간 도스",
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.393,
-    "away_goals": 1.173
+    "home_goals": 1.41,
+    "away_goals": 1.17
   },
   "stats": {
     "basis": "venue",
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.073,
-      "xg_against": 1.118,
+      "xg_for": 2.078,
+      "xg_against": 1.117,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.1,
       "played": 9,
       "record": "6승 1무 2패",
-      "form": "WWLLW"
+      "form": "WLLWD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.043,
-      "xg_against": 1.623,
+      "xg_for": 1.042,
+      "xg_against": 1.627,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.7,
       "played": 9,
       "record": "3승 2무 4패",
-      "form": "LLDWL"
+      "form": "LDWLW"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "요코하마 FC 5위 34점 (10승4무5패, 득실 +12) / 반라우레 하치노헤 17위 18점 (5승3무11패, 득실 -14)",
+  "table": "요코하마 FC 5위 35점 (10승5무5패, 득실 +12) / 반라우레 하치노헤 16위 21점 (6승3무11패, 득실 -13)",
   "head_to_head": [
     "2026-10-04 반라우레 하치노헤 0-2 요코하마 FC",
     "2026-04-29 요코하마 FC 4-1 반라우레 하치노헤",
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-11-30 06:05 KST"
+  "collected_at": "2026-11-30 14:04 KST"
 }

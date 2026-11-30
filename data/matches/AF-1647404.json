@@ -12,11 +12,11 @@
   "away_en": "Bucheon FC 1995",
   "odds": {
     "line": 2.5,
-    "home": 1.72,
+    "home": 1.76,
     "best_home": 1.8,
-    "draw": 3.27,
+    "draw": 3.4,
     "best_draw": 3.69,
-    "away": 3.77,
+    "away": 3.97,
     "best_away": 4.46,
     "over": 1.88,
     "best_over": 1.96,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 06:05 KST",
+  "collected_at": "2026-11-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.77,
