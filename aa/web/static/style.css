@@ -977,3 +977,5 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .fav-ended{margin-top:22px}.fav-ended .fe-head{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .fav-ended .fe-head .day{flex:1 1 auto}.fav-ended .fe-head .btn{white-space:nowrap}
 .fe-day{font-size:15px;color:#666;margin:12px 0 0;font-weight:700}
+.kpi .nw{white-space:nowrap}
+.roi{display:inline-block;white-space:nowrap;font-weight:800;padding:0 6px;border-radius:6px;background:#e8f5ec;color:#15803d}.roi.minus{background:#fdecec;color:#b91c1c}
