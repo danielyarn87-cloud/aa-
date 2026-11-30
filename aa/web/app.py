@@ -226,6 +226,8 @@ def create_app(company: Company) -> Flask:
                 s["odds_now"], s["odds_first"], s["kickoff_iso"] = mm.get("odds", {}), mm.get("odds_first"), mm.get("kickoff_iso")
             items.append(s)
         overrides = load_lines(company.base_dir)
+        hidden = {lc["api_football_id"] for lc in company.data_sources.get("leagues", []) if lc.get("hidden")}   # 11/30 숨긴 리그
+        items = [s for s in items if s.get("league_id") not in hidden]
         for p in sorted(pending_dir.glob("*.json")) if pending_dir.exists() else []:
             m = json.loads(p.read_text(encoding="utf-8"))
             if m["id"] in analyzed:
@@ -234,6 +236,8 @@ def create_app(company: Company) -> Flask:
             if ko and datetime.fromisoformat(ko) < datetime.now(timezone.utc):
                 continue  # 분석하지 못하고 지나간 경기는 숨김
             lid, lname = league_of(company, m)
+            if lid in hidden:
+                continue
             items.append({"id": m["id"], "league": m["league"], "league_id": lid, "league_name": lname,
                           "line": _suggest_line(m, overrides.get(m["id"])),
                           "kickoff": m["kickoff"], "home": ko_name(m["home"]),
@@ -302,7 +306,7 @@ def create_app(company: Company) -> Flask:
             last = json.loads(lines[-1]) if lines else None
         return jsonify({
             "leagues": [{"id": lc["api_football_id"], "name": lc["name"], "group": lc.get("group", "기타"),
-                         "has_odds": bool(lc.get("odds_key"))} for lc in ds.get("leagues", [])],
+                         "has_odds": bool(lc.get("odds_key"))} for lc in ds.get("leagues", []) if not lc.get("hidden")],
             "defaults": default_leagues(company),
             "max_per_run": int(auto.get("max_analyses_per_day", 10)),
             "usage": {"api_football_today": c.used("api_football", "day"),
