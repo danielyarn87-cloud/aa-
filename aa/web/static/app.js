@@ -333,8 +333,14 @@ async function renderCand() {
   const all = data.matches;
   let saved = {}; try { saved = JSON.parse(store.get('aa_proto') || '{}') || {}; } catch (e) { saved = {}; }
   const save = () => { try { store.set('aa_proto', JSON.stringify(saved)); } catch (e) {} };
-  const base = candLegs(all);
+  const allLegs = candLegs(all);
   const off = new Set();
+  /* 기간 (11/30): 시작일~끝일, 기본 오늘~3일 뒤. 프로토는 보통 1~2일 앞 경기만 발매 */
+  const kst = d => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
+  let from = store.get('aa_cand_from') || '', to = store.get('aa_cand_to') || '', protoOnly = store.get('aa_cand_proto') === '1';
+  const today = kst(new Date());
+  if (!from || from < today) from = today;
+  if (!to || to < from) to = kst(new Date(Date.now() + 3 * 864e5));
   /* 지난 후보 성적: 끝난 경기에 같은 규칙(분석 때 배당) 적용 */
   const pastLegs = all.filter(m => m.result).flatMap(m => candLegsOf(m, x => x.odds || {}).map(l => ({...l, win: l.kind === 'ou' ? m.result.hit_ou : m.result.hit_1x2})))
     .filter(l => l.win != null);
@@ -357,12 +363,18 @@ async function renderCand() {
     return r;
   };
   const draw = () => {
+    const base = allLegs.filter(l => { const d = dayOf(l.m.kickoff); return d >= from && d <= to; });
     const legs = base.map(cur);
-    const combos = candCombos(legs.filter(l => l.ok));
+    const combos = candCombos(legs.filter(l => l.ok && (!protoOnly || l.proto)));
     view.innerHTML = `<section class="band"><div class="wrap cand">
       <div class="lh-row"><h1>오늘의 후보</h1><a class="cand-back" href="#">← 누적 적중률</a></div>
       <p class="lead">4명이 토론 뒤 모두 같은 선택을 했고, 이득 규칙(배당 3.5 이하 · 이득 5~40%)에 맞는 선택만 모았어요. <b>프로토 배당</b>과 기준점을 넣으면 그 값으로 다시 계산해요.</p>
       <div class="cd-rule"><span>4명 일치</span><span>이득 5~40%</span><span>배당 3.5 이하</span><span>조합은 2~4경기</span><span>한 경기에서 1개만</span></div>
+      <div class="cd-range"><label>시작일 <input type="date" id="cdFrom" value="${esc(from)}" min="${esc(today)}"></label><span>~</span>
+        <label>끝일 <input type="date" id="cdTo" value="${esc(to)}" min="${esc(from)}"></label>
+        <span class="cd-q">${[['오늘', 0], ['내일까지', 1], ['3일', 3], ['7일', 7]].map(([t, n]) => `<button type="button" data-rg="${n}">${t}</button>`).join('')}</span>
+        <label class="cd-po"><input type="checkbox" id="cdProto" ${protoOnly ? 'checked' : ''}> 프로토 배당 넣은 것만 조합</label>
+        <span class="cd-cnt">후보 <b class="num">${legs.length}</b>개 (전체 ${allLegs.length}개)</span></div>
       ${legs.length ? legs.map(l => { const sv = saved[l.key] || {}, ops = l.kind === 'ou' ? Object.keys(l.m.over_probs || {[l.line]: 1}) : [];
         return `<div class="cd-card${l.ok ? '' : ' out'}"><div class="cd-top"><a href="#m-${encodeURIComponent(l.m.id)}"><b>${esc(l.m.home)} vs ${esc(l.m.away)}</b></a><span class="cd-k">${esc(dayLabel(dayOf(l.m.kickoff)))} ${esc(timeOf(l.m.kickoff))} · ${esc(lgName(l.m))}</span>
           <label class="cd-chk"><input type="checkbox" data-in="${esc(l.key)}" ${off.has(l.key) ? '' : 'checked'}> 조합에 넣기</label></div>
@@ -372,9 +384,9 @@ async function renderCand() {
             ${l.kind === 'ou' ? `<label class="cd-cell in"><small>프로토 기준점</small><select data-ln="${esc(l.key)}">${ops.map(x => `<option ${Number(x) === l.line ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></label>` : '<div class="cd-cell"><small>기준점</small><b>–</b></div>'}
             <label class="cd-cell in"><small>프로토 배당 입력</small><input inputmode="decimal" data-od="${esc(l.key)}" value="${esc(sv.odds || '')}" placeholder="예: 1.95"></label></div>
           <div class="cd-note ${l.ok ? 'good' : 'bad'}">${l.proto ? '프로토' : '해외'} 배당 ${l.odds.toFixed(2)} 기준 이득 <b>${(l.edge >= 0 ? '+' : '') + pc1(l.edge)}</b> · ${off.has(l.key) ? '직접 뺌' : l.ok ? '후보 유지' : l.odds > CAND.maxOdds ? '배당 3.5 초과 → 조합에서 빠짐' : l.edge > CAND.maxEdge ? '이득 40% 초과(값 확인 필요) → 조합에서 빠짐' : '이득 부족 → 조합에서 빠짐'}</div></div>`; }).join('')
-        : '<p class="empty">지금은 조건에 맞는 후보가 없어요. 분석된 경기가 늘면 생겨요.</p>'}
+        : `<p class="empty">${allLegs.length ? '이 기간에는 조건에 맞는 후보가 없어요. 기간을 넓혀 보세요.' : '지금은 조건에 맞는 후보가 없어요. 분석된 경기가 늘면 생겨요.'}</p>`}
       <h2 class="cd-h2">추천 조합 <small>이득 큰 순 · 1만 원 기준</small></h2>
-      <div class="cd-combos">${combos.map(c => { if (!c.legs) return `<div class="cd-cb off"><h3>${c.n}경기 조합</h3><p>오늘은 조건에 맞는 후보가 ${c.have}개라 ${c.n}경기 조합을 만들 수 없어요.</p></div>`;
+      <div class="cd-combos">${combos.map(c => { if (!c.legs) return `<div class="cd-cb off"><h3>${c.n}경기 조합</h3><p>조건에 맞는 후보가 ${c.have}개라 ${c.n}경기 조합을 만들 수 없어요.${protoOnly ? ' (프로토 배당 넣은 것만)' : ''}</p></div>`;
         const P = c.legs.reduce((a, l) => a * l.p, 1), O = c.legs.reduce((a, l) => a * l.odds, 1);
         return `<div class="cd-cb"><h3>${c.n}경기 조합</h3><ul>${c.legs.map(l => `<li>${esc(l.m.home)} vs ${esc(l.m.away)} · <b>${esc(candPick(l))}</b> · ${l.odds.toFixed(2)}</li>`).join('')}</ul>
           <div class="cd-nums"><div><small>모두 맞을 확률</small><b class="num">${pc1(P)}</b></div><div><small>합친 배당</small><b class="num">${O.toFixed(2)}</b></div><div><small>기대 손익</small><b class="num">${won((P * O - 1) * 10000)}</b></div></div></div>`; }).join('')}</div>
@@ -385,6 +397,11 @@ async function renderCand() {
     </div></section>`;
     view.querySelectorAll('[data-od]').forEach(i => i.onchange = () => { (saved[i.dataset.od] ||= {}).odds = i.value.trim(); save(); setTimeout(draw); });
     view.querySelectorAll('[data-ln]').forEach(i => i.onchange = () => { (saved[i.dataset.ln] ||= {}).line = i.value; save(); setTimeout(draw); });
+    const setRange = (f, t) => { from = f; to = t < f ? f : t; store.set('aa_cand_from', from); store.set('aa_cand_to', to); setTimeout(draw); };
+    document.getElementById('cdFrom').onchange = e => setRange(e.target.value || today, to);
+    document.getElementById('cdTo').onchange = e => setRange(from, e.target.value || from);
+    view.querySelectorAll('[data-rg]').forEach(b => b.onclick = () => setRange(today, kst(new Date(Date.now() + +b.dataset.rg * 864e5))));
+    document.getElementById('cdProto').onchange = e => { protoOnly = e.target.checked; store.set('aa_cand_proto', protoOnly ? '1' : ''); setTimeout(draw); };
     view.querySelectorAll('[data-in]').forEach(i => i.onchange = () => { i.checked ? off.delete(i.dataset.in) : off.add(i.dataset.in); setTimeout(draw); });
   };
   draw();
