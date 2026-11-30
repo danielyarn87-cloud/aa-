@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 971000,
+      "bankroll": 966000,
       "deposited": 0
     },
     "park_field": {
@@ -9484,7 +9484,7 @@
           "prob": 0.51,
           "ev": 0.0302,
           "reason": "에스파뇰도 자기 경기장에서 1승 2무 3패, 경기당 1.0골이라 크게 이기기는 어렵고, 최근 맞대결 5경기가 모두 1골 차였습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1550212",
@@ -9501,8 +9501,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-01 07:17 KST"
     },
     {
       "id": "202611300517-kim_data-g3",
@@ -9533,7 +9534,7 @@
           "prob": 0.54,
           "ev": 0.0908,
           "reason": "보정 후 득점 기대값은 에스파뇰 1.2골, 헤타페 0.44골이고 실점 기대값은 에스파뇰 1.24골, 헤타페 2.07골입니다. 같은 득점 모델에서 에스파뇰 승리 가능성이 가장 높게 나옵니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1557491",
@@ -9550,8 +9551,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-01 07:17 KST"
     },
     {
       "id": "202611300517-park_field-g2",
@@ -9582,7 +9584,7 @@
           "prob": 0.53,
           "ev": 0.0706,
           "reason": "무승부는 두 팀 모두 득점이 낮아 1-1, 0-0 가능성이 있어 27%로 둡니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1557491",
@@ -9599,8 +9601,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-01 07:17 KST"
     },
     {
       "id": "202611300517-hogu-g1",
@@ -9631,7 +9634,7 @@
           "prob": 0.5,
           "ev": 0.01,
           "reason": "최근 맞대결 5경기가 모두 1골 차 승부였습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1557491",
@@ -9648,8 +9651,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-01 07:17 KST"
     },
     {
       "id": "202611300647-lee_contra-g1",
@@ -10541,6 +10545,53 @@
           "ev": -0.0424,
           "reason": "본머스가 홈에서 흐름이 좋아 조금 앞설 것 같다는 생각은 그대로입니다. 다만 상대 전적이 팽팽하고 양 팀 모두 결장자가 많아 확신은 낮습니다. 골은 두 팀 모두 꾸준히 넣고 맞대결도 3골 이상이 많아 오버 쪽으로 봅니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612010717-kim_data-g3",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 3,
+      "size": 2,
+      "days": [
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "placed_at": "2026-12-01 07:17 KST",
+      "stake": 5000,
+      "combined_odds": 3.62,
+      "prob": 0.2891,
+      "expected": 233,
+      "legs": [
+        {
+          "match_id": "AF-1570555",
+          "title": "바르셀로나 vs 아틀레티코 마드리드",
+          "kickoff": "2026-12-03 05:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 2.18,
+          "prob": 0.49,
+          "ev": 0.0682,
+          "reason": "득점 모델은 바르셀로나 2.20골, 아틀레티코 1.84골로 합계 약 4.0골을 예상합니다. 표본이 7~8경기라 3.7골 안팎으로 낮춰 3.5골 오버를 사실상 반반(51%)으로 봅니다."
+        },
+        {
+          "match_id": "AF-1557491",
+          "title": "코번트리 vs 입스위치",
+          "kickoff": "2026-12-02 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.66,
+          "prob": 0.59,
+          "ev": -0.0206,
+          "reason": "코번트리는 홈에서 경기당 1.8실점, 입스위치는 원정에서 경기당 2.5실점으로 양쪽 수비가 모두 약합니다. 맞대결 5경기 중 4경기도 3골 이상이어서 오버 판단과 방향이 같습니다."
         }
       ],
       "status": "open",
