@@ -377,7 +377,7 @@ async function renderCand() {
     return r;
   };
   const draw = () => {
-    const base = allLegs.filter(l => { const d = dayOf(l.m.kickoff); return d >= from && d <= to; });
+    const base = allLegs.filter(l => { const d = dayOf(l.m.kickoff); return d >= from && d <= to && kickMs(l.m) > Date.now(); });   // 시작한 경기는 바로 뺌
     const legs = base.map(cur);
     const t1 = legs.filter(l => l.ok && l.tier === 1 && (!protoOnly || l.proto));
     const t1n = new Set(t1.map(l => l.m.id)).size;
@@ -425,6 +425,14 @@ async function renderCand() {
     view.querySelectorAll('[data-in]').forEach(i => i.onchange = () => { i.checked ? off.delete(i.dataset.in) : off.add(i.dataset.in); setTimeout(draw); });
   };
   draw();
+  /* 화면을 켜 둔 채로 킥오프가 지나면 바로 빼고 다시 그린다 (30초마다 확인, 쓰는 중인 칸이 있으면 다음 번에) */
+  clearInterval(window._candTick);
+  let shownKeys = allLegs.filter(l => kickMs(l.m) > Date.now()).map(l => l.key).join();
+  window._candTick = setInterval(() => {
+    if (location.hash !== '#cand') return clearInterval(window._candTick);
+    const now = allLegs.filter(l => kickMs(l.m) > Date.now()).map(l => l.key).join();
+    if (now !== shownKeys && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('.cand input'))) { shownKeys = now; draw(); }
+  }, 30e3);
 }
 
 /* ---------- 보고 싶은 리그 신청 (11/30) ----------
