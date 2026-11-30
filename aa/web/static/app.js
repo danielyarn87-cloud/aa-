@@ -326,6 +326,10 @@ function candLegs(all, withT2 = false) {
   return all.filter(m => !m.result && kickMs(m) > Date.now()).flatMap(m => candLegsOf(m, candOdds)).filter(l => withT2 || l.tier === 1)
     .sort((x, y) => x.tier - y.tier || y.edge - x.edge);
 }
+/* 프로토 화면에서 어느 줄·어느 칸 배당을 넣는지 (11/30) */
+const candHow = l => l.kind === 'ou'
+  ? `프로토 <b>'축구 언더오버 U/O ${l.line}'</b> 줄의 <b>${l.side === 'over' ? '오버' : '언더'}</b> 배당을 넣으세요. 기준점(U/O 숫자)이 다르면 왼쪽에서 바꿔 주세요.`
+  : `프로토 <b>'축구 승무패'</b> 줄의 <b>${l.side === 'home' ? '승' : l.side === 'away' ? '패' : '무'}</b> 배당을 넣으세요${l.side === 'home' ? ` (승 = 홈팀 ${esc(l.m.home)} 승)` : l.side === 'away' ? ` (패 = 원정팀 ${esc(l.m.away)} 승)` : ''}.`;
 const candPick = l => l.kind === 'ou' ? `${l.side === 'over' ? '오버' : '언더'} ${l.line}` : (l.side === 'home' ? `${l.m.home} 승` : l.side === 'away' ? `${l.m.away} 승` : '무승부');
 function candCombos(legs, sizes = [2, 3, 4]) {      // 1등급 먼저 이득 큰 순, 모자라면 차선. 한 경기에서 1개만
   const one = [], seen = new Set();
@@ -396,6 +400,7 @@ async function renderCand() {
             <div class="cd-cell"><small>해외 배당</small><b class="num">${base.find(b => b.key === l.key).odds.toFixed(2)}</b></div>
             ${l.kind === 'ou' ? `<label class="cd-cell in"><small>프로토 기준점</small><select data-ln="${esc(l.key)}">${ops.map(x => `<option ${Number(x) === l.line ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></label>` : '<div class="cd-cell"><small>기준점</small><b>–</b></div>'}
             <label class="cd-cell in"><small>프로토 배당 입력</small><input inputmode="decimal" data-od="${esc(l.key)}" value="${esc(sv.odds || '')}" placeholder="예: 1.95"></label></div>
+          <div class="cd-how">✍️ ${candHow(l)}</div>
           <div class="cd-note ${l.ok ? (l.tier === 2 ? 'mid' : 'good') : 'bad'}">${l.proto ? '프로토' : '해외'} 배당 ${l.odds.toFixed(2)} 기준 이득 <b>${(l.edge >= 0 ? '+' : '') + pc1(l.edge)}</b> · ${off.has(l.key) ? '직접 뺌' : l.ok ? (l.tier === 2 ? '차선 (1등급이 모자랄 때만 조합에)' : '1등급 후보') : l.odds > CAND.maxOdds ? '배당 3.5 초과 → 조합에서 빠짐' : l.edge > CAND.maxEdge ? '이득 40% 초과(값 확인 필요) → 조합에서 빠짐' : '이득 부족 → 조합에서 빠짐'}</div></div>`; }).join('')
         : `<p class="empty">${allLegs.length ? '이 기간에는 조건에 맞는 후보가 없어요. 기간을 넓혀 보세요.' : '지금은 조건에 맞는 후보가 없어요. 분석된 경기가 늘면 생겨요.'}</p>`}
       <h2 class="cd-h2">추천 조합 <small>이득 큰 순 · 1만 원 기준</small></h2>
