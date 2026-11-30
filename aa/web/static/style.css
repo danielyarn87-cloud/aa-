@@ -986,3 +986,9 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .kd-sort{display:inline-flex;border:1px solid #d8d4c8;border-radius:999px;overflow:hidden}
 .kd-sort button{border:0;background:#fff;padding:5px 12px;font-size:13px;font-weight:700;color:#555;white-space:nowrap;cursor:pointer}
 .kd-sort button[aria-pressed=true]{background:#0d5c35;color:#fff}
+/* 자세히 보기 막대: 적중 50% 이상은 굵은 초록, 미만은 회색 (11/30) */
+.kd-bar.good .kd-k{font-weight:800;color:#0b3d22}
+.kd-bar.good .kd-v{font-size:15px;font-weight:900;color:#15803d}
+.kd-bar.good .kd-t i{background:#16a34a}
+.kd-bar:not(.good) .kd-t i{background:#9aa7a0}
+.kd-bar:not(.good) .kd-v{color:#888}
