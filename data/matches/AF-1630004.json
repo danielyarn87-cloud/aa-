@@ -1,0 +1,76 @@
+{
+  "id": "AF-1630004",
+  "sport": "soccer",
+  "league": "AFC챔피언스리그 엘리트 League Phase - 6",
+  "league_id": 17,
+  "league_name": "AFC챔피언스리그 엘리트",
+  "kickoff": "2026-12-08 03:15 KST",
+  "kickoff_iso": "2026-12-08T03:15:00+09:00",
+  "home": "알사드",
+  "away": "Al Quwa Al Jawiya",
+  "home_en": "Al Sadd",
+  "away_en": "Al Quwa Al Jawiya",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.848,
+    "away_goals": 1.43
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.109,
+      "xg_against": 1.258,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "0승 1무 1패",
+      "form": "LLDDL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.458,
+      "xg_against": 2.109,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 2.5,
+      "played": 2,
+      "record": "0승 0무 2패",
+      "form": "LLWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Jassim Bin Hamad Stadium",
+  "source_ids": {
+    "api_football_fixture": 1630004,
+    "home_team": 2895,
+    "away_team": 8009,
+    "league": 17,
+    "season": 2026
+  },
+  "table": "알사드 서아시아 14위 2점 (0승2무3패, 득실 -6) / Al Quwa Al Jawiya 서아시아 11위 6점 (2승0무3패, 득실 -3)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-11-28 Stars League",
+    "home_days_rest": 9,
+    "away_prev": "2026-11-28 Iraqi League",
+    "away_days_rest": 9
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-01 06:05 KST"
+}

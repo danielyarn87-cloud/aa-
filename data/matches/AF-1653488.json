@@ -1,0 +1,79 @@
+{
+  "id": "AF-1653488",
+  "sport": "soccer",
+  "league": "K리그2 Semi-finals",
+  "league_id": 293,
+  "league_name": "K리그2",
+  "kickoff": "2026-12-02 19:00 KST",
+  "kickoff_iso": "2026-12-02T19:00:00+09:00",
+  "home": "대구 FC",
+  "away": "화성 FC",
+  "home_en": "Daegu FC",
+  "away_en": "Hwaseong",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.434,
+    "away_goals": 1.301
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (16경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.995,
+      "xg_against": 1.216,
+      "raw_goals_for": 2.1,
+      "raw_goals_against": 1.2,
+      "played": 16,
+      "record": "10승 3무 3패",
+      "form": "WDWWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (16경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.132,
+      "xg_against": 0.984,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 0.9,
+      "played": 16,
+      "record": "6승 4무 6패",
+      "form": "LDLWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "DGB Daegu Bank Park",
+  "source_ids": {
+    "api_football_fixture": 1653488,
+    "home_team": 2747,
+    "away_team": 7087,
+    "league": 293,
+    "season": 2026
+  },
+  "table": "대구 FC 4위 60점 (17승9무6패, 득실 +21) / 화성 FC 5위 51점 (14승9무9패, 득실 +13)",
+  "head_to_head": [
+    "2026-08-01 화성 FC 5-1 대구 FC",
+    "2026-03-01 대구 FC 1-0 화성 FC"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 K League 2",
+    "home_days_rest": 3,
+    "away_prev": "2026-11-29 K League 2",
+    "away_days_rest": 3
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-01 06:05 KST"
+}

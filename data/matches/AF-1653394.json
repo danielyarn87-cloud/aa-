@@ -1,0 +1,136 @@
+{
+  "id": "AF-1653394",
+  "sport": "soccer",
+  "league": "MLS Round of 16",
+  "league_id": 253,
+  "league_name": "MLS",
+  "kickoff": "2026-12-03 09:00 KST",
+  "kickoff_iso": "2026-12-03T09:00:00+09:00",
+  "home": "뉴잉글랜드 레볼루션",
+  "away": "필라델피아 유니언",
+  "home_en": "New England Revolution",
+  "away_en": "Philadelphia Union",
+  "odds": {
+    "line": 2.5,
+    "home": 2.82,
+    "best_home": 3.1,
+    "draw": 3.55,
+    "best_draw": 3.85,
+    "away": 2.26,
+    "best_away": 2.39,
+    "over": 1.6,
+    "best_over": 1.62,
+    "under": 2.26,
+    "best_under": 2.35,
+    "totals": {
+      "3.5": {
+        "over": 2.29,
+        "under": 1.58
+      },
+      "2.5": {
+        "over": 1.6,
+        "under": 2.26
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 6곳 북메이커)",
+    "event_id": "4e268555616b85f94cede3ec3c3f855c",
+    "sport": "soccer_usa_mls"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.843,
+    "away_goals": 1.406
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.806,
+      "xg_against": 1.144,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 1.1,
+      "played": 18,
+      "record": "12승 2무 4패",
+      "form": "WLLWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.829,
+      "xg_against": 1.892,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 1.9,
+      "played": 18,
+      "record": "6승 3무 9패",
+      "form": "DLWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "L. Campana (Hamstring Injury)"
+    ],
+    "home_doubtful": [
+      "G. Yow (Lower-Body Injury)"
+    ],
+    "away_absent": [
+      "A. Bedoya (Eye Injury)",
+      "J. Sery Larsen (Concussion)"
+    ],
+    "away_doubtful": [
+      "A. Blake (Groin Injury)"
+    ],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Gillette Stadium",
+  "source_ids": {
+    "api_football_fixture": 1653394,
+    "home_team": 1609,
+    "away_team": 1599,
+    "league": 253,
+    "season": 2026
+  },
+  "table": "뉴잉글랜드 레볼루션 동부 콘퍼런스 3위 58점 (18승4무12패, 득실 +8) / 필라델피아 유니언 동부 콘퍼런스 6위 50점 (14승8무12패, 득실 +14)",
+  "head_to_head": [
+    "2026-11-28 필라델피아 유니언 1-0 뉴잉글랜드 레볼루션",
+    "2026-11-21 뉴잉글랜드 레볼루션 2-0 필라델피아 유니언",
+    "2026-10-24 필라델피아 유니언 1-2 뉴잉글랜드 레볼루션",
+    "2026-05-09 뉴잉글랜드 레볼루션 2-1 필라델피아 유니언",
+    "2025-09-20 필라델피아 유니언 1-0 뉴잉글랜드 레볼루션"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Major League Soccer",
+    "home_days_rest": 4,
+    "away_prev": "2026-11-29 Major League Soccer",
+    "away_days_rest": 4
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-01 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.82,
+    "draw": 3.55,
+    "away": 2.26,
+    "over": 1.6,
+    "under": 2.26,
+    "totals": {
+      "3.5": {
+        "over": 2.29,
+        "under": 1.58
+      },
+      "2.5": {
+        "over": 1.6,
+        "under": 2.26
+      }
+    },
+    "event_id": "4e268555616b85f94cede3ec3c3f855c",
+    "sport": "soccer_usa_mls",
+    "at": "2026-12-01 06:05 KST"
+  }
+}

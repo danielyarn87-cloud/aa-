@@ -12,11 +12,11 @@
   "away_en": "Le Havre",
   "odds": {
     "line": 3.5,
-    "home": 1.4,
-    "best_home": 1.48,
-    "draw": 4.86,
+    "home": 1.39,
+    "best_home": 1.45,
+    "draw": 4.91,
     "best_draw": 5.3,
-    "away": 6.87,
+    "away": 7.13,
     "best_away": 7.8,
     "over": 2.32,
     "best_over": 2.42,
@@ -24,8 +24,8 @@
     "best_under": 1.66,
     "totals": {
       "2.5": {
-        "over": 1.53,
-        "under": 2.41
+        "over": 1.52,
+        "under": 2.44
       },
       "3.5": {
         "over": 2.32,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.645,
-    "away_goals": 1.355
+    "home_goals": 1.639,
+    "away_goals": 1.37
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.748,
-      "xg_against": 1.318,
+      "xg_for": 1.746,
+      "xg_against": 1.323,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.3,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.383,
-      "xg_against": 2.117,
+      "xg_for": 1.389,
+      "xg_against": 2.115,
       "raw_goals_for": 1.4,
       "raw_goals_against": 2.4,
       "played": 5,
@@ -90,7 +90,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "랑스 8위 17점 (5승2무5패, 득실 +5) / 르아브르 18위 2점 (0승2무10패, 득실 -17)",
+  "table": "랑스 9위 17점 (5승2무5패, 득실 +5) / 르아브르 18위 2점 (0승2무10패, 득실 -17)",
   "head_to_head": [
     "2026-01-30 랑스 1-0 르아브르",
     "2025-08-24 르아브르 1-2 랑스",
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST",
+  "collected_at": "2026-12-01 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.42,

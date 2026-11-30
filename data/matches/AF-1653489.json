@@ -1,0 +1,82 @@
+{
+  "id": "AF-1653489",
+  "sport": "soccer",
+  "league": "K리그2 Semi-finals",
+  "league_id": 293,
+  "league_name": "K리그2",
+  "kickoff": "2026-12-02 19:00 KST",
+  "kickoff_iso": "2026-12-02T19:00:00+09:00",
+  "home": "서울 이랜드",
+  "away": "부산 아이파크",
+  "home_en": "Seoul E-Land FC",
+  "away_en": "Busan I Park",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.434,
+    "away_goals": 1.301
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (16경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.079,
+      "xg_against": 1.384,
+      "raw_goals_for": 2.2,
+      "raw_goals_against": 1.4,
+      "played": 16,
+      "record": "9승 3무 4패",
+      "form": "WLWDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (16경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.3,
+      "xg_against": 1.405,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 1.4,
+      "played": 16,
+      "record": "5승 4무 7패",
+      "form": "WWLDD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Mokdong Stadium",
+  "source_ids": {
+    "api_football_fixture": 1653489,
+    "home_team": 2749,
+    "away_team": 2752,
+    "league": 293,
+    "season": 2026
+  },
+  "table": "서울 이랜드 3위 61점 (18승7무7패, 득실 +21) / 부산 아이파크 6위 50점 (14승8무10패, 득실 +9)",
+  "head_to_head": [
+    "2026-08-02 부산 아이파크 1-2 서울 이랜드",
+    "2026-03-14 서울 이랜드 2-3 부산 아이파크",
+    "2025-10-19 서울 이랜드 3-0 부산 아이파크",
+    "2025-05-31 서울 이랜드 1-4 부산 아이파크",
+    "2025-04-13 부산 아이파크 2-2 서울 이랜드"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 K League 2",
+    "home_days_rest": 3,
+    "away_prev": "2026-11-29 K League 2",
+    "away_days_rest": 3
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-01 06:05 KST"
+}

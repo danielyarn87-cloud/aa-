@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.26,
-    "away_goals": 1.365
+    "home_goals": 1.267,
+    "away_goals": 1.352
   },
   "stats": {
     "basis": "venue",
@@ -25,18 +25,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.753,
-      "xg_against": 1.255,
+      "xg_for": 1.756,
+      "xg_against": 1.251,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.2,
       "played": 6,
       "record": "4승 1무 1패",
-      "form": "DWLWW"
+      "form": "WLWWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.137,
-      "xg_against": 1.973,
+      "xg_for": 1.132,
+      "xg_against": 1.975,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.4,
       "played": 5,
@@ -62,7 +62,7 @@
     "league": 94,
     "season": 2026
   },
-  "table": "스포르팅 CP 3위 24점 (7승3무1패, 득실 +13) / 마리티모 15위 8점 (2승2무7패, 득실 -13)",
+  "table": "스포르팅 CP 3위 24점 (7승3무2패, 득실 +11) / 마리티모 15위 8점 (2승2무7패, 득실 -13)",
   "head_to_head": [
     "2026-10-27 스포르팅 CP 2-1 마리티모",
     "2023-05-13 스포르팅 CP 2-1 마리티모",
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST"
+  "collected_at": "2026-12-01 06:05 KST"
 }

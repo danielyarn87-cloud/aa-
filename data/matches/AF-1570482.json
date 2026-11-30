@@ -12,11 +12,11 @@
   "away_en": "Real Sociedad",
   "odds": {
     "line": 3.5,
-    "home": 1.72,
-    "best_home": 1.82,
-    "draw": 4.23,
+    "home": 1.73,
+    "best_home": 1.84,
+    "draw": 4.26,
     "best_draw": 4.51,
-    "away": 4.01,
+    "away": 4.02,
     "best_away": 4.36,
     "over": 2.0,
     "best_over": 2.11,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.577,
-    "away_goals": 1.358
+    "home_goals": 1.58,
+    "away_goals": 1.377
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.392,
-      "xg_against": 1.253,
+      "xg_for": 1.393,
+      "xg_against": 1.259,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.2,
       "played": 6,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.877,
-      "xg_against": 2.083,
+      "xg_for": 1.883,
+      "xg_against": 2.084,
       "raw_goals_for": 2.1,
       "raw_goals_against": 2.3,
       "played": 7,
       "record": "3승 0무 4패",
-      "form": "WWLWL"
+      "form": "WLWLL"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "비야레알 10위 18점 (5승3무6패, 득실 +2) / 레알 소시에다드 5위 22점 (7승1무5패, 득실 +0)",
+  "table": "비야레알 10위 18점 (5승3무6패, 득실 +2) / 레알 소시에다드 6위 22점 (7승1무6패, 득실 -2)",
   "head_to_head": [
     "2026-03-20 비야레알 3-1 레알 소시에다드",
     "2025-11-30 레알 소시에다드 2-3 비야레알",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST",
+  "collected_at": "2026-12-01 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,

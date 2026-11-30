@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 1.28,
     "best_home": 1.33,
-    "draw": 5.64,
+    "draw": 5.73,
     "best_draw": 6.21,
-    "away": 9.28,
-    "best_away": 10.6,
+    "away": 9.45,
+    "best_away": 11.0,
     "over": 2.25,
     "best_over": 2.36,
     "under": 1.61,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.645,
-    "away_goals": 1.355
+    "home_goals": 1.639,
+    "away_goals": 1.37
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.617,
-      "xg_against": 1.133,
+      "xg_for": 1.615,
+      "xg_against": 1.139,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.0,
       "played": 5,
       "record": "2승 3무 0패",
-      "form": "LDLDD"
+      "form": "DLDDW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.008,
-      "xg_against": 2.117,
+      "xg_for": 1.014,
+      "xg_against": 2.115,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.4,
       "played": 5,
@@ -86,7 +86,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "모나코 10위 17점 (4승5무2패, 득실 +2) / 앙제 17위 8점 (2승2무8패, 득실 -17)",
+  "table": "모나코 8위 20점 (5승5무2패, 득실 +4) / 앙제 17위 8점 (2승2무8패, 득실 -17)",
   "head_to_head": [
     "2026-02-28 모나코 2-0 앙제",
     "2025-10-18 앙제 1-1 모나코",
@@ -104,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST",
+  "collected_at": "2026-12-01 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.29,

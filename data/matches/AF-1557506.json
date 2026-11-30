@@ -12,23 +12,23 @@
   "away_en": "Arsenal",
   "odds": {
     "line": 2.5,
-    "home": 3.49,
+    "home": 3.58,
     "best_home": 3.85,
-    "draw": 3.45,
+    "draw": 3.49,
     "best_draw": 3.65,
-    "away": 1.99,
+    "away": 2.01,
     "best_away": 2.08,
-    "over": 1.83,
+    "over": 1.84,
     "best_over": 1.92,
-    "under": 1.95,
+    "under": 1.94,
     "best_under": 2.02,
     "totals": {
       "2.5": {
-        "over": 1.83,
-        "under": 1.95
+        "over": 1.84,
+        "under": 1.94
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 15곳 북메이커)",
     "event_id": "cd691e8b28d5b604d02299341205b52c",
     "sport": "soccer_epl"
   },
@@ -49,7 +49,7 @@
       "raw_goals_against": 1.0,
       "played": 6,
       "record": "3승 1무 2패",
-      "form": "WWWLW"
+      "form": "WWLWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
@@ -59,7 +59,7 @@
       "raw_goals_against": 0.8,
       "played": 6,
       "record": "4승 1무 1패",
-      "form": "WWWWD"
+      "form": "WWWDD"
     }
   },
   "lineup": {
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST",
+  "collected_at": "2026-12-01 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.49,

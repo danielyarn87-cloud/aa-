@@ -12,12 +12,12 @@
   "away_en": "FC Seoul",
   "odds": {
     "line": 2.5,
-    "home": 2.39,
+    "home": 2.35,
     "best_home": 2.5,
-    "draw": 3.14,
+    "draw": 3.16,
     "best_draw": 3.41,
-    "away": 2.64,
-    "best_away": 2.93,
+    "away": 2.7,
+    "best_away": 2.97,
     "over": 1.94,
     "best_over": 1.99,
     "under": 1.77,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST",
+  "collected_at": "2026-12-01 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.39,

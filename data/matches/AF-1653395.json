@@ -1,0 +1,136 @@
+{
+  "id": "AF-1653395",
+  "sport": "soccer",
+  "league": "MLS Round of 16",
+  "league_id": 253,
+  "league_name": "MLS",
+  "kickoff": "2026-12-03 10:30 KST",
+  "kickoff_iso": "2026-12-03T10:30:00+09:00",
+  "home": "세인트루이스 시티",
+  "away": "LAFC",
+  "home_en": "St. Louis City",
+  "away_en": "Los Angeles FC",
+  "odds": {
+    "line": 2.5,
+    "home": 2.5,
+    "best_home": 2.66,
+    "draw": 3.5,
+    "best_draw": 3.8,
+    "away": 2.54,
+    "best_away": 2.65,
+    "over": 1.58,
+    "best_over": 1.62,
+    "under": 2.3,
+    "best_under": 2.38,
+    "totals": {
+      "2.5": {
+        "over": 1.58,
+        "under": 2.3
+      },
+      "3.5": {
+        "over": 2.31,
+        "under": 1.56
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 7곳 북메이커)",
+    "event_id": "3774e9d166bf244dff3b36a77d128780",
+    "sport": "soccer_usa_mls"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.843,
+    "away_goals": 1.406
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.149,
+      "xg_against": 1.401,
+      "raw_goals_for": 2.2,
+      "raw_goals_against": 1.4,
+      "played": 18,
+      "record": "10승 4무 4패",
+      "form": "LLWWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.229,
+      "xg_against": 1.463,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 1.4,
+      "played": 18,
+      "record": "3승 7무 8패",
+      "form": "DLLLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "C. Pompeu (Knee Injury)",
+      "C. Holse (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "A. Matan (Abdominal Strain)"
+    ],
+    "away_absent": [
+      "T. Boyd (Knee Injury)",
+      "J. Shaffelburg (Rib Injury)",
+      "Thayllon (Hamstring Injury)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "CITYPARK",
+  "source_ids": {
+    "api_football_fixture": 1653395,
+    "home_team": 20787,
+    "away_team": 1616,
+    "league": 253,
+    "season": 2026
+  },
+  "table": "세인트루이스 시티 서부 콘퍼런스 3위 54점 (15승9무10패, 득실 +11) / LAFC 서부 콘퍼런스 6위 47점 (12승11무11패, 득실 +12)",
+  "head_to_head": [
+    "2026-11-29 LAFC 4-1 세인트루이스 시티",
+    "2026-11-24 세인트루이스 시티 3-2 LAFC",
+    "2026-05-14 세인트루이스 시티 2-1 LAFC",
+    "2026-03-15 LAFC 2-0 세인트루이스 시티",
+    "2025-09-28 세인트루이스 시티 0-3 LAFC"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Major League Soccer",
+    "home_days_rest": 4,
+    "away_prev": "2026-11-29 Major League Soccer",
+    "away_days_rest": 4
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-01 06:06 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.5,
+    "draw": 3.5,
+    "away": 2.54,
+    "over": 1.58,
+    "under": 2.3,
+    "totals": {
+      "2.5": {
+        "over": 1.58,
+        "under": 2.3
+      },
+      "3.5": {
+        "over": 2.31,
+        "under": 1.56
+      }
+    },
+    "event_id": "3774e9d166bf244dff3b36a77d128780",
+    "sport": "soccer_usa_mls",
+    "at": "2026-12-01 06:06 KST"
+  }
+}

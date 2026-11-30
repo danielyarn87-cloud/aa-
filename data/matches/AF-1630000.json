@@ -1,0 +1,76 @@
+{
+  "id": "AF-1630000",
+  "sport": "soccer",
+  "league": "AFC챔피언스리그 엘리트 League Phase - 6",
+  "league_id": 17,
+  "league_name": "AFC챔피언스리그 엘리트",
+  "kickoff": "2026-12-08 01:00 KST",
+  "kickoff_iso": "2026-12-08T01:00:00+09:00",
+  "home": "알카디시야",
+  "away": "Al Shamal",
+  "home_en": "Al-Qadisiyah FC",
+  "away_en": "Al Shamal",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.848,
+    "away_goals": 1.43
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.709,
+      "xg_against": 1.258,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 1무 0패",
+      "form": "WDDWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.858,
+      "xg_against": 1.309,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "0승 1무 1패",
+      "form": "DDWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Prince Mohammed Bin Fahd Stadium",
+  "source_ids": {
+    "api_football_fixture": 1630000,
+    "home_team": 2933,
+    "away_team": 2916,
+    "league": 17,
+    "season": 2026
+  },
+  "table": "알카디시야 서아시아 2위 11점 (3승2무0패, 득실 +10) / Al Shamal 서아시아 8위 8점 (2승2무1패, 득실 +2)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-11-27 Pro League",
+    "home_days_rest": 10,
+    "away_prev": "2026-11-29 Stars League",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-01 06:05 KST"
+}

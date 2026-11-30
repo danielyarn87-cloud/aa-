@@ -12,11 +12,11 @@
   "away_en": "Paris Saint Germain",
   "odds": {
     "line": 3.5,
-    "home": 5.69,
+    "home": 5.76,
     "best_home": 6.4,
-    "draw": 4.74,
+    "draw": 4.83,
     "best_draw": 5.1,
-    "away": 1.47,
+    "away": 1.46,
     "best_away": 1.53,
     "over": 2.07,
     "best_over": 2.19,
@@ -24,8 +24,8 @@
     "best_under": 1.79,
     "totals": {
       "2.5": {
-        "over": 1.43,
-        "under": 2.76
+        "over": 1.42,
+        "under": 2.81
       },
       "3.5": {
         "over": 2.07,
@@ -38,27 +38,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.645,
-    "away_goals": 1.355
+    "home_goals": 1.639,
+    "away_goals": 1.37
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.367,
-      "xg_against": 1.258,
-      "raw_goals_for": 1.2,
-      "raw_goals_against": 1.2,
-      "played": 5,
-      "record": "2승 1무 2패",
-      "form": "WDLWD"
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.546,
+      "xg_against": 1.323,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.3,
+      "played": 6,
+      "record": "3승 1무 2패",
+      "form": "DLWDW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.227,
-      "xg_against": 1.403,
+      "xg_for": 2.231,
+      "xg_against": 1.402,
       "raw_goals_for": 2.6,
       "raw_goals_against": 1.3,
       "played": 7,
@@ -84,7 +84,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "툴루즈 9위 17점 (4승5무3패, 득실 +2) / 파리 생제르맹 1위 29점 (9승2무1패, 득실 +15)",
+  "table": "툴루즈 10위 17점 (4승5무3패, 득실 +2) / 파리 생제르맹 1위 29점 (9승2무1패, 득실 +15)",
   "head_to_head": [
     "2026-04-03 파리 생제르맹 3-1 툴루즈",
     "2025-08-30 툴루즈 3-6 파리 생제르맹",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST",
+  "collected_at": "2026-12-01 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.74,

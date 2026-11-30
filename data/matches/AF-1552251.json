@@ -12,24 +12,24 @@
   "away_en": "Feyenoord",
   "odds": {
     "line": 3.5,
-    "home": 11.45,
-    "best_home": 17.0,
-    "draw": 7.03,
-    "best_draw": 8.5,
-    "away": 1.18,
+    "home": 10.87,
+    "best_home": 15.0,
+    "draw": 6.77,
+    "best_draw": 8.0,
+    "away": 1.19,
     "best_away": 1.25,
-    "over": 1.78,
+    "over": 1.8,
     "best_over": 1.88,
-    "under": 1.96,
-    "best_under": 2.01,
+    "under": 1.94,
+    "best_under": 2.0,
     "totals": {
       "3.5": {
-        "over": 1.78,
-        "under": 1.96
+        "over": 1.8,
+        "under": 1.94
       },
       "2.5": {
-        "over": 1.29,
-        "under": 3.47
+        "over": 1.31,
+        "under": 3.29
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.816,
-    "away_goals": 2.032
+    "home_goals": 1.802,
+    "away_goals": 2.024
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.139,
-      "xg_against": 2.544,
+      "xg_for": 1.134,
+      "xg_against": 2.541,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.8,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.99,
-      "xg_against": 1.735,
+      "xg_for": 2.987,
+      "xg_against": 1.731,
       "raw_goals_for": 3.4,
       "raw_goals_against": 1.7,
       "played": 7,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-11-30 14:04 KST",
+  "collected_at": "2026-12-01 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 13.01,
