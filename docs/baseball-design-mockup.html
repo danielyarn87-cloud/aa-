@@ -1,0 +1,71 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans KR",system-ui,sans-serif;background:#f4f1e8;color:#1f2a24}
+.hd{background:#0d5c35;color:#fff;padding:10px 16px}.hd .in{max-width:1100px;margin:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{width:36px;height:36px;border-radius:9px;box-shadow:0 0 0 1.5px #f5c518}.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800}
+.sport{margin-left:auto;display:flex;gap:8px}
+.sport a{display:flex;align-items:center;gap:8px;padding:10px 20px;border-radius:12px;font-size:18px;font-weight:800;color:#cfe5d7;text-decoration:none;border:1.5px solid rgba(255,255,255,.25)}
+.sport a.on{background:#FFD54A;color:#0b3d22;border-color:#FFD54A}
+.nav{background:#0b4a2b;padding:0 16px}.nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow:auto}
+.nav span{color:#cfe5d7;padding:10px 12px;font-size:14px;white-space:nowrap}.nav span.on{color:#fff;border-bottom:3px solid #FFD54A;font-weight:700}
+.wrap{max-width:1100px;margin:auto;padding:14px 16px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.chips span{padding:6px 14px;border-radius:999px;background:#fff;border:1px solid #ddd;font-size:14px;font-weight:700;white-space:nowrap}.chips span.on{background:#0d5c35;color:#fff;border-color:#0d5c35}
+h2{font-size:16px;margin:16px 2px 8px;color:#555}
+.row{background:#fff;border-radius:14px;border:1px solid #e5e1d6;padding:12px 14px;margin-bottom:10px;display:grid;grid-template-columns:132px minmax(0,1fr) 260px;gap:14px;align-items:center}
+.meta{font-size:13px;color:#666}.meta b{display:block;font-size:16px;color:#1f2a24}
+.lg{display:inline-block;font-size:11px;font-weight:800;padding:1px 7px;border-radius:5px;color:#fff;margin-bottom:4px}.kbo{background:#c8102e}.mlb{background:#0b2a6b}.npb{background:#1d1d1d}
+.teams{display:flex;flex-direction:column;gap:6px}.tm{display:flex;align-items:center;gap:8px;font-weight:700}.tm small{font-weight:400;color:#888;font-size:12px}
+.bar{height:22px;border-radius:6px;overflow:hidden;display:flex;font-size:12px;font-weight:800;color:#fff}.bar i{display:flex;align-items:center;padding:0 8px;font-style:normal;white-space:nowrap}
+.pk{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}.pk span{padding:3px 9px;border-radius:999px;background:#eef6f0;color:#0d5c35;font-weight:700;white-space:nowrap}.pk span.ou{background:#f1eefe;color:#3c3489}
+.who{font-size:12px;color:#777;margin-top:6px}.who b{color:#333}
+/* 실시간 점수판 */
+.sb{display:grid;grid-template-columns:auto 44px auto 76px;align-items:center;gap:8px;justify-content:end}
+.sc{display:flex;flex-direction:column;align-items:center;gap:2px;font-variant-numeric:tabular-nums}
+.sc b{font-size:28px;line-height:1.05;font-weight:900}.sc b.lead{color:#c8102e}
+.inn{font-size:12px;font-weight:800;color:#0d5c35;text-align:center;white-space:nowrap}
+.bso{display:grid;grid-template-columns:auto auto;gap:3px 5px;font-size:11px;font-weight:900;align-items:center}
+.bso i{display:inline-flex;gap:3px}.bso u{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ddd}
+.bso .B{color:#2f9e44}.bso .S{color:#e8a317}.bso .O{color:#d62828}
+.bso .B+i u.on{background:#2f9e44}.bso .S+i u.on{background:#e8a317}.bso .O+i u.on{background:#d62828}
+.dia{width:70px;height:70px}
+.live{border-left:5px solid #d62828}.fin{opacity:.95}
+.tag{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;white-space:nowrap}.tag.lv{background:#fdecec;color:#b91c1c}.tag.ok{background:#e8f5ec;color:#15803d}.tag.no{background:#fdecec;color:#b91c1c}
+.final{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr) auto;}.row .mid{grid-column:1/-1;order:3}.sport a{padding:8px 14px;font-size:16px}.sport{margin-left:0;width:100%}.sport a{flex:1;justify-content:center}}
+</style></head><body>
+<div class="hd"><div class="in"><div class="brand"><svg class="logo" viewBox="0 0 100 100"><rect x="4" y="4" width="92" height="92" rx="22" fill="#0d5c35"/><path d="M31 40l-3-16 10 8 12-13 12 13 10-8-3 16z" fill="#f5c518"/><path fill-rule="evenodd" fill="#f4f1e8" d="M35 80V44h18a12.5 12.5 0 0 1 4.6 24.1L67 80H57l-8.4-11H43v11zM43 51v11h10a5.5 5.5 0 0 0 0-11z"/></svg>RAISE</div>
+<div class="sport"><a>⚽ 축구</a><a class="on">⚾ 야구</a></div></div></div>
+<div class="nav"><div class="in"><span class="on">경기</span><span>분석가 픽</span><span>분석팀</span><span>뉴스</span><span>배팅 게임</span></div></div>
+<div class="wrap">
+<div class="chips"><span class="on">전체</span><span>KBO</span><span>MLB</span><span>NPB</span><span>관심 경기 ☆</span></div>
+<h2>지금 진행 중</h2>
+<div class="row live">
+ <div class="meta"><span class="lg kbo">KBO</span><b>18:30</b>잠실 <span class="tag lv">● LIVE</span></div>
+ <div class="mid"><div class="teams"><div class="tm">KT 위즈 <small>원정 · 선발 고영표</small></div><div class="tm">LG 트윈스 <small>홈 · 선발 임찬규</small></div></div>
+  <div class="pk" style="margin-top:8px"><span>승패: LG 승 58%</span><span class="ou">언오버 8.5 · 언더 54%</span></div></div>
+ <div class="sb"><div class="sc"><b>5</b><b class="lead">9</b></div>
+  <div class="bso"><span class="B">B</span><i><u class="on"></u><u class="on"></u><u></u></i><span class="S">S</span><i><u class="on"></u><u></u></i><span class="O">O</span><i><u class="on"></u><u class="on"></u></i></div>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:2px"><svg class="dia" viewBox="0 0 70 70"><g transform="rotate(45 35 35)"><rect x="17" y="17" width="36" height="36" fill="#e8f3ec" stroke="#0d5c35" stroke-width="2"/></g><rect x="30" y="8" width="10" height="10" transform="rotate(45 35 13)" fill="#ddd"/><rect x="53" y="30" width="10" height="10" transform="rotate(45 58 35)" fill="#FFD54A" stroke="#b88a00"/><rect x="7" y="30" width="10" height="10" transform="rotate(45 12 35)" fill="#FFD54A" stroke="#b88a00"/><path d="M35 54l5 5-5 5-5-5z" fill="#fff" stroke="#0d5c35"/></svg><span class="inn">7회말</span></div>
+ </div></div>
+<div class="row live">
+ <div class="meta"><span class="lg mlb">MLB</span><b>08:10</b>다저 스타디움 <span class="tag lv">● LIVE</span></div>
+ <div class="mid"><div class="teams"><div class="tm">샌디에이고 <small>원정</small></div><div class="tm">LA 다저스 <small>홈</small></div></div>
+  <div class="pk" style="margin-top:8px"><span>승패: 다저스 승 61%</span><span class="ou">언오버 8.5 · 오버 52%</span></div></div>
+ <div class="sb"><div class="sc"><b class="lead">3</b><b>2</b></div>
+  <div class="bso"><span class="B">B</span><i><u class="on"></u><u></u><u></u></i><span class="S">S</span><i><u class="on"></u><u class="on"></u></i><span class="O">O</span><i><u></u><u></u></i></div>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:2px"><svg class="dia" viewBox="0 0 70 70"><g transform="rotate(45 35 35)"><rect x="17" y="17" width="36" height="36" fill="#e8f3ec" stroke="#0d5c35" stroke-width="2"/></g><rect x="30" y="8" width="10" height="10" transform="rotate(45 35 13)" fill="#FFD54A" stroke="#b88a00"/><rect x="53" y="30" width="10" height="10" transform="rotate(45 58 35)" fill="#ddd"/><rect x="7" y="30" width="10" height="10" transform="rotate(45 12 35)" fill="#ddd"/><path d="M35 54l5 5-5 5-5-5z" fill="#fff" stroke="#0d5c35"/></svg><span class="inn">4회초</span></div>
+ </div></div>
+<h2>오늘 예정</h2>
+<div class="row">
+ <div class="meta"><span class="lg npb">NPB</span><b>18:00</b>도쿄돔</div>
+ <div class="mid"><div class="teams"><div class="tm">한신 타이거스 <small>원정 · 선발 무라카미</small></div><div class="tm">요미우리 자이언츠 <small>홈 · 선발 도고</small></div></div>
+  <div class="who">분석가 1차 → 최종: <b>고광렬</b> 요미우리 · <b>고니</b> 한신 → 요미우리 · <b>아귀</b> 한신 · <b>호구형</b> 요미우리</div></div>
+ <div><div class="bar"><i style="width:44%;background:#ea580c">한신 44%</i><i style="width:56%;background:#2563eb;justify-content:flex-end">요미우리 56%</i></div>
+  <div class="pk" style="margin-top:8px;justify-content:flex-end"><span>요미우리 승</span><span class="ou">7.5 언더 57%</span></div></div></div>
+<h2>끝난 경기</h2>
+<div class="row fin">
+ <div class="meta"><span class="lg kbo">KBO</span><b>14:00</b>사직</div>
+ <div class="mid"><div class="teams"><div class="tm">삼성 라이온즈 <small>원정</small></div><div class="tm">롯데 자이언츠 <small>홈</small></div></div></div>
+ <div class="final"><div class="sc" style="flex-direction:row;gap:10px"><b>4</b><span style="font-size:20px;color:#aaa">:</span><b class="lead">6</b><span class="tag" style="background:#eee;color:#555;align-self:center">종료</span></div>
+  <div class="pk"><span class="tag ok">승패 적중</span><span class="tag no">언오버 빗나감</span></div></div></div>
+</div></body></html>
