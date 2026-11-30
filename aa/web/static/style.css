@@ -1054,3 +1054,7 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .cd-cb:not(.mix):not(.off),.cd-cb:not(.mix):not(.off) h3,.cd-cb:not(.mix):not(.off) ul,.cd-cb:not(.mix):not(.off) li,.cd-cb:not(.mix):not(.off) b,.cd-cb:not(.mix):not(.off) small{color:#fff}
 .cd-cb:not(.mix):not(.off) .cd-nums div{background:rgba(255,255,255,.12)}
 .cd-how{margin-top:8px;font-size:13px;color:#5b4a00;background:#fffbea;border-left:4px solid #f5c518;padding:6px 10px;border-radius:0}.cd-how b{color:#1f2a24}
+/* 11/30: 1등급 조합 = 초록 바탕 노란 글씨, 배당 안내 줄 = 초록 바탕 노란 글씨(강조는 흰색) */
+.cd-cb:not(.mix):not(.off),.cd-cb:not(.mix):not(.off) h3,.cd-cb:not(.mix):not(.off) ul,.cd-cb:not(.mix):not(.off) li,.cd-cb:not(.mix):not(.off) b,.cd-cb:not(.mix):not(.off) small{color:#FFD54A}
+.cd-cb:not(.mix):not(.off) .cd-nums div{background:rgba(255,213,74,.12)}
+.cd-how{background:#0d5c35;color:#FFD54A;border-left:4px solid #f5c518;border-radius:8px}.cd-how b{color:#fff}
