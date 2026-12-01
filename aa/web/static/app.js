@@ -2460,6 +2460,20 @@ async function chatNotice() {
 }
 
 /* ---------- 회원 관리 (운영자 주소에서만) ---------- */
+/* 회원 사이트 방문 (12/2): 오늘 방문자(어제 같은 시각 대비)·본 페이지·최근 7일·오늘 어디서 왔나 */
+const VSRC = {yt: '유튜브 쇼츠', search: '검색 (구글·네이버)', direct: '직접 접속', ig: '인스타', tt: '틱톡', lt: '로또 사이트 배너', fx: '운세 사이트 배너', other: '다른 사이트'};
+function visitHtml(v) {
+  if (!v) return '';
+  const dn = (a, b) => { const d = a - b; return `<span class="kdelta ${d > 0 ? 'up' : d < 0 ? 'dn' : 'eq'}">${d > 0 ? '▲' : d < 0 ? '▼' : '―'}${Math.abs(d)}</span>`; };
+  const card = (t, n, badge, sub) => `<div class="vs-k"><span>${t}</span><b class="num nw">${n}${badge}</b><small>${sub}</small></div>`;
+  const tot = Math.max(1, ...(v.sources || []).map(x => x.n));
+  const avg = v.days ? Math.round(v.week / v.days) : 0;
+  return `<div class="vs-box"><h2>회원 사이트 방문 <small class="mute"><span class="nw">운영자·내 방문(?notrack=1)·검색로봇 뺌</span> · <span class="nw">${esc(String(v.since).slice(5).replace('-', '/'))}부터 셈</span></small></h2>
+    <div class="vs-grid">${card('오늘 방문자', `${v.today}명`, dn(v.today, v.yday_same), `어제 이 시각 ${v.yday_same}명`)}
+      ${card('오늘 본 페이지', v.pv, dn(v.pv, v.yday_pv_same), v.today ? `1명당 ${(v.pv / v.today).toFixed(1)}쪽` : '아직 없음')}
+      ${card('최근 7일 방문자', `${v.week}명`, '', v.days ? `하루 평균 ${avg}명 (${v.days}일)` : '아직 없음')}</div>
+    ${(v.sources || []).length ? `<div class="vs-src"><span class="small mute">오늘 어디서 왔나</span>${v.sources.map(x => `<div class="vs-row"><span>${VSRC[x.src] || esc(x.src)}</span><i><b style="width:${Math.round(x.n / tot * 100)}%"></b></i><span class="num">${x.n}명</span></div>`).join('')}</div>` : '<p class="small mute">오늘은 아직 방문 기록이 없어요.</p>'}</div>`;
+}
 let memTab = 'list', memQ = '', memArm = '', memInqDone = false, memEdit = null;   // memEdit: 고치는 중인 공지   // memArm: 강제 탈퇴 확인 대기 중인 회원 번호
 const mapi = async (path, body) => {
   const r = await fetch(path, body ? {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(body)} : {cache: 'no-store'});
@@ -2476,6 +2490,7 @@ async function renderMembers() {
   const [d, rp, iq, nt] = await Promise.all([mapi('/api/members' + (memQ ? '?q=' + encodeURIComponent(memQ) : '')), mapi('/api/members/reports').catch(() => ({reports: [], bans: []})),
     mapi('/api/inquiry/all?state=' + (memInqDone ? 'done' : 'open')).catch(() => ({inquiries: [], open: 0})),
     memTab === 'notice' ? loadNotices(true) : Promise.resolve([])]);
+  const vs = await mapi('/api/members/visits').catch(() => null);
   const s = d.summary || {};
   const nickOf = Object.fromEntries(d.users.map(u => [String(u.id), u.nick]));
   const who = r => r === 'admin' ? '운영자' : r === 'admin-hide' ? '운영자 가림' : r === 'admin-ban' ? '운영자 제한' : (nickOf[r] || '회원 ' + r);
@@ -2497,6 +2512,7 @@ async function renderMembers() {
   const logs = (rp.reports || []).filter(r => String(r.reporter).startsWith('admin-'));
   view.innerHTML = `<section class="band"><div class="wrap mg">
     <h1>회원 관리</h1>
+    ${visitHtml(vs)}
     <div class="mg-stats">${stat(s.total, '전체 회원', `카카오 ${s.kakao || 0} · 구글 ${s.google || 0}`)}${stat(s.today, '오늘 가입', `7일 ${s.week || 0}`)}${stat(s.active_today, '오늘 접속')}${stat(s.chatsToday, '오늘 채팅', `지금 ${s.online || 0}명 접속`)}${stat(open, '처리 전 신고')}${stat(iq.open, '답변 전 문의')}</div>
     <div class="segbar mg-tabs" role="group" aria-label="회원 관리 보기"><button class="seg" data-tab="list" aria-pressed="${memTab === 'list'}">회원 목록</button><button class="seg" data-tab="rep" aria-pressed="${memTab === 'rep'}">신고함${open ? ` (${open})` : ''}</button><button class="seg" data-tab="log" aria-pressed="${memTab === 'log'}">제재 기록</button><button class="seg" data-tab="inq" aria-pressed="${memTab === 'inq'}">1:1 문의${iq.open ? ` (${iq.open})` : ''}</button><button class="seg" data-tab="notice" aria-pressed="${memTab === 'notice'}">공지 관리</button></div>
     ${memTab === 'list' ? `<form class="mg-search" role="search"><input id="mgq" type="search" placeholder="닉네임 검색" value="${esc(memQ)}" aria-label="닉네임 검색"><button class="btn sm">찾기</button></form>
@@ -2739,6 +2755,31 @@ const Chat = {
 })();
 
 window.addEventListener('hashchange', route);
+/* 회원 사이트 방문 세기 (12/2): 회원 주소에서만, '내 방문 빼기'(?notrack=1) 브라우저는 안 보냄. 화면을 옮길 때마다 본 페이지 +1 */
+function visitSrc() {
+  try { const k = sessionStorage.getItem('aa_vsrc'); if (k) return k; } catch (e) {}
+  const p = location.pathname.match(/^\/(yt|ig|tt|lt|fx)(?:\/|$)/);
+  let src = p ? p[1] : 'direct';
+  if (!p && document.referrer) {
+    let h = '';
+    try { h = new URL(document.referrer).hostname; } catch (e) {}
+    if (!h || h.endsWith(location.hostname)) src = 'direct';
+    else if (/google\.|naver\.|daum\.|bing\.|yahoo\.|zum\.|duckduckgo\./.test(h)) src = 'search';
+    else if (/youtube\.|youtu\.be/.test(h)) src = 'yt';
+    else if (/instagram\.|facebook\./.test(h)) src = 'ig';
+    else if (/raise-lotto\./.test(h)) src = 'lt';
+    else if (/raise-lucky\./.test(h)) src = 'fx';
+    else src = 'other';
+  }
+  try { sessionStorage.setItem('aa_vsrc', src); } catch (e) {}
+  return src;
+}
+function sendVisit() {
+  if (OPERATOR || /(?:^|;\s*)aa_nt=1/.test(document.cookie) || navigator.webdriver) return;
+  try { fetch('/api/visit', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({src: visitSrc()}), keepalive: true}).catch(() => {}); } catch (e) {}
+}
+sendVisit();
+window.addEventListener('hashchange', sendVisit);
 route();
 }
 window.addEventListener('hashchange', () => { if (typeof pickBar === 'function') pickBar(); });

@@ -1097,3 +1097,15 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .bd-v2 .bd-head{margin-bottom:0}
 .bd-v2 .bd-r{grid-template-columns:170px minmax(0,1fr)}@media (max-width:420px){.bd-v2 .bd-r{grid-template-columns:minmax(0,1fr)}}
 .bd-v2 .bd-bar i{font-style:normal}@media (max-width:600px){.bd-v2 .bd-bar .sm i{display:none}}
+/* 회원 관리: 회원 사이트 방문 (12/2) */
+.vs-box{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0 4px;background:light-dark(#f7faf8,#16201a)}
+.vs-box h2{font-size:17px;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.vs-box h2 small{font-size:12px;font-weight:400}
+.vs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}
+.vs-k{background:light-dark(#fff,#1b1f1c);border:1px solid var(--line);border-left:4px solid #f5c518;border-radius:10px;padding:8px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.vs-k span{font-size:13px}.vs-k b{font-size:26px;line-height:1.15}.vs-k small{font-size:12px;color:var(--mute);white-space:nowrap}
+.vs-k .kdelta{font-size:11px;vertical-align:1em}
+.vs-src{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.vs-row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:13px}
+.vs-row i{height:10px;border-radius:5px;background:light-dark(#e6ebe8,#2a332e);overflow:hidden}.vs-row i b{display:block;height:100%;background:#0d5c35}
+.vs-row .num{text-align:right;color:var(--mute)}
+.nw{white-space:nowrap}
