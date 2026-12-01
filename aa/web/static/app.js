@@ -697,6 +697,27 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
       sub: `<span class="kday"><span class="nw">어제 ${was.toFixed(1)}%</span><span class="nw">${tod.length ? `오늘 ${th}/${tod.length} 적중` : '오늘 경기 없음'}</span></span>`};
   };
   const d1 = delta('hit_1x2', p1, h1), d2 = delta('hit_ou', po, ho);
+  /* 이득 적중 전날 대비: 오늘 경기를 빼고 다시 센 값과 비교 (% 등락 + 손익 변화) */
+  let yn = 0, yh = 0, ypl = 0, tn = 0, th5 = 0;
+  done.forEach(m => {
+    const sc = String(m.result.score || '').match(/(\d+)\s*[-:]\s*(\d+)/);
+    if (!sc) return;
+    const a = +sc[1], b = +sc[2], line = parseFloat(m.line) || 2.5, tod = isToday(m);
+    (m.value_alerts || []).forEach(k => {
+      const win = {home: a > b, draw: a === b, away: a < b, over: a + b > line, under: a + b < line}[k];
+      if (win === undefined) return;
+      const o = parseFloat((m.odds || {})[k]) || 0;
+      if (tod) { tn++; if (win) th5++; return; }
+      yn++; if (win) yh++; ypl += win ? (o - 1) * UNIT : -UNIT;
+    });
+  });
+  let d5 = {badge: '', sub: ''};
+  if (yn && vn) {
+    const dd = Math.round((vh / vn - yh / yn) * 1000) / 10, cls = dd > 0 ? 'up' : dd < 0 ? 'dn' : 'eq';
+    const dpl = Math.round(vpl - ypl), pcls = dpl > 0 ? 'up' : dpl < 0 ? 'dn' : 'eq';
+    d5 = {badge: `<span class="kdelta ${cls}">${dd > 0 ? '▲' : dd < 0 ? '▼' : '―'}${Math.abs(dd).toFixed(1)}%p</span>`,
+      sub: `<span class="kday"><span class="nw">어제 ${(yh / yn * 100).toFixed(1)}%</span><span class="nw">${tn ? `오늘 ${th5}/${tn} 적중` : '오늘 경기 없음'}</span><span class="nw">손익 어제보다 <b class="kdpl ${pcls}">${dpl > 0 ? '+' : dpl < 0 ? '−' : '±'}${Math.abs(dpl).toLocaleString('ko-KR')}원</b></span></span>`};
+  }
   const card = (cls, label, num, sub) => {
     const k = {k1: '1x2', k5: 'value', k2: 'ou', k3: 'all'}[cls];   // 누르면 아래에 자세한 기록
     return k ? `<button type="button" class="kpi ${cls} kpi-btn" data-kd="${k}" aria-expanded="${kpiOpen === k}"><span class="kl">${label}<i aria-hidden="true">${kpiOpen === k ? '▴' : '▾'}</i></span><span class="kn">${num}</span><span class="ks">${sub}</span></button>`
@@ -704,7 +725,7 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
   };
   return `<div class="kpis">
     ${card('k1', '승무패 적중', `<span class="nw">${pc(h1, p1.length)}${d1.badge}</span>`, p1.length ? `${h1} / ${p1.length}경기${d1.sub}` : '결과 대기')}
-    ${card('k5', '이득 적중', pc(vh, vn), vn ? `<span class="nw">${vh} / ${vn}개</span> · <span class="nw">5,000원씩</span> <b class="nw ${vpl >= 0 ? 'plus' : ''}">${(vpl >= 0 ? '+' : '−') + Math.abs(Math.round(vpl)).toLocaleString('ko-KR')}원</b> <span class="roi ${vpl >= 0 ? 'plus' : 'minus'}">수익률 ${(vpl >= 0 ? '+' : '−') + Math.abs(vpl / (vn * UNIT) * 100).toFixed(1)}%</span>` : '결과 대기')}
+    ${card('k5', '이득 적중', `<span class="nw">${pc(vh, vn)}${d5.badge}</span>`, vn ? `<span class="nw">${vh} / ${vn}개</span> · <span class="nw">5,000원씩</span> <b class="nw ${vpl >= 0 ? 'plus' : ''}">${(vpl >= 0 ? '+' : '−') + Math.abs(Math.round(vpl)).toLocaleString('ko-KR')}원</b> <span class="roi ${vpl >= 0 ? 'plus' : 'minus'}">수익률 ${(vpl >= 0 ? '+' : '−') + Math.abs(vpl / (vn * UNIT) * 100).toFixed(1)}%</span>${d5.sub}` : '결과 대기')}
     ${card('k2', '언더/오버 적중', `<span class="nw">${pc(ho, po.length)}${d2.badge}</span>`, po.length ? `${ho} / ${po.length}경기${d2.sub}<span class="kd-lines">${[2.5, 3.5, 4.5].map(L => { const x = po.filter(m => +(m.line ?? 2.5) === L); return x.length ? `<span>${L} <b>${pc(x.filter(m => m.result.hit_ou).length, x.length)}</b></span>` : ''; }).join('')}</span>` : '결과 대기')}
     ${card('k3', '채점한 경기', done.length, '누적')}
     ${card('k4', '분석 대기', waiting, `분석 완료 ${analyzed} · 이득 ${vals}`)}
@@ -1299,9 +1320,16 @@ async function renderTeam() {
   </div></section>`;
 }
 
+/* 전날 대비 등락 배지 (12/1): now·was 는 0~1 비율. 오르면 빨간 ▲, 내리면 파란 ▼, 그대로 회색 ― */
+function dBadge(now, was, unit = '') {
+  if (now == null || was == null || isNaN(now) || isNaN(was)) return '';
+  const d = Math.round((now - was) * 1000) / 10, cls = d > 0 ? 'up' : d < 0 ? 'dn' : 'eq';
+  return `<wbr><span class="kdelta ${cls}">${d > 0 ? '▲' : d < 0 ? '▼' : '―'}${Math.abs(d).toFixed(1)}${unit}</span>`;
+}
+const rankMove = (now, was) => (!was || was === now) ? '' : `<span class="rkmv ${was > now ? 'up' : 'dn'}">${was > now ? '▲' : '▼'}${Math.abs(was - now)}</span>`;
 /* ---------- 인사평가 ---------- */
 /* 토론 전(1차) 적중률 순위: 누가 처음부터 잘 맞히는지 */
-function firstRank(d, ini) {
+function firstRank(d, ini, pin = {}) {
   const rows = d.members.map(x => ({x, i: ini[x.member_id]})).filter(o => o.i && o.i.n);
   if (!rows.length) return '';
   rows.sort((a, b) => (b.i.acc_1x2 - a.i.acc_1x2) || (b.i.acc_ou - a.i.acc_ou));
@@ -1311,12 +1339,17 @@ function firstRank(d, ini) {
   const key = o => Math.round(o.i.acc_1x2 * 1000) + ':' + Math.round(o.i.acc_ou * 1000);
   const rank = rows.map((o, k) => rows.findIndex(p => key(p) === key(o)) + 1);   /* 같은 성적은 공동 순위 */
   const tie = r => rank.filter(v => v === r).length > 1;
+  /* 어제 순위: 오늘 경기를 뺀 1차 성적으로 같은 규칙 */
+  const prow = rows.filter(o => pin[o.x.member_id]).map(o => ({id: o.x.member_id, i: pin[o.x.member_id]}))
+    .sort((a, b) => (b.i.acc_1x2 - a.i.acc_1x2) || (b.i.acc_ou - a.i.acc_ou));
+  const pkey = o => Math.round(o.i.acc_1x2 * 1000) + ':' + Math.round(o.i.acc_ou * 1000);
+  const prank = id => { const o = prow.find(p => p.id === id); return o ? prow.findIndex(p => pkey(p) === pkey(o)) + 1 : 0; };
   return `<h3 style="margin-top:18px">처음부터 누가 잘 맞히나 <span class="small mute">토론 전 1차 예측 기준</span></h3>
     <div class="fr-grid">${rows.map((o, k) => `<div class="fr-card" style="--mc:${esc(o.x.color || '#333')}">
-      <div class="fr-head"><span class="fr-rank num">${tie(rank[k]) ? '공동 ' : ''}${rank[k]}위</span><span class="who-badge sm">${esc(o.x.name)}</span>${o.x.votes === false ? '<span class="small mute">비교용</span>' : ''}</div>
+      <div class="fr-head"><span class="fr-rank num">${tie(rank[k]) ? '공동 ' : ''}${rank[k]}위${rankMove(rank[k], prank(o.x.member_id))}</span><span class="who-badge sm">${esc(o.x.name)}</span>${o.x.votes === false ? '<span class="small mute">비교용</span>' : ''}</div>
       <div class="fr-nums">
-        <div><span class="small mute">승무패</span><b class="num">${pct(o.i.acc_1x2, 0)}</b><span class="small mute num">${hit(o.i.acc_1x2, o.i.n)} / ${esc(o.i.n)}</span></div>
-        <div><span class="small mute">언더/오버</span><b class="num">${pct(o.i.acc_ou, 0)}</b><span class="small mute num">${hit(o.i.acc_ou, o.i.n)} / ${esc(o.i.n)}</span></div>
+        <div><span class="small mute">승무패</span><b class="num nw">${pct(o.i.acc_1x2, 0)}${dBadge(o.i.acc_1x2, (pin[o.x.member_id] || {}).acc_1x2)}</b><span class="small mute num">${hit(o.i.acc_1x2, o.i.n)} / ${esc(o.i.n)}</span></div>
+        <div><span class="small mute">언더/오버</span><b class="num nw">${pct(o.i.acc_ou, 0)}${dBadge(o.i.acc_ou, (pin[o.x.member_id] || {}).acc_ou)}</b><span class="small mute num">${hit(o.i.acc_ou, o.i.n)} / ${esc(o.i.n)}</span></div>
       </div>
       <div class="small mute">토론 후 변화 · 승무패 <b class="num">${pp(o.x.acc_1x2 - o.i.acc_1x2)}</b> · 언오버 <b class="num">${pp(o.x.acc_ou - o.i.acc_ou)}</b></div>
     </div>`).join('')}</div>
@@ -1334,15 +1367,17 @@ async function renderRecord() {
     <p class="lead mute">경기가 끝나면 모든 예측을 자동으로 채점합니다. <b>1차</b>는 혼자 처음 낸 분석, <b>최종</b>은 토론 뒤 고친 분석입니다. ${esc(r.min_samples)}경기 이상 채점된 분석가는 성적에 따라 투표 비중이 바뀝니다 (호구형은 투표 안 하는 비교용). 모의 실행은 빠집니다.</p>
     ${r.departments.map(d => {
       const ini = Object.fromEntries((d.members_initial || []).map(x => [x.member_id, x]));
+      const pin = Object.fromEntries((d.members_initial_prev || []).map(x => [x.member_id, x]));
+      const pfin = Object.fromEntries((d.members_prev || []).map(x => [x.member_id, x]));
       const cell = (x, k) => x ? pct(x[k], 0) : '-';
       return `<div class="sec"><h2>${esc(d.department)}</h2>
       <h3 style="margin-top:14px">전체 경기</h3>${cstat(d.company, '전체')}
-      ${firstRank(d, ini)}
+      ${firstRank(d, ini, pin)}
       <h3 style="margin-top:18px">분석가별 적중률</h3>
       ${d.members.length ? `<div class="scroll"><table class="stack rec"><thead><tr><th>분석가</th><th class="r">채점 경기</th><th class="r">승무패<br>1차 → 최종</th><th class="r">언더/오버<br>1차 → 최종</th><th class="r">가능성 오차</th><th class="r">5,000원당 손익</th><th class="r">투표 비중</th></tr></thead><tbody>
         ${d.members.map(x => { const i = ini[x.member_id]; return `<tr style="--mc:${esc(x.color || '#333')}"><td data-l="분석가"><span class="who-badge sm">${esc(x.name)}</span></td><td data-l="채점 경기" class="r num">${esc(x.n)}</td>
-          <td data-l="승무패 1차→최종" class="r num">${cell(i, 'acc_1x2')} → <b>${pct(x.acc_1x2, 0)}</b></td>
-          <td data-l="언오버 1차→최종" class="r num">${cell(i, 'acc_ou')} → <b>${pct(x.acc_ou, 0)}</b></td>
+          <td data-l="승무패 1차→최종" class="r num nw"><span class="nw">${cell(i, 'acc_1x2')} → <b>${pct(x.acc_1x2, 0)}</b>${dBadge(x.acc_1x2, (pfin[x.member_id] || {}).acc_1x2)}</span></td>
+          <td data-l="언오버 1차→최종" class="r num nw"><span class="nw">${cell(i, 'acc_ou')} → <b>${pct(x.acc_ou, 0)}</b>${dBadge(x.acc_ou, (pfin[x.member_id] || {}).acc_ou)}</span></td>
           <td data-l="가능성 오차" class="r num">${x.brier_1x2.toFixed(3)}</td><td data-l="5,000원당 손익" class="r num">${won(x.roi_1x2)}</td>
           <td data-l="투표 비중" class="r num">${x.votes === false ? '<span class="mute">투표 안 함</span>' : x.weight.toFixed(2)}</td></tr>`; }).join('')}
       </tbody></table></div><p class="small mute">1차 → 최종: 혼자 판단했을 때와 토론 뒤의 적중률입니다. 토론으로 나아졌는지 볼 수 있습니다. 가능성 오차(브라이어 점수)는 낮을수록 잘 맞힌 것입니다.</p>`
@@ -1367,15 +1402,21 @@ async function renderPicks() {
   const rkey = m => Math.round(rate(m) * 1000) + ':' + Math.round(rate2(m) * 1000);
   const rankOf = m => mem.findIndex(x => rkey(x) === rkey(m)) + 1, tied = m => mem.filter(x => rkey(x) === rkey(m)).length > 1;
   const col = (m, i) => (ppl[m.id] && ppl[m.id].color) || PAL[i % PAL.length];
+  /* 전날 대비 (12/1): d.prev = 오늘 경기를 뺀 분석가별 n·hit·ou. 어제 순위도 같은 규칙으로 */
+  const PV = d.prev || {};
+  const pr = m => PV[m.id] && PV[m.id].n ? PV[m.id] : null;
+  const pmem = mem.filter(pr).sort((a, b) => (pr(b).hit / pr(b).n - pr(a).hit / pr(a).n) || (pr(b).ou / pr(b).n - pr(a).ou / pr(a).n));
+  const pkey = m => Math.round(pr(m).hit / pr(m).n * 1000) + ':' + Math.round(pr(m).ou / pr(m).n * 1000);
+  const prankOf = m => pr(m) ? pmem.findIndex(x => pkey(x) === pkey(m)) + 1 : 0;
   const pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
   const LAB = {home: '홈 승', draw: '무', away: '원정 승'};
   const oc = (m, k) => m.pick[k] ? `<div class="ap-oc"><span>${LAB[k]} 픽</span><b class="num">${pc(m.pick_hit[k], m.pick[k])}</b><small class="num">${m.pick_hit[k]}/${m.pick[k]}</small></div>`
     : `<div class="ap-oc mute"><span>${LAB[k]} 픽</span><b>-</b><small>고른 적 없음</small></div>`;
   const cards = mem.map((m, i) => { const [ty, ds] = PERSONA[m.id] || ['', '']; return `<article class="ap-card" style="--c:${esc(col(m, i))}">
-    <div class="ap-h"><span class="avatar">${esc(m.name.slice(0, 1))}</span><div><h3>${esc(m.name)}</h3><span class="ap-ty">${esc(ty)}</span></div>${m.n ? `<span class="ap-rk num">${tied(m) ? '공동 ' : ''}${rankOf(m)}위</span>` : ''}</div>
+    <div class="ap-h"><span class="avatar">${esc(m.name.slice(0, 1))}</span><div><h3>${esc(m.name)}</h3><span class="ap-ty">${esc(ty)}</span></div>${m.n ? `<span class="ap-rk num">${tied(m) ? '공동 ' : ''}${rankOf(m)}위${rankMove(rankOf(m), prankOf(m))}</span>` : ''}</div>
     <p class="ap-ds">${esc(ds)}</p>
-    <div class="ap-big"><div><span>승무패 적중률</span><b class="num">${pc(m.hit, m.n)}</b><small class="num">${m.hit} / ${m.n}경기</small></div>
-      <div><span>언더·오버 적중률</span><b class="num">${pc(m.ou, m.n)}</b><small class="num">${m.ou} / ${m.n}경기</small></div></div>
+    <div class="ap-big"><div><span>승무패 적중률</span><b class="num nw">${pc(m.hit, m.n)}${pr(m) && m.n ? dBadge(m.hit / m.n, pr(m).hit / pr(m).n) : ''}</b><small class="num">${m.hit} / ${m.n}경기</small></div>
+      <div><span>언더·오버 적중률</span><b class="num nw">${pc(m.ou, m.n)}${pr(m) && m.n ? dBadge(m.ou / m.n, pr(m).ou / pr(m).n) : ''}</b><small class="num">${m.ou} / ${m.n}경기</small></div></div>
     <div class="ap-ocs">${oc(m, 'home')}${oc(m, 'draw')}${oc(m, 'away')}</div>
     <div class="ap-fav"><span>강팀(시장 1순위) 고른 비율</span><div class="ap-fb"><i style="width:${pc(m.fav, m.fav_n)}"></i></div><b class="num">${pc(m.fav, m.fav_n)}</b></div></article>`; }).join('');
   const now = Date.now();

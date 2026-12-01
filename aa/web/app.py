@@ -367,7 +367,13 @@ def create_app(company: Company) -> Flask:
                         s["color"] = cur[s["member_id"]].color
                 return rows
 
+            # 전날 대비 (12/1): 오늘(한국 시간) 킥오프한 경기를 뺀 '어제 마감' 성적
+            from datetime import datetime, timedelta, timezone
+            today = (datetime.now(timezone.utc) + timedelta(hours=9)).strftime("%Y-%m-%d")
+            before = {r[0] for r in lg.db.execute("SELECT match_id FROM decisions WHERE kickoff < ?", (today,)).fetchall()}
             out.append({"department": d.name, "company": lg.company_stats(d.id),
+                        "members_prev": mark(lg.member_stats(d.id, ids=before)),
+                        "members_initial_prev": mark(lg.member_stats(d.id, stage="initial", ids=before)),
                         "company_mine": lg.company_stats(d.id, ids=mine),
                         "members": mark(lg.member_stats(d.id)),                      # 토론 후 최종
                         "members_initial": mark(lg.member_stats(d.id, stage="initial")),  # 혼자 처음 낸 1차 분석

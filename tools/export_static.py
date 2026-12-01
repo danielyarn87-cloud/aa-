@@ -76,7 +76,7 @@ def match_slug(home: str, away: str, kickoff: str) -> str:
     return re.sub(r"[^0-9A-Za-z가-힣]+", "-", raw).strip("-")
 
 
-def build_picks(matches: list, details: dict) -> dict:
+def build_picks(matches: list, details: dict, _prev: bool = False) -> dict:
     """회원용 '분석가 픽': 분석가마다 한 경기씩 채점한 적중률(승무패·언오버·고른 결과별)과
     시장 1순위(배당이 가장 낮은 쪽)를 고른 비율, 그리고 다가오는 경기의 분석가별 최종 선택. 돈·배당 숫자는 넣지 않는다."""
     stats, names, upcoming = {}, {}, []
@@ -123,7 +123,16 @@ def build_picks(matches: list, details: dict) -> dict:
                                                         "fp": first.get(x["member_id"], {}).get("pick_1x2"), "fou": first.get(x["member_id"], {}).get("pick_ou")}
                                        for x in d.get("final") or []}})
     upcoming.sort(key=lambda u: u.get("kickoff_iso") or u["kickoff"])
-    return {"members": [{"id": k, "name": names[k], **v} for k, v in stats.items()], "upcoming": upcoming}
+    return {"members": [{"id": k, "name": names[k], **v} for k, v in stats.items()], "upcoming": upcoming,
+            "prev": _picks_prev(matches, details) if not _prev else None}
+
+
+def _picks_prev(matches: list, details: dict) -> dict:
+    """전날 대비 (12/1): 오늘(한국 시간) 킥오프한 경기를 빼고 다시 센 분석가별 n·hit·ou"""
+    from datetime import datetime, timedelta, timezone
+    today = (datetime.now(timezone.utc) + timedelta(hours=9)).strftime("%Y-%m-%d")
+    p = build_picks([m for m in matches if str(m.get("kickoff", ""))[:10] < today], details, _prev=True)
+    return {x["id"]: {"n": x["n"], "hit": x["hit"], "ou": x["ou"]} for x in p["members"]}
 
 
 def export(out: Path, company_path: Path = ROOT / "company.yaml") -> Path:
