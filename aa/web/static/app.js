@@ -1764,7 +1764,59 @@ async function renderAdmin() {
    여기서는 리그를 고르고, 영상을 미리 보고 내려받고, 유튜브 제목·설명을 복사한다. */
 const krNames = it => krOf(it).map(k => k.name);
 /* 제목: '홈 vs 원정'은 그대로 둔다 (회원 사이트가 이 부분으로 경기를 찾음). 한국 선수 팀이면 앞에 이름 */
-const shortTitle = it => { const k = krNames(it); return `${k.length ? '🇰🇷 ' + k.join('·') + ' 소속팀 | ' : ''}${it.home} vs ${it.away} 승부 예측 | RAISE #shorts`; };
+const shortTitleOld = it => { const k = krNames(it); return `${k.length ? '🇰🇷 ' + k.join('·') + ' 소속팀 | ' : ''}${it.home} vs ${it.away} 승부 예측 | RAISE #shorts`; };
+/* 12/1 사장님: 12/3 경기부터 제목·설명을 경기마다 다르게. 한국 선수 팀 경기는 더 강조. 빅매치·일반 경기도 각각 다른 문구 묶음.
+   같은 경기는 몇 번 복사해도 같은 문구(경기 id로 고름). 제목의 '홈 vs 원정'은 절대 바꾸지 않는다(회원 사이트가 이걸로 경기를 찾음). */
+const COPY_FROM = '2026-12-03';
+const newCopy = it => String(it.kickoff || '').slice(0, 10) >= COPY_FROM;
+const cHash = (str, salt = '') => { let h = 2166136261; for (const c of String(str) + salt) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+const pickC = (arr, it, salt) => arr[cHash(it.id || it.home + it.away, salt) % arr.length];
+const isBigMatch = it => { const bh = popIs(it.home, POP_BIG) || popIs(it.home, POP_KR), ba = popIs(it.away, POP_BIG) || popIs(it.away, POP_KR); return (bh && ba) || [1, 4].includes(+it.league_id); };
+const copyKind = it => krOf(it).length ? 'kr' : isBigMatch(it) ? 'big' : 'normal';
+const krWho = it => krOf(it).map(k => k.name).join('·');
+const krTeams = it => krOf(it).map(k => `${k.name}(${k.team})`).join(' · ');
+const lgShort = it => String(it.league || '').split(' - ')[0].replace(/ (Regular Season|League Phase|Group Stage).*$/, '');
+const T_POOL = {
+  kr: [
+    it => `🇰🇷 ${krWho(it)} 소속팀 경기 | ${it.home} vs ${it.away} 승부 예측 #shorts`,
+    it => `🇰🇷 코리안리거 ${krWho(it)}의 팀은? ${it.home} vs ${it.away} 분석가 4명 예측 #shorts`,
+    it => `${krWho(it)} 팬이라면 꼭 🇰🇷 ${it.home} vs ${it.away} 누가 이길까? #shorts`,
+    it => `🔥 ${krWho(it)} 소속팀 출격 ${it.home} vs ${it.away} 미리 보기 | RAISE #shorts`,
+    it => `🇰🇷 ${krWho(it)} 응원하는 날! ${it.home} vs ${it.away} 승부 예측 #shorts`,
+  ],
+  big: [
+    it => `⚡ 빅매치 ${it.home} vs ${it.away} 승자는? 분석가 4명의 예측 #shorts`,
+    it => `🔥 ${it.home} vs ${it.away} 결과 미리 보기 | RAISE #shorts`,
+    it => `${lgShort(it)} 빅매치! ${it.home} vs ${it.away} 누가 웃을까? #shorts`,
+    it => `놓치면 안 될 경기 ⚽ ${it.home} vs ${it.away} 승부 예측 #shorts`,
+  ],
+  normal: [
+    it => `${it.home} vs ${it.away} 승부 예측 | RAISE #shorts`,
+    it => `⚽ ${it.home} vs ${it.away} 어디가 이길까? 분석가 4명의 선택 #shorts`,
+    it => `${lgShort(it)} ${it.home} vs ${it.away} 미리 보기 | 승무패·언더오버 #shorts`,
+    it => `18초 요약 ⚽ ${it.home} vs ${it.away} 승부 예측 #shorts`,
+    it => `이번 경기 ${it.home} vs ${it.away} 누가 이길까? | RAISE #shorts`,
+  ],
+};
+const D_LEAD = {
+  kr: [
+    it => `🇰🇷 ${krTeams(it)} 소속팀 경기예요!\n코리안리거를 응원하면서 분석가 4명의 예측도 확인해 보세요.`,
+    it => `🇰🇷 오늘의 코리안리거: ${krTeams(it)}\n분석가 4명은 이 경기를 어떻게 봤을까요?`,
+    it => `🇰🇷 ${krWho(it)} 소속팀 경기 놓치지 마세요!\n처음 판단과 토론 뒤 최종 선택까지 18초에 담았어요.`,
+  ],
+  big: [
+    it => `⚡ 이번 라운드 빅매치!\n분석가 4명이 따로 분석하고 토론해서 낸 예측이에요.`,
+    it => `🔥 모두가 기다린 경기, ${it.home} vs ${it.away}\n승무패와 언더·오버 예측을 한눈에 보세요.`,
+    it => `⚽ 결과가 궁금한 그 경기!\n분석가들의 처음 판단이 토론 뒤 어떻게 바뀌었는지도 담았어요.`,
+  ],
+  normal: [
+    it => `⚽ 분석가 4명이 따로 분석하고 토론해서 낸 예측이에요.`,
+    it => `⚽ 승무패와 언더·오버, 18초 만에 확인하세요.`,
+    it => `⚽ 이 경기, 분석가들은 처음에 어떻게 봤고 최종엔 뭘 골랐을까요?`,
+    it => `⚽ 경기 전에 미리 보는 RAISE 분석가 예측이에요.`,
+  ],
+};
+const shortTitle = it => newCopy(it) ? pickC(T_POOL[copyKind(it)], it, 't')(it) : shortTitleOld(it);
 /* 경기 분석 페이지 주소 (tools/export_static.py match_slug 와 같은 규칙, 한글은 %인코딩 → 설명란에서 끊기지 않게) */
 const shortUrl = it => 'https://raise-fulltime.com/yt/' + encodeURIComponent(`${it.home}-vs-${it.away}-${(it.kickoff || '').slice(0, 10)}`.replace(/[^0-9A-Za-z가-힣]+/g, '-').replace(/^-+|-+$/g, ''));
 const DOMESTIC = /K리그|J1|J2|A리그|AFC/;
@@ -1783,8 +1835,19 @@ const ytTagList = it => {
   const lg = String(it.league || '');
   return [...new Set([...k.map(x => x.name), ...k.map(x => x.name + ' 경기'), ...k.map(x => x.team), it.home, it.away, `${it.home} ${it.away}`, lg, DOMESTIC.test(lg) ? '국내축구' : '해외축구', '축구 예측', '승부 예측', 'RAISE', '레이즈풀타임', '레이즈 풀타임'].filter(Boolean))].join(', ');
 };
-const shortDesc = it => `${krNames(it).length ? '🇰🇷 ' + krOf(it).map(k => `${k.name}(${k.team})`).join(' · ') + '\n' : ''}${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`;
-const instaCap = it => `${krNames(it).length ? '🇰🇷 ' + krNames(it).join('·') + ' 소속팀 경기\n' : ''}${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n🔗 분석 전체는 프로필 링크에서\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
+const shortDescOld = it => `${krNames(it).length ? '🇰🇷 ' + krOf(it).map(k => `${k.name}(${k.team})`).join(' · ') + '\n' : ''}${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`;
+const instaCapOld = it => `${krNames(it).length ? '🇰🇷 ' + krNames(it).join('·') + ' 소속팀 경기\n' : ''}${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n🔗 분석 전체는 프로필 링크에서\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
+const shortDesc = it => newCopy(it)
+  ? `${pickC(D_LEAD[copyKind(it)], it, 'd')(it)}\n\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n👉 경기 분석 전체 보기 ${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`
+  : shortDescOld(it);
+const IG_END = ['🔗 분석 전체는 프로필 링크에서', '🔗 자세한 분석은 프로필 링크 확인!', '🔗 분석가 4명의 토론 내용은 프로필 링크에서'];
+const instaCap = it => {
+  if (!newCopy(it)) return instaCapOld(it);
+  const k = copyKind(it);
+  const head = k === 'kr' ? pickC([`🇰🇷 ${krWho(it)} 소속팀 경기!`, `🇰🇷 코리안리거 ${krWho(it)} 응원하는 날`, `🇰🇷 ${krWho(it)} 팬 모여라`], it, 'ih')
+    : k === 'big' ? pickC(['⚡ 이번 라운드 빅매치', '🔥 놓치면 안 될 경기', '⚽ 모두가 기다린 맞대결'], it, 'ih') : pickC(['⚽ 경기 전 미리 보기', '⚽ 이 경기 누가 이길까?', '⚽ 분석가 4명의 선택은?'], it, 'ih');
+  return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}${pickC(IG_END, it, 'ie')}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
+};
 /* 쇼츠 추천 순위 (11/28): 유튜브 리서치에서 본 검색 수요 기준. 국가대표 > 한국 선수 팀 > 빅클럽 맞대결·챔스 > K리그 인기 팀.
    점수만 매기고 고르는 건 운영자가 한다. 이미 채널에 올린 경기는 순위에서 뺀다. */
 const POP_LEAGUE = {1: 60, 4: 45, 2: 40, 39: 35, 292: 30, 140: 25, 78: 20, 135: 20, 3: 18, 848: 12, 61: 15, 293: 12, 253: 12, 98: 10, 40: 8, 88: 6, 99: 5, 188: 5};
@@ -1858,7 +1921,7 @@ async function renderShorts() {
     <p class="lead mute">고른 리그의 분석 끝난 경기(킥오프 3일 안)를 세로 영상으로 자동으로 만들어요. 분석이 실행될 때마다 새로 만들어지고, 킥오프가 지나면 목록에서 빠져요.</p>
     ${topHtml}
     <div class="panel"><h2>영상 <span class="small mute">${items.length}개 · 만든 시각 ${esc((S.index && S.index.made_at) || '-')}</span></h2>
-      ${items.length ? Object.keys(byDay).sort().map(d => `<h3 class="sh-day">${esc(d.slice(5).replace('-', '/'))} (${wd(d)})</h3><ul class="sh-list">${byDay[d].map(it => row(it, idx++)).join('')}</ul>`).join('')
+      ${items.length ? Object.keys(byDay).sort().map((d, di) => `<div class="sh-dayblk d${di % 2}"><h3 class="sh-day">${esc(d.slice(5).replace('-', '/'))} (${wd(d)})</h3><ul class="sh-list">${byDay[d].map(it => row(it, idx++)).join('')}</ul></div>`).join('')
         : '<p class="mute">아직 만든 영상이 없어요. 다음 분석이 끝나면 여기에 올라와요.</p>'}
     </div>
     <details class="panel"><summary><b>쇼츠 만들 리그</b> <span class="small mute">${picked.size}개 선택</span></summary>

@@ -1074,3 +1074,5 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .cd-acc-i{display:flex;align-items:center;gap:8px;background:#f7f6f1;border-radius:10px;padding:6px 10px;flex:1 1 180px}
 .cd-acc-p{font-size:22px;font-weight:900;white-space:nowrap}.cd-acc-i small{color:#666;white-space:nowrap}.cd-acc .plus{color:#15803d;font-weight:800}.cd-acc .minus{color:#b91c1c;font-weight:800}
 .cd-acc-i{flex-wrap:wrap;row-gap:2px;min-width:0}.cd-acc-i small{flex:1 1 100%}
+/* 쇼츠 목록 날짜별 격일 배경 (12/1: 연노랑·연파랑) */
+.sh-dayblk{border-radius:14px;padding:6px 12px 10px;margin:10px 0}.sh-dayblk.d0{background:#FFF8D6}.sh-dayblk.d1{background:#E3EEFB}.sh-dayblk .sh-day{margin-top:6px}
