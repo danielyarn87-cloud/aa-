@@ -1058,3 +1058,14 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .cd-cb:not(.mix):not(.off),.cd-cb:not(.mix):not(.off) h3,.cd-cb:not(.mix):not(.off) ul,.cd-cb:not(.mix):not(.off) li,.cd-cb:not(.mix):not(.off) b,.cd-cb:not(.mix):not(.off) small{color:#FFD54A}
 .cd-cb:not(.mix):not(.off) .cd-nums div{background:rgba(255,213,74,.12)}
 .cd-how{background:#0d5c35;color:#FFD54A;border-left:4px solid #f5c518;border-radius:8px}.cd-how b{color:#fff}
+/* 등급 표시 (12/1) */
+.cd-gline{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}.cd-gline .cd-pick{margin-top:0}
+.cd-gr{display:inline-block;font-size:13px;font-weight:900;padding:3px 10px;border-radius:6px;white-space:nowrap;vertical-align:middle;line-height:1.4}
+.cd-gr.g1{background:#0d5c35;color:#FFD54A;border:1.5px solid #f5c518}
+.cd-gr.g2{background:#fff;color:#0d5c35;border:1.5px solid #0d5c35}
+.cd-gr.g3{background:#FFD54A;color:#c8102e;border:1px solid #e0b400}
+.cd-cb li .cd-gr{font-size:11px;padding:0 6px}
+/* 등급 색 (12/1 사장님): 1등급 노랑·빨강, 2등급 파랑·흰, 3등급 회색·검정 */
+.cd-gr.g1{background:#FFD54A;color:#c8102e;border:1px solid #e0b400}
+.cd-gr.g2{background:#2563eb;color:#fff;border:1px solid #1d4ed8}
+.cd-gr.g3{background:#d1d5db;color:#111;border:1px solid #9ca3af}
