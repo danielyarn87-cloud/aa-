@@ -157,6 +157,7 @@ def export(out: Path, company_path: Path = ROOT / "company.yaml") -> Path:
     for mid, d in details.items():
         _write(out / "api" / "matches" / f"{mid}.json", d)
     _write(out / "api" / "slugs.json", slugs)
+    (out / "rss.xml").write_text(build_rss(matches["matches"], details), encoding="utf-8")   # 네이버 서치어드바이저 RSS 제출용
     _write(out / "api" / "picks.json", build_picks(matches["matches"], details))
     _write(out / "api" / "company.json", c.get("/api/company").get_json())
     _write(out / "api" / "record.json", c.get("/api/record").get_json())
@@ -188,6 +189,60 @@ def export(out: Path, company_path: Path = ROOT / "company.yaml") -> Path:
     # Cloudflare Pages: JSON 은 늘 새로 받도록
     (out / "_headers").write_text("/api/*\n  Cache-Control: no-cache\n/\n  Cache-Control: no-cache\n/index.html\n  Cache-Control: no-cache\n/static/*\n  Cache-Control: no-cache\n/fortune/*\n  Cache-Control: no-cache\n/lotto/*\n  Cache-Control: no-cache\n", encoding="utf-8")
     return out
+
+
+
+def build_rss(matches: list, details: dict, limit: int = 50) -> str:
+    """새로 분석한 경기 최대 50개를 RSS 로 (네이버 서치어드바이저에 제출, 새 글을 빨리 수집해 가게).
+    회원 사이트 표현 규칙: 'AI'·배당·배팅 단어를 쓰지 않는다."""
+    from datetime import datetime
+    from email.utils import format_datetime
+    from html import escape
+    from urllib.parse import quote
+    origin = "https://raise-fulltime.com"
+    side = {"home": "승", "draw": "무", "away": "승"}
+
+    def when(t: str):
+        try:
+            return datetime.strptime(str(t).replace(" KST", "") + " +0900", "%Y-%m-%d %H:%M %z")
+        except ValueError:
+            return None
+
+    items = []
+    for m in matches:
+        d = details.get(m["id"])
+        if not d or not m.get("slug"):
+            continue
+        at = when(d.get("analyzed_at")) or when(m["kickoff"])
+        if not at:
+            continue
+        items.append((at, m))
+    items.sort(key=lambda x: x[0], reverse=True)
+    out = []
+    for at, m in items[:limit]:
+        p = m.get("probs") or {}
+        pick = m.get("pick_1x2")
+        who = {"home": f"{m['home']} 승", "draw": "무승부", "away": f"{m['away']} 승"}.get(pick, "")
+        ou = m.get("pick_ou")
+        line = m.get("line") or 2.5
+        ou_txt = ""
+        if ou in ("over", "under"):
+            op = m.get("over_prob") or 0.5
+            ou_txt = f" · {line}골 {'오버' if ou == 'over' else '언더'} {round((op if ou == 'over' else 1 - op) * 100)}%"
+        league = m.get("league_name") or m.get("league") or ""
+        title = f"{m['home']} vs {m['away']} 분석 · {league}"
+        desc = (f"{m['kickoff']} · {m['home']} {side['home']} {round((p.get('home') or 0) * 100)}% · "
+                f"무 {round((p.get('draw') or 0) * 100)}% · {m['away']} {side['away']} {round((p.get('away') or 0) * 100)}%"
+                f"{ou_txt}. 분석가 4명의 최종 선택: {who}. 예측은 참고용이에요.")
+        link = f"{origin}/match/{quote(m['slug'])}"
+        out.append(f"<item><title>{escape(title)}</title><link>{link}</link><guid isPermaLink=\"true\">{link}</guid>"
+                   f"<pubDate>{format_datetime(at)}</pubDate><category>{escape(league)}</category>"
+                   f"<description>{escape(desc)}</description></item>")
+    now = format_datetime(items[0][0]) if items else ""
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            f"<title>RAISE 스포츠 분석</title><link>{origin}/</link>"
+            "<description>분석가 4명이 각자 분석하고 토론해서 내는 축구 경기 승무패·언더오버 예측</description>"
+            f"<language>ko</language><lastBuildDate>{now}</lastBuildDate>" + "".join(out) + "</channel></rss>\n")
 
 
 if __name__ == "__main__":
