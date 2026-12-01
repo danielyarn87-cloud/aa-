@@ -12,9 +12,9 @@
   "away_en": "AS Roma",
   "odds": {
     "line": 2.5,
-    "home": 4.63,
-    "best_home": 5.0,
-    "draw": 4.02,
+    "home": 4.64,
+    "best_home": 5.1,
+    "draw": 4.01,
     "best_draw": 4.3,
     "away": 1.68,
     "best_away": 1.78,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.03,

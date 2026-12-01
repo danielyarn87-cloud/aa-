@@ -14,21 +14,21 @@
     "line": 2.5,
     "home": 2.11,
     "best_home": 2.25,
-    "draw": 3.49,
+    "draw": 3.5,
     "best_draw": 3.75,
-    "away": 3.17,
-    "best_away": 3.4,
-    "over": 1.64,
-    "best_over": 1.7,
-    "under": 2.18,
-    "best_under": 2.29,
+    "away": 3.22,
+    "best_away": 3.45,
+    "over": 1.66,
+    "best_over": 1.74,
+    "under": 2.16,
+    "best_under": 2.28,
     "totals": {
       "2.5": {
-        "over": 1.64,
-        "under": 2.18
+        "over": 1.66,
+        "under": 2.16
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
     "event_id": "a6702828a0bbc145fc7bbe318f0896a5",
     "sport": "soccer_usa_mls"
   },
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.11,

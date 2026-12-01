@@ -12,11 +12,11 @@
   "away_en": "Yokohama F. Marinos",
   "odds": {
     "line": 2.5,
-    "home": 2.15,
+    "home": 2.16,
     "best_home": 2.24,
-    "draw": 3.43,
+    "draw": 3.47,
     "best_draw": 3.73,
-    "away": 2.92,
+    "away": 2.89,
     "best_away": 3.11,
     "over": 1.63,
     "best_over": 1.67,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.15,

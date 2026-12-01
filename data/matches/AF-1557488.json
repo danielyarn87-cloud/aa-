@@ -12,12 +12,12 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 2.17,
-    "best_home": 2.28,
-    "draw": 3.57,
-    "best_draw": 3.8,
-    "away": 3.17,
-    "best_away": 3.4,
+    "home": 2.16,
+    "best_home": 2.25,
+    "draw": 3.56,
+    "best_draw": 3.75,
+    "away": 3.19,
+    "best_away": 3.45,
     "over": 1.68,
     "best_over": 1.76,
     "under": 2.15,
@@ -83,7 +83,7 @@
       "L. Dunk (Injury)",
       "M. O'Riley (Ankle Injury)",
       "L. Vuskovic (Ankle Injury)",
-      "M. Wieffer (Injury)"
+      "M. Wieffer (Ankle Injury)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.42,

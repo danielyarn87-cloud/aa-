@@ -12,11 +12,11 @@
   "away_en": "Wrexham",
   "odds": {
     "line": 2.5,
-    "home": 1.76,
+    "home": 1.72,
     "best_home": 1.88,
-    "draw": 3.69,
+    "draw": 3.56,
     "best_draw": 3.86,
-    "away": 4.08,
+    "away": 3.94,
     "best_away": 4.43,
     "over": 1.72,
     "best_over": 1.77,
@@ -28,7 +28,7 @@
         "under": 2.01
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
     "event_id": "4fe42abedc03cbb553ba2ed8d9983b29",
     "sport": "soccer_efl_champ"
   },
@@ -95,7 +95,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

@@ -12,20 +12,20 @@
   "away_en": "PSV Eindhoven",
   "odds": {
     "line": 3.5,
-    "home": 2.69,
+    "home": 2.68,
     "best_home": 2.83,
-    "draw": 3.84,
+    "draw": 3.83,
     "best_draw": 4.2,
-    "away": 2.2,
-    "best_away": 2.38,
+    "away": 2.22,
+    "best_away": 2.35,
     "over": 1.84,
     "best_over": 1.92,
-    "under": 1.9,
+    "under": 1.89,
     "best_under": 1.95,
     "totals": {
       "3.5": {
         "over": 1.84,
-        "under": 1.9
+        "under": 1.89
       },
       "2.5": {
         "over": 1.33,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.02,

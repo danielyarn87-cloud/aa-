@@ -12,12 +12,12 @@
   "away_en": "Fulham",
   "odds": {
     "line": 2.5,
-    "home": 1.71,
+    "home": 1.72,
     "best_home": 1.8,
-    "draw": 3.87,
+    "draw": 3.85,
     "best_draw": 4.04,
-    "away": 4.67,
-    "best_away": 5.3,
+    "away": 4.65,
+    "best_away": 5.2,
     "over": 1.74,
     "best_over": 1.82,
     "under": 2.07,
@@ -63,13 +63,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "M. Mudryk (Ankle Injury)",
+      "Savio (Muscle Injury)",
+      "X. Simons (Knee Injury - ACL)",
+      "M. Tel (Achilles Tendon Injury)"
+    ],
+    "home_doubtful": [
+      "T. Adarabioyo (Calf Injury)",
+      "L. Bergvall (Illness)"
+    ],
+    "away_absent": [
+      "J. Andersen (Injury)",
+      "O. Bobb (Groin Injury)",
+      "B. Lecomte (Achilles Tendon Injury)",
+      "E. Smith Rowe (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Tottenham Hotspur Stadium",
@@ -98,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.82,

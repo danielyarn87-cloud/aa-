@@ -12,12 +12,12 @@
   "away_en": "Espanyol",
   "odds": {
     "line": 2.5,
-    "home": 1.89,
-    "best_home": 1.97,
-    "draw": 3.46,
+    "home": 1.92,
+    "best_home": 2.06,
+    "draw": 3.45,
     "best_draw": 3.7,
-    "away": 4.06,
-    "best_away": 4.3,
+    "away": 3.99,
+    "best_away": 4.25,
     "over": 2.02,
     "best_over": 2.12,
     "under": 1.78,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.9,

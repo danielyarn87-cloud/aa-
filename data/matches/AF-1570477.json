@@ -12,20 +12,20 @@
   "away_en": "Valencia",
   "odds": {
     "line": 2.5,
-    "home": 2.39,
-    "best_home": 2.5,
-    "draw": 2.99,
+    "home": 2.42,
+    "best_home": 2.6,
+    "draw": 2.98,
     "best_draw": 3.16,
-    "away": 3.23,
-    "best_away": 3.45,
-    "over": 2.55,
-    "best_over": 2.65,
-    "under": 1.5,
+    "away": 3.18,
+    "best_away": 3.38,
+    "over": 2.57,
+    "best_over": 2.69,
+    "under": 1.49,
     "best_under": 1.53,
     "totals": {
       "2.5": {
-        "over": 2.55,
-        "under": 1.5
+        "over": 2.57,
+        "under": 1.49
       }
     },
     "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 3곳 북메이커)",
@@ -89,8 +89,8 @@
     "2024-03-09 발렌시아 1-0 헤타페"
   ],
   "schedule": {
-    "home_prev": "2026-11-27 UEFA Europa Conference League",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-01 La Liga",
+    "home_days_rest": 5,
     "away_prev": "2026-11-29 La Liga",
     "away_days_rest": 7
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.35,

@@ -12,14 +12,14 @@
   "away_en": "Manchester United",
   "odds": {
     "line": 3.5,
-    "home": 2.29,
+    "home": 2.3,
     "best_home": 2.4,
-    "draw": 3.81,
+    "draw": 3.78,
     "best_draw": 4.0,
     "away": 2.8,
     "best_away": 2.98,
     "over": 2.19,
-    "best_over": 2.32,
+    "best_over": 2.3,
     "under": 1.65,
     "best_under": 1.75,
     "totals": {
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 08:35 KST",
+  "collected_at": "2026-12-01 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.57,
