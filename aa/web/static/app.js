@@ -1970,9 +1970,29 @@ async function renderShorts() {
       <ol class="sh-rank">${ranked.map(x => `<li><a href="#shrow${x.i}"><span class="sh-rk-t"><span class="num">${esc((x.it.kickoff || '').slice(5, 16).replace('-', '/'))}</span> <b><span class="nw">${esc(x.it.home)}</span> vs <span class="nw">${esc(x.it.away)}</span></b></span>
         <span class="sh-rk-w">${[esc(x.it.league), ...x.why.filter(w => w !== x.it.league).map(esc)].map(w => `<span>${w}</span>`).join('')}</span></a></li>`).join('')}</ol>
       <p class="small mute">누르면 아래 그 경기로 이동해요. 하루 3~4개 고르는 걸 추천해요.</p></div>` : '';
+  /* 주간 성적표 (12/1): 매주 월요일 10시 자동. 최신 1개를 맨 위에, 지난 주는 접어서 */
+  const WK = S.weekly || [];
+  const wkRow = (w, j) => `<li class="sh-row wk-row" id="wkrow${j}">
+      <div class="sh-info"><span class="sh-meta"><span class="wk-badge">주간</span><span>${esc(w.range)}</span></span>
+        <b class="sh-teams">지난주 ${esc(w.n)}경기 · 승무패 <span class="num">${(w.h1 / Math.max(w.n, 1) * 100).toFixed(1)}%</span>${w.best ? ` · BEST DAY <span class="num">${esc(w.best.date.slice(5).replace('-', '/'))}</span>` : ''}</b>
+        <span class="sh-st ok">만든 시각 ${esc((w.made_at || '').slice(5, 16))}${(w.carry || []).length ? ` · 결과 대기 ${w.carry.length}경기는 다음 주로` : ''}</span></div>
+      <div class="sh-act">
+        <button type="button" class="btn ghost" data-wplay="${j}">미리보기</button>
+        <a class="btn" href="/api/shorts/file/${encodeURIComponent(w.file)}" download>🎬 영상 받기 <span class="num small">${(w.bytes / 1048576).toFixed(1)}MB</span></a>
+        <a class="btn ghost" href="/api/shorts/file/${encodeURIComponent(w.thumb)}" download>🖼 썸네일 받기</a>
+        <button type="button" class="btn ghost" data-wcopy="${j}">유튜브 글 복사</button>
+        <button type="button" class="btn ghost" data-winsta="${j}">인스타 글 복사</button>
+        <button type="button" class="btn ghost" data-wtags="${j}">태그 복사</button>
+      </div>
+      <div class="sh-video" id="wkv${j}" hidden></div></li>`;
+  const wkHtml = WK.length ? `<div class="panel wk-panel"><h2>📊 주간 성적표 <span class="small mute">매주 월요일 10시 자동 · 지난주 월 09:00 ~ 이번 주 월 08:00 경기</span></h2>
+      <ul class="sh-list">${wkRow(WK[0], 0)}</ul>
+      ${WK.length > 1 ? `<details><summary class="small">지난 성적표 ${WK.length - 1}개</summary><ul class="sh-list">${WK.slice(1).map((w, j) => wkRow(w, j + 1)).join('')}</ul></details>` : ''}</div>`
+    : `<div class="panel wk-panel"><h2>📊 주간 성적표</h2><p class="small mute">매주 월요일 10시에 지난주 성적표 영상이 여기에 올라와요.</p></div>`;
   let idx = 0;
   view.innerHTML = `<section class="band"><div class="wrap"><h1>쇼츠</h1>
     <p class="lead mute">고른 리그의 분석 끝난 경기(킥오프 3일 안)를 세로 영상으로 자동으로 만들어요. 분석이 실행될 때마다 새로 만들어지고, 킥오프가 지나면 목록에서 빠져요.</p>
+    ${wkHtml}
     ${topHtml}
     <div class="panel"><h2>영상 <span class="small mute">${items.length}개 · 만든 시각 ${esc((S.index && S.index.made_at) || '-')}</span></h2>
       ${items.length ? Object.keys(byDay).sort().map((d, di) => `<div class="sh-dayblk d${di % 2}"><h3 class="sh-day">${esc(d.slice(5).replace('-', '/'))} (${wd(d)})</h3><ul class="sh-list">${byDay[d].map(it => row(it, idx++)).join('')}</ul></div>`).join('')
@@ -2012,6 +2032,15 @@ async function renderShorts() {
   view.querySelectorAll('[data-insta]').forEach(b => b.onclick = async () => {
     try { await navigator.clipboard.writeText(instaCap(items[+b.dataset.insta])); toast('인스타 릴스 글을 복사했어요.'); }
     catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); }
+  });
+  const wcp = async (txt, msg) => { try { await navigator.clipboard.writeText(txt); toast(msg); } catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); } };
+  view.querySelectorAll('[data-wcopy]').forEach(b => b.onclick = () => { const w = WK[+b.dataset.wcopy]; wcp(w.title + '\n\n' + w.desc, '유튜브 제목과 설명을 복사했어요. 첫 줄이 제목이에요.'); });
+  view.querySelectorAll('[data-winsta]').forEach(b => b.onclick = () => wcp(WK[+b.dataset.winsta].insta, '인스타 글을 복사했어요.'));
+  view.querySelectorAll('[data-wtags]').forEach(b => b.onclick = () => wcp(WK[+b.dataset.wtags].tags, '태그를 복사했어요.'));
+  view.querySelectorAll('[data-wplay]').forEach(b => b.onclick = () => {
+    const j = +b.dataset.wplay, box = document.getElementById('wkv' + j);
+    if (box.hidden) { box.innerHTML = `<video controls playsinline preload="metadata" src="/api/shorts/file/${encodeURIComponent(WK[j].file)}"></video>`; box.hidden = false; b.textContent = '닫기'; }
+    else { box.innerHTML = ''; box.hidden = true; b.textContent = '미리보기'; }
   });
   view.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => {
     const it = items[+b.dataset.copy];

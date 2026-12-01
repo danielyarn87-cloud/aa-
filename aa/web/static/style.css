@@ -1088,3 +1088,4 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .ap-big b .kdelta,.fr-nums b .kdelta{display:inline;font-size:11px}.ap-big b.nw,.fr-nums b.nw{white-space:normal}
 .rec td .kdelta{font-size:10.5px;vertical-align:.5em}
 .rkmv{font-size:10.5px;font-weight:800;margin-left:4px;padding:0 4px;border-radius:6px;background:#fff;vertical-align:.1em}.rkmv.up{color:#C62828}.rkmv.dn{color:#1565C0}
+.wk-panel{border:2px solid #f5c518;background:#FFFBEA}.wk-badge{background:#0d5c35;color:#f5c518;font-weight:800;font-size:12px;padding:1px 8px;border-radius:999px}

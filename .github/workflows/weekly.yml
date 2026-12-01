@@ -1,0 +1,52 @@
+# 주간 성적표 쇼츠: 매주 월요일 10시(KST). 지난주 월 09:00 ~ 이번 주 월 08:00 에 킥오프한 경기 채점 결과를 영상으로.
+# 'shorts' 브랜치의 weekly/ 폴더에 올리고, 운영자 '쇼츠' 화면 맨 위에 보인다. Claude 비용 없음.
+name: 주간 성적표 쇼츠
+
+on:
+  schedule:
+    - cron: "7 1 * * 1"   # 월요일 01:07 UTC = 10:07 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts            # '쇼츠 만들기'와 같은 브랜치를 쓰므로 차례대로
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 설치 (한글 글꼴·ffmpeg)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk ffmpeg >/dev/null
+          pip install -q -r requirements.txt pillow
+
+      - name: 지금 쇼츠 가져오기
+        run: |
+          mkdir -p /tmp/shorts
+          if git fetch -q --depth 1 origin shorts; then git archive FETCH_HEAD | tar -x -C /tmp/shorts; fi
+
+      - name: 주간 성적표 만들기
+        run: python tools/make_weekly.py /tmp/shorts
+
+      - name: shorts 브랜치에 올리기 (기록 1개만 유지)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/shorts
+          git init -q -b shorts
+          git add -A
+          git -c user.name="aa-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "주간 성적표 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" shorts

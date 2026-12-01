@@ -47,6 +47,18 @@ export async function onRequestGet({ env, params }) {
     const name = String(parts[1]);
     if (!/^[A-Z]{1,5}-\d{1,12}-[0-9a-f]{6,40}(-t\d{1,3})?\.(mp4|jpg)$/.test(name)) return new Response("Not Found", { status: 404 });
     const jpg = name.endsWith(".jpg");
+    if (name.startsWith("WEEK-")) {   // 주간 성적표 (shorts 브랜치 weekly/ 폴더)
+      const r = await fetch(raw(env, "shorts", "weekly/" + name), { cf: { cacheTtl: 300 } });
+      if (!r.ok) return new Response("주간 성적표 파일이 없어요. 쇼츠 화면을 새로고침해 주세요.", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8" } });
+      const nice = `주간 성적표 ${name.slice(5, 13)}` + (jpg ? " - 썸네일 그림.jpg" : " - 영상(업로드용).mp4");
+      return new Response(r.body, {
+        headers: {
+          "Content-Type": jpg ? "image/jpeg" : "video/mp4",
+          "Content-Disposition": `attachment; filename="raise-weekly.${jpg ? "jpg" : "mp4"}"; filename*=UTF-8''${encodeURIComponent(nice)}`,
+          "Cache-Control": "private, max-age=300",
+        },
+      });
+    }
     const idx = await readJson(raw(env, "shorts", "index.json"));
     const id = name.replace(/-[0-9a-f]{6,40}(-t\d+)?\.(mp4|jpg)$/, "");
     const it = idx && (idx.items || []).find((x) => x.id === id);
@@ -67,8 +79,9 @@ export async function onRequestGet({ env, params }) {
       },
     });
   }
-  const [index, cfg] = await Promise.all([readJson(raw(env, "shorts", "index.json")), readJson(raw(env, "main", "data/shorts.json"))]);
-  return json({ index: index || { items: [] }, leagues: (cfg && cfg.leagues) || [] });
+  const [index, cfg, weekly] = await Promise.all([readJson(raw(env, "shorts", "index.json")), readJson(raw(env, "main", "data/shorts.json")),
+    readJson(raw(env, "shorts", "weekly/index.json"))]);
+  return json({ index: index || { items: [] }, leagues: (cfg && cfg.leagues) || [], weekly: (weekly && weekly.items) || [] });
 }
 
 export async function onRequestPost({ request, env, params }) {
