@@ -1089,3 +1089,11 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .rec td .kdelta{font-size:10.5px;vertical-align:.5em}
 .rkmv{font-size:10.5px;font-weight:800;margin-left:4px;padding:0 4px;border-radius:6px;background:#fff;vertical-align:.1em}.rkmv.up{color:#C62828}.rkmv.dn{color:#1565C0}
 .wk-panel{border:2px solid #f5c518;background:#FFFBEA}.wk-badge{background:#0d5c35;color:#f5c518;font-weight:800;font-size:12px;padding:1px 8px;border-radius:999px}
+/* 유력 팀 4칸 (12/1): 선 없이 칸마다 연한 회색 상자, 예상 % 와 등락 셋 */
+.bd-v2 .bd-r{border-top:0;background:light-dark(#f4f5f3,#1f2421);border-radius:10px;padding:8px 10px;margin-top:8px}
+.bd-v2 .bd-hot{background:light-dark(#fef6d8,#3a3000);margin:8px 0 0}
+.bd-v2 .bd-e{display:flex;flex-wrap:wrap;gap:2px 10px}.bd-dd{display:flex;flex-wrap:wrap;gap:2px 8px}
+.bd-dd b{font-weight:700}.bd-dd .up{color:#C62828}.bd-dd .dn{color:#1565C0}.bd-dd .eq{color:var(--mute)}
+.bd-v2 .bd-head{margin-bottom:0}
+.bd-v2 .bd-r{grid-template-columns:170px minmax(0,1fr)}@media (max-width:420px){.bd-v2 .bd-r{grid-template-columns:minmax(0,1fr)}}
+.bd-v2 .bd-bar i{font-style:normal}@media (max-width:600px){.bd-v2 .bd-bar .sm i{display:none}}

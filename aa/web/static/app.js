@@ -505,39 +505,38 @@ async function leagueReqOp() {
 /* ---------- 누적 적중률 카드 → 자세히 보기 (운영자 화면) ---------- */
 /* 확률 구간별 실제 결과 (11/28): 가장 유력한 팀(홈 또는 원정)의 확률 구간마다 실제 홈 승·무·원정 승 비율을 막대 하나로.
    막대 밑에 '예상'(그 구간 경기들의 평균 확률). 지켜보는 구간은 노란 칸 + 진행도, 10경기 미만은 흐리게. */
-const BAND_WATCH = {key: 'home60', goal: 40, what: '무승부'};   /* 11/28부터: 홈 60%대에서 무승부가 예상보다 많은지 */
+const BAND_WATCH = {key: 'fav60', goal: 40, what: '무승부'};   /* 11/28부터 관찰: (12/1 묶음 변경) 유력 팀 60%대에서 무승부가 예상보다 많은지 */
+/* 가장 유력한 팀이 실제로 이겼나 (12/1 A안): 홈·원정을 합쳐 '유력 팀' 확률 10% 단위 4칸, 예상 % 와 등락을 셋 다 표시 */
 function bandHtml(list, member = false) {
   const outcome = m => { const g = goalsOf(m); return g ? (g[0] > g[1] ? 'home' : g[0] < g[1] ? 'away' : 'draw') : null; };
   const rows = list.filter(m => m.probs && outcome(m));
-  const side = m => (m.probs.home >= m.probs.away ? 'home' : 'away');
-  const bands = [['home', 0.5, 0.6], ['home', 0.6, 0.7], ['away', 0.5, 0.6], ['away', 0.6, 0.7]];
-  const more = [['home', 0.4, 0.5], ['home', 0.7, 1.01], ['away', 0.4, 0.5], ['away', 0.7, 1.01]];
+  const fav = m => (m.probs.home >= m.probs.away ? 'home' : 'away'), opp = m => (fav(m) === 'home' ? 'away' : 'home');
+  const res = m => { const o = outcome(m); return o === 'draw' ? 'draw' : o === fav(m) ? 'fav' : 'opp'; };
+  const pf = (m, k) => k === 'fav' ? m.probs[fav(m)] : k === 'opp' ? m.probs[opp(m)] : (m.probs.draw || 0);
+  const bands = [[0, 0.5, '유력 팀 40%대 이하', 'fav40'], [0.5, 0.6, '유력 팀 50%대', 'fav50'], [0.6, 0.7, '유력 팀 60%대', 'fav60'], [0.7, 1.01, '유력 팀 70% 이상', 'fav70']];
   const pc0 = x => Math.round(x * 100);
-  const one = ([sd, lo, hi]) => {
-    const g = rows.filter(m => side(m) === sd && m.probs[sd] >= lo && m.probs[sd] < hi), n = g.length;
-    const key = sd + Math.round(lo * 100), watch = !member && BAND_WATCH.key === key;   /* 회원 화면에는 '관찰 중' 같은 내부 표시 없음 */
-    const name = `${sd === 'home' ? '홈' : '원정'} ${hi > 1 ? '70% 이상' : Math.round(lo * 100) + '%대'}`;
+  const LB = {fav: '유력 승', draw: '무', opp: '상대 승'};
+  const one = ([lo, hi, name, key]) => {
+    const g = rows.filter(m => m.probs[fav(m)] >= lo && m.probs[fav(m)] < hi), n = g.length;
+    const watch = !member && BAND_WATCH.key === key;   /* 회원 화면에는 '관찰 중' 같은 내부 표시 없음 */
     if (!n) return watch ? `<div class="bd-r bd-hot"><div class="bd-l">${name}<small>0경기</small></div><div class="bd-e">아직 결과 없음</div></div>` : '';
-    const real = k => g.filter(m => outcome(m) === k).length / n, exp = k => g.reduce((a, m) => a + (m.probs[k] || 0), 0) / n;
-    const seg = (k, cls, label) => { const v = pc0(real(k)); return v ? `<span class="${cls}" style="width:${v}%">${v >= 9 ? (label && v >= 18 ? `<em>${label}&nbsp;</em>` : '') + v + '%' : ''}</span>` : ''; };
-    const diffs = ['home', 'draw', 'away'].map(k => [k, pc0(real(k)) - pc0(exp(k))]);
-    const big = diffs.filter(([, d]) => Math.abs(d) >= 10).map(([k, d]) => `${{home: '홈 승', draw: '무승부', away: '원정 승'}[k]} ${d > 0 ? '▲' : '▼'}${Math.abs(d)}%p`);
-    let note = `예상 ${pc0(exp('home'))} · ${pc0(exp('draw'))} · ${pc0(exp('away'))}`;
-    if (big.length && n >= 10) note += ` → ${big.join(', ')}`;
+    const real = k => g.filter(m => res(m) === k).length / n, exp = k => g.reduce((a, m) => a + pf(m, k), 0) / n;
+    const seg = (k, cls) => { const v = pc0(real(k)); return v ? `<span class="${cls}${v < 12 ? ' sm' : ''}" style="width:${v}%">${v >= 8 ? `<i>${v}%</i>` : ''}</span>` : ''; };
+    const dd = k => { const d = pc0(real(k)) - pc0(exp(k)); return `<span class="nw">${LB[k]} <b class="${d > 0 ? 'up' : d < 0 ? 'dn' : 'eq'}">${d > 0 ? '▲' : d < 0 ? '▼' : '―'}${Math.abs(d)}%p</b></span>`; };
+    const note = `<span class="nw">예상 ${pc0(exp('fav'))}% · ${pc0(exp('draw'))}% · ${pc0(exp('opp'))}%</span><span class="bd-dd">${dd('fav')}${dd('draw')}${dd('opp')}</span>`;
     let tag = '', sub = `${n}경기`;
     if (watch) {
-      const dd = pc0(real('draw')) - pc0(exp('draw'));
-      tag = n >= BAND_WATCH.goal ? `<span class="bd-tag">${dd >= 10 ? '패턴 확인됨' : '우연이었음'}</span>` : '<span class="bd-tag">관찰 중</span>';
+      const d0 = pc0(real('draw')) - pc0(exp('draw'));
+      tag = n >= BAND_WATCH.goal ? `<span class="bd-tag">${d0 >= 10 ? '패턴 확인됨' : '우연이었음'}</span>` : '<span class="bd-tag">관찰 중</span>';
       sub = `${n} / ${BAND_WATCH.goal}경기`;
     }
     return `<div class="bd-r${watch ? ' bd-hot' : ''}${n < 10 ? ' bd-few' : ''}"><div class="bd-l">${name}${tag}<small>${sub}${n < 10 ? ' · 적음' : ''}</small></div>
-      <div class="bd-bar" role="img" aria-label="${name} 실제 홈 승 ${pc0(real('home'))}%, 무 ${pc0(real('draw'))}%, 원정 승 ${pc0(real('away'))}%">${seg('home', 'h')}${seg('draw', 'd', '무')}${seg('away', 'a')}</div>
+      <div class="bd-bar" role="img" aria-label="${name} 실제 유력 팀 승 ${pc0(real('fav'))}%, 무 ${pc0(real('draw'))}%, 상대 팀 승 ${pc0(real('opp'))}%">${seg('fav', 'h')}${seg('draw', 'd')}${seg('opp', 'a')}</div>
       <div class="bd-e">${note}</div></div>`;
   };
   if (!rows.length) return '';
-  return `<div class="bd-box${member ? ' bd-mem' : ''}"><div class="bd-head"><b>가장 유력한 팀이 실제로 이겼나</b>${member ? `<span class="bd-sub">결과 나온 ${rows.length}경기 · 우리 확률이 실제와 얼마나 맞았는지</span>` : ''}<span class="bd-key"><i class="h"></i>홈 승 <i class="d"></i>무 <i class="a"></i>원정 승</span></div>
-    ${bands.map(one).join('')}
-    <details class="bd-more"><summary>40%대 · 70% 이상 구간 보기</summary>${more.map(one).join('') || '<p class="small mute">아직 없음</p>'}</details></div>`;
+  return `<div class="bd-box bd-v2${member ? ' bd-mem' : ''}"><div class="bd-head"><b>가장 유력한 팀이 실제로 이겼나</b><span class="bd-sub">결과 나온 ${rows.length}경기 · 우리 확률이 실제와 얼마나 맞았는지</span><span class="bd-key"><i class="h"></i>유력 팀 승<i class="d"></i>무<i class="a"></i>상대 팀 승</span></div>
+    ${bands.map(one).join('')}</div>`;
 }
 let KPI_DONE = [], kpiOpen = null, kpiAll = false, kdSort = 'n';   // kdSort: 리그별 정렬 n=경기 많은 순, rate=적중률 높은 순 (11/30)
 const PK = {home: '홈 승', draw: '무', away: '원정 승', over: '오버', under: '언더'};
