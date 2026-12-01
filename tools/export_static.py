@@ -134,6 +134,7 @@ def export(out: Path, company_path: Path = ROOT / "company.yaml") -> Path:
     static = ROOT / "aa" / "web" / "static"
     shutil.copytree(static, out / "static", ignore=shutil.ignore_patterns("index.html"))
     shutil.copy(static / "manifest.webmanifest", out / "manifest.webmanifest")
+    shutil.copy(static / "favicon.ico", out / "favicon.ico")   # 검색엔진(네이버 등)이 /favicon.ico 를 찾는다
 
     matches = c.get("/api/matches").get_json()
     details = {}
