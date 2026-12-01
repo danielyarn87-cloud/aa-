@@ -254,7 +254,11 @@ def copy_text(D) -> dict:
     p1 = D["h1"] / max(D["n"], 1) * 100
     bd = f"BEST DAY {bd_label(D)} 적중률 {D['best']['h'] / D['best']['n'] * 100:.1f}%" if D["best"] else ""
     top = D["rank"][0] if D["rank"] else None
-    title = f"지난주 {D['n']}경기 예측 성적표 | 승무패 {p1:.1f}% 적중 | RAISE #shorts"
+    # 제목 (12/1 운영자 요청): 평균 대신 BEST DAY 적중률을 앞세움
+    if D["best"]:
+        title = f"[RAISE] 지난주{D['range']} {D['n']}경기 예측 성적표 최고 적중률 {D['best']['h'] / D['best']['n'] * 100:.1f}% !! #shorts"
+    else:
+        title = f"[RAISE] 지난주{D['range']} {D['n']}경기 예측 성적표 #shorts"
     url = "https://raise-fulltime.com/yt"
     lines = [f"📊 RAISE 주간 성적표 ({D['range']})", "",
              f"⚽ 예측한 경기 {D['n']}개 · {D['leagues']}개 리그",
