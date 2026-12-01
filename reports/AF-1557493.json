@@ -7,15 +7,15 @@
     "home": "리버풀",
     "away": "선덜랜드",
     "odds": {
-      "line": 2.5,
+      "line": 3.5,
       "home": 1.32,
       "best_home": 1.38,
       "draw": 5.45,
       "best_draw": 6.4,
       "away": 8.71,
       "best_away": 10.0,
-      "over": 1.5,
-      "under": 2.47,
+      "over": 2.36,
+      "under": 1.59,
       "totals": {
         "2.5": {
           "over": 1.5,
@@ -183,28 +183,28 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "over",
+      "pick": "under",
       "share": 1.0,
-      "tally": "3:0",
+      "tally": "0:3",
       "probs": {
-        "over": 0.5320368437113044,
-        "under": 0.46796315628869556
+        "over": 0.33734561457043477,
+        "under": 0.6626543854295652
       },
       "market_probs": {
-        "over": 0.6221662468513854,
-        "under": 0.3778337531486146
+        "over": 0.4025316455696203,
+        "under": 0.5974683544303797
       },
       "edges": {
-        "over": -0.2019447344330434,
-        "under": 0.15586899603307813
+        "over": -0.20386434961377398,
+        "under": 0.05362047283300875
       },
-      "value_pick": false,
+      "value_pick": true,
       "value_alerts": [
         "under"
       ],
       "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9954095490892825,
       "park_field": 0.9997244937772224,
@@ -224,8 +224,8 @@
         "away": 0.19
       },
       "pick_1x2": "home",
-      "over_prob": 0.52,
-      "pick_ou": "over",
+      "over_prob": 0.29,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "기초 득점 모델의 예상 득점은 리버풀 1.76 : 선덜랜드 0.94이고, 리버풀 승리 가능성은 56.7%입니다. 리그 평균 쪽으로 보정한 시즌 득실에서도 리버풀 홈 득점 1.39, 실점 1.08이고 선덜랜드 원정 득점 1.08, 실점 1.99로 격차가 큽니다. 선덜랜드의 원정 실점이 많아 리버풀의 득점 기대를 받쳐 줍니다.",
@@ -259,8 +259,8 @@
         "away": 0.16
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "선덜랜드는 수비와 중원 결장자가 많습니다. 목록상 사비 시몬스가 아닌 그라니트 자카(Xhaka, 종아리), 디아라(Diarra), 발라드(Ballard, 수비), 문들(Mundle)이 빠지고 뫼니에(Meunier)는 퇴장 징계입니다. 원정 6경기에서 경기당 2.2실점을 했고 0승 2무 4패입니다. 뒷선과 중원이 얇은 팀이 안필드에서 버티기는 어렵습니다.",
@@ -293,8 +293,8 @@
         "away": 0.16
       },
       "pick_1x2": "home",
-      "over_prob": 0.56,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "시장은 리버풀 승리를 71.7%로 보는데, 이 배당이면 리버풀이 70% 넘게 이겨야 본전입니다. 그런데 리버풀은 학포, 에키티케, 브래들리, 레오니 등 주요 선수가 빠져 있고 흐라벤베르흐도 불투명합니다. 득점 모델은 56.7%를 줬고, 저는 둘 사이인 62%로 봤습니다. 시장이 조금 비싸게 매겨 놓았다고 판단합니다.",
@@ -327,8 +327,8 @@
         "away": 0.21
       },
       "pick_1x2": "home",
-      "over_prob": 0.6,
-      "pick_ou": "over",
+      "over_prob": 0.38,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "리버풀은 순위 4위(22점)로 선덜랜드 18위(9점)보다 훨씬 위에 있고, 홈 6경기 성적이 2승2무2패라 크게 강하지는 않지만 홈에서 경기당 1.3골을 넣고 1.0골을 내줬습니다.",
@@ -366,8 +366,8 @@
         "away": 0.19
       },
       "pick_1x2": "home",
-      "over_prob": 0.52,
-      "pick_ou": "over",
+      "over_prob": 0.29,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "득점 모델 예상 득점은 리버풀 1.76 대 선덜랜드 0.94이고, 선덜랜드의 원정 실점은 보정 후 경기당 1.99골로 리버풀의 득점을 받쳐 줍니다.",
@@ -399,8 +399,8 @@
         "away": 0.17
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "선덜랜드는 자카, 디아라, 발라드가 빠지고 뫼니에는 징계라 중원과 뒷선이 얇습니다. 원정 6경기에서 경기당 2.2실점, 0승 2무 4패입니다.",
@@ -432,8 +432,8 @@
         "away": 0.15
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "시장은 리버풀 승리를 71.7%로 보지만 리버풀 공격 핵심 4~5명이 빠져 있어 그만큼의 가능성은 과해 보입니다. 그래도 선덜랜드 원정 성적(0승 2무 4패, 경기당 2.2실점)이 너무 나빠 리버풀 승리를 가장 높게 봅니다.",
@@ -466,8 +466,8 @@
         "away": 0.19
       },
       "pick_1x2": "home",
-      "over_prob": 0.58,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "리버풀은 4위(22점)이고 선덜랜드는 18위(9점)로 순위 차이가 큽니다.",
@@ -498,7 +498,7 @@
       "draw": 0.23348623941297347,
       "away": 0.19952669094173806
     },
-    "over_prob": 0.5077337648723077,
+    "over_prob": 0.28713149706063895,
     "lambdas": [
       1.7630638162093173,
       0.94248499594485
@@ -512,8 +512,8 @@
       "away": 0.10873524615066042
     },
     "ou": {
-      "over": 0.6221662468513854,
-      "under": 0.3778337531486146
+      "over": 0.4025316455696203,
+      "under": 0.5974683544303797
     },
     "margin_1x2": 0.05587255867962426
   },
@@ -545,6 +545,12 @@
         "event_id": "9629fcc970336d106d144eaa25cec853",
         "sport": "soccer_epl"
       }
+    }
+  ],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
     }
   ]
 }
