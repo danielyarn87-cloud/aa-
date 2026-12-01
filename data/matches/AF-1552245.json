@@ -12,20 +12,20 @@
   "away_en": "Excelsior",
   "odds": {
     "line": 2.5,
-    "home": 2.24,
+    "home": 2.31,
     "best_home": 2.43,
-    "draw": 3.34,
+    "draw": 3.47,
     "best_draw": 3.75,
-    "away": 2.65,
+    "away": 2.75,
     "best_away": 2.9,
     "over": 1.61,
     "best_over": 1.67,
-    "under": 2.2,
+    "under": 2.21,
     "best_under": 2.26,
     "totals": {
       "2.5": {
         "over": 1.61,
-        "under": 2.2
+        "under": 2.21
       },
       "3.5": {
         "over": 2.53,
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Eredivisie",
     "home_days_rest": 7,
-    "away_prev": "2026-11-29 Eredivisie",
-    "away_days_rest": 8
+    "away_prev": "2026-12-02 KNVB Beker",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.22,

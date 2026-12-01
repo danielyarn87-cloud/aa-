@@ -12,27 +12,23 @@
   "away_en": "Leeds",
   "odds": {
     "line": 2.5,
-    "home": 1.61,
+    "home": 1.63,
     "best_home": 1.7,
-    "draw": 4.25,
-    "best_draw": 4.5,
-    "away": 4.97,
-    "best_away": 5.5,
-    "over": 1.59,
-    "best_over": 1.66,
-    "under": 2.31,
+    "draw": 4.2,
+    "best_draw": 4.4,
+    "away": 4.91,
+    "best_away": 5.3,
+    "over": 1.61,
+    "best_over": 1.7,
+    "under": 2.3,
     "best_under": 2.42,
     "totals": {
       "2.5": {
-        "over": 1.59,
-        "under": 2.31
-      },
-      "3.5": {
-        "over": 2.3,
-        "under": 1.55
+        "over": 1.61,
+        "under": 2.3
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
     "event_id": "10abd18165c999264777913e42c9f96c",
     "sport": "soccer_epl"
   },
@@ -70,7 +66,9 @@
     "home_absent": [
       "A. Semenyo (Knee Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "R. Cherki (Coach's Decision)"
+    ],
     "away_absent": [
       "J. Bogle (Yellow Cards)",
       "M. Joseph (Knee Injury)"
@@ -107,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.55,

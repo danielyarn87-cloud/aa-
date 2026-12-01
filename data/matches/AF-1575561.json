@@ -12,19 +12,19 @@
   "away_en": "FC Porto",
   "odds": {
     "line": 2.5,
-    "home": 7.06,
-    "best_home": 8.4,
-    "draw": 4.13,
+    "home": 7.1,
+    "best_home": 8.6,
+    "draw": 4.14,
     "best_draw": 4.4,
     "away": 1.42,
     "best_away": 1.49,
-    "over": 1.93,
+    "over": 1.92,
     "best_over": 1.97,
     "under": 1.8,
     "best_under": 1.91,
     "totals": {
       "2.5": {
-        "over": 1.93,
+        "over": 1.92,
         "under": 1.8
       }
     },
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.267,
-    "away_goals": 1.352
+    "home_goals": 1.29,
+    "away_goals": 1.336
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.422,
-      "xg_against": 1.117,
+      "xg_for": 1.43,
+      "xg_against": 1.112,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.984,
-      "xg_against": 0.756,
+      "xg_for": 1.979,
+      "xg_against": 0.763,
       "raw_goals_for": 2.3,
       "raw_goals_against": 0.5,
       "played": 6,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 6.62,

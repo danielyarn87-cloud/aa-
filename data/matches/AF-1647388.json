@@ -12,23 +12,23 @@
   "away_en": "FC Seoul",
   "odds": {
     "line": 2.5,
-    "home": 2.35,
+    "home": 2.27,
     "best_home": 2.5,
-    "draw": 3.16,
-    "best_draw": 3.41,
-    "away": 2.7,
-    "best_away": 2.97,
-    "over": 1.94,
-    "best_over": 1.99,
-    "under": 1.77,
+    "draw": 3.21,
+    "best_draw": 3.4,
+    "away": 2.67,
+    "best_away": 2.95,
+    "over": 1.92,
+    "best_over": 1.98,
+    "under": 1.78,
     "best_under": 1.85,
     "totals": {
       "2.5": {
-        "over": 1.94,
-        "under": 1.77
+        "over": 1.92,
+        "under": 1.78
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 13곳 북메이커)",
     "event_id": "215eae1339cce61b89b72ce4c487fc4c",
     "sport": "soccer_korea_kleague1"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.39,

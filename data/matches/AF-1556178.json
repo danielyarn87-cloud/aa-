@@ -12,11 +12,11 @@
   "away_en": "Nagoya Grampus",
   "odds": {
     "line": 2.5,
-    "home": 2.06,
+    "home": 2.08,
     "best_home": 2.22,
     "draw": 3.5,
     "best_draw": 3.71,
-    "away": 3.07,
+    "away": 3.03,
     "best_away": 3.35,
     "over": 1.62,
     "best_over": 1.69,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.15,

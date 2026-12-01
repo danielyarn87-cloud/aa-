@@ -14,28 +14,28 @@
     "line": 2.5,
     "home": 2.04,
     "best_home": 2.14,
-    "draw": 3.54,
-    "best_draw": 3.73,
-    "away": 3.44,
-    "best_away": 3.62,
+    "draw": 3.52,
+    "best_draw": 3.7,
+    "away": 3.47,
+    "best_away": 3.7,
     "over": 1.9,
-    "best_over": 2.0,
-    "under": 1.89,
+    "best_over": 2.01,
+    "under": 1.88,
     "best_under": 1.96,
     "totals": {
       "2.5": {
         "over": 1.9,
-        "under": 1.89
+        "under": 1.88
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 15곳 북메이커)",
     "event_id": "b3ecf4f05571a5c613459857c9b3f7b0",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.58,
-    "away_goals": 1.377
+    "home_goals": 1.568,
+    "away_goals": 1.367
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.104,
-      "xg_against": 0.833,
+      "xg_for": 1.1,
+      "xg_against": 0.83,
       "raw_goals_for": 0.9,
       "raw_goals_against": 0.6,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.533,
-      "xg_against": 1.174,
+      "xg_for": 1.53,
+      "xg_against": 1.17,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -80,7 +80,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "오사수나 11위 16점 (4승4무6패, 득실 -10) / 엘체 19위 11점 (2승5무7패, 득실 -7)",
+  "table": "오사수나 12위 16점 (4승4무6패, 득실 -10) / 엘체 19위 11점 (2승5무7패, 득실 -7)",
   "head_to_head": [
     "2026-02-13 엘체 0-0 오사수나",
     "2025-09-25 오사수나 1-1 엘체",
@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-11-29 La Liga",
     "home_days_rest": 7,
-    "away_prev": "2026-11-29 La Liga",
-    "away_days_rest": 7
+    "away_prev": "2026-12-02 Copa del Rey",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.03,

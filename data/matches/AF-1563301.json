@@ -12,23 +12,23 @@
   "away_en": "Preston",
   "odds": {
     "line": 2.5,
-    "home": 1.61,
-    "best_home": 1.68,
+    "home": 1.62,
+    "best_home": 1.69,
     "draw": 3.97,
-    "best_draw": 4.2,
+    "best_draw": 4.25,
     "away": 4.66,
-    "best_away": 5.25,
-    "over": 1.6,
+    "best_away": 5.3,
+    "over": 1.61,
     "best_over": 1.65,
     "under": 2.2,
     "best_under": 2.25,
     "totals": {
       "2.5": {
-        "over": 1.6,
+        "over": 1.61,
         "under": 2.2
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
     "event_id": "33b6058246741e04c3989a3481a15e80",
     "sport": "soccer_efl_champ"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.66,

@@ -12,23 +12,23 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 2.16,
-    "best_home": 2.25,
-    "draw": 3.56,
-    "best_draw": 3.75,
-    "away": 3.19,
+    "home": 2.14,
+    "best_home": 2.24,
+    "draw": 3.58,
+    "best_draw": 3.85,
+    "away": 3.21,
     "best_away": 3.45,
-    "over": 1.68,
+    "over": 1.66,
     "best_over": 1.76,
-    "under": 2.15,
+    "under": 2.19,
     "best_under": 2.25,
     "totals": {
       "2.5": {
-        "over": 1.68,
-        "under": 2.15
+        "over": 1.66,
+        "under": 2.19
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
     "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
     "sport": "soccer_epl"
   },
@@ -74,14 +74,16 @@
     ],
     "away_absent": [
       "O. Boscagli (Yellow Cards)",
+      "L. Dunk (Injury)",
       "E. Ferguson (Ankle Injury)",
       "K. Mitoma (Hamstring Injury)",
+      "M. O'Riley (Ankle Injury)",
+      "S. Tzimas (Lacking Match Fitness)",
       "M. Yalcouye (Knee Injury)",
       "Z. Yohanna (Injury)"
     ],
     "away_doubtful": [
-      "L. Dunk (Injury)",
-      "M. O'Riley (Ankle Injury)",
+      "J. Hadjam (Ankle Injury)",
       "L. Vuskovic (Ankle Injury)",
       "M. Wieffer (Ankle Injury)"
     ],
@@ -116,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.42,

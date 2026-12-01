@@ -12,19 +12,19 @@
   "away_en": "West Brom",
   "odds": {
     "line": 2.5,
-    "home": 3.08,
-    "best_home": 3.29,
+    "home": 3.07,
+    "best_home": 3.25,
     "draw": 3.21,
     "best_draw": 3.4,
     "away": 2.24,
     "best_away": 2.38,
-    "over": 2.02,
-    "best_over": 2.09,
+    "over": 2.03,
+    "best_over": 2.1,
     "under": 1.72,
     "best_under": 1.8,
     "totals": {
       "2.5": {
-        "over": 2.02,
+        "over": 2.03,
         "under": 1.72
       }
     },
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.13,

@@ -12,24 +12,24 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 5.86,
-    "best_home": 6.8,
-    "draw": 5.11,
-    "best_draw": 5.5,
-    "away": 1.44,
-    "best_away": 1.5,
-    "over": 1.78,
-    "best_over": 1.87,
-    "under": 2.0,
-    "best_under": 2.1,
+    "home": 6.3,
+    "best_home": 7.0,
+    "draw": 5.4,
+    "best_draw": 5.9,
+    "away": 1.4,
+    "best_away": 1.45,
+    "over": 1.72,
+    "best_over": 1.79,
+    "under": 2.08,
+    "best_under": 2.19,
     "totals": {
       "3.5": {
-        "over": 1.78,
-        "under": 2.0
+        "over": 1.72,
+        "under": 2.08
       },
       "2.5": {
-        "over": 1.29,
-        "under": 3.52
+        "over": 1.27,
+        "under": 3.67
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.58,
-    "away_goals": 1.377
+    "home_goals": 1.568,
+    "away_goals": 1.367
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.454,
-      "xg_against": 1.533,
+      "xg_for": 1.45,
+      "xg_against": 1.53,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.6,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.813,
-      "xg_against": 1.174,
+      "xg_for": 1.81,
+      "xg_against": 1.17,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -71,16 +71,14 @@
       "J. Aramburu (Yellow Cards)",
       "A. Barrenetxea (Hamstring Injury)",
       "Y. Herrera (Foot Injury)",
-      "A. Odriozola (Knee Injury)"
+      "A. Odriozola (Knee Injury - ACL)"
     ],
-    "home_doubtful": [
-      "I. Zubeldia (Illness)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "R. Asencio (Broken Leg)",
       "J. Bellingham (Red Card)",
       "Endrick (Groin Injury)",
-      "Rodrygo (Knee Injury)"
+      "Rodrygo (Knee Injury - ACL)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -114,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.97,

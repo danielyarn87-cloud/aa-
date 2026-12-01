@@ -1,0 +1,121 @@
+{
+  "id": "AF-1635608",
+  "sport": "soccer",
+  "league": "챔피언스리그 League Stage - 6",
+  "league_id": 2,
+  "league_name": "챔피언스리그",
+  "kickoff": "2026-12-09 05:00 KST",
+  "kickoff_iso": "2026-12-09T05:00:00+09:00",
+  "home": "AEK 아테네",
+  "away": "갈라타사라이",
+  "home_en": "AEK Athens FC",
+  "away_en": "Galatasaray",
+  "odds": {
+    "line": 3.5,
+    "home": 2.49,
+    "best_home": 2.63,
+    "draw": 3.65,
+    "best_draw": 3.9,
+    "away": 2.57,
+    "best_away": 2.7,
+    "over": 2.24,
+    "best_over": 2.34,
+    "under": 1.62,
+    "best_under": 1.7,
+    "totals": {
+      "3.5": {
+        "over": 2.24,
+        "under": 1.62
+      },
+      "2.5": {
+        "over": 1.53,
+        "under": 2.5
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "event_id": "9aeb221243f84003c1857479e76c7c09",
+    "sport": "soccer_uefa_champs_league"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.133,
+    "away_goals": 1.622
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.216,
+      "xg_against": 1.311,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 1.0,
+      "played": 3,
+      "record": "2승 0무 1패",
+      "form": "WLLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.973,
+      "xg_against": 2.28,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 2.5,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "LLWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Allwyn Arena",
+  "source_ids": {
+    "api_football_fixture": 1635608,
+    "home_team": 575,
+    "away_team": 645,
+    "league": 2,
+    "season": 2026
+  },
+  "table": "AEK 아테네 31위 3점 (1승0무4패, 득실 -7) / 갈라타사라이 14위 9점 (3승0무2패, 득실 +0)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-11-30 Super League 1",
+    "home_days_rest": 9,
+    "away_prev": "2026-12-01 Süper Lig",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-02 06:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.49,
+    "draw": 3.65,
+    "away": 2.57,
+    "over": 2.24,
+    "under": 1.62,
+    "totals": {
+      "3.5": {
+        "over": 2.24,
+        "under": 1.62
+      },
+      "2.5": {
+        "over": 1.53,
+        "under": 2.5
+      }
+    },
+    "event_id": "9aeb221243f84003c1857479e76c7c09",
+    "sport": "soccer_uefa_champs_league",
+    "at": "2026-12-02 06:05 KST"
+  }
+}

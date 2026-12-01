@@ -1,0 +1,78 @@
+{
+  "id": "AF-1630005",
+  "sport": "soccer",
+  "league": "AFC챔피언스리그 엘리트 League Phase - 6",
+  "league_id": 17,
+  "league_name": "AFC챔피언스리그 엘리트",
+  "kickoff": "2026-12-09 01:00 KST",
+  "kickoff_iso": "2026-12-09T01:00:00+09:00",
+  "home": "알가라파",
+  "away": "알나스르",
+  "home_en": "Al-Gharafa",
+  "away_en": "Al-Nassr",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.848,
+    "away_goals": 1.43
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.309,
+      "xg_against": 2.258,
+      "raw_goals_for": 0.5,
+      "raw_goals_against": 3.5,
+      "played": 2,
+      "record": "0승 0무 2패",
+      "form": "LLLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.058,
+      "xg_against": 2.309,
+      "raw_goals_for": 3.0,
+      "raw_goals_against": 3.0,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "LWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Thani bin Jassim Stadium",
+  "source_ids": {
+    "api_football_fixture": 1630005,
+    "home_team": 2903,
+    "away_team": 2939,
+    "league": 17,
+    "season": 2026
+  },
+  "table": "알가라파 서아시아 16위 0점 (0승0무5패, 득실 -9) / 알나스르 서아시아 5위 9점 (3승0무1패, 득실 +3)",
+  "head_to_head": [
+    "2024-11-25 알가라파 1-3 알나스르"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-27 Stars League",
+    "home_days_rest": 11,
+    "away_prev": "2026-11-28 Pro League",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-02 06:05 KST"
+}

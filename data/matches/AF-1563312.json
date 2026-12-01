@@ -1,0 +1,119 @@
+{
+  "id": "AF-1563312",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 20",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-09 04:45 KST",
+  "kickoff_iso": "2026-12-09T04:45:00+09:00",
+  "home": "블랙번",
+  "away": "노리치",
+  "home_en": "Blackburn",
+  "away_en": "Norwich",
+  "odds": {
+    "line": 2.5,
+    "home": 3.08,
+    "best_home": 3.35,
+    "draw": 3.45,
+    "best_draw": 3.7,
+    "away": 1.99,
+    "best_away": 2.15,
+    "over": 1.65,
+    "best_over": 1.67,
+    "under": 2.07,
+    "best_under": 2.1,
+    "totals": {
+      "2.5": {
+        "over": 1.65,
+        "under": 2.07
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 4곳 북메이커)",
+    "event_id": "efdccc2a1cc95b14be2d59c1097e90e4",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.231
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.675,
+      "xg_against": 1.133,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.1,
+      "played": 9,
+      "record": "6승 0무 3패",
+      "form": "LWDWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.958,
+      "xg_against": 1.45,
+      "raw_goals_for": 2.2,
+      "raw_goals_against": 1.4,
+      "played": 9,
+      "record": "4승 1무 4패",
+      "form": "WWWDD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Ewood Park",
+  "source_ids": {
+    "api_football_fixture": 1563312,
+    "home_team": 67,
+    "away_team": 71,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "블랙번 9위 28점 (8승4무6패, 득실 +1) / 노리치 12위 26점 (8승2무8패, 득실 +9)",
+  "head_to_head": [
+    "2026-02-07 노리치 2-0 블랙번",
+    "2025-08-30 블랙번 0-2 노리치",
+    "2025-03-01 블랙번 1-1 노리치",
+    "2024-08-17 노리치 2-2 블랙번",
+    "2024-02-24 블랙번 1-1 노리치"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-11-28 Championship",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-02 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.08,
+    "draw": 3.45,
+    "away": 1.99,
+    "over": 1.65,
+    "under": 2.07,
+    "totals": {
+      "2.5": {
+        "over": 1.65,
+        "under": 2.07
+      }
+    },
+    "event_id": "efdccc2a1cc95b14be2d59c1097e90e4",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-02 06:05 KST"
+  }
+}

@@ -16,7 +16,7 @@
     "best_home": 2.15,
     "draw": 3.89,
     "best_draw": 4.2,
-    "away": 3.16,
+    "away": 3.17,
     "best_away": 3.37,
     "over": 2.04,
     "best_over": 2.12,
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-30 Bundesliga",
     "home_days_rest": 5,
-    "away_prev": "2026-11-28 Bundesliga",
-    "away_days_rest": 7
+    "away_prev": "2026-12-02 DFB Pokal",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.06,

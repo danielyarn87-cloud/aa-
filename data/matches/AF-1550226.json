@@ -13,13 +13,13 @@
   "odds": {
     "line": 2.5,
     "home": 2.23,
-    "best_home": 2.36,
-    "draw": 3.45,
+    "best_home": 2.35,
+    "draw": 3.44,
     "best_draw": 3.7,
-    "away": 3.05,
-    "best_away": 3.29,
+    "away": 3.07,
+    "best_away": 3.3,
     "over": 1.7,
-    "best_over": 1.81,
+    "best_over": 1.83,
     "under": 2.12,
     "best_under": 2.2,
     "totals": {
@@ -28,14 +28,14 @@
         "under": 2.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 15곳 북메이커)",
     "event_id": "b179b898dfd55412a2e75dfe42752adc",
     "sport": "soccer_italy_serie_a"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.682,
-    "away_goals": 1.419
+    "home_goals": 1.669,
+    "away_goals": 1.415
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.995,
-      "xg_against": 1.546,
+      "xg_for": 0.991,
+      "xg_against": 1.544,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.6,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.14,
-      "xg_against": 2.227,
+      "xg_for": 1.138,
+      "xg_against": 2.223,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.5,
       "played": 6,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.22,

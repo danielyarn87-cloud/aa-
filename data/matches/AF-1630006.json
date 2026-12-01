@@ -1,0 +1,81 @@
+{
+  "id": "AF-1630006",
+  "sport": "soccer",
+  "league": "AFC챔피언스리그 엘리트 League Phase - 6",
+  "league_id": 17,
+  "league_name": "AFC챔피언스리그 엘리트",
+  "kickoff": "2026-12-09 03:15 KST",
+  "kickoff_iso": "2026-12-09T03:15:00+09:00",
+  "home": "알아흘리",
+  "away": "샤밥 알아흘리",
+  "home_en": "Al-Ahli Jeddah",
+  "away_en": "Shabab Al Ahli Dubai",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.848,
+    "away_goals": 1.43
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.709,
+      "xg_against": 1.258,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 1무 0패",
+      "form": "DWWDL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.258,
+      "xg_against": 1.709,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.5,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "WWWLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Alinma Stadium",
+  "source_ids": {
+    "api_football_fixture": 1630006,
+    "home_team": 2929,
+    "away_team": 2870,
+    "league": 17,
+    "season": 2026
+  },
+  "table": "알아흘리 서아시아 7위 8점 (2승2무1패, 득실 +2) / 샤밥 알아흘리 서아시아 6위 9점 (3승0무2패, 득실 -2)",
+  "head_to_head": [
+    "2026-02-16 알아흘리 4-3 샤밥 알아흘리",
+    "2020-09-26 알아흘리 1-1 샤밥 알아흘리",
+    "2017-05-29 샤밥 알아흘리 1-3 알아흘리",
+    "2017-05-22 알아흘리 1-1 샤밥 알아흘리"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Pro League",
+    "home_days_rest": 10,
+    "away_prev": "2026-11-30 Super Cup",
+    "away_days_rest": 9
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-02 06:05 KST"
+}

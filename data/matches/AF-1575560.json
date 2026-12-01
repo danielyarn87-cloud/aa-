@@ -12,19 +12,19 @@
   "away_en": "Casa Pia",
   "odds": {
     "line": 2.5,
-    "home": 2.06,
-    "best_home": 2.17,
-    "draw": 3.24,
-    "best_draw": 3.42,
-    "away": 3.33,
-    "best_away": 3.59,
-    "over": 1.99,
+    "home": 2.14,
+    "best_home": 2.29,
+    "draw": 3.21,
+    "best_draw": 3.34,
+    "away": 3.19,
+    "best_away": 3.4,
+    "over": 2.0,
     "best_over": 2.04,
     "under": 1.73,
     "best_under": 1.91,
     "totals": {
       "2.5": {
-        "over": 1.99,
+        "over": 2.0,
         "under": 1.73
       }
     },
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.267,
-    "away_goals": 1.352
+    "home_goals": 1.29,
+    "away_goals": 1.336
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.089,
-      "xg_against": 2.251,
+      "xg_for": 1.097,
+      "xg_against": 2.245,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.7,
       "played": 6,
@@ -53,13 +53,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.984,
-      "xg_against": 0.956,
+      "xg_for": 0.979,
+      "xg_against": 0.963,
       "raw_goals_for": 0.8,
       "raw_goals_against": 0.8,
       "played": 6,
       "record": "2승 2무 2패",
-      "form": "WLWLD"
+      "form": "LWLDD"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 94,
     "season": 2026
   },
-  "table": "히우 아브 17위 8점 (2승2무8패, 득실 -15) / 카사 피아 16위 8점 (2승2무7패, 득실 -14)",
+  "table": "히우 아브 17위 8점 (2승2무8패, 득실 -15) / 카사 피아 15위 9점 (2승3무7패, 득실 -14)",
   "head_to_head": [
     "2026-05-16 카사 피아 1-1 히우 아브",
     "2026-01-04 히우 아브 3-1 카사 피아",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.07,

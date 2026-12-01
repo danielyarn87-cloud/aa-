@@ -12,20 +12,20 @@
   "away_en": "Coventry",
   "odds": {
     "line": 3.5,
-    "home": 1.46,
-    "best_home": 1.53,
-    "draw": 4.84,
-    "best_draw": 5.1,
-    "away": 5.82,
+    "home": 1.45,
+    "best_home": 1.51,
+    "draw": 4.88,
+    "best_draw": 5.2,
+    "away": 5.94,
     "best_away": 6.57,
-    "over": 2.16,
+    "over": 2.14,
     "best_over": 2.23,
-    "under": 1.66,
+    "under": 1.68,
     "best_under": 1.76,
     "totals": {
       "3.5": {
-        "over": 2.16,
-        "under": 1.66
+        "over": 2.14,
+        "under": 1.68
       },
       "2.5": {
         "over": 1.44,
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Premier League",
     "home_days_rest": 7,
-    "away_prev": "2026-11-29 Premier League",
-    "away_days_rest": 7
+    "away_prev": "2026-12-02 Premier League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,

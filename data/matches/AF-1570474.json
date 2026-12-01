@@ -12,34 +12,34 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 4.68,
-    "best_home": 4.97,
+    "home": 4.72,
+    "best_home": 5.0,
     "draw": 4.34,
     "best_draw": 4.6,
     "away": 1.61,
     "best_away": 1.69,
     "over": 2.25,
     "best_over": 2.45,
-    "under": 1.61,
+    "under": 1.62,
     "best_under": 1.65,
     "totals": {
       "3.5": {
         "over": 2.25,
-        "under": 1.61
+        "under": 1.62
       },
       "2.5": {
         "over": 1.49,
         "under": 2.57
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
     "event_id": "59e9722830fbf906910c1526eddf110c",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.58,
-    "away_goals": 1.377
+    "home_goals": 1.568,
+    "away_goals": 1.367
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.594,
-      "xg_against": 1.043,
+      "xg_for": 1.59,
+      "xg_against": 1.04,
       "raw_goals_for": 1.6,
       "raw_goals_against": 0.9,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.813,
-      "xg_against": 1.174,
+      "xg_for": 1.81,
+      "xg_against": 1.17,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -93,8 +93,8 @@
     "2024-03-31 레알 마드리드 2-0 아틀레틱 빌바오"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 La Liga",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-02 Copa del Rey",
+    "home_days_rest": 4,
     "away_prev": "2026-11-29 La Liga",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.61,

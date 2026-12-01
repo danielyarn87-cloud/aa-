@@ -12,20 +12,20 @@
   "away_en": "Arouca",
   "odds": {
     "line": 2.5,
-    "home": 1.49,
+    "home": 1.5,
     "best_home": 1.56,
-    "draw": 4.01,
+    "draw": 3.98,
     "best_draw": 4.2,
-    "away": 5.88,
+    "away": 5.82,
     "best_away": 6.4,
-    "over": 1.81,
-    "best_over": 1.94,
-    "under": 1.91,
-    "best_under": 2.0,
+    "over": 1.83,
+    "best_over": 1.92,
+    "under": 1.9,
+    "best_under": 1.94,
     "totals": {
       "2.5": {
-        "over": 1.81,
-        "under": 1.91
+        "over": 1.83,
+        "under": 1.9
       }
     },
     "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 13곳 북메이커)",
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.267,
-    "away_goals": 1.352
+    "home_goals": 1.29,
+    "away_goals": 1.336
   },
   "stats": {
     "basis": "venue",
@@ -43,18 +43,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.35,
-      "xg_against": 1.132,
+      "xg_for": 1.359,
+      "xg_against": 1.126,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.0,
       "played": 5,
       "record": "3승 0무 2패",
-      "form": "LLLWW"
+      "form": "LLWWD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.917,
-      "xg_against": 0.956,
+      "xg_for": 0.912,
+      "xg_against": 0.963,
       "raw_goals_for": 0.7,
       "raw_goals_against": 0.8,
       "played": 6,
@@ -80,7 +80,7 @@
     "league": 94,
     "season": 2026
   },
-  "table": "브라가 8위 17점 (5승2무4패, 득실 +2) / 아로카 6위 21점 (6승3무3패, 득실 +5)",
+  "table": "브라가 8위 18점 (5승3무4패, 득실 +2) / 아로카 6위 21점 (6승3무3패, 득실 +5)",
   "head_to_head": [
     "2026-04-12 브라가 1-0 아로카",
     "2025-12-01 아로카 0-4 브라가",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-01 14:04 KST",
+  "collected_at": "2026-12-02 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.43,
