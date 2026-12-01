@@ -69,7 +69,7 @@ async function raise(ctx, url) {
 export async function onRequest(ctx) {
   const url = new URL(ctx.request.url);
   const base = SITES[url.hostname];
-  if (!base) return raise(ctx, url);                  // RAISE: 회원·운영자 주소별로
+  if (!base) return noStats(ctx, url, await raise(ctx, url));   // RAISE: 회원·운영자 주소별로
   if (!["GET", "HEAD"].includes(ctx.request.method)) return new Response("Method Not Allowed", { status: 405 });
   let p = url.pathname;                                // URL 이 이미 ../ 를 정리해 둠
   if (p !== base && !p.startsWith(base + "/")) p = base + (p === "/" ? "/" : p);
@@ -83,4 +83,23 @@ export async function onRequest(ctx) {
     if (to.hostname === url.hostname && !to.pathname.startsWith(base + "/")) return new Response("Not Found", { status: 404 });
   }
   return res;
+}
+
+// 방문 통계(Cloudflare Web Analytics)에서 운영자·내 방문 빼기 (12/1).
+// Pages 가 모든 주소에 통계 스크립트(static.cloudflareinsights.com)를 자동으로 넣으므로,
+// 운영자 주소와 '내 방문 빼기'를 켠 브라우저에는 그 스크립트만 못 돌게 막는다 (CSP: 우리 파일·쿠팡 광고만 허용).
+//   회원 주소에서 내 방문 빼기: raise-fulltime.com/?notrack=1 (끄기: ?notrack=0) → 1년 쿠키
+const NO_STATS_CSP = "script-src 'self' 'unsafe-inline' https://*.coupang.com https://*.coupangcdn.com";
+function noStats(ctx, url, res) {
+  if (!res || !(res.headers.get("content-type") || "").includes("text/html")) return res;
+  const member = MEMBER_HOSTS.has(url.hostname);
+  const q = url.searchParams.get("notrack");
+  const cookie = ctx.request.headers.get("cookie") || "";
+  const mine = q === "1" || (q !== "0" && /(?:^|;\s*)aa_nt=1/.test(cookie));
+  if (member && !mine && q !== "0") return res;
+  const out = new Response(res.body, res);
+  if (!member || mine) out.headers.set("Content-Security-Policy", NO_STATS_CSP);
+  if (member && q === "1") out.headers.append("Set-Cookie", "aa_nt=1; Path=/; Max-Age=31536000; Secure; SameSite=Lax");
+  if (member && q === "0") out.headers.append("Set-Cookie", "aa_nt=; Path=/; Max-Age=0; Secure; SameSite=Lax");
+  return out;
 }
