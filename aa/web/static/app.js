@@ -396,6 +396,8 @@ async function renderCand() {
         <span class="cd-q">${[['오늘', 0], ['내일까지', 1], ['2일', 2], ['3일(주말)', 3]].map(([t, n]) => `<button type="button" data-rg="${n}">${t}</button>`).join('')}</span>
         <label class="cd-po"><input type="checkbox" id="cdProto" ${protoOnly ? 'checked' : ''}> 프로토 배당 넣은 것만 조합</label>
         <span class="cd-cnt">후보 <b class="num">${legs.length}</b>개 (전체 ${allLegs.length}개)</span></div>
+      <div class="cd-acc"><b class="cd-acc-h">등급별 적중률 <small>지금까지 후보로 뜬 선택 · 한 경기씩</small></b>
+        ${[1, 2, 3].map(g => { const [w, n, pl] = pg(g); return `<div class="cd-acc-i">${gradeTag(g)}<b class="num cd-acc-p">${n ? (w / n * 100).toFixed(1) + '%' : '–'}</b><small class="num">${w}/${n} · <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></small></div>`; }).join('')}</div>
       ${t1n < 4 && legs.some(l => l.tier === 2) ? `<p class="cd-short">1·2등급 후보가 ${t1n}경기뿐인 날이에요. 아래 <b>3등급(차선)</b>(4명 일치 + 배당 2.0 이하, 이득 거의 없음)으로 조합을 채웠어요. 안 거는 것도 좋은 선택이에요.</p>` : ''}
       ${legs.length ? legs.sort((x, y) => (x.grade || 4) - (y.grade || 4) || y.edge - x.edge).map(l => { const sv = saved[l.key] || {}, ops = l.kind === 'ou' ? Object.keys(l.m.over_probs || {[l.line]: 1}) : [];
         return `<div class="cd-card${l.ok ? '' : ' out'}"><div class="cd-top"><a href="#m-${encodeURIComponent(l.m.id)}"><b>${esc(l.m.home)} vs ${esc(l.m.away)}</b></a><span class="cd-k">${esc(dayLabel(dayOf(l.m.kickoff)))} ${esc(timeOf(l.m.kickoff))} · ${esc(lgName(l.m))}</span>

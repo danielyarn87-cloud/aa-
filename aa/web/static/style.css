@@ -1069,3 +1069,8 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .cd-gr.g1{background:#FFD54A;color:#c8102e;border:1px solid #e0b400}
 .cd-gr.g2{background:#2563eb;color:#fff;border:1px solid #1d4ed8}
 .cd-gr.g3{background:#d1d5db;color:#111;border:1px solid #9ca3af}
+.cd-acc{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#fff;border:1px solid #e5e1d6;border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.cd-acc-h{flex:1 1 100%;font-size:14px}.cd-acc-h small{font-weight:400;color:#777;font-size:12px}
+.cd-acc-i{display:flex;align-items:center;gap:8px;background:#f7f6f1;border-radius:10px;padding:6px 10px;flex:1 1 180px}
+.cd-acc-p{font-size:22px;font-weight:900;white-space:nowrap}.cd-acc-i small{color:#666;white-space:nowrap}.cd-acc .plus{color:#15803d;font-weight:800}.cd-acc .minus{color:#b91c1c;font-weight:800}
+.cd-acc-i{flex-wrap:wrap;row-gap:2px;min-width:0}.cd-acc-i small{flex:1 1 100%}
