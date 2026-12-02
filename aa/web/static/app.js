@@ -1538,7 +1538,7 @@ function suitChip(wins) {
   return `<span class="suit-chip" tabindex="0" title="월간 우승 ${n}번 · ${esc(months)}" aria-label="월간 우승 ${n}번 (${esc(months)})">${out}</span>`;
 }
 
-/* 파산 표시 (12/3): 잔액 5만 원 이하 → 100만 원 충전하고 다시 시작, 이름 오른쪽에 💀 (시즌마다 새로) */
+/* 파산 표시 (12/3): 잔액 5만 원 이하 → 100만 원 충전하고 다시 시작, 이름 오른쪽에 💀 (시즌이 지나도 누적, 지난 시즌 기록엔 그 달 것만) */
 function skullChip(busts) {
   const n = Array.isArray(busts) ? busts.length : (busts || 0);
   if (!n) return '';
@@ -1546,8 +1546,9 @@ function skullChip(busts) {
   return `<span class="skull-chip" tabindex="0" title="파산 ${n}번${when ? ' · ' + esc(when) : ''}" aria-label="파산 ${n}번">${'💀'.repeat(Math.min(n, 5))}${n > 1 ? `<i>${n}번</i>` : ''}</span>`;
 }
 function bustMsg(a) {
-  const b = (a.busts || []).at(-1);
-  return b ? `<div class="bust-msg">💀 ${esc(String(b.at).slice(5, 10).replace('-', '/'))} 잔액이 5만 원 이하라 100만 원 충전해서 다시 시작했어요.</div>` : '';
+  const b = (a.busts || []).at(-1);   /* 안내 문구는 이번 시즌에 파산했을 때만 */
+  const cur = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 7);
+  return b && String(b.at).startsWith(cur) ? `<div class="bust-msg">💀 ${esc(String(b.at).slice(5, 10).replace('-', '/'))} 잔액이 5만 원 이하라 100만 원 충전해서 다시 시작했어요.</div>` : '';
 }
 async function renderBets() {
   const b = await api('/api/bets');

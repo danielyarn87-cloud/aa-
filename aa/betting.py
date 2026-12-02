@@ -90,10 +90,10 @@ def rollover(book: dict, now: datetime, log=print) -> bool:
     book.setdefault("seasons", []).append({
         "season": book["season"], "final": False, "winners": [],
         "accounts": {mid: {"name": a.get("name", mid), "bankroll": a["bankroll"], "deposited": a.get("deposited", 0),
-                           "busts": a.get("busts", [])}
+                           "busts": [x for x in a.get("busts", []) if str(x.get("at", "")).startswith(book["season"])]}
                      for mid, a in book["accounts"].items()}})
     for a in book["accounts"].values():
-        a["bankroll"], a["deposited"], a["busts"] = start, 0, []   # 파산(💀)은 시즌마다 새로
+        a["bankroll"], a["deposited"] = start, 0   # 파산(💀)은 시즌이 지나도 누적 (12/3), 시즌 기록에는 그 달 것만
     log(f"배팅: {book['season']} 시즌 마감 → {cur} 시즌 시작 (모두 {start:,}원)")
     book["season"] = cur
     return True
