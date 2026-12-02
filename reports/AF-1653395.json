@@ -7,15 +7,15 @@
     "home": "세인트루이스 시티",
     "away": "LAFC",
     "odds": {
-      "line": 2.5,
+      "line": 3.5,
       "home": 2.5,
       "best_home": 2.66,
       "draw": 3.5,
       "best_draw": 3.8,
       "away": 2.54,
       "best_away": 2.65,
-      "over": 1.58,
-      "under": 2.3,
+      "over": 2.31,
+      "under": 1.56,
       "totals": {
         "2.5": {
           "over": 1.58,
@@ -166,26 +166,26 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "over",
+      "pick": "under",
       "share": 1.0,
-      "tally": "3:0",
+      "tally": "0:3",
       "probs": {
-        "over": 0.5693726637416556,
-        "under": 0.4306273362583444
+        "over": 0.404,
+        "under": 0.596
       },
       "market_probs": {
-        "over": 0.5927835051546392,
-        "under": 0.4072164948453609
+        "over": 0.40310077519379844,
+        "under": 0.5968992248062015
       },
       "edges": {
-        "over": -0.10039119128818408,
-        "under": -0.009557126605807986
+        "over": -0.06675999999999993,
+        "under": -0.07023999999999997
       },
       "value_pick": false,
       "value_alerts": [],
       "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9952902773323733,
       "park_field": 0.9994475739858142,
@@ -205,8 +205,8 @@
         "away": 0.27
       },
       "pick_1x2": "home",
-      "over_prob": 0.57,
-      "pick_ou": "over",
+      "over_prob": 0.34,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "득점 모델의 예상 득점은 세인트루이스 시티 1.71, LAFC 1.22입니다. 승 48.7%, 무 23.9%, 패 27.5%이며, 이 모델이 무승부를 낮게 잡는 경향을 반영해 무승부를 26%로 올리고 세인트루이스 시티 승리를 47%로 조정했습니다.",
@@ -240,8 +240,8 @@
         "away": 0.31
       },
       "pick_1x2": "home",
-      "over_prob": 0.58,
-      "pick_ou": "over",
+      "over_prob": 0.33,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "세인트루이스 시티는 홈 18경기에서 경기당 2.2골을 넣고 10승 4무 4패입니다. 반면 LAFC는 원정 3승 7무 8패에 경기당 1.2골로 힘이 떨어집니다. 그래서 세인트루이스 쪽에 근소한 우위를 줬습니다.",
@@ -275,8 +275,8 @@
         "away": 0.32
       },
       "pick_1x2": "home",
-      "over_prob": 0.6,
-      "pick_ou": "over",
+      "over_prob": 0.36,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "가장 유력한 결과인 세인트루이스 시티 승리도 시장 37.1%, 우리 모델 48.7%로 60%에 한참 못 미칩니다. 그래서 이 경기는 무승부와 LAFC 승리 경로를 따로 따져야 합니다. 저는 세인트루이스 시티 승리 40%, 무승부 28%, LAFC 승리 32%로 봤습니다.",
@@ -312,8 +312,8 @@
         "away": 0.3
       },
       "pick_1x2": "home",
-      "over_prob": 0.58,
-      "pick_ou": "over",
+      "over_prob": 0.33,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "세인트루이스 시티는 순위 3위로 LAFC(6위)보다 위에 있고, 홈 18경기에서 10승 4무 4패로 홈에서 강한 편입니다.",
@@ -351,8 +351,8 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.57,
-      "pick_ou": "over",
+      "over_prob": 0.38,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "득점 모델의 예상 득점은 세인트루이스 시티 1.71, LAFC 1.22입니다. 홈 18경기 득실은 2.2골 득점·1.4골 실점이고, LAFC 원정 18경기는 1.2골 득점·1.4골 실점입니다. 이 차이로 세인트루이스 시티 승리 가능성을 45%로 봅니다.",
@@ -385,8 +385,8 @@
         "away": 0.31
       },
       "pick_1x2": "home",
-      "over_prob": 0.59,
-      "pick_ou": "over",
+      "over_prob": 0.38,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "세인트루이스 시티는 자기 경기장 18경기에서 경기당 2.2골을 넣고 10승 4무 4패입니다. LAFC는 원정 3승 7무 8패에 경기당 1.2골입니다. 이 차이로 세인트루이스에 근소한 우위를 줬습니다.",
@@ -419,8 +419,8 @@
         "away": 0.32
       },
       "pick_1x2": "home",
-      "over_prob": 0.6,
-      "pick_ou": "over",
+      "over_prob": 0.38,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "시장은 세인트루이스 시티 37.1%, LAFC 36.5%로 거의 같게 봅니다. 모델의 48.7%까지 믿기는 어렵고, 약한 우위로 40%만 줍니다.",
@@ -454,8 +454,8 @@
         "away": 0.31
       },
       "pick_1x2": "home",
-      "over_prob": 0.6,
-      "pick_ou": "over",
+      "over_prob": 0.38,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "세인트루이스 시티가 순위(3위)와 홈 성적(10승 4무 4패, 경기당 2.2골)에서 앞섭니다.",
@@ -486,7 +486,7 @@
       "draw": 0.2385278589743926,
       "away": 0.27475744059944
     },
-    "over_prob": 0.561068502901672,
+    "over_prob": 0.33720961583606196,
     "lambdas": [
       1.7059072164948454,
       1.2246294452347084
@@ -500,12 +500,18 @@
       "away": 0.36473530637765733
     },
     "ou": {
-      "over": 0.5927835051546392,
-      "under": 0.4072164948453609
+      "over": 0.40310077519379844,
+      "under": 0.5968992248062015
     },
     "margin_1x2": 0.07941507311586049
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-01 08:38 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
+    }
+  ]
 }
