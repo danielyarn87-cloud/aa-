@@ -1126,3 +1126,5 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 @keyframes goalin{from{opacity:0;transform:translateY(-3px)}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.goal-pop,.goal-tag{animation:none}}
 .row.goal-on .teams,.row.goal-on .time,.row.goal-on .lg,.row.goal-on .mute{color:#1a1a1a!important}
+.skull-chip{display:inline-flex;align-items:center;gap:1px;margin-left:4px;font-size:15px;line-height:1;white-space:nowrap;vertical-align:-.1em}.skull-chip i{font-style:normal;font-size:11px;color:var(--mute);margin-left:3px}
+.bust-msg{margin:6px 0 2px;font-size:13px;color:#7f1d1d;background:#fdecec;border-radius:8px;padding:6px 8px}

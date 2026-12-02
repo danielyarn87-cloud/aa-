@@ -89,10 +89,11 @@ def rollover(book: dict, now: datetime, log=print) -> bool:
     start = book.get("start_bankroll", START_BANKROLL)
     book.setdefault("seasons", []).append({
         "season": book["season"], "final": False, "winners": [],
-        "accounts": {mid: {"name": a.get("name", mid), "bankroll": a["bankroll"], "deposited": a.get("deposited", 0)}
+        "accounts": {mid: {"name": a.get("name", mid), "bankroll": a["bankroll"], "deposited": a.get("deposited", 0),
+                           "busts": a.get("busts", [])}
                      for mid, a in book["accounts"].items()}})
     for a in book["accounts"].values():
-        a["bankroll"], a["deposited"] = start, 0
+        a["bankroll"], a["deposited"], a["busts"] = start, 0, []   # 파산(💀)은 시즌마다 새로
     log(f"배팅: {book['season']} 시즌 마감 → {cur} 시즌 시작 (모두 {start:,}원)")
     book["season"] = cur
     return True
@@ -299,9 +300,12 @@ def place(company: Company, book: dict, runs: list[dict], now: datetime, log=pri
             if len(legs) < MIN_LEGS:
                 log(f"배팅: {m.name} 게임 {game}부터는 고를 경기가 부족해 이번엔 쉽니다 ({len(pool)}경기)")
                 break   # 뒤 칸도 같은 경기들에서 고르니 더 볼 필요 없음
-            if acc["bankroll"] < MIN_STAKE:
-                log(f"배팅: {m.name} 잔액 부족")
-                break
+            if acc["bankroll"] <= MIN_STAKE:   # 12/3: 5만 원 이하 = 파산 💀 → 100만 원 충전해서 다시 시작 (충전액은 시즌 손익에서 뺌)
+                top = book.get("start_bankroll", START_BANKROLL)
+                acc.setdefault("busts", []).append({"at": now.strftime("%Y-%m-%d %H:%M"), "left": acc["bankroll"]})
+                acc["bankroll"] += top
+                acc["deposited"] = acc.get("deposited", 0) + top
+                log(f"배팅: {m.name} 💀 파산 (잔액 {acc['bankroll'] - top:,}원) → {top:,}원 충전")
             size = len(legs)
             used |= {l["match_id"] for l in legs}
             odds = round(math.prod(l["odds"] for l in legs), 2)
@@ -379,7 +383,7 @@ def summary(company: Company) -> dict:
                      "won": sum(1 for s in done if s["status"] == "won"), "settled": len(done),
                      "legs_hit": sum(1 for l in legs if l["hit"]), "legs_settled": len(legs), "by_size": by_size,
                      "staked": sum(s["stake"] for s in done), "returned": sum(s["payout"] or 0 for s in done),
-                     "wins": wins.get(m.id, [])})
+                     "wins": wins.get(m.id, []), "busts": a.get("busts", [])})
     slips = sorted((dict(s, season=season_of(s)) for s in book["slips"] if season_of(s) == cur
                     or s["status"] == "open"), key=lambda s: s["placed_at"], reverse=True)   # 지난 시즌 표는 결과 날 때까지만
     # 예전 배팅에는 이유가 저장돼 있지 않아 분석 글에서 채운다
@@ -392,7 +396,7 @@ def summary(company: Company) -> dict:
     past = []
     for x in reversed(book.get("seasons", [])):
         rows = [{"member_id": mid, "name": a.get("name", mid), "bankroll": a["bankroll"],
-                 "profit": a["bankroll"] - start - a.get("deposited", 0)} for mid, a in x["accounts"].items()]
+                 "profit": a["bankroll"] - start - a.get("deposited", 0), "busts": len(a.get("busts", []))} for mid, a in x["accounts"].items()]
         rows.sort(key=lambda r: -r["profit"])
         past.append({"season": x["season"], "final": bool(x.get("final")), "winners": x.get("winners", []), "standings": rows,
                      "open": sum(1 for s in book["slips"] if s["status"] == "open" and season_of(s) == x["season"])})

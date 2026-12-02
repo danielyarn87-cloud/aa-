@@ -1538,6 +1538,17 @@ function suitChip(wins) {
   return `<span class="suit-chip" tabindex="0" title="월간 우승 ${n}번 · ${esc(months)}" aria-label="월간 우승 ${n}번 (${esc(months)})">${out}</span>`;
 }
 
+/* 파산 표시 (12/3): 잔액 5만 원 이하 → 100만 원 충전하고 다시 시작, 이름 오른쪽에 💀 (시즌마다 새로) */
+function skullChip(busts) {
+  const n = Array.isArray(busts) ? busts.length : (busts || 0);
+  if (!n) return '';
+  const when = Array.isArray(busts) ? busts.map(x => String(x.at || '').slice(5, 10).replace('-', '/')).join(', ') : '';
+  return `<span class="skull-chip" tabindex="0" title="파산 ${n}번${when ? ' · ' + esc(when) : ''}" aria-label="파산 ${n}번">${'💀'.repeat(Math.min(n, 5))}${n > 1 ? `<i>${n}번</i>` : ''}</span>`;
+}
+function bustMsg(a) {
+  const b = (a.busts || []).at(-1);
+  return b ? `<div class="bust-msg">💀 ${esc(String(b.at).slice(5, 10).replace('-', '/'))} 잔액이 5만 원 이하라 100만 원 충전해서 다시 시작했어요.</div>` : '';
+}
 async function renderBets() {
   const b = await api('/api/bets');
   /* 각 선택이 팀 결론의 '예측'인지, 배당이 후한 '이득'인지, 둘 다인지 표시하려고 경기 목록도 읽는다 */
@@ -1633,11 +1644,11 @@ async function renderBets() {
   const pastHtml = (b.seasons || []).length ? `<details class="past-seasons"><summary>지난 시즌 우승 기록 <span class="num">(${b.seasons.length})</span></summary>
     ${b.seasons.map(x => `<div class="ps-row"><b>${+x.season.slice(5, 7)}월 시즌</b> <span class="small mute">${esc(x.season.slice(0, 4))}</span>
       ${x.final ? `<span class="ps-win">🏆 ${x.winners.map(w => esc(nm(w))).join(' · ')}${x.winners.length > 1 ? ' (공동)' : ''}</span>` : `<span class="small mute nw">결과 대기 ${x.open}장</span> <span class="small mute nw">끝나면 우승 확정</span>`}
-      <ol class="ps-list">${x.standings.map(r => `<li><span>${esc(r.name)}</span><b class="num">${r.profit >= 0 ? '+' : ''}${W(r.profit)}</b></li>`).join('')}</ol></div>`).join('')}</details>` : '';
+      <ol class="ps-list">${x.standings.map(r => `<li><span>${esc(r.name)}${skullChip(r.busts)}</span><b class="num">${r.profit >= 0 ? '+' : ''}${W(r.profit)}</b></li>`).join('')}</ol></div>`).join('')}</details>` : '';
   view.innerHTML = `<section class="band"><div class="wrap"><h1>배팅 게임</h1>${seaLabel}<span class="suit-legend">월간 우승 <span class="suit-chip"><span class="b">\u2663\uFE0E</span></span>×4 → <span class="suit-chip"><span class="r">\u2665\uFE0E</span></span>×4 → <span class="suit-chip"><span class="r">\u2666\uFE0E</span></span>×4 → <span class="suit-chip"><span class="b">\u2660\uFE0E</span></span></span>
     <p class="lead mute"><b>매달 1일</b> 모두 ${W(b.start_bankroll)}으로 다시 시작해서 그 달 손익 1위가 우승합니다. 분석가들이 각자 가상 자금 <b>${W(b.start_bankroll)}</b>으로 자기 예측만 믿고 배팅표를 <b>최대 10장</b> 들고 갑니다. 한 경기라도 틀리면 그 장은 바로 끝나고 다음 경기로 새로 겁니다. 한 장에 <b>2~5경기</b>: 자신 있는 경기부터 담고, 모두 맞을 가능성이 10% 아래로 떨어지기 직전에 멈춥니다. 장끼리는 서로 다른 경기로 채웁니다. 한 장에 ${W(b.min_stake)}~${W(b.max_stake)}, 경기는 이틀 안에서만 고릅니다. 실제 돈이 아닌 실력 비교용입니다.</p>
     <div class="grid4">${b.accounts.map(a => { const bs = a.by_size || {}; return `<div class="panel acc-card" aria-pressed="${pick === a.member_id}" style="--mc:${esc(col(a.member_id))}">
-      <span class="who-badge">${esc(a.name)}</span>${suitChip(a.wins)} <span class="small mute">${esc(a.title)}</span>
+      <span class="who-badge">${esc(a.name)}</span>${suitChip(a.wins)}${skullChip(a.busts)} <span class="small mute">${esc(a.title)}</span>
       <span class="num acc-value">${W(a.value)}</span>
       <span class="small" style="display:block;margin:2px 0 8px">손익 <b class="num">${a.profit >= 0 ? '+' : ''}${W(a.profit)}</b> (${((a.profit / (b.start_bankroll + (a.deposited || 0))) * 100).toFixed(1)}%)${a.deposited ? ` · <span class="mute">추가로 넣은 돈 ${W(a.deposited)}</span>` : ''}</span>
       <div class="acc-rates">
@@ -1646,6 +1657,7 @@ async function renderBets() {
         ${(ks => ks.length ? `<div class="acc-sizes">${ks.map(k => `<span><i>${k}폴더</i><b class="num">${bs[k].won}/${bs[k].settled}</b></span>`).join('')}</div>` : '<div class="small mute">아직 끝난 배팅 없음</div>')(Object.keys(bs).filter(k => bs[k].settled).sort((x, y) => x - y))}
       </div>
       <span class="small mute" style="display:block"><span class="nw">남은 돈 ${W(a.bankroll)}</span> · <span class="nw">걸어 둔 돈 ${W(a.at_risk)}</span></span>
+      ${bustMsg(a)}
       <div class="acc-actions"><button type="button" class="btn ghost sm" data-who="${esc(a.member_id)}">${pick === a.member_id ? '모두 보기' : '이 사람 배팅만'}</button>
         ${STATIC ? `<button type="button" class="btn ghost sm" data-topup="${esc(a.member_id)}">＋ 금액 넣기</button>` : ''}</div>
       <div class="topup" id="tu-${esc(a.member_id)}" hidden>
@@ -1667,7 +1679,7 @@ async function renderBets() {
     ${shown.map(a => {
       const mine = mineAll(a.member_id).filter(inView).sort(newest);
       const empty = betView === 'open' ? '진행 중인 배팅이 없습니다. 분석이 끝난 경기가 생기면 자동으로 겁니다.' : '해당하는 배팅 결과가 없습니다.';
-      return `<h2 class="who-title" style="--mc:${esc(col(a.member_id))}"><span class="dot"></span>${esc(a.name)}${suitChip(a.wins)}의 ${betView === 'open' ? '배팅' : '배팅 결과'} <span class="small mute">${mine.length}장 · 배팅 적중 ${rate(a.won, a.settled)}</span></h2>${mine.length ? mine.map(s => slip(s, betView === 'done')).join('') : `<p class="empty">${empty}</p>`}`;
+      return `<h2 class="who-title" style="--mc:${esc(col(a.member_id))}"><span class="dot"></span>${esc(a.name)}${suitChip(a.wins)}${skullChip(a.busts)}의 ${betView === 'open' ? '배팅' : '배팅 결과'} <span class="small mute">${mine.length}장 · 배팅 적중 ${rate(a.won, a.settled)}</span></h2>${mine.length ? mine.map(s => slip(s, betView === 'done')).join('') : `<p class="empty">${empty}</p>`}`;
     }).join('')}
     <p class="small mute" style="margin-top:24px">고르는 법: 각 분석가가 경기마다 자기 최종 가능성으로 승무패·언더오버 중 가장 이득인 선택 하나를 고릅니다(가능성 45% 미만은 제외). 그중 5,000원당 평균 손익이 큰 경기부터 2~5개를 담고(모두 맞을 가능성이 10% 아래로 떨어지기 직전에 멈춤), 배팅표(최대 10장)는 서로 다른 경기로 채웁니다. 금액은 켈리 기준의 1/4(자신 있을수록 많이)을 한도 안에서 1,000원 단위로. 배당은 북메이커 평균. 배당 자료가 없는 리그·대회(K리그2·J2리그·AFC챔피언스리그)는 빠집니다. 추가로 넣은 돈은 손익에서 빼고 계산합니다.</p>
   </div></section>`;
