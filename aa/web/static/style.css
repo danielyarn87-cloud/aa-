@@ -1119,3 +1119,10 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .cw-badge{background:#e02424;color:#fff;font-size:11px;font-weight:800;padding:1px 7px;border-radius:6px;margin-right:6px;vertical-align:.1em}
 .cw-chg{font-size:13px;color:#b91c1c;margin:4px 0 2px}
 .vs-srch{display:flex;justify-content:space-between;align-items:baseline;gap:4px 10px;flex-wrap:wrap;border-bottom:2px solid #f5c518;padding-bottom:6px;margin-bottom:2px}.vs-srch b{font-size:17px;font-weight:900}.vs-srch span{font-size:13px;color:var(--mute)}
+/* 골 반짝임 (12/2) */
+.row.goal-on{background:#FFE45C!important;transition:background .15s ease}.row{transition:background 1.5s ease}
+.goal-pop{animation:goalpop .7s ease 2}@keyframes goalpop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+.goal-tag{display:inline-block;margin-left:6px;background:#C62828;color:#fff;font-size:12px;font-weight:800;padding:1px 7px;border-radius:6px;white-space:nowrap;vertical-align:.1em;animation:goalin .3s ease}
+@keyframes goalin{from{opacity:0;transform:translateY(-3px)}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.goal-pop,.goal-tag{animation:none}}
+.row.goal-on .teams,.row.goal-on .time,.row.goal-on .lg,.row.goal-on .mute{color:#1a1a1a!important}

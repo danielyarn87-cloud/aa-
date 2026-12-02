@@ -999,7 +999,7 @@ function rowHtml(m) {
   if (m.mock) tags.push('<span class="tag wait">모의</span>');
   const hot = both(m.pick_1x2) || both(m.pick_ou);   /* 예측+이득(★) 경기는 줄 전체를 진한 회색으로 */
   const val = !hot && (m.value_alerts || []).length > 0;   /* 이득만 있는 경기는 연분홍 */
-  return `<a class="row${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" href="${matchHref(m.id, m.slug)}">${head}<span class="mid">${m.result ? finalSlot(m) : liveSlot(m)}${tri(m.probs, m.pick_1x2)}</span><span class="tags">${tags.join('')}</span></a>`;
+  return `<a class="row${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${head}<span class="mid">${m.result ? finalSlot(m) : liveSlot(m)}${tri(m.probs, m.pick_1x2)}</span><span class="tags">${tags.join('')}</span></a>`;
 }
 
 /* ---------- 실시간 스코어 ----------
@@ -1105,6 +1105,17 @@ function hideEnded(el) {
   while (n && !n.matches('h2.day')) { if (n.matches('.row') && !n.hidden) any = true; n = n.nextElementSibling; }
   h.hidden = !any;
 }
+/* 골 반짝임 (12/2): 점수가 오른 경기 줄을 노랗게 + 골 넣은 쪽 점수 칸 튀기 + '⚽ GOAL 팀' → 30초 뒤 서서히 사라짐 (회원·운영자) */
+function goalFlash(el, side) {
+  const row = el.closest('.row') || el;
+  const team = row.dataset ? row.dataset[side === 'h' ? 'home' : 'away'] : '';
+  row.classList.remove('goal-on'); void row.offsetWidth; row.classList.add('goal-on');
+  const b = el.querySelector(side === 'h' ? '.lv-h' : '.lv-a'); if (b) b.classList.add('goal-pop');
+  const old = row.querySelector('.goal-tag'); if (old) old.remove();
+  const tg = document.createElement('span'); tg.className = 'goal-tag'; tg.textContent = '⚽ GOAL' + (team ? ' ' + team : '');
+  (row.querySelector('.teams') || el).appendChild(tg);
+  clearTimeout(row._gt); row._gt = setTimeout(() => { row.classList.remove('goal-on'); tg.remove(); }, 30e3);
+}
 async function liveTick() {
   clearTimeout(liveTimer);
   const els = [...document.querySelectorAll('[data-live]')];
@@ -1127,7 +1138,8 @@ async function liveTick() {
   if (at) liveAt = at;
   const live = (d && d.live) || {};
   document.querySelectorAll('[data-live]').forEach(el => {
-    const id = el.dataset.live, x = live[id];
+    const id = el.dataset.live, x = live[id], prev = liveSeen[id];
+    const goal = x && prev ? (x.h > prev.h ? 'h' : x.a > prev.a ? 'a' : '') : '';   /* 보고 있는 동안 새로 난 골만 (12/2) */
     if (x) liveSeen[id] = x;
     const show = x || (d && liveSeen[id] ? {...liveSeen[id]} : null);
     if (!show) {
@@ -1139,6 +1151,7 @@ async function liveTick() {
     el.className = 'lv' + (x && LIVE_ON.includes(x.s) && x.s !== 'HT' ? ' on' : '');
     el.innerHTML = x ? liveText(show, false) : FINALS[id] ? waitHtml(id) : liveText(show, true, true);
     el.hidden = false;
+    if (goal) goalFlash(el, goal);
     if (!x) hideEnded(el);
   });
   finalTick();   /* 방금 '결과 반영 대기'로 바뀐 경기의 최종 점수도 바로 묻는다 */
