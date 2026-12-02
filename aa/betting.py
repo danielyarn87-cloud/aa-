@@ -28,7 +28,7 @@ from .ledger import Ledger
 
 KST = ZoneInfo("Asia/Seoul")
 START_BANKROLL = 1_000_000
-MIN_STAKE, MAX_STAKE = 5_000, 100_000
+MIN_STAKE, MAX_STAKE = 50_000, 200_000   # 12/3: 5천~10만 → 5만~20만
 GAMES = 10                # 한 사람이 동시에 들고 있는 배팅표 최대 수 (11/29: 3 → 10)
 MIN_LEGS, MAX_LEGS = 2, 5
 STOP_PROB = 0.10          # 경기를 더 담으면 모두 맞을 가능성이 이 아래로 떨어질 때 멈춤

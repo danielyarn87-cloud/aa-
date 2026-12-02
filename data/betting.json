@@ -3,22 +3,22 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 944000,
+      "bankroll": 866000,
       "deposited": 0
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 959000,
+      "bankroll": 914000,
       "deposited": 0
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 989450,
+      "bankroll": 944450,
       "deposited": 0
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 953000,
+      "bankroll": 908000,
       "deposited": 0
     }
   },
@@ -10727,10 +10727,10 @@
         "2026-12-03"
       ],
       "placed_at": "2026-12-01 10:47 KST",
-      "stake": 17000,
+      "stake": 50000,
       "combined_odds": 7.05,
       "prob": 0.2025,
-      "expected": 7270,
+      "expected": 21381,
       "legs": [
         {
           "match_id": "AF-1653394",
@@ -10775,10 +10775,10 @@
         "2026-12-03"
       ],
       "placed_at": "2026-12-01 10:47 KST",
-      "stake": 5000,
+      "stake": 50000,
       "combined_odds": 2.53,
       "prob": 0.348,
-      "expected": -598,
+      "expected": -5978,
       "legs": [
         {
           "match_id": "AF-1653395",
@@ -10823,10 +10823,10 @@
         "2026-12-03"
       ],
       "placed_at": "2026-12-01 12:17 KST",
-      "stake": 5000,
+      "stake": 50000,
       "combined_odds": 2.59,
       "prob": 0.3422,
-      "expected": -569,
+      "expected": -5685,
       "legs": [
         {
           "match_id": "AF-1653396",
@@ -10871,10 +10871,10 @@
         "2026-12-03"
       ],
       "placed_at": "2026-12-01 12:17 KST",
-      "stake": 5000,
+      "stake": 50000,
       "combined_odds": 2.59,
       "prob": 0.342,
-      "expected": -571,
+      "expected": -5711,
       "legs": [
         {
           "match_id": "AF-1653395",
@@ -10919,10 +10919,10 @@
         "2026-12-03"
       ],
       "placed_at": "2026-12-02 07:17 KST",
-      "stake": 5000,
+      "stake": 50000,
       "combined_odds": 3.58,
       "prob": 0.294,
-      "expected": 263,
+      "expected": 2626,
       "legs": [
         {
           "match_id": "AF-1570555",
