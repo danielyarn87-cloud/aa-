@@ -1109,3 +1109,12 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .vs-row i{height:10px;border-radius:5px;background:light-dark(#e6ebe8,#2a332e);overflow:hidden}.vs-row i b{display:block;height:100%;background:#0d5c35}
 .vs-row .num{text-align:right;color:var(--mute)}
 .nw{white-space:nowrap}
+/* 새 1등급 알림 (12/2) */
+.cand-tab{position:relative}.cand-tab.cw-on::after{content:"";position:absolute;top:-4px;right:-4px;width:13px;height:13px;border-radius:50%;background:#e02424;border:2px solid #fff}
+.cw-new{background:#e02424;color:#fff;font-size:12px;font-weight:800;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.cd-new-ban{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 10px;background:#FFF4CC;border:1px solid #f5c518;color:#5b4300;border-radius:12px;padding:8px 12px;margin:10px 0}
+.cd-new-ban button,.cd-noti button{border:1px solid #c9a000;background:#fff;color:#5b4300;border-radius:999px;padding:4px 12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.cd-noti{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 10px;background:light-dark(#f1f5f2,#1b231e);border-radius:12px;padding:8px 12px;margin:10px 0;font-size:14px}
+.cd-card.cw-card{border:2px solid #e02424}
+.cw-badge{background:#e02424;color:#fff;font-size:11px;font-weight:800;padding:1px 7px;border-radius:6px;margin-right:6px;vertical-align:.1em}
+.cw-chg{font-size:13px;color:#b91c1c;margin:4px 0 2px}

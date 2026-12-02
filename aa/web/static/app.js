@@ -218,7 +218,7 @@ async function renderList() {
   parkAd();
   view.innerHTML = `<section class="band"><div class="wrap">
     ${MEMBER ? `<div class="listhead mres"><div class="segbar" role="group" aria-label="예정·결과">${chip('all', '예정 경기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}${chip('lgreq', '＋ 리그 신청', 'lgreq')}</div></div>` : ''}
-    ${isBoss() ? `<div class="listhead"><div class="lh-row"><h1>누적 적중률 · 전체</h1><a class="cand-tab" href="#cand"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="22" fill="#0d5c35" stroke="#f5c518" stroke-width="5"/><path d="M31 40l-3-16 10 8 12-13 12 13 10-8-3 16z" fill="#f5c518"/><path fill-rule="evenodd" fill="#f4f1e8" d="M35 80V44h18a12.5 12.5 0 0 1 4.6 24.1L67 80H57l-8.4-11H43v11zM43 51v11h10a5.5 5.5 0 0 0 0-11z"/></svg>오늘의 후보 <b class="num">${candLegs(all).length}</b></a></div>
+    ${isBoss() ? `<div class="listhead"><div class="lh-row"><h1>누적 적중률 · 전체</h1><a class="cand-tab${CW_NEW.length ? ' cw-on' : ''}" href="#cand"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="22" fill="#0d5c35" stroke="#f5c518" stroke-width="5"/><path d="M31 40l-3-16 10 8 12-13 12 13 10-8-3 16z" fill="#f5c518"/><path fill-rule="evenodd" fill="#f4f1e8" d="M35 80V44h18a12.5 12.5 0 0 1 4.6 24.1L67 80H57l-8.4-11H43v11zM43 51v11h10a5.5 5.5 0 0 0 0-11z"/></svg>오늘의 후보 <b class="num">${candLegs(all).length}</b>${CW_NEW.length ? `<span class="cw-new">NEW ${CW_NEW.length}</span>` : ''}</a></div>
       <div class="segbar" role="group" aria-label="경기 거르기">${chip('all', '전체')}${chip('analyzed', '분석 완료')}${chip('value', '이득 신호')}${chip('pending', '분석 대기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}</div></div>
     ${kpiCards(all, ms.length - done.length, done.length, vals, credit, lgInfo)}` : ''}
     ${isReq ? '<div id="lgreqBox" class="lgreq-box"><p class="empty">불러오는 중…</p></div>' : `${isBoss() ? '<div id="lgreqOp"></div>' : ''}
@@ -340,12 +340,74 @@ function candCombos(legs, sizes = [2, 3, 4]) {      // 1등급 먼저 이득 큰
   [...legs].sort((x, y) => (x.grade || 1) - (y.grade || 1) || y.edge - x.edge).forEach(l => { if (!seen.has(l.m.id)) { seen.add(l.m.id); one.push(l); } });
   return sizes.map(n => ({n, legs: one.length >= n ? one.slice(0, n) : null, have: one.length}));
 }
+/* 새 1등급 알림 (12/2, 운영자 화면 전용): 5분마다 경기 파일(정적 파일 · 무료)을 다시 읽어 1등급을 다시 계산.
+   처음 보는 1등급 = NEW → '오늘의 후보' 탭 빨간 점·숫자, 브라우저 알림(허용한 경우), 후보 화면 NEW 표시.
+   '확인함'을 누르면 사라짐. 1등급에서 빠졌다가 다시 들어오면 또 알림. 기록은 이 브라우저에만. */
+const CW = {ack: 'aa_cw_ack', prev: 'aa_cw_prev', note: 'aa_cw_note', chg: 'aa_cw_chg'};
+const cwGet = (k, d) => { try { return JSON.parse(store.get(k) || '') ?? d; } catch (e) { return d; } };
+const cwSet = (k, v) => { try { store.set(k, JSON.stringify(v)); } catch (e) {} };
+let CW_NEW = [];
+function cwScan(all) {
+  const legs = candLegs(all, true), g1 = legs.filter(l => l.grade === 1);
+  const first = !store.get(CW.ack);   // 이 브라우저에서 처음 (빈 기록 '[]' 은 처음이 아님)
+  let ack = new Set(cwGet(CW.ack, [])), noted = new Set(cwGet(CW.note, []));
+  const prev = cwGet(CW.prev, {}), chg = cwGet(CW.chg, {});
+  const now1 = new Set(g1.map(l => l.key));
+  if (first) ack = new Set(now1);   // 처음 켰을 때 이미 있던 1등급은 알리지 않음
+  [...ack].forEach(k => { if (!now1.has(k)) ack.delete(k); });
+  [...noted].forEach(k => { if (!now1.has(k)) noted.delete(k); });
+  Object.keys(chg).forEach(k => { if (!now1.has(k)) delete chg[k]; });
+  const at = new Date(Date.now() + 9 * 3600e3).toISOString().slice(11, 16);
+  const fresh = g1.filter(l => !ack.has(l.key));
+  fresh.forEach(l => { if (!chg[l.key]) { const pv = prev[l.key]; chg[l.key] = {g: pv ? pv.g : 0, o: pv ? pv.o : null, to: l.odds, at}; } });
+  const nb = {}; legs.forEach(l => { nb[l.key] = {g: l.grade, o: l.odds}; });
+  const toNote = fresh.filter(l => !noted.has(l.key));
+  toNote.forEach(l => noted.add(l.key));
+  cwSet(CW.ack, [...ack]); cwSet(CW.note, [...noted]); cwSet(CW.prev, nb); cwSet(CW.chg, chg);
+  CW_NEW = fresh;
+  if (toNote.length && window.Notification && Notification.permission === 'granted') {
+    try {
+      const l = toNote[0];
+      new Notification(toNote.length > 1 ? `새 1등급 ${toNote.length}경기` : `새 1등급 · ${l.m.home} vs ${l.m.away}`, {
+        body: toNote.slice(0, 3).map(x => `${candPick(x)} · 배당 ${x.odds.toFixed(2)} · 이득 +${pc1(x.edge)} · ${dayLabel(dayOf(x.m.kickoff))} ${timeOf(x.m.kickoff)}`).join('\n'),
+        tag: 'raise-cand', icon: '/static/icon-192.png'});
+    } catch (e) {}
+  }
+  cwBadge();
+  return fresh;
+}
+function cwBadge() {
+  const n = CW_NEW.length;
+  document.title = document.title.replace(/^\(\d+\) /, '');
+  if (n) document.title = `(${n}) ` + document.title;
+  document.querySelectorAll('.cand-tab').forEach(a => {
+    a.querySelector('.cw-new')?.remove(); a.classList.toggle('cw-on', !!n);
+    if (n) a.insertAdjacentHTML('beforeend', `<span class="cw-new">NEW ${n}</span>`);
+  });
+}
+function cwAck() {
+  const ack = new Set(cwGet(CW.ack, [])); CW_NEW.forEach(l => ack.add(l.key));
+  cwSet(CW.ack, [...ack]); cwSet(CW.chg, {}); CW_NEW = []; cwBadge();
+}
+let CW_TIMER = 0;
+async function cwTick() {
+  try { const d = await api('/api/matches'); cwScan(d.matches || []); } catch (e) {}
+  if (location.hash === '#cand' && CW_NEW.length && !document.querySelector('.cd-new-ban')) renderCand().catch(() => {});
+}
+function candWatch() {
+  if (MEMBER || CW_TIMER) return;
+  cwTick();
+  CW_TIMER = setInterval(cwTick, 5 * 60e3);   // 5분마다
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) cwTick(); });
+}
 async function renderCand() {
   const data = await api('/api/matches');
   const all = data.matches;
   let saved = {}; try { saved = JSON.parse(store.get('aa_proto') || '{}') || {}; } catch (e) { saved = {}; }
   const save = () => { try { store.set('aa_proto', JSON.stringify(saved)); } catch (e) {} };
   const allLegs = candLegs(all, true);
+  cwScan(all);
+  const newKeys = new Set(CW_NEW.map(l => l.key)), chg = cwGet(CW.chg, {});
   const off = new Set();
   /* 기간 (11/30): 시작일~끝일. 프로토는 보통 2일 앞까지만 발매, 3일 앞은 주말(금·토·일) 경기 정도라
      기본은 오늘~2일 뒤, 목·금요일엔 일요일까지 */
@@ -391,6 +453,8 @@ async function renderCand() {
       <div class="lh-row"><h1>오늘의 후보</h1><a class="cand-back" href="#">← 누적 적중률</a></div>
       <p class="lead">4명이 토론 뒤 모두 같은 선택을 했고, 이득 규칙(배당 3.5 이하 · 이득 5~40%)에 맞는 선택만 모았어요. <b>프로토 배당</b>과 기준점을 넣으면 그 값으로 다시 계산해요.</p>
       <div class="cd-rule"><span>4명 일치</span><span>이득 5~40%</span><span>배당 3.5 이하</span><span>조합은 2~4경기</span><span>한 경기에서 1개만</span></div>
+      ${newKeys.size ? `<div class="cd-new-ban"><span><b class="nw">🔔 새 1등급 ${newKeys.size}경기</b> · <span class="nw">${esc(Object.values(chg).map(c => c.at).sort().pop() || '')} 확인 때 새로 생겼어요</span></span><button type="button" id="cwAck">확인함 ✓</button></div>` : ''}
+      ${window.Notification && Notification.permission === 'default' ? '<div class="cd-noti"><span>새 1등급이 생기면 화면 밖에서도 알림을 받을 수 있어요.</span><button type="button" id="cwPerm">🔔 알림 켜기</button></div>' : ''}
       <div class="cd-range"><label>시작일 <input type="date" id="cdFrom" value="${esc(from)}" min="${esc(today)}"></label><span>~</span>
         <label>끝일 <input type="date" id="cdTo" value="${esc(to)}" min="${esc(from)}"></label>
         <span class="cd-q">${[['오늘', 0], ['내일까지', 1], ['2일', 2], ['3일(주말)', 3]].map(([t, n]) => `<button type="button" data-rg="${n}">${t}</button>`).join('')}</span>
@@ -400,9 +464,11 @@ async function renderCand() {
         ${[1, 2, 3].map(g => { const [w, n, pl] = pg(g); return `<div class="cd-acc-i">${gradeTag(g)}<b class="num cd-acc-p">${n ? (w / n * 100).toFixed(1) + '%' : '–'}</b><small class="num">${w}/${n} · <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></small></div>`; }).join('')}</div>
       ${t1n < 4 && legs.some(l => l.tier === 2) ? `<p class="cd-short">1·2등급 후보가 ${t1n}경기뿐인 날이에요. 아래 <b>3등급(차선)</b>(4명 일치 + 배당 2.0 이하, 이득 거의 없음)으로 조합을 채웠어요. 안 거는 것도 좋은 선택이에요.</p>` : ''}
       ${legs.length ? legs.sort((x, y) => (x.grade || 4) - (y.grade || 4) || y.edge - x.edge).map(l => { const sv = saved[l.key] || {}, ops = l.kind === 'ou' ? Object.keys(l.m.over_probs || {[l.line]: 1}) : [];
-        return `<div class="cd-card${l.ok ? '' : ' out'}"><div class="cd-top"><a href="#m-${encodeURIComponent(l.m.id)}"><b>${esc(l.m.home)} vs ${esc(l.m.away)}</b></a><span class="cd-k">${esc(dayLabel(dayOf(l.m.kickoff)))} ${esc(timeOf(l.m.kickoff))} · ${esc(lgName(l.m))}</span>
+        const isNew = newKeys.has(l.key), cg = chg[l.key];
+        return `<div class="cd-card${l.ok ? '' : ' out'}${isNew ? ' cw-card' : ''}"><div class="cd-top"><a href="#m-${encodeURIComponent(l.m.id)}">${isNew ? '<span class="cw-badge">NEW</span>' : ''}<b>${esc(l.m.home)} vs ${esc(l.m.away)}</b></a><span class="cd-k">${esc(dayLabel(dayOf(l.m.kickoff)))} ${esc(timeOf(l.m.kickoff))} · ${esc(lgName(l.m))}</span>
           <label class="cd-chk"><input type="checkbox" data-in="${esc(l.key)}" ${off.has(l.key) ? '' : 'checked'}> 조합에 넣기</label></div>
           <div class="cd-gline">${gradeTag(l.grade)}<span class="cd-pick ${l.kind}">${esc(candPick(l))}</span></div>
+          ${isNew && cg ? `<div class="cw-chg">${cg.g ? `${cg.g}등급 → 1등급` : '새로 후보에 들어와 1등급'}${cg.o && Math.abs(cg.o - cg.to) >= .005 ? ` · 배당 ${(+cg.o).toFixed(2)} → ${(+cg.to).toFixed(2)}` : ''} <span class="mute">(${esc(cg.at)} 확인)</span></div>` : ''}
           <div class="cd-grid"><div class="cd-cell"><small>우리 확률</small><b class="num">${pc1(l.p)}</b></div>
             <div class="cd-cell"><small>해외 배당</small><b class="num">${base.find(b => b.key === l.key).odds.toFixed(2)}</b></div>
             ${l.kind === 'ou' ? `<label class="cd-cell in"><small>프로토 기준점</small><select data-ln="${esc(l.key)}">${ops.map(x => `<option ${Number(x) === l.line ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></label>` : '<div class="cd-cell"><small>기준점</small><b>–</b></div>'}
@@ -425,6 +491,9 @@ async function renderCand() {
     view.querySelectorAll('[data-od]').forEach(i => i.onchange = () => { (saved[i.dataset.od] ||= {}).odds = i.value.trim(); save(); setTimeout(draw); });
     view.querySelectorAll('[data-ln]').forEach(i => i.onchange = () => { (saved[i.dataset.ln] ||= {}).line = i.value; save(); setTimeout(draw); });
     const setRange = (f, t) => { from = f; to = t < f ? f : t; store.set('aa_cand_from', from); store.set('aa_cand_to', to); setTimeout(draw); };
+    const ak = document.getElementById('cwAck'); if (ak) ak.onclick = () => { cwAck(); newKeys.clear(); draw(); };
+    const pm = document.getElementById('cwPerm');
+    if (pm) pm.onclick = async () => { try { const r = await Notification.requestPermission(); toast(r === 'granted' ? '알림을 켰어요. 새 1등급이 생기면 알려 드릴게요.' : '알림이 꺼져 있어요. 브라우저 설정에서 바꿀 수 있어요.'); } catch (e) {} draw(); };
     document.getElementById('cdFrom').onchange = e => setRange(e.target.value || today, to);
     document.getElementById('cdTo').onchange = e => setRange(from, e.target.value || from);
     view.querySelectorAll('[data-rg]').forEach(b => b.onclick = () => setRange(today, kst(new Date(Date.now() + +b.dataset.rg * 864e5))));
@@ -2786,6 +2855,8 @@ function sendVisit() {
 }
 sendVisit();
 window.addEventListener('hashchange', sendVisit);
+candWatch();   // 운영자 화면: 새 1등급 알림 (5분마다)
+window.addEventListener('hashchange', () => setTimeout(cwBadge, 50));
 route();
 }
 window.addEventListener('hashchange', () => { if (typeof pickBar === 'function') pickBar(); });
