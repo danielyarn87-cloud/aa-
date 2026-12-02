@@ -12,12 +12,12 @@
   "away_en": "Ulsan Hyundai FC",
   "odds": {
     "line": 2.5,
-    "home": 2.12,
+    "home": 2.09,
     "best_home": 2.17,
-    "draw": 3.52,
-    "best_draw": 3.9,
-    "away": 2.85,
-    "best_away": 3.17,
+    "draw": 3.49,
+    "best_draw": 3.85,
+    "away": 2.92,
+    "best_away": 3.25,
     "over": 1.56,
     "best_over": 1.61,
     "under": 2.24,
@@ -93,8 +93,8 @@
     "2025-04-01 울산 HD 2-3 대전 하나시티즌"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 K League 1",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-01 AFC Champions League Elite",
+    "home_days_rest": 4,
     "away_prev": "2026-11-29 K League 1",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:05 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.1,

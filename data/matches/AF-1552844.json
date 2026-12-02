@@ -12,10 +12,10 @@
   "away_en": "Paris Saint Germain",
   "odds": {
     "line": 3.5,
-    "home": 5.88,
-    "best_home": 6.6,
-    "draw": 4.86,
-    "best_draw": 5.3,
+    "home": 5.87,
+    "best_home": 6.8,
+    "draw": 4.83,
+    "best_draw": 5.1,
     "away": 1.46,
     "best_away": 1.53,
     "over": 2.07,
@@ -25,7 +25,7 @@
     "totals": {
       "2.5": {
         "over": 1.42,
-        "under": 2.81
+        "under": 2.79
       },
       "3.5": {
         "over": 2.07,
@@ -76,7 +76,7 @@
     "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadium de Toulouse",
+  "venue": "Stadium Municipal",
   "source_ids": {
     "api_football_fixture": 1552844,
     "home_team": 96,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:04 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.74,

@@ -12,24 +12,24 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 4.5,
-    "home": 1.1,
+    "home": 1.11,
     "best_home": 1.14,
-    "draw": 10.74,
-    "best_draw": 12.4,
-    "away": 18.72,
-    "best_away": 24.0,
-    "over": 2.13,
-    "best_over": 2.27,
-    "under": 1.68,
-    "best_under": 1.74,
+    "draw": 10.38,
+    "best_draw": 12.0,
+    "away": 17.59,
+    "best_away": 23.0,
+    "over": 2.19,
+    "best_over": 2.34,
+    "under": 1.64,
+    "best_under": 1.7,
     "totals": {
       "4.5": {
-        "over": 2.13,
-        "under": 1.68
+        "over": 2.19,
+        "under": 1.64
       },
       "2.5": {
         "over": 1.19,
-        "under": 4.54
+        "under": 4.52
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:04 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.08,

@@ -76,7 +76,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Ajinomoto Stadium",
+  "venue": "Japan National Stadium",
   "source_ids": {
     "api_football_fixture": 1556171,
     "home_team": 292,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:05 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.63,

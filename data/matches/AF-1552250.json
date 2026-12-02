@@ -12,11 +12,11 @@
   "away_en": "Groningen",
   "odds": {
     "line": 3.5,
-    "home": 2.87,
+    "home": 2.89,
     "best_home": 3.01,
     "draw": 3.72,
     "best_draw": 4.0,
-    "away": 2.15,
+    "away": 2.14,
     "best_away": 2.3,
     "over": 2.13,
     "best_over": 2.21,
@@ -68,15 +68,17 @@
   },
   "lineup": {
     "home_absent": [],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "J. Seedorf (Inactive)"
+    ],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "BUKO Stadion",
+  "venue": "Sportpark Schoonenberg",
   "source_ids": {
     "api_football_fixture": 1552250,
     "home_team": 427,
@@ -101,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:05 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.83,

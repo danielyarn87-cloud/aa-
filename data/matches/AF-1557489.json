@@ -14,10 +14,10 @@
     "line": 2.5,
     "home": 3.78,
     "best_home": 4.1,
-    "draw": 3.62,
+    "draw": 3.61,
     "best_draw": 3.78,
-    "away": 1.94,
-    "best_away": 2.02,
+    "away": 1.95,
+    "best_away": 2.04,
     "over": 1.78,
     "best_over": 1.88,
     "under": 2.02,
@@ -68,10 +68,10 @@
       "K. Furo (Surgery)",
       "R. Henry (Hip Injury)",
       "A. Hickey (Hamstring Injury)",
-      "I. Thiago (Red Card)"
+      "I. Thiago (Red Card)",
+      "C. Wilson (Foot Injury)"
     ],
     "home_doubtful": [
-      "C. Wilson (Foot Injury)",
       "Y. Yarmolyuk (Knock)"
     ],
     "away_absent": [
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:04 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.21,

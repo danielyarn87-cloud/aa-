@@ -12,20 +12,20 @@
   "away_en": "Nottingham Forest",
   "odds": {
     "line": 2.5,
-    "home": 3.86,
+    "home": 3.87,
     "best_home": 4.1,
     "draw": 3.53,
     "best_draw": 3.75,
     "away": 1.94,
-    "best_away": 2.02,
-    "over": 1.92,
-    "best_over": 2.02,
-    "under": 1.88,
+    "best_away": 2.05,
+    "over": 1.94,
+    "best_over": 2.08,
+    "under": 1.87,
     "best_under": 1.96,
     "totals": {
       "2.5": {
-        "over": 1.92,
-        "under": 1.88
+        "over": 1.94,
+        "under": 1.87
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 17곳 북메이커)",
@@ -71,9 +71,7 @@
       "M. Targett (Ankle Injury)",
       "R. Vaz (Inactive)"
     ],
-    "home_doubtful": [
-      "C. Hughes (Groin Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "N. Dominguez (Muscle Injury)",
       "N. Savona (Knee Injury)"
@@ -110,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:04 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.99,

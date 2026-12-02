@@ -12,11 +12,11 @@
   "away_en": "1. FC Köln",
   "odds": {
     "line": 3.5,
-    "home": 2.04,
+    "home": 2.03,
     "best_home": 2.15,
-    "draw": 3.89,
+    "draw": 3.9,
     "best_draw": 4.2,
-    "away": 3.17,
+    "away": 3.18,
     "best_away": 3.37,
     "over": 2.04,
     "best_over": 2.12,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:04 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.06,

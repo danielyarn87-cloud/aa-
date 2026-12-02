@@ -13,19 +13,19 @@
   "odds": {
     "line": 2.5,
     "home": 1.94,
-    "best_home": 2.02,
-    "draw": 3.67,
+    "best_home": 2.04,
+    "draw": 3.64,
     "best_draw": 3.87,
-    "away": 3.71,
-    "best_away": 4.0,
-    "over": 1.73,
+    "away": 3.74,
+    "best_away": 3.95,
+    "over": 1.74,
     "best_over": 1.79,
-    "under": 2.08,
+    "under": 2.07,
     "best_under": 2.2,
     "totals": {
       "2.5": {
-        "over": 1.73,
-        "under": 2.08
+        "over": 1.74,
+        "under": 2.07
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 15곳 북메이커)",
@@ -69,6 +69,7 @@
     ],
     "home_doubtful": [],
     "away_absent": [
+      "C. Norgaard (Achilles Tendon Injury)",
       "J. Tarkowski (Red Card)"
     ],
     "away_doubtful": [],
@@ -103,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:04 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.98,

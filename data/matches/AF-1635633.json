@@ -12,24 +12,24 @@
   "away_en": "Slavia Praha",
   "odds": {
     "line": 3.5,
-    "home": 1.19,
+    "home": 1.18,
     "best_home": 1.22,
-    "draw": 7.5,
-    "best_draw": 8.4,
-    "away": 11.94,
-    "best_away": 14.0,
+    "draw": 7.65,
+    "best_draw": 9.2,
+    "away": 12.56,
+    "best_away": 16.0,
     "over": 1.68,
     "best_over": 1.75,
-    "under": 2.14,
+    "under": 2.15,
     "best_under": 2.26,
     "totals": {
       "3.5": {
         "over": 1.68,
-        "under": 2.14
+        "under": 2.15
       },
       "2.5": {
         "over": 1.26,
-        "under": 3.8
+        "under": 3.85
       },
       "4.5": {
         "over": 2.51,
@@ -91,8 +91,8 @@
   "table": "바이에른 뮌헨 15위 8점 (2승2무1패, 득실 +6) / 슬라비아 프라하 35위 1점 (0승1무4패, 득실 -5)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-28 Bundesliga",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-02 DFB Pokal",
+    "home_days_rest": 7,
     "away_prev": "2026-11-29 Czech Liga",
     "away_days_rest": 9
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:05 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.19,

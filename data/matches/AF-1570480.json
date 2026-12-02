@@ -12,12 +12,12 @@
   "away_en": "Levante",
   "odds": {
     "line": 2.5,
-    "home": 1.79,
+    "home": 1.76,
     "best_home": 1.86,
-    "draw": 3.82,
+    "draw": 3.84,
     "best_draw": 4.04,
-    "away": 4.19,
-    "best_away": 4.6,
+    "away": 4.32,
+    "best_away": 4.8,
     "over": 1.69,
     "best_over": 1.79,
     "under": 2.14,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 06:04 KST",
+  "collected_at": "2026-12-02 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,
