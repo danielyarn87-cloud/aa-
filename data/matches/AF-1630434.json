@@ -1,0 +1,79 @@
+{
+  "id": "AF-1630434",
+  "sport": "soccer",
+  "league": "AFC챔피언스리그 2 Group Stage - 6",
+  "league_id": 18,
+  "league_name": "AFC챔피언스리그 2",
+  "kickoff": "2026-12-10 01:00 KST",
+  "kickoff_iso": "2026-12-10T01:00:00+09:00",
+  "home": "알와흐다",
+  "away": "나사프",
+  "home_en": "Al Wahda FC",
+  "away_en": "Nasaf",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.341,
+    "away_goals": 1.317
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.605,
+      "xg_against": 1.59,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 2.0,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "WWWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.39,
+      "xg_against": 1.205,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 1무 0패",
+      "form": "DLLWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Al Nahyan Stadium",
+  "source_ids": {
+    "api_football_fixture": 1630434,
+    "home_team": 2875,
+    "away_team": 4215,
+    "league": 18,
+    "season": 2026
+  },
+  "table": "알와흐다 A조 1위 12점 (4승0무1패, 득실 +3) / 나사프 A조 2위 7점 (2승1무2패, 득실 +0)",
+  "head_to_head": [
+    "2026-10-14 나사프 1-2 알와흐다",
+    "2025-11-03 나사프 1-2 알와흐다"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-26 AFC Champions League Two",
+    "home_days_rest": 14,
+    "away_prev": "2026-11-29 Super League",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-03 06:05 KST"
+}

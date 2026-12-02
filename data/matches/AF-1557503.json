@@ -12,20 +12,20 @@
   "away_en": "Coventry",
   "odds": {
     "line": 3.5,
-    "home": 1.45,
-    "best_home": 1.53,
-    "draw": 4.89,
+    "home": 1.46,
+    "best_home": 1.52,
+    "draw": 4.88,
     "best_draw": 5.2,
-    "away": 5.95,
+    "away": 5.89,
     "best_away": 6.57,
-    "over": 2.14,
-    "best_over": 2.23,
-    "under": 1.67,
+    "over": 2.16,
+    "best_over": 2.26,
+    "under": 1.68,
     "best_under": 1.76,
     "totals": {
       "3.5": {
-        "over": 2.14,
-        "under": 1.67
+        "over": 2.16,
+        "under": 1.68
       },
       "2.5": {
         "over": 1.44,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.567,
-    "away_goals": 1.233
+    "home_goals": 1.57,
+    "away_goals": 1.223
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.656,
-      "xg_against": 2.078,
+      "xg_for": 1.657,
+      "xg_against": 2.074,
       "raw_goals_for": 1.7,
       "raw_goals_against": 2.5,
       "played": 6,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.744,
-      "xg_against": 1.989,
+      "xg_for": 0.741,
+      "xg_against": 1.99,
       "raw_goals_for": 0.5,
       "raw_goals_against": 2.2,
       "played": 6,
       "record": "1승 0무 5패",
-      "form": "LWLWL"
+      "form": "WLWLW"
     }
   },
   "lineup": {
@@ -88,13 +88,13 @@
     "league": 39,
     "season": 2026
   },
-  "table": "맨체스터 유나이티드 19위 8점 (1승5무6패, 득실 -13) / 코번트리 16위 12점 (4승0무8패, 득실 -11)",
+  "table": "맨체스터 유나이티드 19위 8점 (1승5무6패, 득실 -13) / 코번트리 14위 15점 (5승0무8패, 득실 -9)",
   "head_to_head": [
     "2024-04-21 코번트리 3-3 맨체스터 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Premier League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-03 Premier League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-02 Premier League",
     "away_days_rest": 3
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 14:04 KST",
+  "collected_at": "2026-12-03 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,

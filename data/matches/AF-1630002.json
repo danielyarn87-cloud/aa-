@@ -66,11 +66,11 @@
   "schedule": {
     "home_prev": "2026-11-28 Persian Gulf Pro League",
     "home_days_rest": 9,
-    "away_prev": "2026-11-28 Super League",
-    "away_days_rest": 9
+    "away_prev": "2026-12-02 Super League",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-02 14:05 KST"
+  "collected_at": "2026-12-03 06:05 KST"
 }

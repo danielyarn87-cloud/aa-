@@ -12,19 +12,19 @@
   "away_en": "Hamburger SV",
   "odds": {
     "line": 2.5,
-    "home": 2.39,
-    "best_home": 2.56,
-    "draw": 3.42,
+    "home": 2.41,
+    "best_home": 2.58,
+    "draw": 3.41,
     "best_draw": 3.6,
-    "away": 2.85,
+    "away": 2.84,
     "best_away": 3.04,
-    "over": 1.77,
+    "over": 1.78,
     "best_over": 1.88,
     "under": 2.02,
-    "best_under": 2.07,
+    "best_under": 2.08,
     "totals": {
       "2.5": {
-        "over": 1.77,
+        "over": 1.78,
         "under": 2.02
       }
     },
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 14:04 KST",
+  "collected_at": "2026-12-03 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.4,

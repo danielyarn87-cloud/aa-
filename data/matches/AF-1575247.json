@@ -12,9 +12,9 @@
   "away_en": "VfB Stuttgart",
   "odds": {
     "line": 3.5,
-    "home": 3.56,
+    "home": 3.57,
     "best_home": 3.9,
-    "draw": 4.24,
+    "draw": 4.25,
     "best_draw": 4.5,
     "away": 1.83,
     "best_away": 1.91,
@@ -99,7 +99,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 14:04 KST",
+  "collected_at": "2026-12-03 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.58,

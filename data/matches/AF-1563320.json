@@ -1,0 +1,113 @@
+{
+  "id": "AF-1563320",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 20",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-10 04:45 KST",
+  "kickoff_iso": "2026-12-10T04:45:00+09:00",
+  "home": "링컨 시티",
+  "away": "스토크",
+  "home_en": "Lincoln",
+  "away_en": "Stoke City",
+  "odds": {
+    "line": 2.5,
+    "home": 2.63,
+    "best_home": 2.88,
+    "draw": 3.14,
+    "best_draw": 3.35,
+    "away": 2.41,
+    "best_away": 2.6,
+    "over": 2.02,
+    "best_over": 2.05,
+    "under": 1.68,
+    "best_under": 1.7,
+    "totals": {
+      "2.5": {
+        "over": 2.02,
+        "under": 1.68
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "event_id": "76c28d54d1a9c7270b272ca9de1889ac",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.231
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.075,
+      "xg_against": 1.733,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.9,
+      "played": 9,
+      "record": "1승 3무 5패",
+      "form": "LLLLD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.283,
+      "xg_against": 1.45,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 1.4,
+      "played": 9,
+      "record": "5승 1무 3패",
+      "form": "WWWWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "LNER stadium",
+  "source_ids": {
+    "api_football_fixture": 1563320,
+    "home_team": 1379,
+    "away_team": 75,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "링컨 시티 21위 16점 (4승4무10패, 득실 -16) / 스토크 4위 35점 (11승2무5패, 득실 +7)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 11,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 11
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-03 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.63,
+    "draw": 3.14,
+    "away": 2.41,
+    "over": 2.02,
+    "under": 1.68,
+    "totals": {
+      "2.5": {
+        "over": 2.02,
+        "under": 1.68
+      }
+    },
+    "event_id": "76c28d54d1a9c7270b272ca9de1889ac",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-03 06:04 KST"
+  }
+}

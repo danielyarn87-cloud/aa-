@@ -12,14 +12,14 @@
   "away_en": "Avispa Fukuoka",
   "odds": {
     "line": 2.5,
-    "home": 1.51,
+    "home": 1.49,
     "best_home": 1.56,
-    "draw": 3.91,
-    "best_draw": 4.16,
-    "away": 5.66,
-    "best_away": 6.8,
+    "draw": 3.97,
+    "best_draw": 4.24,
+    "away": 5.97,
+    "best_away": 7.2,
     "over": 1.83,
-    "best_over": 1.93,
+    "best_over": 1.92,
     "under": 1.88,
     "best_under": 2.0,
     "totals": {
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 14:05 KST",
+  "collected_at": "2026-12-03 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.49,

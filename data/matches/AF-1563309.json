@@ -12,20 +12,20 @@
   "away_en": "Millwall",
   "odds": {
     "line": 2.5,
-    "home": 2.87,
-    "best_home": 3.0,
+    "home": 2.88,
+    "best_home": 3.06,
     "draw": 3.35,
-    "best_draw": 3.5,
-    "away": 2.31,
+    "best_draw": 3.55,
+    "away": 2.3,
     "best_away": 2.4,
     "over": 1.78,
-    "best_over": 1.85,
-    "under": 1.95,
+    "best_over": 1.83,
+    "under": 1.96,
     "best_under": 2.03,
     "totals": {
       "2.5": {
         "over": 1.78,
-        "under": 1.95
+        "under": 1.96
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 16곳 북메이커)",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 14:04 KST",
+  "collected_at": "2026-12-03 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.83,

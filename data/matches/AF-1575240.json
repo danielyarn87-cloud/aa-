@@ -12,20 +12,20 @@
   "away_en": "FSV Mainz 05",
   "odds": {
     "line": 3.5,
-    "home": 1.52,
-    "best_home": 1.58,
-    "draw": 4.82,
+    "home": 1.53,
+    "best_home": 1.62,
+    "draw": 4.8,
     "best_draw": 5.13,
-    "away": 5.09,
-    "best_away": 5.6,
+    "away": 5.04,
+    "best_away": 5.5,
     "over": 1.79,
     "best_over": 1.86,
-    "under": 2.0,
-    "best_under": 2.1,
+    "under": 2.01,
+    "best_under": 2.12,
     "totals": {
       "3.5": {
         "over": 1.79,
-        "under": 2.0
+        "under": 2.01
       },
       "2.5": {
         "over": 1.31,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 14:04 KST",
+  "collected_at": "2026-12-03 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.53,

@@ -1,0 +1,119 @@
+{
+  "id": "AF-1563321",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 20",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-10 04:45 KST",
+  "kickoff_iso": "2026-12-10T04:45:00+09:00",
+  "home": "프레스턴",
+  "away": "포츠머스",
+  "home_en": "Preston",
+  "away_en": "Portsmouth",
+  "odds": {
+    "line": 2.5,
+    "home": 2.85,
+    "best_home": 3.1,
+    "draw": 3.19,
+    "best_draw": 3.45,
+    "away": 2.23,
+    "best_away": 2.38,
+    "over": 1.89,
+    "best_over": 1.92,
+    "under": 1.79,
+    "best_under": 1.81,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.79
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "event_id": "de1026d5bb95fdd396613d0fd3d06826",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.231
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.151,
+      "xg_against": 1.508,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.6,
+      "played": 9,
+      "record": "2승 2무 5패",
+      "form": "LWDWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.908,
+      "xg_against": 1.0,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 0.8,
+      "played": 9,
+      "record": "2승 4무 3패",
+      "form": "WLDWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Deepdale",
+  "source_ids": {
+    "api_football_fixture": 1563321,
+    "home_team": 59,
+    "away_team": 1355,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "프레스턴 23위 13점 (3승4무11패, 득실 -13) / 포츠머스 13위 26점 (7승5무6패, 득실 +2)",
+  "head_to_head": [
+    "2026-02-07 프레스턴 1-0 포츠머스",
+    "2025-08-30 포츠머스 1-0 프레스턴",
+    "2025-03-15 프레스턴 2-1 포츠머스",
+    "2024-11-09 포츠머스 3-1 프레스턴",
+    "2013-03-29 프레스턴 1-1 포츠머스"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 11,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 11
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-03 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.85,
+    "draw": 3.19,
+    "away": 2.23,
+    "over": 1.89,
+    "under": 1.79,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.79
+      }
+    },
+    "event_id": "de1026d5bb95fdd396613d0fd3d06826",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-03 06:04 KST"
+  }
+}

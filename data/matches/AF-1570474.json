@@ -12,20 +12,20 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 4.65,
-    "best_home": 5.1,
-    "draw": 4.34,
-    "best_draw": 4.6,
-    "away": 1.62,
+    "home": 4.77,
+    "best_home": 5.3,
+    "draw": 4.4,
+    "best_draw": 4.8,
+    "away": 1.6,
     "best_away": 1.71,
     "over": 2.21,
     "best_over": 2.34,
-    "under": 1.63,
+    "under": 1.64,
     "best_under": 1.7,
     "totals": {
       "3.5": {
         "over": 2.21,
-        "under": 1.63
+        "under": 1.64
       },
       "2.5": {
         "over": 1.46,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.568,
-    "away_goals": 1.367
+    "home_goals": 1.557,
+    "away_goals": 1.386
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.59,
-      "xg_against": 1.04,
+      "xg_for": 1.587,
+      "xg_against": 1.046,
       "raw_goals_for": 1.6,
       "raw_goals_against": 0.9,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.81,
-      "xg_against": 1.17,
+      "xg_for": 1.816,
+      "xg_against": 1.167,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -84,7 +84,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "아틀레틱 빌바오 8위 19점 (5승4무4패, 득실 +4) / 레알 마드리드 3위 33점 (11승0무3패, 득실 +21)",
+  "table": "아틀레틱 빌바오 8위 19점 (5승4무4패, 득실 +4) / 레알 마드리드 2위 36점 (12승0무3패, 득실 +25)",
   "head_to_head": [
     "2026-05-23 레알 마드리드 4-2 아틀레틱 빌바오",
     "2025-12-03 아틀레틱 빌바오 0-3 레알 마드리드",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-02 14:04 KST",
+  "collected_at": "2026-12-03 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.61,

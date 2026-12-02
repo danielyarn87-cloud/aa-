@@ -1,0 +1,125 @@
+{
+  "id": "AF-1635650",
+  "sport": "soccer",
+  "league": "챔피언스리그 League Stage - 6",
+  "league_id": 2,
+  "league_name": "챔피언스리그",
+  "kickoff": "2026-12-10 05:00 KST",
+  "kickoff_iso": "2026-12-10T05:00:00+09:00",
+  "home": "도르트문트",
+  "away": "인터 밀란",
+  "home_en": "Borussia Dortmund",
+  "away_en": "Inter",
+  "odds": {
+    "line": 3.5,
+    "home": 2.52,
+    "best_home": 2.66,
+    "draw": 3.7,
+    "best_draw": 4.0,
+    "away": 2.52,
+    "best_away": 2.67,
+    "over": 2.08,
+    "best_over": 2.23,
+    "under": 1.72,
+    "best_under": 1.78,
+    "totals": {
+      "3.5": {
+        "over": 2.08,
+        "under": 1.72
+      },
+      "2.5": {
+        "over": 1.44,
+        "under": 2.73
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
+    "event_id": "035ff956c73ea2a9700fef5aaa880268",
+    "sport": "soccer_uefa_champs_league"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.133,
+    "away_goals": 1.622
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.28,
+      "xg_against": 1.573,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 1.5,
+      "played": 2,
+      "record": "2승 0무 0패",
+      "form": "WLWWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.773,
+      "xg_against": 1.68,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "LLWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Signal Iduna Park",
+  "source_ids": {
+    "api_football_fixture": 1635650,
+    "home_team": 165,
+    "away_team": 505,
+    "league": 2,
+    "season": 2026
+  },
+  "table": "도르트문트 10위 10점 (3승1무1패, 득실 +2) / 인터 밀란 12위 9점 (3승0무2패, 득실 +4)",
+  "head_to_head": [
+    "2026-01-28 도르트문트 0-2 인터 밀란",
+    "2019-11-05 도르트문트 3-2 인터 밀란",
+    "2019-10-23 인터 밀란 2-0 도르트문트"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-30 Bundesliga",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-02 Coppa Italia",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-03 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.52,
+    "draw": 3.7,
+    "away": 2.52,
+    "over": 2.08,
+    "under": 1.72,
+    "totals": {
+      "3.5": {
+        "over": 2.08,
+        "under": 1.72
+      },
+      "2.5": {
+        "over": 1.44,
+        "under": 2.73
+      }
+    },
+    "event_id": "035ff956c73ea2a9700fef5aaa880268",
+    "sport": "soccer_uefa_champs_league",
+    "at": "2026-12-03 06:04 KST"
+  }
+}
