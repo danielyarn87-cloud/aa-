@@ -582,7 +582,7 @@ function bandHtml(list, member = false) {
   const fav = m => (m.probs.home >= m.probs.away ? 'home' : 'away'), opp = m => (fav(m) === 'home' ? 'away' : 'home');
   const res = m => { const o = outcome(m); return o === 'draw' ? 'draw' : o === fav(m) ? 'fav' : 'opp'; };
   const pf = (m, k) => k === 'fav' ? m.probs[fav(m)] : k === 'opp' ? m.probs[opp(m)] : (m.probs.draw || 0);
-  const bands = [[0, 0.5, '유력 팀 40%대 이하', 'fav40'], [0.5, 0.6, '유력 팀 50%대', 'fav50'], [0.6, 0.7, '유력 팀 60%대', 'fav60'], [0.7, 1.01, '유력 팀 70% 이상', 'fav70']];
+  const bands = [[0, 0.4, '유력 팀 30%대', 'fav30'], [0.4, 0.5, '유력 팀 40%대', 'fav40'], [0.5, 0.6, '유력 팀 50%대', 'fav50'], [0.6, 0.7, '유력 팀 60%대', 'fav60'], [0.7, 1.01, '유력 팀 70% 이상', 'fav70']];
   const pc0 = x => Math.round(x * 100);
   const LB = {fav: '유력 승', draw: '무', opp: '상대 승'};
   const one = ([lo, hi, name, key]) => {
