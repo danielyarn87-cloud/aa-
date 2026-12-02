@@ -2120,7 +2120,7 @@ async function renderShorts() {
   view.querySelectorAll('[data-wcopy]').forEach(b => b.onclick = () => { const w = WK[+b.dataset.wcopy]; wcp(w.title + '\n\n' + w.desc, '유튜브 제목과 설명을 복사했어요. 첫 줄이 제목이에요.'); });
   view.querySelectorAll('[data-winsta]').forEach(b => b.onclick = () => wcp(WK[+b.dataset.winsta].insta, '인스타 글을 복사했어요.'));
   /* 인스타 스토리 링크 스티커용 (12/2): /ig/<경기주소> → 그 경기 화면, 인스타 유입으로 셈 */
-  const storyUrl = it => shortUrl(it).replace('raise-fulltime.com/yt/', 'raise-fulltime.com/ig/');
+  const storyUrl = it => /^AF-\d+$/.test(it.id || '') ? 'https://raise-fulltime.com/ig/' + it.id.slice(3) : shortUrl(it).replace('raise-fulltime.com/yt/', 'raise-fulltime.com/ig/');   /* 짧은 주소: 경기 번호 (12/2) */
   view.querySelectorAll('[data-story]').forEach(b => b.onclick = () => wcp(storyUrl(items[+b.dataset.story]), '스토리 링크를 복사했어요. 인스타 스토리 → 스티커 → 링크에 붙여 넣으세요.'));
   view.querySelectorAll('[data-wstory]').forEach(b => b.onclick = () => wcp('https://raise-fulltime.com/ig', '스토리 링크를 복사했어요. 인스타 스토리 → 스티커 → 링크에 붙여 넣으세요.'));
   view.querySelectorAll('[data-wtags]').forEach(b => b.onclick = () => wcp(WK[+b.dataset.wtags].tags, '태그를 복사했어요.'));

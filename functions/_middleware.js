@@ -53,7 +53,15 @@ async function raise(ctx, url) {
     const src = ["GET", "HEAD"].includes(ctx.request.method) && url.pathname.match(SRC);
     if (src && !src[2]) return page(ctx, url);
     if (src) {   // /yt/<경기주소> → 경기 화면 (검색엔진에는 canonical 로 /match/ 주소만 알림)
-      const to = new URL("/match/" + src[2], url);
+      let slug = src[2];
+      if (/^\d{4,12}$/.test(slug)) {   // 짧은 주소 /ig/<경기 번호> (12/2): 번호 → 경기주소 (/api/slugs.json)
+        try {
+          const r = await ctx.env.ASSETS.fetch(new Request(new URL("/api/slugs.json", url).toString()));
+          const hit = r.ok && Object.entries(await r.json()).find(([, v]) => v.id === "AF-" + slug);
+          if (hit) slug = encodeURIComponent(hit[0]); else return page(ctx, url);   // 모르는 번호면 첫 화면
+        } catch (e) { return page(ctx, url); }
+      }
+      const to = new URL("/match/" + slug, url);
       return matchPage({...ctx, request: new Request(to.toString(), ctx.request)});
     }
     return ctx.next();
