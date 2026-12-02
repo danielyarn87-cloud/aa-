@@ -7,7 +7,7 @@
     "home": "애들레이드 유나이티드",
     "away": "BG 빠툼 유나이티드",
     "odds": {
-      "line": 2.5
+      "line": 3.5
     },
     "data": {
       "league_id": 18,
@@ -102,12 +102,12 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "over",
+      "pick": "under",
       "share": 1.0,
-      "tally": "3:0",
+      "tally": "0:3",
       "probs": {
-        "over": 0.5267027354864935,
-        "under": 0.4732972645135065
+        "over": 0.3373824582817392,
+        "under": 0.6626175417182608
       },
       "market_probs": {},
       "edges": {},
@@ -115,7 +115,7 @@
       "value_alerts": [],
       "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9954095490892825,
       "park_field": 0.9997244937772224,
@@ -135,8 +135,8 @@
         "away": 0.41
       },
       "pick_1x2": "away",
-      "over_prob": 0.51,
-      "pick_ou": "over",
+      "over_prob": 0.27,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "득점 모델은 애들레이드 유나이티드 1.05골, BG 빠툼 유나이티드 1.44골로 예상하며 BG 빠툼 승리 가능성을 45.8%로 봅니다. 다만 이 수치는 홈 2경기, 원정 2경기라는 아주 작은 표본에 리그 평균을 섞은 것입니다. 그래서 모델 수치를 그대로 쓰지 않고 BG 빠툼을 41%로 낮췄습니다.",
@@ -169,8 +169,8 @@
         "away": 0.32
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "두 팀 모두 조별리그 6차전을 앞두고 있고 순위가 2위(9점)와 3위(7점)로 가깝습니다. 애들레이드 유나이티드는 안방에서 이기면 순위를 지키기 쉽고, BG 빠툼 유나이티드는 승점이 필요해 두 팀 모두 물러서서 경기하기 어려운 상황입니다. 다만 다른 경기 결과와 진출 조건은 자료에 없습니다.",
@@ -204,8 +204,8 @@
         "away": 0.41
       },
       "pick_1x2": "away",
-      "over_prob": 0.52,
-      "pick_ou": "over",
+      "over_prob": 0.29,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "기초 모델은 BG 빠툼 유나이티드의 승리를 45.8%로 보지만 가장 유력한 결과가 60%에 한참 못 미칩니다. 그래서 반대 경로를 따졌습니다. 모델이 두 팀 모두 2경기짜리 표본(리그 평균으로 보정)에 의존하는 점도 감안해 BG 빠툼 승리를 41%로 낮췄습니다.",
@@ -240,8 +240,8 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.56,
-      "pick_ou": "over",
+      "over_prob": 0.33,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "애들레이드 유나이티드는 F조 2위(9점)로 BG 빠툼 유나이티드(7점)보다 순위가 위이고, 홈 2경기에서 1승 1패였지만 최근 흐름이 WWLLW로 나쁘지 않습니다.",
@@ -279,8 +279,8 @@
         "away": 0.41
       },
       "pick_1x2": "away",
-      "over_prob": 0.51,
-      "pick_ou": "over",
+      "over_prob": 0.27,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "득점 모델은 애들레이드 유나이티드 1.05골, BG 빠툼 유나이티드 1.44골로 예상해 BG 빠툼 승리를 45.8%로 봅니다. 표본이 2경기씩뿐이라 41%로 낮췄습니다.",
@@ -313,8 +313,8 @@
         "away": 0.33
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.31,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "10월 15일 맞대결에서 애들레이드 유나이티드가 BG 빠툼 원정에서 2-1로 이겼습니다. 한 경기뿐이지만 이번에는 안방이라 근소하게 앞선다고 봅니다.",
@@ -347,8 +347,8 @@
         "away": 0.41
       },
       "pick_1x2": "away",
-      "over_prob": 0.54,
-      "pick_ou": "over",
+      "over_prob": 0.31,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "보정 득점 모델은 BG 빠툼 유나이티드의 우세(45.8%)를 가리키지만, 표본이 2경기뿐이라 41%까지 낮췄습니다.",
@@ -381,8 +381,8 @@
         "away": 0.3
       },
       "pick_1x2": "home",
-      "over_prob": 0.56,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "애들레이드 유나이티드는 순위가 2위로 BG 빠툼 유나이티드(3위)보다 높고 홈 경기입니다.",
@@ -412,7 +412,7 @@
       "draw": 0.2646611126349757,
       "away": 0.45801979437697254
     },
-    "over_prob": 0.45379610430833667,
+    "over_prob": 0.24043526035331797,
     "lambdas": [
       1.0548888888888888,
       1.4357995426829269
@@ -435,6 +435,12 @@
       "odds": {
         "line": 2.5
       }
+    }
+  ],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
     }
   ]
 }
