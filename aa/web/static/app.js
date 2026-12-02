@@ -2547,7 +2547,7 @@ function visitHtml(v) {
     <div class="vs-grid">${card('오늘 방문자', `${v.today}명`, dn(v.today, v.yday_same), `어제 이 시각 ${v.yday_same}명`)}
       ${card('오늘 본 페이지', v.pv, dn(v.pv, v.yday_pv_same), v.today ? `1명당 ${(v.pv / v.today).toFixed(1)}쪽` : '아직 없음')}
       ${card('최근 7일 방문자', `${v.week}명`, '', v.days ? `하루 평균 ${avg}명 (${v.days}일)` : '아직 없음')}</div>
-    ${(v.sources || []).length ? `<div class="vs-src"><span class="small mute">오늘 어디서 왔나</span>${v.sources.map(x => `<div class="vs-row"><span>${VSRC[x.src] || esc(x.src)}</span><i><b style="width:${Math.round(x.n / tot * 100)}%"></b></i><span class="num">${x.n}명</span></div>`).join('')}</div>` : '<p class="small mute">오늘은 아직 방문 기록이 없어요.</p>'}</div>`;
+    ${(v.sources || []).length ? `<div class="vs-src"><div class="vs-srch"><b>📍 오늘 어디서 왔나</b><span class="nw">${v.sources.reduce((a, x) => a + x.n, 0)}명 · ${v.sources.length}곳</span></div>${v.sources.map(x => `<div class="vs-row"><span>${VSRC[x.src] || esc(x.src)}</span><i><b style="width:${Math.round(x.n / tot * 100)}%"></b></i><span class="num">${x.n}명</span></div>`).join('')}</div>` : '<p class="small mute">오늘은 아직 방문 기록이 없어요.</p>'}</div>`;
 }
 let memTab = 'list', memQ = '', memArm = '', memInqDone = false, memEdit = null;   // memEdit: 고치는 중인 공지   // memArm: 강제 탈퇴 확인 대기 중인 회원 번호
 const mapi = async (path, body) => {
