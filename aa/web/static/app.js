@@ -1958,6 +1958,7 @@ async function renderShorts() {
         ${it.thumb ? `<a class="btn ghost" href="/api/shorts/file/${encodeURIComponent(it.thumb)}" download>🖼 썸네일 받기</a>` : ''}
         <button type="button" class="btn ghost" data-copy="${i}">유튜브 글 복사</button>
         <button type="button" class="btn ghost" data-insta="${i}">인스타 글 복사</button>
+        <button type="button" class="btn ghost" data-story="${i}" title="인스타 스토리 링크 스티커에 붙여 넣을 주소">🔗 스토리 링크 복사</button>
         <button type="button" class="btn ghost" data-tags="${i}">태그 복사</button>
       </div>
       <div class="sh-video" id="shv${i}" hidden></div></li>`;
@@ -1981,6 +1982,7 @@ async function renderShorts() {
         <a class="btn ghost" href="/api/shorts/file/${encodeURIComponent(w.thumb)}" download>🖼 썸네일 받기</a>
         <button type="button" class="btn ghost" data-wcopy="${j}">유튜브 글 복사</button>
         <button type="button" class="btn ghost" data-winsta="${j}">인스타 글 복사</button>
+        <button type="button" class="btn ghost" data-wstory="${j}" title="인스타 스토리 링크 스티커에 붙여 넣을 주소">🔗 스토리 링크 복사</button>
         <button type="button" class="btn ghost" data-wtags="${j}">태그 복사</button>
       </div>
       <div class="sh-video" id="wkv${j}" hidden></div></li>`;
@@ -2035,6 +2037,10 @@ async function renderShorts() {
   const wcp = async (txt, msg) => { try { await navigator.clipboard.writeText(txt); toast(msg); } catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); } };
   view.querySelectorAll('[data-wcopy]').forEach(b => b.onclick = () => { const w = WK[+b.dataset.wcopy]; wcp(w.title + '\n\n' + w.desc, '유튜브 제목과 설명을 복사했어요. 첫 줄이 제목이에요.'); });
   view.querySelectorAll('[data-winsta]').forEach(b => b.onclick = () => wcp(WK[+b.dataset.winsta].insta, '인스타 글을 복사했어요.'));
+  /* 인스타 스토리 링크 스티커용 (12/2): /ig/<경기주소> → 그 경기 화면, 인스타 유입으로 셈 */
+  const storyUrl = it => shortUrl(it).replace('raise-fulltime.com/yt/', 'raise-fulltime.com/ig/');
+  view.querySelectorAll('[data-story]').forEach(b => b.onclick = () => wcp(storyUrl(items[+b.dataset.story]), '스토리 링크를 복사했어요. 인스타 스토리 → 스티커 → 링크에 붙여 넣으세요.'));
+  view.querySelectorAll('[data-wstory]').forEach(b => b.onclick = () => wcp('https://raise-fulltime.com/ig', '스토리 링크를 복사했어요. 인스타 스토리 → 스티커 → 링크에 붙여 넣으세요.'));
   view.querySelectorAll('[data-wtags]').forEach(b => b.onclick = () => wcp(WK[+b.dataset.wtags].tags, '태그를 복사했어요.'));
   view.querySelectorAll('[data-wplay]').forEach(b => b.onclick = () => {
     const j = +b.dataset.wplay, box = document.getElementById('wkv' + j);
