@@ -2795,6 +2795,11 @@ const Chat = {
       this.list.forEach(m => { if (ids.includes(m.id)) m.hidden = true; });
       ids.forEach(id => { const n = document.querySelector(`#chat [data-mid="${id}"]`); if (n) n.outerHTML = this.item(this.list.find(m => m.id === id) || {id, hidden: true}); });
     }
+    else if (d.t === 'sched') {   // 운영자 글 삭제 예약 바뀜 (운영자 화면만 받음)
+      const m = this.list.find(x => x.id === d.id); if (!m) return;
+      m.del_at = d.del_at || null;
+      const n = document.querySelector(`#chat [data-mid="${d.id}"]`); if (n) n.outerHTML = this.item(m);
+    }
     else if (d.t === 'del') {   // 운영자가 자기 글을 지움
       this.list = this.list.filter(m => m.id !== d.id);
       const n = document.querySelector(`#chat [data-mid="${d.id}"]`); if (n) n.remove();
@@ -2805,7 +2810,8 @@ const Chat = {
     else if (d.t === 'ok') this.flash(d.msg);
   },
   prune() {
-    const cut = Date.now() - 3600e3, old = this.list.filter(m => m.ts && m.ts < cut && m.role !== 'admin');   // 운영자 글은 남김 (12/3)
+    const now = Date.now(), cut = now - 3600e3;
+    const old = this.list.filter(m => m.role === 'admin' ? (m.del_at && m.del_at <= now) : (m.ts && m.ts < cut));   // 운영자 글은 삭제 예약 시각까지 남김 (12/3)
     if (!old.length) return;
     this.list = this.list.filter(m => !old.includes(m));
     old.forEach(m => { const n = document.querySelector(`#chat [data-mid="${m.id}"]`); if (n) n.remove(); });
@@ -2817,7 +2823,8 @@ const Chat = {
     const mine = m.nick && m.nick === this.me.nick;
     const t = new Date(m.ts).toLocaleTimeString('ko-KR', {hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Seoul'});
     const op = m.role === 'admin';
-    const tools = admin && op ? `<span class="tools"><button type="button" data-act="del">삭제</button></span>`
+    const dl = admin && op && m.del_at ? `<span class="ch-dl">⏰ ${new Date(m.del_at).toLocaleString('ko-KR', {month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Seoul'})} 삭제</span>` : '';
+    const tools = admin && op ? `${dl}<span class="tools"><button type="button" data-act="sched">${m.del_at ? '예약 변경' : '삭제 예약'}</button><button type="button" data-act="del">삭제</button></span>`
       : admin && !op ? `<span class="tools"><button type="button" data-act="hide">가리기</button><button type="button" data-act="ban">차단</button></span>`
       : (!mine && !op && this.me.role !== 'guest') ? `<button type="button" class="rp" data-act="report">신고</button>` : '';
     return `<div class="m${mine ? ' me' : ''}${op ? ' op' : ''}${m.hidden ? ' wasHid' : ''}" data-mid="${m.id}">
@@ -2839,13 +2846,16 @@ const Chat = {
     }
     if (this.me.banned) { f.innerHTML = '<div class="ch-lock">운영 정책 위반으로 채팅이 제한된 상태예요.</div>'; return; }
     f.innerHTML = `<form class="ch-in"><input maxlength="200" placeholder="메시지 입력 (링크·전화번호는 자동으로 가려져요)" aria-label="메시지"><button type="submit">보내기</button></form>
-      <div class="ch-meta"><span>${this.me.role === 'admin' ? '👑 운영자로 말하는 중' : '닉네임: ' + esc(this.me.nick || '')}</span><span>3초에 1번</span></div>`;
+      <div class="ch-meta"><span>${this.me.role === 'admin' ? '👑 운영자로 말하는 중' : '닉네임: ' + esc(this.me.nick || '')}</span>${this.me.role === 'admin'
+        ? `<select class="ch-delh" aria-label="삭제 예약"><option value="0">삭제 예약 안 함</option><option value="1">1시간 뒤 삭제</option><option value="6">6시간 뒤 삭제</option><option value="24">하루 뒤 삭제</option><option value="72">3일 뒤 삭제</option><option value="168">7일 뒤 삭제</option></select>`
+        : '<span>3초에 1번</span>'}</div>`;
     f.querySelector('form').onsubmit = e => {
       e.preventDefault();
       const i = f.querySelector('input'), v = i.value.trim();
       if (!v) return;
       if (!this.ws || this.ws.readyState !== 1) return this.flash('연결이 끊겼어요. 잠시 후 다시 보내 주세요.', true);
-      this.ws.send(JSON.stringify({t: 'say', text: v})); i.value = '';
+      const dh = f.querySelector('.ch-delh');
+      this.ws.send(JSON.stringify({t: 'say', text: v, delH: dh ? Number(dh.value) : 0})); i.value = '';
     };
   },
   onListClick(e) {
@@ -2853,6 +2863,11 @@ const Chat = {
     const id = Number(b.closest('[data-mid]').dataset.mid), act = b.dataset.act;
     if (act === 'report' && !confirm('이 메시지를 신고할까요?')) return;
     if (act === 'del' && !confirm('이 운영자 글을 지울까요? 지우면 되돌릴 수 없어요.')) return;
+    if (act === 'sched') {
+      const h = prompt('몇 시간 뒤에 지울까요? (예: 1, 6, 24, 72 · 0 = 예약 해제 · 최대 720)', '24'); if (h === null) return;
+      if (!(Number(h) >= 0)) return this.flash('숫자로 입력해 주세요.', true);
+      return this.ws && this.ws.send(JSON.stringify({t: 'sched', id, hours: Number(h)}));
+    }
     if (act === 'ban') {
       const days = prompt('며칠 동안 채팅을 막을까요? (1~365)', '7'); if (!days) return;
       return this.ws && this.ws.send(JSON.stringify({t: 'ban', id, days: Number(days)}));

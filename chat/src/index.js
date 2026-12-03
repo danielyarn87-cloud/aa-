@@ -10,7 +10,7 @@
 //   - 1시간 지난 대화는 자동 삭제 (10분마다 정리)
 //   - 단, 최근 100개는 시간이 지나도 남김 (조용한 시간에도 방이 비어 보이지 않게)
 //   - 신고된 메시지·차단 기록은 따로 30일 보관, 운영자만 봄
-//   - 12/3: 운영자 글은 자동 삭제하지 않음 → 운영자가 '삭제' 버튼으로 직접 지움
+//   - 12/3: 운영자 글은 자동 삭제하지 않음 → 운영자가 '삭제' 버튼으로 직접 지우거나, 삭제 예약(del_at)을 걸어 둔다
 // 비용: 대기 모드 WebSocket(Hibernation API) — 말이 없을 때는 사용 시간 요금이 붙지 않는다.
 
 const KEEP_MS = 60 * 60e3;          // 1시간
@@ -44,6 +44,8 @@ export class ChatRoom {
     this.sql.exec(`CREATE TABLE IF NOT EXISTS daily (day TEXT PRIMARY KEY, n INTEGER)`);
     // 신고 처리 표시 (회원 관리 → 신고함)
     try { this.sql.exec(`ALTER TABLE reports ADD COLUMN done INTEGER DEFAULT 0`); } catch (e) {}
+    // 운영자 글 삭제 예약 시각 (12/3, 없으면 운영자가 지울 때까지 남음)
+    try { this.sql.exec(`ALTER TABLE msgs ADD COLUMN del_at INTEGER`); } catch (e) {}
     this.last = new Map();            // uid → 마지막으로 보낸 시각 (3초 제한)
   }
 
@@ -53,7 +55,7 @@ export class ChatRoom {
 
   view(m, admin) {
     const v = { id: m.id, ts: m.ts, nick: m.nick, role: m.role, text: m.hidden && !admin ? "" : m.text, hidden: !!m.hidden };
-    if (admin) v.uid = m.uid;
+    if (admin) { v.uid = m.uid; if (m.del_at) v.del_at = m.del_at; }
     return v;
   }
 
@@ -88,8 +90,30 @@ export class ChatRoom {
   online() { const n = this.people(); this.broadcast(() => ({ t: "online", n })); }
 
   async ensureAlarm() {
-    if ((await this.ctx.storage.getAlarm()) == null) await this.ctx.storage.setAlarm(Date.now() + SWEEP_MS);
+    const cur = await this.ctx.storage.getAlarm();
+    const next = this.nextAlarm(Date.now());
+    if (next != null && (cur == null || next < cur)) await this.ctx.storage.setAlarm(next);
   }
+
+  // 다음 정리 시각: 회원 글이 있으면 10분 뒤, 운영자 글 삭제 예약이 그보다 빠르면 그 시각 (12/3)
+  nextAlarm(now) {
+    const cand = [];
+    if (this.rows(`SELECT COUNT(*) AS n FROM msgs WHERE role != 'admin'`)[0].n > 0 || this.ctx.getWebSockets().length) cand.push(now + SWEEP_MS);
+    const d = this.rows(`SELECT MIN(del_at) AS t FROM msgs WHERE role = 'admin' AND del_at IS NOT NULL`)[0].t;
+    if (d) cand.push(Math.max(d, now + 1000));
+    return cand.length ? Math.min(...cand) : null;
+  }
+
+  // 예약 시각이 지난 운영자 글 지우고 모두에게 알림
+  dropDue(now) {
+    const due = this.rows(`SELECT id FROM msgs WHERE role = 'admin' AND del_at IS NOT NULL AND del_at <= ?`, now).map((r) => r.id);
+    if (!due.length) return;
+    this.sql.exec(`DELETE FROM msgs WHERE role = 'admin' AND del_at IS NOT NULL AND del_at <= ?`, now);
+    for (const id of due) this.broadcast(() => ({ t: "del", id }));
+  }
+
+  // 삭제 예약 시간(시간 단위) → 시각. 0·빈 값이면 예약 없음. 최대 30일
+  delAt(hours, now) { const h = Number(hours); return h > 0 ? now + Math.min(h, 720) * 3600e3 : null; }
 
   async fetch(request) {
     const url = new URL(request.url);
@@ -140,7 +164,7 @@ export class ChatRoom {
       if (me.role !== "admin") text = text.replace(LINK, "[링크 가림]").replace(PHONE, "[번호 가림]");
       this.last.set(me.uid, now);
       this.sql.exec(`INSERT INTO daily (day, n) VALUES (?, 1) ON CONFLICT(day) DO UPDATE SET n = n + 1`, kday(now));
-      const row = this.rows(`INSERT INTO msgs (ts, uid, nick, role, text) VALUES (?, ?, ?, ?, ?) RETURNING *`, now, me.uid, me.nick, me.role, text)[0];
+      const row = this.rows(`INSERT INTO msgs (ts, uid, nick, role, text, del_at) VALUES (?, ?, ?, ?, ?, ?) RETURNING *`, now, me.uid, me.nick, me.role, text, me.role === "admin" ? this.delAt(d.delH, now) : null)[0];
       this.broadcast((admin) => ({ t: "msg", m: this.view(row, admin) }));
       await this.ensureAlarm();
       return;
@@ -171,6 +195,15 @@ export class ChatRoom {
       if (!m) return;
       this.sql.exec(`DELETE FROM msgs WHERE id = ?`, m.id);
       this.broadcast(() => ({ t: "del", id: m.id }));
+      return;
+    }
+    if (d.t === "sched") {   // 12/3: 운영자 글 삭제 예약 바꾸기 (hours 0 = 예약 해제)
+      const m = this.rows(`SELECT * FROM msgs WHERE id = ? AND role = 'admin'`, Number(d.id))[0];
+      if (!m) return;
+      const at = this.delAt(d.hours, now);
+      this.sql.exec(`UPDATE msgs SET del_at = ? WHERE id = ?`, at, m.id);
+      this.broadcast((admin) => admin ? { t: "sched", id: m.id, del_at: at } : { t: "noop" });
+      await this.ensureAlarm();
       return;
     }
     if (d.t === "ban") {
@@ -242,11 +275,12 @@ export class ChatRoom {
   // 10분마다: 1시간 지난 대화 삭제(운영자 글은 남김), 30일 지난 신고·차단 기록 삭제
   async alarm() {
     const now = Date.now();
+    this.dropDue(now);   // 삭제 예약 시각이 된 운영자 글
     this.sql.exec(`DELETE FROM msgs WHERE ts < ? AND role != 'admin'`, now - KEEP_MS);   // 1시간 지난 대화 삭제. 운영자 글은 운영자가 직접 지움 (12/3)
     this.sql.exec(`DELETE FROM reports WHERE ts < ?`, now - LOG_MS);
     this.sql.exec(`DELETE FROM bans WHERE ts < ? AND until < ?`, now - LOG_MS, now);
     this.sql.exec(`DELETE FROM daily WHERE day < ?`, kday(now - 60 * 86400e3));
-    const left = this.rows(`SELECT COUNT(*) AS n FROM msgs WHERE role != 'admin'`)[0].n;
-    if (left > 0 || this.ctx.getWebSockets().length) await this.ctx.storage.setAlarm(now + SWEEP_MS);
+    const next = this.nextAlarm(now);
+    if (next != null) await this.ctx.storage.setAlarm(next);
   }
 }

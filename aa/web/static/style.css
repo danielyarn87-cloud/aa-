@@ -1146,3 +1146,6 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .k5 .roi.plus{background:#fde8e8;color:#C62828}.k5 .roi.minus{background:#e3eefb;color:#1565C0}
 .k5 .k5-pl b{color:#1565C0}.k5 .k5-pl b.plus{color:#C62828}   /* 12/3 사장님: 따로 말하기 전에는 + 빨강, − 파랑 */
 .kday .ktod{font-weight:800}   /* 12/3: 오늘 적중률 % */
+/* 채팅: 운영자 글 삭제 예약 (12/3) */
+.chat .ch-dl{margin-left:auto;font-size:11px;color:#b45309;white-space:nowrap}.chat .ch-dl+.tools{margin-left:6px}
+.chat .ch-delh{font:inherit;font-size:11px;border:1px solid var(--line);border-radius:6px;padding:1px 4px;background:var(--bg);color:var(--ink)}
