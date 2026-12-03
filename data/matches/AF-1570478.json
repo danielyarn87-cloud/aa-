@@ -12,30 +12,30 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 2.07,
+    "home": 2.06,
     "best_home": 2.16,
-    "draw": 3.42,
+    "draw": 3.43,
     "best_draw": 3.63,
-    "away": 3.52,
-    "best_away": 3.8,
-    "over": 2.05,
-    "best_over": 2.18,
+    "away": 3.53,
+    "best_away": 3.9,
+    "over": 2.06,
+    "best_over": 2.22,
     "under": 1.76,
     "best_under": 1.88,
     "totals": {
       "2.5": {
-        "over": 2.05,
+        "over": 2.06,
         "under": 1.76
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
     "event_id": "b3ecf4f05571a5c613459857c9b3f7b0",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.557,
-    "away_goals": 1.386
+    "home_goals": 1.56,
+    "away_goals": 1.383
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.097,
-      "xg_against": 0.836,
+      "xg_for": 1.098,
+      "xg_against": 0.835,
       "raw_goals_for": 0.9,
       "raw_goals_against": 0.6,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.536,
-      "xg_against": 1.167,
+      "xg_for": 1.535,
+      "xg_against": 1.168,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -63,13 +63,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Bretones (Calf Injury)",
+      "A. Fernandez (Calf Injury)",
+      "R. Yeboah (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "A. Boayar (Injury)",
+      "T. Lemar (Hamstring Injury)",
+      "R. Sanchez (Groin Injury)",
+      "Y. Santiago (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Estadio El Sadar",
@@ -89,8 +98,8 @@
     "2022-05-01 엘체 1-1 오사수나"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 La Liga",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-04 Copa del Rey",
+    "home_days_rest": 2,
     "away_prev": "2026-12-02 Copa del Rey",
     "away_days_rest": 4
   },
@@ -98,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.03,

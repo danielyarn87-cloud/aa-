@@ -12,30 +12,30 @@
   "away_en": "Valencia",
   "odds": {
     "line": 2.5,
-    "home": 2.42,
-    "best_home": 2.6,
-    "draw": 2.96,
+    "home": 2.45,
+    "best_home": 2.62,
+    "draw": 2.93,
     "best_draw": 3.16,
-    "away": 3.23,
+    "away": 3.22,
     "best_away": 3.45,
-    "over": 2.59,
+    "over": 2.7,
     "best_over": 2.72,
-    "under": 1.49,
-    "best_under": 1.53,
+    "under": 1.46,
+    "best_under": 1.47,
     "totals": {
       "2.5": {
-        "over": 2.59,
-        "under": 1.49
+        "over": 2.7,
+        "under": 1.46
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 2곳 북메이커)",
     "event_id": "93deed2cc6f80d75270abbb13437c51c",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.557,
-    "away_goals": 1.386
+    "home_goals": 1.56,
+    "away_goals": 1.383
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.237,
-      "xg_against": 1.116,
+      "xg_for": 1.238,
+      "xg_against": 1.115,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.129,
-      "xg_against": 1.186,
+      "xg_for": 1.128,
+      "xg_against": 1.187,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -63,13 +63,24 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "Juanmi (Knee Injury)",
+      "C. Uche (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "D. Carvajal (Muscle Injury)"
+    ],
+    "away_absent": [
+      "S. Canos (Knee Injury - ACL)",
+      "D. Lopez (Knee Injury)",
+      "G. Rodriguez (Yellow Cards)",
+      "R. Sato (Inactive)",
+      "J. Vazquez (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Coliseum",
@@ -91,14 +102,14 @@
   "schedule": {
     "home_prev": "2026-12-01 La Liga",
     "home_days_rest": 5,
-    "away_prev": "2026-11-29 La Liga",
-    "away_days_rest": 7
+    "away_prev": "2026-12-04 Copa del Rey",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.35,

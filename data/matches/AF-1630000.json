@@ -66,11 +66,11 @@
   "schedule": {
     "home_prev": "2026-11-27 Pro League",
     "home_days_rest": 10,
-    "away_prev": "2026-11-29 Stars League",
-    "away_days_rest": 8
+    "away_prev": "2026-12-03 Stars League",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-03 15:04 KST"
+  "collected_at": "2026-12-04 06:07 KST"
 }

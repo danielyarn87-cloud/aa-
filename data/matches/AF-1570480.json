@@ -14,12 +14,12 @@
     "line": 2.5,
     "home": 1.77,
     "best_home": 1.86,
-    "draw": 3.82,
+    "draw": 3.83,
     "best_draw": 4.04,
-    "away": 4.27,
-    "best_away": 4.6,
+    "away": 4.31,
+    "best_away": 4.8,
     "over": 1.7,
-    "best_over": 1.8,
+    "best_over": 1.79,
     "under": 2.12,
     "best_under": 2.2,
     "totals": {
@@ -28,14 +28,14 @@
         "under": 2.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "188e30796d25595e117480df1cfb19b8",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.557,
-    "away_goals": 1.386
+    "home_goals": 1.56,
+    "away_goals": 1.383
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.519,
-      "xg_against": 1.329,
+      "xg_for": 1.52,
+      "xg_against": 1.328,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.3,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.696,
-      "xg_against": 1.377,
+      "xg_for": 0.695,
+      "xg_against": 1.378,
       "raw_goals_for": 0.4,
       "raw_goals_against": 1.3,
       "played": 7,
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

@@ -1,0 +1,123 @@
+{
+  "id": "AF-1636226",
+  "sport": "soccer",
+  "league": "유로파리그 League Stage - 6",
+  "league_id": 3,
+  "league_name": "유로파리그",
+  "kickoff": "2026-12-11 05:00 KST",
+  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "home": "레버쿠젠",
+  "away": "베식타스",
+  "home_en": "Bayer Leverkusen",
+  "away_en": "Beşiktaş",
+  "odds": {
+    "line": 3.5,
+    "home": 1.52,
+    "best_home": 1.58,
+    "draw": 4.53,
+    "best_draw": 4.8,
+    "away": 4.81,
+    "best_away": 5.5,
+    "over": 2.01,
+    "best_over": 2.12,
+    "under": 1.76,
+    "best_under": 1.8,
+    "totals": {
+      "3.5": {
+        "over": 2.01,
+        "under": 1.76
+      },
+      "2.5": {
+        "over": 1.42,
+        "under": 2.87
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
+    "event_id": "125a811d4892638eccd0ef01051664c9",
+    "sport": "soccer_uefa_europa_league"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.489,
+    "away_goals": 1.511
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.293,
+      "xg_against": 1.107,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "WWWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.567,
+      "xg_against": 1.308,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.2,
+      "played": 5,
+      "record": "3승 0무 2패",
+      "form": "WWDLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "BayArena",
+  "source_ids": {
+    "api_football_fixture": 1636226,
+    "home_team": 168,
+    "away_team": 549,
+    "league": 3,
+    "season": 2026
+  },
+  "table": "레버쿠젠 4위 12점 (4승0무1패, 득실 +9) / 베식타스 7위 10점 (3승1무1패, 득실 +4)",
+  "head_to_head": [
+    "2023-08-05 레버쿠젠 None-None 베식타스"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-03 DFB Pokal",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-01 Süper Lig",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.52,
+    "draw": 4.53,
+    "away": 4.81,
+    "over": 2.01,
+    "under": 1.76,
+    "totals": {
+      "3.5": {
+        "over": 2.01,
+        "under": 1.76
+      },
+      "2.5": {
+        "over": 1.42,
+        "under": 2.87
+      }
+    },
+    "event_id": "125a811d4892638eccd0ef01051664c9",
+    "sport": "soccer_uefa_europa_league",
+    "at": "2026-12-04 06:05 KST"
+  }
+}

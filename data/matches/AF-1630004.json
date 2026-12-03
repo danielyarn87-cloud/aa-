@@ -64,13 +64,13 @@
   "table": "알사드 서아시아 14위 2점 (0승2무3패, 득실 -6) / Al Quwa Al Jawiya 서아시아 11위 6점 (2승0무3패, 득실 -3)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-28 Stars League",
-    "home_days_rest": 9,
-    "away_prev": "2026-11-28 Iraqi League",
-    "away_days_rest": 9
+    "home_prev": "2026-12-04 Stars League",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-03 Iraqi League",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-03 15:04 KST"
+  "collected_at": "2026-12-04 06:07 KST"
 }

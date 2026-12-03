@@ -12,31 +12,31 @@
   "away_en": "SC Paderborn 07",
   "odds": {
     "line": 4.5,
-    "home": 1.16,
+    "home": 1.14,
     "best_home": 1.2,
-    "draw": 8.77,
-    "best_draw": 10.3,
-    "away": 12.73,
-    "best_away": 16.5,
-    "over": 2.18,
-    "best_over": 2.29,
-    "under": 1.67,
-    "best_under": 1.73,
+    "draw": 9.18,
+    "best_draw": 10.5,
+    "away": 14.47,
+    "best_away": 18.5,
+    "over": 2.12,
+    "best_over": 2.22,
+    "under": 1.69,
+    "best_under": 1.77,
     "totals": {
       "4.5": {
-        "over": 2.18,
-        "under": 1.67
-      },
-      "2.5": {
-        "over": 1.18,
-        "under": 4.62
+        "over": 2.12,
+        "under": 1.69
       },
       "3.5": {
-        "over": 1.55,
-        "under": 2.37
+        "over": 1.54,
+        "under": 2.39
+      },
+      "2.5": {
+        "over": 1.19,
+        "under": 4.67
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 4곳 북메이커)",
     "event_id": "4535d59d6670cc8342d5e6b40ce76fb4",
     "sport": "soccer_germany_bundesliga"
   },
@@ -79,11 +79,11 @@
       "K. Laimer (Ankle Injury)",
       "J. Musiala (Muscle Injury)",
       "M. Neuer (Foot Injury)",
-      "I. Saibari (Ankle Injury)"
+      "I. Saibari (Ankle Injury)",
+      "J. Urbig (Head Injury)"
     ],
     "home_doubtful": [
-      "D. Upamecano (Knee Injury)",
-      "J. Urbig (Head Injury)"
+      "D. Upamecano (Knee Injury)"
     ],
     "away_absent": [
       "T. Gayret (Knee Injury)"
@@ -120,7 +120,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:05 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.07,

@@ -1,0 +1,121 @@
+{
+  "id": "AF-1636477",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 5",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-11 02:45 KST",
+  "kickoff_iso": "2026-12-11T02:45:00+09:00",
+  "home": "트라브존스포르",
+  "away": "야블로네츠",
+  "home_en": "Trabzonspor",
+  "away_en": "FK Jablonec",
+  "odds": {
+    "line": 3.5,
+    "home": 1.51,
+    "best_home": 1.57,
+    "draw": 4.44,
+    "best_draw": 4.82,
+    "away": 5.22,
+    "best_away": 5.65,
+    "over": 2.32,
+    "best_over": 2.35,
+    "under": 1.57,
+    "best_under": 1.64,
+    "totals": {
+      "3.5": {
+        "over": 2.32,
+        "under": 1.57
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.51
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 4곳 북메이커)",
+    "event_id": "161d35ff6d6df7a6b38137769b10291a",
+    "sport": "soccer_uefa_europa_conference_league"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.392,
+      "xg_against": 0.909,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "WWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.318,
+      "xg_against": 1.745,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.8,
+      "played": 5,
+      "record": "1승 1무 3패",
+      "form": "WLDDW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Papara Park",
+  "source_ids": {
+    "api_football_fixture": 1636477,
+    "home_team": 998,
+    "away_team": 1122,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "트라브존스포르 8위 9점 (3승0무1패, 득실 +4) / 야블로네츠 18위 5점 (1승2무1패, 득실 +1)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-01 Süper Lig",
+    "home_days_rest": 10,
+    "away_prev": "2026-11-29 Czech Liga",
+    "away_days_rest": 11
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:06 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.51,
+    "draw": 4.44,
+    "away": 5.22,
+    "over": 2.32,
+    "under": 1.57,
+    "totals": {
+      "3.5": {
+        "over": 2.32,
+        "under": 1.57
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.51
+      }
+    },
+    "event_id": "161d35ff6d6df7a6b38137769b10291a",
+    "sport": "soccer_uefa_europa_conference_league",
+    "at": "2026-12-04 06:06 KST"
+  }
+}

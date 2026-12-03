@@ -69,13 +69,13 @@
     "2016-03-15 파흐타코르 1-0 트랙터"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 Super League",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-03 Super League",
+    "home_days_rest": 4,
     "away_prev": "2026-12-02 Persian Gulf Pro League",
     "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-03 15:04 KST"
+  "collected_at": "2026-12-04 06:07 KST"
 }

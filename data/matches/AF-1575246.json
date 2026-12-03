@@ -12,27 +12,27 @@
   "away_en": "Borussia Dortmund",
   "odds": {
     "line": 2.5,
-    "home": 4.84,
-    "best_home": 5.2,
-    "draw": 4.19,
-    "best_draw": 4.45,
+    "home": 4.88,
+    "best_home": 5.4,
+    "draw": 4.22,
+    "best_draw": 4.6,
     "away": 1.62,
     "best_away": 1.7,
-    "over": 1.56,
+    "over": 1.57,
     "best_over": 1.63,
     "under": 2.37,
     "best_under": 2.49,
     "totals": {
       "2.5": {
-        "over": 1.56,
+        "over": 1.57,
         "under": 2.37
       },
       "3.5": {
         "over": 2.33,
-        "under": 1.56
+        "under": 1.62
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
     "event_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
     "sport": "soccer_germany_bundesliga"
   },
@@ -67,13 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "T. Becker (Foot Injury)",
+      "J. Dina Ebimbe (Thigh Injury)",
+      "B. Lasme (Thigh Injury)",
+      "R. Schallenberg (Leg Injury)",
+      "L. Vozar (Thigh Injury)",
+      "M. Wober (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "E. Can (Knee Injury)",
+      "S. Inacio (Knee Injury)",
+      "K. Karetsas (Ankle Injury)",
+      "G. Konstantelias (Knee Injury - ACL)",
+      "J. Lerma (Muscle Injury)",
+      "M. Sabitzer (Calf Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Veltins Arena",
@@ -102,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.5,

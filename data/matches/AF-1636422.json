@@ -1,0 +1,78 @@
+{
+  "id": "AF-1636422",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 5",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-11 05:00 KST",
+  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "home": "하츠",
+  "away": "보라츠 바냐루카",
+  "home_en": "Heart Of Midlothian",
+  "away_en": "Borac Banja Luka",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.676,
+      "xg_against": 1.59,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 2.0,
+      "played": 3,
+      "record": "0승 2무 1패",
+      "form": "WDLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.568,
+      "xg_against": 1.87,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 2.0,
+      "played": 5,
+      "record": "1승 2무 2패",
+      "form": "WLWLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Tynecastle Park",
+  "source_ids": {
+    "api_football_fixture": 1636422,
+    "home_team": 254,
+    "away_team": 3364,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "하츠 33위 1점 (0승1무3패, 득실 -5) / 보라츠 바냐루카 26위 3점 (1승0무3패, 득실 -2)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-03 Premiership",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-03 Premijer Liga",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:06 KST"
+}

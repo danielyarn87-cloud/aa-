@@ -13,22 +13,22 @@
   "odds": {
     "line": 2.5,
     "home": 1.82,
-    "best_home": 1.87,
-    "draw": 3.52,
-    "best_draw": 3.75,
+    "best_home": 1.89,
+    "draw": 3.53,
+    "best_draw": 3.85,
     "away": 3.69,
-    "best_away": 4.03,
+    "best_away": 4.1,
     "over": 1.71,
     "best_over": 1.77,
-    "under": 2.01,
+    "under": 2.0,
     "best_under": 2.15,
     "totals": {
       "2.5": {
         "over": 1.71,
-        "under": 2.01
+        "under": 2.0
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 9곳 북메이커)",
     "event_id": "d10ad91d0d614791669843e53973b6d0",
     "sport": "soccer_korea_kleague1"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:06 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

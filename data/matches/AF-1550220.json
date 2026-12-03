@@ -12,27 +12,27 @@
   "away_en": "Inter",
   "odds": {
     "line": 3.5,
-    "home": 5.22,
-    "best_home": 5.8,
-    "draw": 5.2,
-    "best_draw": 5.7,
-    "away": 1.48,
+    "home": 5.29,
+    "best_home": 6.0,
+    "draw": 5.23,
+    "best_draw": 5.6,
+    "away": 1.47,
     "best_away": 1.55,
-    "over": 1.63,
+    "over": 1.64,
     "best_over": 1.72,
-    "under": 2.21,
+    "under": 2.2,
     "best_under": 2.31,
     "totals": {
       "3.5": {
-        "over": 1.63,
-        "under": 2.21
+        "over": 1.64,
+        "under": 2.2
       },
       "2.5": {
-        "over": 1.23,
-        "under": 4.06
+        "over": 1.25,
+        "under": 4.03
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
     "event_id": "11e1b8546651036ec5c70eb8e91bb622",
     "sport": "soccer_italy_serie_a"
   },
@@ -69,7 +69,7 @@
   "lineup": {
     "home_absent": [
       "D. Birligea (Thigh Injury)",
-      "G. Kvernadze (Leg Injury)"
+      "G. Kvernadze (Calf Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.55,

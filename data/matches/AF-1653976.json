@@ -1,0 +1,127 @@
+{
+  "id": "AF-1653976",
+  "sport": "soccer",
+  "league": "MLS Quarter-finals",
+  "league_id": 253,
+  "league_name": "MLS",
+  "kickoff": "2026-12-07 08:30 KST",
+  "kickoff_iso": "2026-12-07T08:30:00+09:00",
+  "home": "밴쿠버 화이트캡스",
+  "away": "새너제이 어스퀘이크스",
+  "home_en": "Vancouver Whitecaps",
+  "away_en": "San Jose Earthquakes",
+  "odds": {
+    "line": 3.5,
+    "home": 1.37,
+    "best_home": 1.43,
+    "draw": 5.02,
+    "best_draw": 5.55,
+    "away": 6.47,
+    "best_away": 7.3,
+    "over": 2.01,
+    "best_over": 2.17,
+    "under": 1.74,
+    "best_under": 1.79,
+    "totals": {
+      "3.5": {
+        "over": 2.01,
+        "under": 1.74
+      },
+      "2.5": {
+        "over": 1.43,
+        "under": 2.75
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "event_id": "347e24149335b30b21e64e3e81d3a23e",
+    "sport": "soccer_usa_mls"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.843,
+    "away_goals": 1.406
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.492,
+      "xg_against": 0.972,
+      "raw_goals_for": 2.6,
+      "raw_goals_against": 0.9,
+      "played": 18,
+      "record": "12승 2무 4패",
+      "form": "WWWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.572,
+      "xg_against": 1.635,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.6,
+      "played": 18,
+      "record": "7승 5무 6패",
+      "form": "WLWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "BC Place",
+  "source_ids": {
+    "api_football_fixture": 1653976,
+    "home_team": 1603,
+    "away_team": 1596,
+    "league": 253,
+    "season": 2026
+  },
+  "table": "밴쿠버 화이트캡스 서부 콘퍼런스 1위 64점 (19승7무8패, 득실 +40) / 새너제이 어스퀘이크스 서부 콘퍼런스 4위 52점 (14승10무10패, 득실 +6)",
+  "head_to_head": [
+    "2026-05-10 새너제이 어스퀘이크스 1-1 밴쿠버 화이트캡스",
+    "2026-03-22 밴쿠버 화이트캡스 0-1 새너제이 어스퀘이크스",
+    "2025-10-05 밴쿠버 화이트캡스 4-1 새너제이 어스퀘이크스",
+    "2025-08-10 새너제이 어스퀘이크스 2-1 밴쿠버 화이트캡스",
+    "2024-09-15 밴쿠버 화이트캡스 2-0 새너제이 어스퀘이크스"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Major League Soccer",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-03 Major League Soccer",
+    "away_days_rest": 3
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:07 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.37,
+    "draw": 5.02,
+    "away": 6.47,
+    "over": 2.01,
+    "under": 1.74,
+    "totals": {
+      "3.5": {
+        "over": 2.01,
+        "under": 1.74
+      },
+      "2.5": {
+        "over": 1.43,
+        "under": 2.75
+      }
+    },
+    "event_id": "347e24149335b30b21e64e3e81d3a23e",
+    "sport": "soccer_usa_mls",
+    "at": "2026-12-04 06:07 KST"
+  }
+}

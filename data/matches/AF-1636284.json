@@ -1,0 +1,113 @@
+{
+  "id": "AF-1636284",
+  "sport": "soccer",
+  "league": "유로파리그 League Stage - 6",
+  "league_id": 3,
+  "league_name": "유로파리그",
+  "kickoff": "2026-12-11 05:00 KST",
+  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "home": "레프스키 소피아",
+  "away": "릴레스트룀",
+  "home_en": "Levski Sofia",
+  "away_en": "Lillestrom",
+  "odds": {
+    "line": 2.5,
+    "home": 1.68,
+    "best_home": 1.75,
+    "draw": 3.83,
+    "best_draw": 4.1,
+    "away": 4.66,
+    "best_away": 5.0,
+    "over": 1.78,
+    "best_over": 1.88,
+    "under": 2.0,
+    "best_under": 2.12,
+    "totals": {
+      "2.5": {
+        "over": 1.78,
+        "under": 2.0
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 12곳 북메이커)",
+    "event_id": "6e75fd0183488ce2a880e4f6d750f38a",
+    "sport": "soccer_uefa_europa_league"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.489,
+    "away_goals": 1.511
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.093,
+      "xg_against": 1.107,
+      "raw_goals_for": 0.5,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "LDWWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.905,
+      "xg_against": 0.895,
+      "raw_goals_for": 0.3,
+      "raw_goals_against": 0.3,
+      "played": 3,
+      "record": "0승 3무 0패",
+      "form": "LDLLD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "National Stadium Vasil Levski",
+  "source_ids": {
+    "api_football_fixture": 1636284,
+    "home_team": 646,
+    "away_team": 321,
+    "league": 3,
+    "season": 2026
+  },
+  "table": "레프스키 소피아 16위 7점 (2승1무2패, 득실 +0) / 릴레스트룀 33위 2점 (0승2무3패, 득실 -8)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-04 First League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-01 Eliteserien",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.68,
+    "draw": 3.83,
+    "away": 4.66,
+    "over": 1.78,
+    "under": 2.0,
+    "totals": {
+      "2.5": {
+        "over": 1.78,
+        "under": 2.0
+      }
+    },
+    "event_id": "6e75fd0183488ce2a880e4f6d750f38a",
+    "sport": "soccer_uefa_europa_league",
+    "at": "2026-12-04 06:05 KST"
+  }
+}

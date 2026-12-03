@@ -1,0 +1,113 @@
+{
+  "id": "AF-1636472",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 5",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-11 05:00 KST",
+  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "home": "툰",
+  "away": "헨트",
+  "home_en": "FC Thun",
+  "away_en": "Gent",
+  "odds": {
+    "line": 2.5,
+    "home": 3.19,
+    "best_home": 3.35,
+    "draw": 3.54,
+    "best_draw": 3.76,
+    "away": 2.08,
+    "best_away": 2.16,
+    "over": 1.72,
+    "best_over": 1.78,
+    "under": 2.07,
+    "best_under": 2.12,
+    "totals": {
+      "2.5": {
+        "over": 1.72,
+        "under": 2.07
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 7곳 북메이커)",
+    "event_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "sport": "soccer_uefa_europa_conference_league"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.592,
+      "xg_against": 1.109,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "LLWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.943,
+      "xg_against": 1.12,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 0.8,
+      "played": 5,
+      "record": "2승 2무 1패",
+      "form": "WWLDD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stockhorn Arena",
+  "source_ids": {
+    "api_football_fixture": 1636472,
+    "home_team": 1012,
+    "away_team": 631,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "툰 30위 3점 (1승0무3패, 득실 -4) / 헨트 22위 5점 (1승2무1패, 득실 -1)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-03 Schweizer Cup",
+    "home_days_rest": 8,
+    "away_prev": "2026-11-30 Jupiler Pro League",
+    "away_days_rest": 11
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:06 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.19,
+    "draw": 3.54,
+    "away": 2.08,
+    "over": 1.72,
+    "under": 2.07,
+    "totals": {
+      "2.5": {
+        "over": 1.72,
+        "under": 2.07
+      }
+    },
+    "event_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "sport": "soccer_uefa_europa_conference_league",
+    "at": "2026-12-04 06:06 KST"
+  }
+}

@@ -12,27 +12,27 @@
   "away_en": "Le Mans",
   "odds": {
     "line": 2.5,
-    "home": 1.44,
-    "best_home": 1.5,
-    "draw": 4.62,
-    "best_draw": 4.83,
-    "away": 6.61,
+    "home": 1.43,
+    "best_home": 1.49,
+    "draw": 4.66,
+    "best_draw": 4.9,
+    "away": 6.7,
     "best_away": 7.5,
     "over": 1.59,
     "best_over": 1.67,
-    "under": 2.31,
+    "under": 2.3,
     "best_under": 2.4,
     "totals": {
       "2.5": {
         "over": 1.59,
-        "under": 2.31
+        "under": 2.3
       },
       "3.5": {
         "over": 2.51,
         "under": 1.54
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
     "event_id": "ebe354c9e9e99226e30939d97baeca99",
     "sport": "soccer_france_ligue_one"
   },
@@ -103,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.41,

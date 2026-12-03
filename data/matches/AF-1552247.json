@@ -12,23 +12,23 @@
   "away_en": "Cambuur",
   "odds": {
     "line": 3.5,
-    "home": 1.55,
-    "best_home": 1.63,
-    "draw": 4.5,
-    "best_draw": 5.0,
-    "away": 4.68,
+    "home": 1.51,
+    "best_home": 1.58,
+    "draw": 4.63,
+    "best_draw": 5.3,
+    "away": 4.9,
     "best_away": 5.5,
     "over": 1.8,
-    "best_over": 1.89,
-    "under": 1.93,
+    "best_over": 1.86,
+    "under": 1.94,
     "best_under": 1.99,
     "totals": {
       "3.5": {
         "over": 1.8,
-        "under": 1.93
+        "under": 1.94
       },
       "2.5": {
-        "over": 1.32,
+        "over": 1.31,
         "under": 3.24
       }
     },
@@ -69,11 +69,14 @@
   "lineup": {
     "home_absent": [],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "J. Amofa (Knee Injury - ACL)",
+      "S. Vink (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Abe Lenstra Stadion",
@@ -102,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:06 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,

@@ -12,30 +12,30 @@
   "away_en": "Arsenal",
   "odds": {
     "line": 2.5,
-    "home": 3.6,
-    "best_home": 3.85,
-    "draw": 3.47,
+    "home": 3.74,
+    "best_home": 4.3,
+    "draw": 3.48,
     "best_draw": 3.65,
-    "away": 2.01,
-    "best_away": 2.14,
-    "over": 1.86,
-    "best_over": 1.97,
+    "away": 1.99,
+    "best_away": 2.08,
+    "over": 1.87,
+    "best_over": 1.96,
     "under": 1.93,
     "best_under": 2.02,
     "totals": {
       "2.5": {
-        "over": 1.86,
+        "over": 1.87,
         "under": 1.93
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 17곳 북메이커)",
     "event_id": "cd691e8b28d5b604d02299341205b52c",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.57,
-    "away_goals": 1.223
+    "home_goals": 1.566,
+    "away_goals": 1.194
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.523,
-      "xg_against": 1.074,
+      "xg_for": 1.522,
+      "xg_against": 1.065,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -52,24 +52,35 @@
       "form": "WWLWW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.208,
-      "xg_against": 1.057,
-      "raw_goals_for": 1.2,
-      "raw_goals_against": 0.8,
-      "played": 6,
-      "record": "4승 1무 1패",
-      "form": "WWWDD"
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.128,
+      "xg_against": 1.1,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 0.9,
+      "played": 7,
+      "record": "4승 2무 1패",
+      "form": "WWDDD"
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "M. Mudryk (Ankle Injury)",
+      "W. Odobert (Knee Injury - ACL)",
+      "Savio (Muscle Injury)",
+      "X. Simons (Knee Injury - ACL)",
+      "M. Tel (Achilles Tendon Injury)"
+    ],
+    "home_doubtful": [
+      "J. Maddison (Injury)"
+    ],
+    "away_absent": [
+      "B. Saka (Thigh Injury)",
+      "M. Zubimendi (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Tottenham Hotspur Stadium",
@@ -80,7 +91,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "토트넘 8위 18점 (5승3무4패, 득실 +3) / 아스널 1위 29점 (9승2무1패, 득실 +10)",
+  "table": "토트넘 11위 18점 (5승3무4패, 득실 +3) / 아스널 1위 30점 (9승3무1패, 득실 +10)",
   "head_to_head": [
     "2026-02-22 토트넘 1-4 아스널",
     "2025-11-23 아스널 4-1 토트넘",
@@ -89,8 +100,8 @@
     "2024-09-15 토트넘 0-1 아스널"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Premier League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-04 Premier League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-03 Premier League",
     "away_days_rest": 3
   },
@@ -98,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.49,

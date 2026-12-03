@@ -12,11 +12,11 @@
   "away_en": "Como",
   "odds": {
     "line": 3.5,
-    "home": 2.64,
-    "best_home": 2.76,
-    "draw": 3.75,
+    "home": 2.65,
+    "best_home": 2.78,
+    "draw": 3.76,
     "best_draw": 4.0,
-    "away": 2.39,
+    "away": 2.38,
     "best_away": 2.54,
     "over": 2.29,
     "best_over": 2.42,
@@ -29,10 +29,10 @@
       },
       "2.5": {
         "over": 1.53,
-        "under": 2.46
+        "under": 2.5
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
     "event_id": "8742d72bd33f03a724809542a766f7d4",
     "sport": "soccer_uefa_champs_league"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.63,

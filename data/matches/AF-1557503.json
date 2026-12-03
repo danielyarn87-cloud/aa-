@@ -12,34 +12,34 @@
   "away_en": "Coventry",
   "odds": {
     "line": 3.5,
-    "home": 1.47,
-    "best_home": 1.57,
-    "draw": 4.79,
-    "best_draw": 5.1,
-    "away": 5.77,
-    "best_away": 6.21,
+    "home": 1.51,
+    "best_home": 1.58,
+    "draw": 4.67,
+    "best_draw": 4.9,
+    "away": 5.53,
+    "best_away": 6.0,
     "over": 2.17,
-    "best_over": 2.3,
-    "under": 1.68,
-    "best_under": 1.75,
+    "best_over": 2.34,
+    "under": 1.67,
+    "best_under": 1.74,
     "totals": {
       "3.5": {
         "over": 2.17,
-        "under": 1.68
+        "under": 1.67
       },
       "2.5": {
-        "over": 1.45,
-        "under": 2.7
+        "over": 1.48,
+        "under": 2.66
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 11곳 북메이커)",
     "event_id": "fead8c029f933d58e55e0bd36236e87e",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.57,
-    "away_goals": 1.223
+    "home_goals": 1.566,
+    "away_goals": 1.194
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.657,
-      "xg_against": 2.074,
+      "xg_for": 1.655,
+      "xg_against": 2.065,
       "raw_goals_for": 1.7,
       "raw_goals_against": 2.5,
       "played": 6,
       "record": "1승 2무 3패",
-      "form": "LLDLL"
+      "form": "LDLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.741,
-      "xg_against": 1.99,
+      "xg_for": 0.731,
+      "xg_against": 1.989,
       "raw_goals_for": 0.5,
       "raw_goals_against": 2.2,
       "played": 6,
@@ -68,11 +68,21 @@
   },
   "lineup": {
     "home_absent": [
-      "B. Šeško (Leg Injury)"
+      "C. Baleba (Thigh Injury)",
+      "M. Rashford (Hip Injury)",
+      "B. Sesko (Leg Injury)",
+      "M. Ugarte (Knee Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "S. Lacey (Illness)",
+      "N. Mazraoui (Illness)"
+    ],
     "away_absent": [
-      "H. Wright (Muscle Bruise)"
+      "A. Amenda (Calf Injury)",
+      "T. Awoniyi (Ankle Injury)",
+      "J. Eccles (Ankle Injury)",
+      "L. Woolfenden (Knee Injury)",
+      "H. Wright (Muscle Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -88,7 +98,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "맨체스터 유나이티드 19위 8점 (1승5무6패, 득실 -13) / 코번트리 14위 15점 (5승0무8패, 득실 -9)",
+  "table": "맨체스터 유나이티드 19위 8점 (1승5무7패, 득실 -14) / 코번트리 14위 15점 (5승0무8패, 득실 -9)",
   "head_to_head": [
     "2024-04-21 코번트리 3-3 맨체스터 유나이티드"
   ],
@@ -102,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,

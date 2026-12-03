@@ -1,0 +1,78 @@
+{
+  "id": "AF-1636281",
+  "sport": "soccer",
+  "league": "유로파리그 League Stage - 6",
+  "league_id": 3,
+  "league_name": "유로파리그",
+  "kickoff": "2026-12-11 05:00 KST",
+  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "home": "레흐 포즈난",
+  "away": "페렌츠바로시",
+  "home_en": "Lech Poznan",
+  "away_en": "Ferencvarosi TC",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.489,
+    "away_goals": 1.511
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.952,
+      "xg_against": 1.39,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 1.3,
+      "played": 4,
+      "record": "2승 1무 1패",
+      "form": "LLDLD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.704,
+      "xg_against": 0.963,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 0.7,
+      "played": 6,
+      "record": "5승 1무 0패",
+      "form": "WWWWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadion Poznan",
+  "source_ids": {
+    "api_football_fixture": 1636281,
+    "home_team": 347,
+    "away_team": 651,
+    "league": 3,
+    "season": 2026
+  },
+  "table": "레흐 포즈난 34위 2점 (0승2무3패, 득실 -10) / 페렌츠바로시 3위 13점 (4승1무0패, 득실 +8)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-11-29 Ekstraklasa",
+    "home_days_rest": 11,
+    "away_prev": "2026-12-04 NB I",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:05 KST"
+}

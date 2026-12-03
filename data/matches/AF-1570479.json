@@ -12,34 +12,34 @@
   "away_en": "Deportivo La Coruna",
   "odds": {
     "line": 3.5,
-    "home": 2.29,
+    "home": 2.32,
     "best_home": 2.44,
     "draw": 3.67,
     "best_draw": 3.9,
-    "away": 2.85,
-    "best_away": 3.0,
-    "over": 2.29,
+    "away": 2.81,
+    "best_away": 2.95,
+    "over": 2.28,
     "best_over": 2.36,
     "under": 1.61,
     "best_under": 1.69,
     "totals": {
       "3.5": {
-        "over": 2.29,
+        "over": 2.28,
         "under": 1.61
       },
       "2.5": {
-        "over": 1.5,
-        "under": 2.48
+        "over": 1.51,
+        "under": 2.46
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 4곳 북메이커)",
     "event_id": "48c892928774ec33befa04f76c52cb4a",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.557,
-    "away_goals": 1.386
+    "home_goals": 1.56,
+    "away_goals": 1.383
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.867,
-      "xg_against": 1.746,
+      "xg_for": 1.868,
+      "xg_against": 1.745,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.9,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.186,
-      "xg_against": 1.587,
+      "xg_for": 1.185,
+      "xg_against": 1.588,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.6,
       "played": 7,
@@ -113,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.3,

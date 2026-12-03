@@ -12,27 +12,27 @@
   "away_en": "Nice",
   "odds": {
     "line": 3.5,
-    "home": 1.92,
-    "best_home": 2.06,
+    "home": 1.93,
+    "best_home": 2.08,
     "draw": 3.86,
     "best_draw": 4.1,
-    "away": 3.55,
+    "away": 3.53,
     "best_away": 3.85,
-    "over": 2.3,
+    "over": 2.31,
     "best_over": 2.43,
-    "under": 1.59,
+    "under": 1.58,
     "best_under": 1.68,
     "totals": {
+      "3.5": {
+        "over": 2.31,
+        "under": 1.58
+      },
       "2.5": {
         "over": 1.51,
-        "under": 2.53
-      },
-      "3.5": {
-        "over": 2.3,
-        "under": 1.59
+        "under": 2.54
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
     "event_id": "2c07c0c3ca22cd045e140f4054b91323",
     "sport": "soccer_france_ligue_one"
   },
@@ -104,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.9,

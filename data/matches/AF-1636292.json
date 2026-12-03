@@ -1,0 +1,78 @@
+{
+  "id": "AF-1636292",
+  "sport": "soccer",
+  "league": "유로파리그 League Stage - 6",
+  "league_id": 3,
+  "league_name": "유로파리그",
+  "kickoff": "2026-12-11 05:00 KST",
+  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "home": "리옹",
+  "away": "위니옹 생질루아즈",
+  "home_en": "Lyon",
+  "away_en": "Union St. Gilloise",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.489,
+    "away_goals": 1.511
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.493,
+      "xg_against": 1.307,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 1무 0패",
+      "form": "WWLDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.907,
+      "xg_against": 1.093,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "2승 0무 0패",
+      "form": "WDWWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Parc Olympique Lyonnais",
+  "source_ids": {
+    "api_football_fixture": 1636292,
+    "home_team": 80,
+    "away_team": 1393,
+    "league": 3,
+    "season": 2026
+  },
+  "table": "리옹 14위 8점 (2승2무1패, 득실 -1) / 위니옹 생질루아즈 6위 11점 (3승2무0패, 득실 +8)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-11-30 Ligue 1",
+    "home_days_rest": 11,
+    "away_prev": "2026-11-30 Jupiler Pro League",
+    "away_days_rest": 11
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:06 KST"
+}

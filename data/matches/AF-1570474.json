@@ -12,34 +12,34 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 4.84,
-    "best_home": 5.3,
-    "draw": 4.44,
+    "home": 5.01,
+    "best_home": 5.7,
+    "draw": 4.5,
     "best_draw": 4.8,
-    "away": 1.59,
+    "away": 1.57,
     "best_away": 1.65,
-    "over": 2.2,
-    "best_over": 2.28,
-    "under": 1.64,
+    "over": 2.19,
+    "best_over": 2.3,
+    "under": 1.65,
     "best_under": 1.71,
     "totals": {
       "3.5": {
-        "over": 2.2,
-        "under": 1.64
+        "over": 2.19,
+        "under": 1.65
       },
       "2.5": {
-        "over": 1.46,
-        "under": 2.65
+        "over": 1.48,
+        "under": 2.63
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
     "event_id": "59e9722830fbf906910c1526eddf110c",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.557,
-    "away_goals": 1.386
+    "home_goals": 1.56,
+    "away_goals": 1.383
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.587,
-      "xg_against": 1.046,
+      "xg_for": 1.588,
+      "xg_against": 1.045,
       "raw_goals_for": 1.6,
       "raw_goals_against": 0.9,
       "played": 7,
@@ -56,24 +56,37 @@
       "form": "WWDLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.816,
-      "xg_against": 1.167,
-      "raw_goals_for": 2.0,
-      "raw_goals_against": 1.0,
-      "played": 7,
-      "record": "5승 0무 2패",
-      "form": "WWWWL"
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.05,
+      "xg_against": 1.08,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 0.9,
+      "played": 8,
+      "record": "6승 0무 2패",
+      "form": "WWWLW"
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "U. Egiluz (Knee Injury)",
+      "G. Guruzeta (Knee Injury - ACL)",
+      "I. Ruiz de Galarreta (Yellow Cards)",
+      "M. Sannadi (Muscle Injury)",
+      "D. Vivian (Muscle Injury)"
+    ],
+    "home_doubtful": [
+      "Y. Berchiche (Injury)"
+    ],
+    "away_absent": [
+      "R. Asencio (Broken Leg)",
+      "Endrick (Groin Injury)",
+      "I. Konate (Muscle Injury)",
+      "Rodrygo (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": null,
@@ -102,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.61,

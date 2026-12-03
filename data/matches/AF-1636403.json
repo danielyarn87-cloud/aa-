@@ -1,0 +1,78 @@
+{
+  "id": "AF-1636403",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 5",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-11 05:00 KST",
+  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "home": "에그나티아",
+  "away": "카우노 잘기리스",
+  "home_en": "Egnatia Rrogozhinë",
+  "away_en": "Kauno Žalgiris",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.592,
+      "xg_against": 1.109,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 1무 0패",
+      "form": "DDLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.709,
+      "xg_against": 2.392,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 3.5,
+      "played": 2,
+      "record": "0승 0무 2패",
+      "form": "LLLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Demrozi Stadium",
+  "source_ids": {
+    "api_football_fixture": 1636403,
+    "home_team": 3327,
+    "away_team": 3872,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "에그나티아 21위 5점 (1승2무1패, 득실 -1) / 카우노 잘기리스 31위 3점 (1승0무3패, 득실 -8)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-04 Superliga",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-27 UEFA Europa Conference League",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-04 06:06 KST"
+}

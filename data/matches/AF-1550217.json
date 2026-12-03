@@ -14,25 +14,25 @@
     "line": 3.5,
     "home": 1.2,
     "best_home": 1.25,
-    "draw": 6.61,
-    "best_draw": 7.36,
-    "away": 13.02,
-    "best_away": 16.0,
-    "over": 2.33,
+    "draw": 6.67,
+    "best_draw": 7.4,
+    "away": 13.07,
+    "best_away": 15.5,
+    "over": 2.32,
     "best_over": 2.44,
     "under": 1.58,
     "best_under": 1.65,
     "totals": {
       "3.5": {
-        "over": 2.33,
+        "over": 2.32,
         "under": 1.58
       },
       "2.5": {
-        "over": 1.55,
-        "under": 2.38
+        "over": 1.57,
+        "under": 2.36
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 5곳 북메이커)",
     "event_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
     "sport": "soccer_italy_serie_a"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.22,

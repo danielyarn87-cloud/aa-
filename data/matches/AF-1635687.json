@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.47,
     "best_home": 1.54,
-    "draw": 4.66,
+    "draw": 4.68,
     "best_draw": 4.93,
-    "away": 5.88,
+    "away": 5.94,
     "best_away": 6.5,
     "over": 2.19,
     "best_over": 2.31,
@@ -24,15 +24,15 @@
     "best_under": 1.72,
     "totals": {
       "2.5": {
-        "over": 1.47,
-        "under": 2.64
+        "over": 1.48,
+        "under": 2.66
       },
       "3.5": {
         "over": 2.19,
         "under": 1.65
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
     "event_id": "d4ac366d8f949adc772695474ea5487e",
     "sport": "soccer_uefa_champs_league"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 15:04 KST",
+  "collected_at": "2026-12-04 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,
