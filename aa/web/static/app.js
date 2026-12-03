@@ -645,7 +645,7 @@ function nineSeries(kind) {
   return out.slice(-14);   // 최근 2주
 }
 function nineChart(kind) {
-  const S = nineSeries(kind);
+  const S = nineSeries(kind).slice(-7);   // 12/3: 그래프는 최근 1주일(7일)만. 누적 값은 처음부터 센 그대로
   if (!S.length) return '<p class="kd-note">아침 9시 기록이 아직 없어요. 내일 아침 9시에 첫 점이 생겨요.</p>';
   const narrow = innerWidth < 600;   // 폰: 글자가 작아지지 않게 좁은 그림판
   const W = narrow ? 330 : 600, H = narrow ? 200 : 190, L = narrow ? 44 : 56, R = 8, T = 18, B = 26, cw = (W - L - R) / S.length;
@@ -672,15 +672,15 @@ function nineChart(kind) {
   S.forEach((r, i) => {
     const x = L + cw * i + cw * .3, w = Math.max(4, cw * .4), v = day[i];
     if (v != null) { const top = Math.min(y(v), y(base)), h = Math.abs(y(v) - y(base)); g += `<rect x="${x.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="${isV ? (v >= 0 ? '#1D9E75' : '#E24B4A') : color}" opacity=".28"/>`; }
-    if (S.length <= 8 || i % 2 === S.length % 2 || i === S.length - 1) g += `<text x="${(x + w / 2).toFixed(1)}" y="${H - 8}" class="ax" text-anchor="middle">${r.lab}</text>`;
+    g += `<text x="${(x + w / 2).toFixed(1)}" y="${H - 8}" class="ax" text-anchor="middle">${r.lab}</text>`;
   });
   const pts = cum.map((v, i) => v == null ? null : [L + cw * i + cw * .5, y(v)]).filter(Boolean);
   g += `<polyline points="${pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>`;
-  pts.forEach((p, i) => { g += `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" fill="${color}"/>`; if (i === pts.length - 1 || S.length <= 7) g += `<text x="${p[0].toFixed(1)}" y="${(p[1] - 9).toFixed(1)}" class="pv" text-anchor="middle">${isV ? lab(Math.round(cum[i] / 1000) * 1000).replace(/(\.\d)\d+/, '$1') : Math.round(cum[i]) + '%'}</text>`; });
+  pts.forEach((p, i) => { g += `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" fill="${color}"/>`; g += `<text x="${p[0].toFixed(1)}" y="${(p[1] - 9).toFixed(1)}" class="${i === pts.length - 1 ? 'pv' : 'pv pv-old'}" text-anchor="middle">${isV ? lab(Math.round(cum[i] / 1000) * 1000).replace(/(\.\d)\d+/, '$1') : Math.round(cum[i]) + '%'}</text>`; });
   /* 칸이 좁으면 "12/55" 와 "−126,700원"(또는 "61%")이 두 줄로 나뉘되, 각각은 한 줄 */
   const fmt = (a, extra) => `<span>${a[0]}/${a[1]}</span> ${extra != null ? `<b class="${extra >= 0 ? 'kd-ok' : 'kd-no'}">${wonTxt(extra)}</b>` : `<b>${a[1] ? Math.round(a[0] / a[1] * 100) + '%' : '-'}</b>`}`;
   const table = `<table class="kd-tt"><thead><tr><th>날짜 (아침 9시)</th><th>누적 <small>처음부터</small></th><th>하루 <small>전날 9시부터</small></th></tr></thead><tbody>${[...S].reverse().slice(0, 7).map(r => `<tr><td>${r.lab}</td><td class="num">${fmt(r.ch, isV ? r.cum : null)}</td><td class="num">${fmt(r.dh, isV ? r.day : null)}</td></tr>`).join('')}</tbody></table>`;
-  return `<div class="kd-trend"><p class="kd-note">매일 아침 9시 갱신 · 선은 처음부터 누적${isV ? ' 손익' : ' 적중률'}, 막대는 하루(전날 9시~그날 9시)${isV ? ' 손익 (5,000원씩)' : ' 적중률'}</p>
+  return `<div class="kd-trend"><p class="kd-note">매일 아침 9시 갱신 · 최근 7일 · 선은 처음부터 누적${isV ? ' 손익' : ' 적중률'}, 막대는 하루(전날 9시~그날 9시)${isV ? ' 손익 (5,000원씩)' : ' 적중률'}</p>
     <svg class="kd-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="아침 9시 기준 추이">${g}</svg>${table}</div>`;
 }
 function kpiDetail() {
