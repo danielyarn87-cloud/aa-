@@ -323,7 +323,7 @@ pre{background:var(--panel);padding:12px;border-radius:8px;font-size:14px;white-
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 12px}
 .kpi{display:flex;flex-direction:column;gap:2px;border-radius:12px;padding:14px 16px}
 .kl{font-size:14px;font-weight:600}.kn{font-family:var(--num);font-size:clamp(28px,2.7vw,40px);font-weight:700;line-height:1.05}.ks{font-size:13px}
-.k1{background:#E1F5EE;color:#085041}.k1 .ks{color:#0F6E56}
+.k1{background:#FFF4C2;color:#085041}.k1 .ks{color:#0F6E56}
 .k2{background:#EEEDFE;color:#3C3489}.k2 .ks{color:#534AB7}
 .k3{background:#FAEEDA;color:#633806}.k3 .ks{color:#854F0B}
 .k4{background:#E6F1FB;color:#0C447C}.k4 .ks{color:#185FA5}
@@ -1134,3 +1134,10 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .k5-tag{display:block;font-size:.78em;font-weight:400;opacity:.75}
 .k5-off{display:flex;flex-wrap:wrap;gap:0 6px;margin-top:6px;padding-top:5px;border-top:1px solid rgba(0,0,0,.08);font-size:.86em;color:#e8590c;font-weight:600}
 .kd-svg .pv-old{font-size:11px;font-weight:600;fill:#5b6470}   /* 12/3: 지난 날 숫자 (오늘은 크고 진하게) */
+/* 누적 카드 배치 (12/3): 승무패·이득·언더오버 적중은 넓게 (PC 한 줄 3장, 폰 한 줄 1장), 나머지 작은 카드는 아래 */
+@media(min-width:721px){.kpis{grid-template-columns:repeat(12,minmax(0,1fr))}.kpis>.kpi{grid-column:span 3}.kpis>.k1,.kpis>.k5,.kpis>.k2{grid-column:span 4}}
+@media(max-width:720px){.kpis>.k3{order:3}.kpis>.k1,.kpis>.k5,.kpis>.k2{grid-column:1/-1}.kpis .k7{grid-column:auto}}
+/* 등락: 크게 · 색 배경 (오르면 빨강, 내리면 파랑, 그대로 회색) */
+.kpis .kn .kdelta{font-size:18px;font-weight:800;vertical-align:.3em;padding:2px 8px;border-radius:8px;margin-left:8px}
+.kpis .kdelta.up{background:#fde8e8}.kpis .kdelta.dn{background:#e3eefb}.kpis .kdelta.eq{background:#eef0f3}
+.k1 .kn,.k2 .kn,.k5 .kn{font-size:clamp(22px,calc((100cqi - 95px) / 2.9),40px)}
