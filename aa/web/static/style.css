@@ -1141,3 +1141,7 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .kpis .kn .kdelta{font-size:18px;font-weight:800;vertical-align:.3em;padding:2px 8px;border-radius:8px;margin-left:8px}
 .kpis .kdelta.up{background:#fde8e8}.kpis .kdelta.dn{background:#e3eefb}.kpis .kdelta.eq{background:#eef0f3}
 .k1 .kn,.k2 .kn,.k5 .kn{font-size:clamp(22px,calc((100cqi - 95px) / 2.9),40px)}
+/* 이득 카드 (12/3): 손익 옆에 수익률을 붙이고(한 덩어리로 줄바꿈), 수익률은 빨간색 */
+.k5-pl{display:inline-block;white-space:nowrap}
+.k5 .roi.plus{background:#fde8e8;color:#C62828}.k5 .roi.minus{background:#e3eefb;color:#1565C0}
+.k5 .k5-pl b{color:#1565C0}.k5 .k5-pl b.plus{color:#C62828}   /* 12/3 사장님: 따로 말하기 전에는 + 빨강, − 파랑 */
