@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 766000,
+      "bankroll": 1118500,
       "deposited": 0
     },
     "park_field": {
@@ -10758,11 +10758,12 @@
           "prob": 0.45,
           "ev": 0.125,
           "reason": "득점 모델의 예상 득점은 세인트루이스 시티 1.71, LAFC 1.22입니다. 홈 18경기 득실은 2.2골 득점·1.4골 실점이고, LAFC 원정 18경기는 1.2골 득점·1.4골 실점입니다. 이 차이로 세인트루이스 시티 승리 가능성을 45%로 봅니다.",
-          "hit": null
+          "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "won",
+      "payout": 352500,
+      "settled_at": "2026-12-03 12:47 KST"
     },
     {
       "id": "202612011047-lee_contra-g3",
@@ -10792,7 +10793,7 @@
           "prob": 0.6,
           "ev": -0.052,
           "reason": "최근 맞대결 5경기 중 4경기가 3골 이상이었고, 두 팀의 경기당 실점도 1.4골 안팎이라 2.5골 초과 60%를 유지합니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1653394",
@@ -10809,8 +10810,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-03 12:47 KST"
     },
     {
       "id": "202612011217-park_field-g6",
@@ -10854,11 +10856,12 @@
           "prob": 0.59,
           "ev": -0.0678,
           "reason": "최근 맞대결 5경기 중 4경기가 3골 이상이었습니다. 두 팀 모두 경기당 1.4골 안팎을 내주고 4일 쉬고 나와 체력 차이가 없어, 2.5골 초과 쪽을 조금 더 유력하게 봅니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-03 12:47 KST"
     },
     {
       "id": "202612011217-hogu-g6",
@@ -10888,7 +10891,7 @@
           "prob": 0.6,
           "ev": -0.052,
           "reason": "순위와 홈 성적을 보면 세인트루이스 시티가 이길 가능성이 조금 더 높다고 봅니다. 다만 시장과 차이가 크지 않아 확신은 낮게 잡았습니다. 맞대결에서 골이 많이 나온 흐름을 믿어서 2골 이상, 오버 쪽으로 봅니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1653396",
@@ -10905,8 +10908,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-03 12:47 KST"
     },
     {
       "id": "202612020717-kim_data-g3",
