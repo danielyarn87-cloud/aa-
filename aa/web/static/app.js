@@ -754,7 +754,7 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
     const now = hits / list.length * 100, was = ph / prev.length * 100, d = Math.round((now - was) * 10) / 10;
     const cls = d > 0 ? 'up' : d < 0 ? 'dn' : 'eq', mark = d > 0 ? '▲' : d < 0 ? '▼' : '―';
     return {badge: `<span class="kdelta ${cls}">${mark} ${Math.abs(d).toFixed(1)}%p</span>`,
-      sub: `<span class="kday"><span class="nw">어제 ${was.toFixed(1)}%</span><span class="nw">${tod.length ? `오늘 ${th}/${tod.length} 적중` : '오늘 경기 없음'}</span></span>`};
+      sub: `<span class="kday"><span class="nw">어제 ${was.toFixed(1)}%</span><span class="nw">${tod.length ? `오늘 ${th}/${tod.length} 적중 <b class="ktod">${(th / tod.length * 100).toFixed(1)}%</b>` : '오늘 경기 없음'}</span></span>`};
   };
   const d1 = delta('hit_1x2', p1, h1), d2 = delta('hit_ou', po, ho);
   /* 이득 적중 전날 대비: 오늘 경기를 빼고 다시 센 값과 비교 (% 등락 + 손익 변화) */
@@ -776,7 +776,7 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
     const dd = Math.round((vh / vn - yh / yn) * 1000) / 10, cls = dd > 0 ? 'up' : dd < 0 ? 'dn' : 'eq';
     const dpl = Math.round(vpl - ypl), pcls = dpl > 0 ? 'up' : dpl < 0 ? 'dn' : 'eq';
     d5 = {badge: `<span class="kdelta ${cls}">${dd > 0 ? '▲' : dd < 0 ? '▼' : '―'} ${Math.abs(dd).toFixed(1)}%p</span>`,
-      sub: `<span class="kday"><span class="nw">어제 ${(yh / yn * 100).toFixed(1)}%</span><span class="nw">${tn ? `오늘 ${th5}/${tn} 적중` : '오늘 경기 없음'}</span><span class="nw">손익 어제보다 <b class="kdpl ${pcls}">${dpl > 0 ? '+' : dpl < 0 ? '−' : '±'}${Math.abs(dpl).toLocaleString('ko-KR')}원</b></span></span>`};
+      sub: `<span class="kday"><span class="nw">어제 ${(yh / yn * 100).toFixed(1)}%</span><span class="nw">${tn ? `오늘 ${th5}/${tn} 적중 <b class="ktod">${(th5 / tn * 100).toFixed(1)}%</b>` : '오늘 경기 없음'}</span><span class="nw">손익 어제보다 <b class="kdpl ${pcls}">${dpl > 0 ? '+' : dpl < 0 ? '−' : '±'}${Math.abs(dpl).toLocaleString('ko-KR')}원</b></span></span>`};
   }
   const card = (cls, label, num, sub) => {
     const k = {k1: '1x2', k5: 'value', k2: 'ou', k3: 'all'}[cls];   // 누르면 아래에 자세한 기록

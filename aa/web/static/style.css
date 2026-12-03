@@ -1145,3 +1145,4 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .k5-pl{display:inline-block;white-space:nowrap}
 .k5 .roi.plus{background:#fde8e8;color:#C62828}.k5 .roi.minus{background:#e3eefb;color:#1565C0}
 .k5 .k5-pl b{color:#1565C0}.k5 .k5-pl b.plus{color:#C62828}   /* 12/3 사장님: 따로 말하기 전에는 + 빨강, − 파랑 */
+.kday .ktod{font-weight:800}   /* 12/3: 오늘 적중률 % */
