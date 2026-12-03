@@ -929,7 +929,7 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .kd-lines{display:flex;flex-direction:column;gap:4px;margin-top:8px;padding-top:6px;border-top:1px solid rgba(0,0,0,.08);font-size:15px}
 .kd-lines span{display:flex;justify-content:flex-start;align-items:baseline;gap:10px;white-space:nowrap;font-weight:700}
 .kd-lines span i{font-style:normal;font-size:13px;color:#e8590c}
-.kd-lines span b{font-size:16px;font-weight:800;color:#e0a800}
+.kd-lines span b{font-size:16px;font-weight:800;color:#18843c}
 .sh-top h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .sh-rank{margin:6px 0 4px;padding-left:26px}
 .sh-rank li{margin:0 0 8px}
