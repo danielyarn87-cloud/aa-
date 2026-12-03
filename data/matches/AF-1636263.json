@@ -89,14 +89,14 @@
   "schedule": {
     "home_prev": "2026-12-04 Ligat Ha'al",
     "home_days_rest": 7,
-    "away_prev": "2026-11-30 Serie A",
-    "away_days_rest": 10
+    "away_prev": "2026-12-04 Coppa Italia",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 06:33 KST",
+  "collected_at": "2026-12-04 07:10 KST",
   "odds_first": {
     "line": 3.5,
     "home": 8.29,

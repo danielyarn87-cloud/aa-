@@ -105,8 +105,8 @@
     "2024-11-02 우디네세 0-2 유벤투스"
   ],
   "schedule": {
-    "home_prev": "2026-11-30 Serie A",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-04 Coppa Italia",
+    "home_days_rest": 2,
     "away_prev": "2026-11-29 Serie A",
     "away_days_rest": 7
   },
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 06:33 KST",
+  "collected_at": "2026-12-04 07:10 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.4,

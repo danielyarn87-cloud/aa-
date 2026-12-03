@@ -87,8 +87,8 @@
   "table": "헤타페 34위 1점 (0승1무3패, 득실 -5) / 인테르 클루브 데스칼데스 28위 3점 (1승0무3패, 득실 -3)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-01 La Liga",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-04 Copa del Rey",
+    "home_days_rest": 6,
     "away_prev": "2026-11-30 1a Divisió",
     "away_days_rest": 10
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 06:33 KST",
+  "collected_at": "2026-12-04 07:10 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.17,

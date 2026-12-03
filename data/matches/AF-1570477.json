@@ -100,8 +100,8 @@
     "2024-03-09 발렌시아 1-0 헤타페"
   ],
   "schedule": {
-    "home_prev": "2026-12-01 La Liga",
-    "home_days_rest": 5,
+    "home_prev": "2026-12-04 Copa del Rey",
+    "home_days_rest": 2,
     "away_prev": "2026-12-04 Copa del Rey",
     "away_days_rest": 2
   },
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 06:33 KST",
+  "collected_at": "2026-12-04 07:10 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.35,
