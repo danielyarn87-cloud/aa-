@@ -926,8 +926,10 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .sh-st.ok{color:var(--mute)}
 .sh-st.wait{color:light-dark(#9a6700,#facc15);font-weight:700}
 .sh-st.new{color:var(--hit);font-weight:700}
-.kd-lines{display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:4px;font-size:12px}
-.kd-lines span{white-space:nowrap}
+.kd-lines{display:flex;flex-direction:column;gap:4px;margin-top:8px;padding-top:6px;border-top:1px solid rgba(0,0,0,.08);font-size:15px}
+.kd-lines span{display:flex;justify-content:space-between;align-items:baseline;gap:8px;white-space:nowrap;font-weight:700}
+.kd-lines span i{font-style:normal;font-size:13px;color:#e8590c}
+.kd-lines span b{font-size:16px;font-weight:800}
 .sh-top h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .sh-rank{margin:6px 0 4px;padding-left:26px}
 .sh-rank li{margin:0 0 8px}
@@ -1130,4 +1132,4 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .bust-msg{margin:6px 0 2px;font-size:13px;color:#7f1d1d;background:#fdecec;border-radius:8px;padding:6px 8px}
 /* 이득 적중 카드: 예측+이득만 (12/3) · 예측과 다른 이득은 아래 회색 줄 */
 .k5-tag{display:block;font-size:.78em;font-weight:400;opacity:.75}
-.k5-off{display:flex;flex-wrap:wrap;gap:0 6px;margin-top:6px;padding-top:5px;border-top:1px solid rgba(0,0,0,.08);font-size:.86em;color:#777}
+.k5-off{display:flex;flex-wrap:wrap;gap:0 6px;margin-top:6px;padding-top:5px;border-top:1px solid rgba(0,0,0,.08);font-size:.86em;color:#e8590c;font-weight:600}
