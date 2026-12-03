@@ -753,7 +753,7 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
     if (!prev.length || !list.length) return {badge: '', sub: ''};
     const now = hits / list.length * 100, was = ph / prev.length * 100, d = Math.round((now - was) * 10) / 10;
     const cls = d > 0 ? 'up' : d < 0 ? 'dn' : 'eq', mark = d > 0 ? '▲' : d < 0 ? '▼' : '―';
-    return {badge: `<span class="kdelta ${cls}">${mark}${Math.abs(d).toFixed(1)}%p</span>`,
+    return {badge: `<span class="kdelta ${cls}">${mark} ${Math.abs(d).toFixed(1)}%p</span>`,
       sub: `<span class="kday"><span class="nw">어제 ${was.toFixed(1)}%</span><span class="nw">${tod.length ? `오늘 ${th}/${tod.length} 적중` : '오늘 경기 없음'}</span></span>`};
   };
   const d1 = delta('hit_1x2', p1, h1), d2 = delta('hit_ou', po, ho);
@@ -775,7 +775,7 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
   if (yn && vn) {
     const dd = Math.round((vh / vn - yh / yn) * 1000) / 10, cls = dd > 0 ? 'up' : dd < 0 ? 'dn' : 'eq';
     const dpl = Math.round(vpl - ypl), pcls = dpl > 0 ? 'up' : dpl < 0 ? 'dn' : 'eq';
-    d5 = {badge: `<span class="kdelta ${cls}">${dd > 0 ? '▲' : dd < 0 ? '▼' : '―'}${Math.abs(dd).toFixed(1)}%p</span>`,
+    d5 = {badge: `<span class="kdelta ${cls}">${dd > 0 ? '▲' : dd < 0 ? '▼' : '―'} ${Math.abs(dd).toFixed(1)}%p</span>`,
       sub: `<span class="kday"><span class="nw">어제 ${(yh / yn * 100).toFixed(1)}%</span><span class="nw">${tn ? `오늘 ${th5}/${tn} 적중` : '오늘 경기 없음'}</span><span class="nw">손익 어제보다 <b class="kdpl ${pcls}">${dpl > 0 ? '+' : dpl < 0 ? '−' : '±'}${Math.abs(dpl).toLocaleString('ko-KR')}원</b></span></span>`};
   }
   const card = (cls, label, num, sub) => {
@@ -1397,7 +1397,7 @@ async function renderTeam() {
 function dBadge(now, was, unit = '') {
   if (now == null || was == null || isNaN(now) || isNaN(was)) return '';
   const d = Math.round((now - was) * 1000) / 10, cls = d > 0 ? 'up' : d < 0 ? 'dn' : 'eq';
-  return `<wbr><span class="kdelta ${cls}">${d > 0 ? '▲' : d < 0 ? '▼' : '―'}${Math.abs(d).toFixed(1)}${unit}</span>`;
+  return `<wbr><span class="kdelta ${cls}">${d > 0 ? '▲' : d < 0 ? '▼' : '―'} ${Math.abs(d).toFixed(1)}${unit}</span>`;
 }
 const rankMove = (now, was) => (!was || was === now) ? '' : `<span class="rkmv ${was > now ? 'up' : 'dn'}">${was > now ? '▲' : '▼'}${Math.abs(was - now)}</span>`;
 /* ---------- 인사평가 ---------- */
@@ -2557,7 +2557,7 @@ async function chatNotice() {
 const VSRC = {yt: '유튜브 쇼츠', search: '검색 (구글·네이버)', direct: '직접 접속', ig: '인스타', tt: '틱톡', lt: '로또 사이트 배너', fx: '운세 사이트 배너', other: '다른 사이트'};
 function visitHtml(v) {
   if (!v) return '';
-  const dn = (a, b) => { const d = a - b; return `<span class="kdelta ${d > 0 ? 'up' : d < 0 ? 'dn' : 'eq'}">${d > 0 ? '▲' : d < 0 ? '▼' : '―'}${Math.abs(d)}</span>`; };
+  const dn = (a, b) => { const d = a - b; return `<span class="kdelta ${d > 0 ? 'up' : d < 0 ? 'dn' : 'eq'}">${d > 0 ? '▲' : d < 0 ? '▼' : '―'} ${Math.abs(d)}</span>`; };
   const card = (t, n, badge, sub) => `<div class="vs-k"><span>${t}</span><b class="num nw">${n}${badge}</b><small>${sub}</small></div>`;
   const tot = Math.max(1, ...(v.sources || []).map(x => x.n));
   const avg = v.days ? Math.round(v.week / v.days) : 0;
