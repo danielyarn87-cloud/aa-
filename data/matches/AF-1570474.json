@@ -12,16 +12,16 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 4.77,
+    "home": 4.8,
     "best_home": 5.3,
-    "draw": 4.4,
+    "draw": 4.42,
     "best_draw": 4.8,
     "away": 1.6,
-    "best_away": 1.71,
+    "best_away": 1.7,
     "over": 2.21,
-    "best_over": 2.34,
+    "best_over": 2.32,
     "under": 1.64,
-    "best_under": 1.7,
+    "best_under": 1.69,
     "totals": {
       "3.5": {
         "over": 2.21,
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-02 Copa del Rey",
     "home_days_rest": 4,
-    "away_prev": "2026-11-29 La Liga",
-    "away_days_rest": 7
+    "away_prev": "2026-12-03 La Liga",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.61,

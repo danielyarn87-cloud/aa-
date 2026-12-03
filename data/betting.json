@@ -3,22 +3,22 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 866000,
+      "bankroll": 816000,
       "deposited": 0
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 914000,
+      "bankroll": 864000,
       "deposited": 0
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 944450,
+      "bankroll": 894450,
       "deposited": 0
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 908000,
+      "bankroll": 858000,
       "deposited": 0
     }
   },
@@ -10951,6 +10951,204 @@
           "ev": -0.016,
           "reason": "두 팀의 예상 득점 합계는 약 3.17골입니다. 이 값으로 계산한 2.5골 초과 가능성은 약 61%이고, 리그 평균 3.25골과 회사 기록(2.5골 초과 약 60%)도 같은 방향이어서 60%로 두었습니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612031042-kim_data-g1",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-04"
+      ],
+      "placed_at": "2026-12-03 10:42 KST",
+      "stake": 50000,
+      "combined_odds": 3.08,
+      "prob": 0.4189,
+      "expected": 14511,
+      "legs": [
+        {
+          "match_id": "AF-1557496",
+          "title": "토트넘 vs 풀럼",
+          "kickoff": "2026-12-04 05:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.96,
+          "prob": 0.59,
+          "ev": 0.1564,
+          "reason": "풀럼은 원정 6경기에서 경기당 0.7골을 넣고 0.8골을 내줬습니다. 토트넘은 공격 자원 5명이 장기 결장입니다. 그래서 총 득점이 2.5골 이하일 가능성을 조금 더 높게 봅니다."
+        },
+        {
+          "match_id": "AF-1556171",
+          "title": "FC 도쿄 vs 가와사키 프론탈레",
+          "kickoff": "2026-12-04 18:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.57,
+          "prob": 0.71,
+          "ev": 0.1147,
+          "reason": "득점 모델 기준으로 FC 도쿄가 가와사키보다 앞서 승리 가능성은 45%, 무승부는 25%, 가와사키 승리는 30%로 봅니다. 두 팀의 득점을 합쳐 약 2.5골이 예상되어 3.5골 초과 29%로 언더를 예측하지만, 라인업과 결장자 자료가 없어 신뢰도는 낮게 둡니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612031042-park_field-g1",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-04"
+      ],
+      "placed_at": "2026-12-03 10:42 KST",
+      "stake": 50000,
+      "combined_odds": 3.08,
+      "prob": 0.335,
+      "expected": 1590,
+      "legs": [
+        {
+          "match_id": "AF-1556171",
+          "title": "FC 도쿄 vs 가와사키 프론탈레",
+          "kickoff": "2026-12-04 18:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.57,
+          "prob": 0.67,
+          "ev": 0.0519,
+          "reason": "양 팀 예상 득점 합계는 2.7골 안팎입니다. 3.5골을 넘으려면 4골 이상이 필요한데, 최근 맞대결 5경기에서는 한 번도 나오지 않았습니다. 그래서 3.5 기준은 언더로 보고, 2.5골 오버는 절반을 조금 넘게 봅니다."
+        },
+        {
+          "match_id": "AF-1557496",
+          "title": "토트넘 vs 풀럼",
+          "kickoff": "2026-12-04 05:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.96,
+          "prob": 0.5,
+          "ev": -0.02,
+          "reason": "토트넘이 홈에서 조금 앞서지만, 윙어와 공격수가 5명이나 빠져 크게 이기기는 어려운 경기입니다. 풀럼도 보브와 스미스로우가 빠져 원정 득점이 늘기 어렵습니다. 총 득점은 반반으로 보고 회사 기록상 골이 많이 나오는 경향에 기대 오버를 아주 근소하게 택했으며, 신뢰도는 낮습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612031042-lee_contra-g1",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 1,
+      "size": 3,
+      "days": [
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "placed_at": "2026-12-03 10:42 KST",
+      "stake": 50000,
+      "combined_odds": 5.05,
+      "prob": 0.213,
+      "expected": 3776,
+      "legs": [
+        {
+          "match_id": "AF-1556171",
+          "title": "FC 도쿄 vs 가와사키 프론탈레",
+          "kickoff": "2026-12-04 18:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.57,
+          "prob": 0.68,
+          "ev": 0.0676,
+          "reason": "경기당 득점이 FC 도쿄 1.7골, 가와사키 1.0골이라 합쳐 2.5골 안팎입니다. 3.5골 초과는 32%로 보고 언더 쪽이 조금 더 유력합니다."
+        },
+        {
+          "match_id": "AF-1557496",
+          "title": "토트넘 vs 풀럼",
+          "kickoff": "2026-12-04 05:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.96,
+          "prob": 0.54,
+          "ev": 0.0584,
+          "reason": "두 팀 모두 득점력 자원이 빠져 있고 풀럼 원정 득점이 낮아 2.5골 이하를 약간 더 높게 봤습니다. 다만 시즌 평균 2.79골이라 오버 가능성도 46%까지 열어 두었습니다."
+        },
+        {
+          "match_id": "AF-1653396",
+          "title": "새너제이 어스퀘이크스 vs 휴스턴 다이너모",
+          "kickoff": "2026-12-03 12:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.64,
+          "prob": 0.58,
+          "ev": -0.0488,
+          "reason": "3.5골 이상과 4.5골 이상은 최근 맞대결 5경기 평균이 2.4골이고 0-0, 1-0 경기도 있어서 낮게 봅니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612031042-hogu-g1",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-04"
+      ],
+      "placed_at": "2026-12-03 10:42 KST",
+      "stake": 50000,
+      "combined_odds": 3.08,
+      "prob": 0.3,
+      "expected": -3800,
+      "legs": [
+        {
+          "match_id": "AF-1557496",
+          "title": "토트넘 vs 풀럼",
+          "kickoff": "2026-12-04 05:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.96,
+          "prob": 0.5,
+          "ev": -0.02,
+          "reason": "회사 기록상 이 리그 경기는 골이 예상보다 많이 나오는 편이라 오버를 완전히 버리기 어렵습니다."
+        },
+        {
+          "match_id": "AF-1556171",
+          "title": "FC 도쿄 vs 가와사키 프론탈레",
+          "kickoff": "2026-12-04 18:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.57,
+          "prob": 0.6,
+          "ev": -0.058,
+          "reason": "FC 도쿄는 홈 10경기 6승에 경기당 1.7골을 넣었고, 가와사키는 원정 10경기 4승에 경기당 1.0골로 득점력이 약합니다"
         }
       ],
       "status": "open",

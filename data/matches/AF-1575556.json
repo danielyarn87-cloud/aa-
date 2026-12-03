@@ -12,19 +12,19 @@
   "away_en": "Vitória SC",
   "odds": {
     "line": 2.5,
-    "home": 3.3,
+    "home": 3.31,
     "best_home": 3.5,
     "draw": 3.46,
     "best_draw": 3.67,
     "away": 2.0,
     "best_away": 2.09,
-    "over": 1.71,
+    "over": 1.72,
     "best_over": 1.76,
     "under": 2.01,
-    "best_under": 2.15,
+    "best_under": 2.13,
     "totals": {
       "2.5": {
-        "over": 1.71,
+        "over": 1.72,
         "under": 2.01
       }
     },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:05 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.26,

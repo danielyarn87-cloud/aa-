@@ -12,11 +12,11 @@
   "away_en": "Bodo/Glimt",
   "odds": {
     "line": 3.5,
-    "home": 2.2,
+    "home": 2.19,
     "best_home": 2.32,
-    "draw": 3.81,
+    "draw": 3.82,
     "best_draw": 4.1,
-    "away": 2.88,
+    "away": 2.89,
     "best_away": 3.07,
     "over": 1.96,
     "best_over": 2.05,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.2,

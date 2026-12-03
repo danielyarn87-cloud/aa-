@@ -12,20 +12,20 @@
   "away_en": "RB Leipzig",
   "odds": {
     "line": 3.5,
-    "home": 1.9,
-    "best_home": 2.02,
-    "draw": 4.13,
+    "home": 1.92,
+    "best_home": 2.04,
+    "draw": 4.11,
     "best_draw": 4.37,
-    "away": 3.37,
-    "best_away": 3.75,
-    "over": 1.8,
+    "away": 3.32,
+    "best_away": 3.68,
+    "over": 1.81,
     "best_over": 1.88,
-    "under": 1.98,
+    "under": 1.97,
     "best_under": 2.08,
     "totals": {
       "3.5": {
-        "over": 1.8,
-        "under": 1.98
+        "over": 1.81,
+        "under": 1.97
       },
       "2.5": {
         "over": 1.34,
@@ -92,14 +92,14 @@
   "schedule": {
     "home_prev": "2026-12-03 Premier League",
     "home_days_rest": 5,
-    "away_prev": "2026-11-29 Bundesliga",
-    "away_days_rest": 9
+    "away_prev": "2026-12-03 DFB Pokal",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.9,

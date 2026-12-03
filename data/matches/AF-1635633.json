@@ -12,11 +12,11 @@
   "away_en": "Slavia Praha",
   "odds": {
     "line": 3.5,
-    "home": 1.16,
+    "home": 1.15,
     "best_home": 1.2,
     "draw": 8.18,
     "best_draw": 9.4,
-    "away": 14.26,
+    "away": 14.35,
     "best_away": 18.5,
     "over": 1.65,
     "best_over": 1.72,
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.19,

@@ -12,11 +12,11 @@
   "away_en": "Portsmouth",
   "odds": {
     "line": 2.5,
-    "home": 2.85,
+    "home": 2.86,
     "best_home": 3.1,
-    "draw": 3.19,
+    "draw": 3.2,
     "best_draw": 3.45,
-    "away": 2.23,
+    "away": 2.24,
     "best_away": 2.38,
     "over": 1.89,
     "best_over": 1.92,
@@ -28,7 +28,7 @@
         "under": 1.79
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 10곳, 언더/오버 4곳 북메이커)",
     "event_id": "de1026d5bb95fdd396613d0fd3d06826",
     "sport": "soccer_efl_champ"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.85,

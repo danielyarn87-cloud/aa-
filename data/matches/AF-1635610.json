@@ -14,8 +14,8 @@
     "line": 3.5,
     "home": 2.18,
     "best_home": 2.28,
-    "draw": 3.83,
-    "best_draw": 4.1,
+    "draw": 3.84,
+    "best_draw": 4.2,
     "away": 2.92,
     "best_away": 3.1,
     "over": 2.28,
@@ -91,16 +91,16 @@
     "2019-07-24 레알 마드리드 2-2 아스널"
   ],
   "schedule": {
-    "home_prev": "2026-11-30 Premier League",
-    "home_days_rest": 10,
-    "away_prev": "2026-11-29 La Liga",
-    "away_days_rest": 11
+    "home_prev": "2026-12-03 Premier League",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-03 La Liga",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.18,

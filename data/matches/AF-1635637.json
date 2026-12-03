@@ -12,9 +12,9 @@
   "away_en": "Como",
   "odds": {
     "line": 3.5,
-    "home": 2.63,
-    "best_home": 2.76,
-    "draw": 3.74,
+    "home": 2.64,
+    "best_home": 2.78,
+    "draw": 3.75,
     "best_draw": 4.0,
     "away": 2.39,
     "best_away": 2.54,
@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-12-02 Copa del Rey",
     "home_days_rest": 7,
-    "away_prev": "2026-11-30 Serie A",
-    "away_days_rest": 9
+    "away_prev": "2026-12-03 Coppa Italia",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.63,

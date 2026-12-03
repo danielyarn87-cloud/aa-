@@ -12,16 +12,16 @@
   "away_en": "Feyenoord",
   "odds": {
     "line": 3.5,
-    "home": 2.66,
-    "best_home": 2.83,
-    "draw": 3.87,
-    "best_draw": 4.2,
-    "away": 2.34,
-    "best_away": 2.45,
+    "home": 2.59,
+    "best_home": 2.72,
+    "draw": 3.86,
+    "best_draw": 4.1,
+    "away": 2.38,
+    "best_away": 2.52,
     "over": 1.89,
-    "best_over": 1.97,
+    "best_over": 1.99,
     "under": 1.88,
-    "best_under": 1.97,
+    "best_under": 1.95,
     "totals": {
       "3.5": {
         "over": 1.89,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.66,

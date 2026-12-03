@@ -16,8 +16,8 @@
     "best_home": 3.41,
     "draw": 3.85,
     "best_draw": 4.1,
-    "away": 2.05,
-    "best_away": 2.14,
+    "away": 2.04,
+    "best_away": 2.12,
     "over": 2.29,
     "best_over": 2.46,
     "under": 1.61,
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-03 Premier League",
     "home_days_rest": 2,
-    "away_prev": "2026-11-30 Premier League",
-    "away_days_rest": 6
+    "away_prev": "2026-12-03 Premier League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.38,

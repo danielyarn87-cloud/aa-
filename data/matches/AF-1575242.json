@@ -71,8 +71,8 @@
     "2024-01-20 프라이부르크 3-2 호펜하임"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Bundesliga",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-03 DFB Pokal",
+    "home_days_rest": 2,
     "away_prev": "2026-11-30 Bundesliga",
     "away_days_rest": 5
   },
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST"
+  "collected_at": "2026-12-03 10:42 KST"
 }

@@ -12,12 +12,12 @@
   "away_en": "Academico Viseu",
   "odds": {
     "line": 2.5,
-    "home": 1.91,
-    "best_home": 2.02,
-    "draw": 3.26,
+    "home": 1.92,
+    "best_home": 2.03,
+    "draw": 3.25,
     "best_draw": 3.48,
-    "away": 3.87,
-    "best_away": 4.3,
+    "away": 3.83,
+    "best_away": 4.21,
     "over": 1.96,
     "best_over": 2.04,
     "under": 1.77,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:05 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

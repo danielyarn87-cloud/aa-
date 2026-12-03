@@ -13,10 +13,10 @@
   "odds": {
     "line": 3.5,
     "home": 1.63,
-    "best_home": 1.71,
-    "draw": 4.29,
+    "best_home": 1.7,
+    "draw": 4.28,
     "best_draw": 4.57,
-    "away": 4.7,
+    "away": 4.73,
     "best_away": 5.18,
     "over": 2.24,
     "best_over": 2.38,
@@ -93,8 +93,8 @@
     "2024-10-27 레알 베티스 1-0 아틀레티코 마드리드"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 La Liga",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-03 La Liga",
+    "home_days_rest": 3,
     "away_prev": "2026-12-02 Copa del Rey",
     "away_days_rest": 5
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:04 KST",
+  "collected_at": "2026-12-03 10:42 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.58,

@@ -71,8 +71,8 @@
     "2024-08-24 인천 유나이티드 0-1 전북 현대"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 K League 1",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-02 AFC Champions League Elite",
+    "home_days_rest": 3,
     "away_prev": "2026-11-29 K League 1",
     "away_days_rest": 6
   },
@@ -80,5 +80,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 06:05 KST"
+  "collected_at": "2026-12-03 10:42 KST"
 }
