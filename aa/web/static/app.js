@@ -2833,7 +2833,7 @@ const Chat = {
   },
   drawList() {
     const l = document.querySelector('#chat .ch-l'); if (!l) return;
-    l.innerHTML = `<p class="ch-sys">1시간 지난 대화는 자동으로 지워져요 (운영자 글 제외)</p>`
+    l.innerHTML = `<p class="ch-sys">1시간 지난 대화는 자동으로 지워져요<br><small>(운영자 글 제외)</small></p>`
       + (this.list.length ? this.list.map(m => this.item(m)).join('') : '<p class="ch-sys wait">아직 대화가 없어요. 첫 마디를 남겨 보세요!</p>');
     this.scroll(true);
   },
