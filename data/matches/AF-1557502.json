@@ -14,18 +14,18 @@
     "line": 2.5,
     "home": 1.45,
     "best_home": 1.51,
-    "draw": 4.53,
+    "draw": 4.54,
     "best_draw": 5.0,
-    "away": 6.61,
+    "away": 6.59,
     "best_away": 7.6,
     "over": 1.66,
     "best_over": 1.74,
-    "under": 2.2,
+    "under": 2.21,
     "best_under": 2.3,
     "totals": {
       "2.5": {
         "over": 1.66,
-        "under": 2.2
+        "under": 2.21
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 14곳 북메이커)",
@@ -63,13 +63,15 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Joseph (Knee Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Elland Road",
@@ -98,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.51,

@@ -16,12 +16,12 @@
     "best_home": 2.54,
     "draw": 3.41,
     "best_draw": 3.6,
-    "away": 2.84,
+    "away": 2.85,
     "best_away": 3.04,
     "over": 1.78,
     "best_over": 1.88,
     "under": 2.02,
-    "best_under": 2.08,
+    "best_under": 2.1,
     "totals": {
       "2.5": {
         "over": 1.78,
@@ -63,16 +63,35 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "L. Burcu (Injury)",
+      "J. Juranovic (Illness)",
+      "R. Khedira (Injury)",
+      "A. Markgraf (Knee Injury)",
+      "S. Nsoki (Muscle Injury)",
+      "R. Skov (Injury)",
+      "F. Uduokhai (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "N. Capaldo (Muscle Injury)",
+      "A. S. Lokonga (Calf Injury)",
+      "M. Muheim (Calf Injury)",
+      "B. Nadir (Muscle Injury)",
+      "Y. Poulsen (Thigh Injury)",
+      "N. Remberg (Knee Injury - ACL)"
+    ],
+    "away_doubtful": [
+      "K. Amoako (Injury)",
+      "Z. El Ouahdi (Ankle Injury)",
+      "M. Vuskovic (Back Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "An der Alten Försterei",
   "source_ids": {
     "api_football_fixture": 1575245,
     "home_team": 182,
@@ -97,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.4,

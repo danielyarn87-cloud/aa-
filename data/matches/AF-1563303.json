@@ -13,13 +13,13 @@
   "odds": {
     "line": 2.5,
     "home": 3.86,
-    "best_home": 4.3,
-    "draw": 3.48,
-    "best_draw": 3.7,
+    "best_home": 4.2,
+    "draw": 3.49,
+    "best_draw": 3.75,
     "away": 1.87,
     "best_away": 1.95,
     "over": 1.87,
-    "best_over": 1.92,
+    "best_over": 1.95,
     "under": 1.87,
     "best_under": 1.95,
     "totals": {
@@ -63,13 +63,24 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "R. Apter (Knee Injury)",
+      "N. Chalobah (Muscle Injury)",
+      "C. Coventry (Yellow Cards)",
+      "M. Mbick (Hamstring Injury)",
+      "C. Sichenje (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "K. Ramsay (Groin Injury)"
+    ],
+    "away_absent": [
+      "J. Beadle (Red Card)",
+      "M. Leonard (Achilles Tendon Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "The Valley",
@@ -98,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.84,

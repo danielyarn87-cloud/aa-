@@ -12,7 +12,7 @@
   "away_en": "Inter",
   "odds": {
     "line": 3.5,
-    "home": 5.21,
+    "home": 5.22,
     "best_home": 5.8,
     "draw": 5.2,
     "best_draw": 5.7,
@@ -67,16 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "D. Birligea (Thigh Injury)",
+      "G. Kvernadze (Leg Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "A. Bastoni (Muscle Injury)",
+      "A. Bonny (Muscle Injury)",
+      "H. Calhanoglu (Muscle Injury)"
+    ],
+    "away_doubtful": [
+      "J. Martinez (Thigh Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadio Benito Stirpe",
+  "venue": "PSC Arena",
   "source_ids": {
     "api_football_fixture": 1550220,
     "home_team": 512,
@@ -102,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.55,

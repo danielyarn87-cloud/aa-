@@ -12,24 +12,24 @@
   "away_en": "Manchester City",
   "odds": {
     "line": 3.5,
-    "home": 3.21,
-    "best_home": 3.41,
-    "draw": 3.85,
+    "home": 3.33,
+    "best_home": 3.5,
+    "draw": 3.88,
     "best_draw": 4.1,
-    "away": 2.04,
+    "away": 1.99,
     "best_away": 2.12,
-    "over": 2.29,
-    "best_over": 2.46,
+    "over": 2.28,
+    "best_over": 2.42,
     "under": 1.61,
     "best_under": 1.68,
     "totals": {
       "3.5": {
-        "over": 2.29,
+        "over": 2.28,
         "under": 1.61
       },
       "2.5": {
-        "over": 1.51,
-        "under": 2.54
+        "over": 1.49,
+        "under": 2.58
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
@@ -67,16 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "N. Collins (Knee Injury)",
+      "K. Furo (Surgery)",
+      "R. Henry (Hip Injury)",
+      "A. Hickey (Hamstring Injury)",
+      "A. Milambo (Knee Injury)",
+      "C. Wilson (Foot Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "E. Anderson (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Brentford Community Stadium",
+  "venue": "Gtech Community Stadium",
   "source_ids": {
     "api_football_fixture": 1557499,
     "home_team": 55,
@@ -102,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.38,

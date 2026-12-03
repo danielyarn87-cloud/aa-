@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.25,
     "best_home": 1.31,
-    "draw": 6.01,
-    "best_draw": 6.5,
-    "away": 10.33,
+    "draw": 6.0,
+    "best_draw": 6.55,
+    "away": 10.38,
     "best_away": 12.0,
     "over": 2.2,
     "best_over": 2.32,
@@ -68,11 +68,20 @@
   },
   "lineup": {
     "home_absent": [
-      "S. Idumbo-Muzambo (Groin Injury)"
+      "P. Brunner (Muscle Injury)",
+      "A. Fati (Hamstring Injury)",
+      "A. Golovin (Calf Injury)",
+      "S. Idumbo (Groin Injury)",
+      "P. Kohn (Muscle Injury)",
+      "M. Salisu (Knee Injury)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "B. Diatta (Ankle Injury)"
+    ],
+    "away_doubtful": [
+      "J. Lefort (Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -104,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.29,

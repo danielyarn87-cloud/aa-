@@ -15,8 +15,8 @@
     "home": 1.44,
     "best_home": 1.5,
     "draw": 4.62,
-    "best_draw": 4.85,
-    "away": 6.67,
+    "best_draw": 4.83,
+    "away": 6.61,
     "best_away": 7.5,
     "over": 1.59,
     "best_over": 1.67,
@@ -67,18 +67,19 @@
     }
   },
   "lineup": {
-    "home_absent": [
-      "N. Sangui (Muscle Bruise)"
-    ],
+    "home_absent": [],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "A. Bourabaa (Ankle Injury)",
+      "D. Sidibe (Foot Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stade Jean Bouin",
+  "venue": "Stade Jean-Bouin",
   "source_ids": {
     "api_football_fixture": 1552841,
     "home_team": 114,
@@ -102,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.41,

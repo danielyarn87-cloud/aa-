@@ -16,15 +16,15 @@
     "best_home": 1.82,
     "draw": 4.3,
     "best_draw": 4.6,
-    "away": 4.01,
+    "away": 4.02,
     "best_away": 4.36,
-    "over": 1.99,
+    "over": 1.98,
     "best_over": 2.11,
     "under": 1.8,
-    "best_under": 1.9,
+    "best_under": 1.91,
     "totals": {
       "3.5": {
-        "over": 1.99,
+        "over": 1.98,
         "under": 1.8
       },
       "2.5": {
@@ -67,16 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "I. Akhomach (Muscle Injury)",
+      "A. Diatta (Muscle Injury)",
+      "N. Saliba (Ankle Injury)"
+    ],
+    "home_doubtful": [
+      "J. Foyth (Muscle Injury)",
+      "R. Veiga (Knee Injury)"
+    ],
+    "away_absent": [
+      "A. Barrenetxea (Hamstring Injury)",
+      "Y. Herrera (Foot Injury)",
+      "A. Odriozola (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Estadio de la Ceramica",
+  "venue": "Estadio de la Cerámica",
   "source_ids": {
     "api_football_fixture": 1570482,
     "home_team": 533,
@@ -102,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,

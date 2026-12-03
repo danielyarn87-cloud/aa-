@@ -12,7 +12,7 @@
   "away_en": "Shimizu S-pulse",
   "odds": {
     "line": 2.5,
-    "home": 2.63,
+    "home": 2.64,
     "best_home": 2.83,
     "draw": 3.14,
     "best_draw": 3.33,
@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Peace Stadium",
+  "venue": "Peace Stadium connected by SoftBank",
   "source_ids": {
     "api_football_fixture": 1556180,
     "home_team": 285,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.67,

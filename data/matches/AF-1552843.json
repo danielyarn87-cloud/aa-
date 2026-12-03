@@ -64,10 +64,22 @@
   },
   "lineup": {
     "home_absent": [
-      "J. Panichelli (Jumpers Knee)"
+      "F. Balde (Leg Injury)",
+      "D. Essugo (Injury)",
+      "J. Mitchell (Injury)",
+      "Oso (Injury)",
+      "J. Panichelli (Knee Injury - ACL)"
     ],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_doubtful": [
+      "G. Antwi (Muscle Injury)",
+      "I. Doukoure (Ankle Injury)"
+    ],
+    "away_absent": [
+      "M. Bamba (Injury)",
+      "B. Fadiga (Muscle Injury)",
+      "P. Katseris (Muscle Injury)",
+      "I. Toure (Groin Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -100,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.03,

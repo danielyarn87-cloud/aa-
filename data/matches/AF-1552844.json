@@ -68,16 +68,14 @@
   },
   "lineup": {
     "home_absent": [
-      "R. Messali (Thigh Injury)"
-    ],
-    "home_doubtful": [
+      "R. Messali (Thigh Injury)",
       "R. Nicolaisen (Knee Injury)"
     ],
+    "home_doubtful": [],
     "away_absent": [
       "D. Doue (Knee Injury - ACL)",
       "K. Kvaratskhelia (Knee Injury - ACL)",
-      "A. Longoni (Thigh Injury)",
-      "N. Mendes (Thigh Injury)"
+      "A. Longoni (Thigh Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -111,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.74,

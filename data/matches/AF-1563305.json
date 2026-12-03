@@ -15,7 +15,7 @@
     "home": 1.76,
     "best_home": 1.87,
     "draw": 3.71,
-    "best_draw": 3.95,
+    "best_draw": 4.0,
     "away": 4.17,
     "best_away": 4.5,
     "over": 1.72,
@@ -63,13 +63,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Ahmed (Knee Injury - ACL)",
+      "P. A. Diallo (Hamstring Injury)",
+      "G. Forsyth (Lacking Match Fitness)",
+      "M. Topic (Lacking Match Fitness)",
+      "M. Toure (Shoulder Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "N. Broadhead (Thigh Injury)",
+      "S. Smith (Knee Injury)",
+      "J. Windass (Ankle Injury)"
+    ],
+    "away_doubtful": [
+      "L. Cacace (Calf Injury)",
+      "C. O'Hare (Lacking Match Fitness)",
+      "S. Revan (Hamstring Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Carrow Road",
@@ -95,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

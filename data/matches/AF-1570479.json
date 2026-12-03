@@ -14,7 +14,7 @@
     "line": 3.5,
     "home": 2.29,
     "best_home": 2.44,
-    "draw": 3.68,
+    "draw": 3.67,
     "best_draw": 3.9,
     "away": 2.85,
     "best_away": 3.0,
@@ -67,16 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "P. Garcia (Muscle Injury)",
+      "M. Gueye (Muscle Injury)",
+      "A. Mantilla (Knee Injury - ACL)",
+      "A. Martin (Muscle Injury)"
+    ],
+    "home_doubtful": [
+      "J. Arana (Ankle Injury)",
+      "Y. Zabiri (Ankle Injury)"
+    ],
+    "away_absent": [
+      "N. Carrillo (Thigh Injury)",
+      "B. Ede (Hamstring Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Estadio El Sardinero",
+  "venue": "El Sardinero",
   "source_ids": {
     "api_football_fixture": 1570479,
     "home_team": 4665,
@@ -102,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.3,

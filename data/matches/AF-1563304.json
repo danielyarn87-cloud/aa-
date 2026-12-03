@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.22,
     "best_home": 1.27,
-    "draw": 6.15,
+    "draw": 6.17,
     "best_draw": 7.0,
-    "away": 10.44,
+    "away": 10.47,
     "best_away": 12.5,
     "over": 2.02,
     "best_over": 2.09,
@@ -67,13 +67,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Jones (Calf Injury)",
+      "R. Pukstas (Hamstring Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "C. Forsyth (Knee Injury)",
+      "S. Langas (Groin Injury)",
+      "H. Meister (Injury)",
+      "D. Murkin (Hamstring Injury)",
+      "C. Taylor (Hamstring Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Riverside Stadium",
@@ -102,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.21,

@@ -14,8 +14,8 @@
     "line": 3.5,
     "home": 1.33,
     "best_home": 1.38,
-    "draw": 5.4,
-    "best_draw": 5.8,
+    "draw": 5.39,
+    "best_draw": 5.7,
     "away": 8.11,
     "best_away": 9.05,
     "over": 2.17,
@@ -68,15 +68,26 @@
   },
   "lineup": {
     "home_absent": [
-      "M. Nawrocki (Jumpers Knee)",
-      "A. Sima (Muscle Bruise)"
+      "R. Aguilar (Muscle Injury)",
+      "O. Edouard (Groin Injury)",
+      "M. Nawrocki (Knee Injury - ACL)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "M. Mesloub (Injury)"
+    ],
     "away_absent": [
-      "F. Mambimbi (Achilles Tendon Problems)",
-      "Stephan Zagadou (Jumpers Knee)"
+      "E. Koffi (Red Card)",
+      "F. Mambimbi (Achilles Tendon Injury)",
+      "L. Mpasi-Nzau (Achilles Tendon Injury)",
+      "J. Mwanga (Yellow Cards)",
+      "T. Pembele (Muscle Injury)",
+      "M. Samatta (Red Card)",
+      "S. Zagadou (Knee Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "S. Ebonog (Injury)",
+      "D. Mosengo (Ankle Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -108,7 +119,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.42,

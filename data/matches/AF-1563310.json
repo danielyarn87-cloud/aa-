@@ -12,11 +12,11 @@
   "away_en": "Southampton",
   "odds": {
     "line": 2.5,
-    "home": 1.79,
+    "home": 1.78,
     "best_home": 1.93,
     "draw": 3.71,
     "best_draw": 3.95,
-    "away": 4.01,
+    "away": 4.02,
     "best_away": 4.31,
     "over": 1.68,
     "best_over": 1.75,
@@ -63,13 +63,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "R. Jimenez (Knee Injury)",
+      "G. Konan (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "J. Bellegarde (Injury)"
+    ],
+    "away_absent": [
+      "F. Downes (Yellow Cards)"
+    ],
+    "away_doubtful": [
+      "J. Kayi Sanda (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Molineux Stadium",
@@ -98,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.71,

@@ -67,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "J. Ngankam (Groin Injury)"
+    ],
+    "home_doubtful": [
+      "O. Hojlund (Injury)"
+    ],
+    "away_absent": [
+      "F. Agu (Calf Injury)",
+      "S. Alvero (Calf Injury)",
+      "S. Musah (Muscle Injury)",
+      "M. N'Diaye (Groin Injury)",
+      "J. Njinmah (Muscle Injury)",
+      "J. Stage (Muscle Injury)",
+      "K. Topp (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Deutsche Bank Park",
@@ -102,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.05,

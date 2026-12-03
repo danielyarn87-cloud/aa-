@@ -19,7 +19,7 @@
     "away": 2.24,
     "best_away": 2.38,
     "over": 2.03,
-    "best_over": 2.1,
+    "best_over": 2.12,
     "under": 1.73,
     "best_under": 1.8,
     "totals": {
@@ -63,13 +63,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "K. Anderson (Overload)",
+      "B. Arthur (Back Injury)",
+      "D. Bielica (Injury)",
+      "C. Bishop (Knee Injury)",
+      "L. Brooke-Smith (Ankle Injury)",
+      "M. Kosznovszky (Knee Injury)",
+      "J. Meghoma (Injury)",
+      "M. Milovanovic (Thigh Injury)",
+      "C. Ogilvie (Knee Injury)",
+      "J. Swift (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "T. Collyer (Hamstring Injury)",
+      "O. Diakite (Calf Injury)",
+      "N. Galves (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Fratton Park",
@@ -97,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.13,

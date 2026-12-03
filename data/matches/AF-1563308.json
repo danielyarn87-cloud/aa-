@@ -45,16 +45,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "A. Ampah (Knee Injury)",
+      "L. Cisse (Muscle Injury)"
+    ],
+    "home_doubtful": [
+      "D. Soumare (Injury)"
+    ],
+    "away_absent": [
+      "J. Dunne (Ankle Injury)",
+      "A. Lloyd (Hamstring Injury)",
+      "A. S. Mbengue (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Bet365 Stadium",
+  "venue": "bet365 Stadium",
   "source_ids": {
     "api_football_fixture": 1563308,
     "home_team": 75,
@@ -80,5 +89,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST"
+  "collected_at": "2026-12-03 14:04 KST"
 }

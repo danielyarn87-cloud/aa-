@@ -14,9 +14,9 @@
     "line": 4.5,
     "home": 1.13,
     "best_home": 1.15,
-    "draw": 9.65,
+    "draw": 9.61,
     "best_draw": 12.0,
-    "away": 15.56,
+    "away": 15.75,
     "best_away": 20.0,
     "over": 2.3,
     "best_over": 2.38,
@@ -71,16 +71,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "R. Bardghji (Knee Injury - ACL)",
+      "M. Bernal (Injury)",
+      "F. de Jong (Calf Injury)",
+      "X. Espart (Ankle Injury)"
+    ],
+    "home_doubtful": [
+      "Lamine Yamal (Injury)"
+    ],
+    "away_absent": [
+      "A. Faye (Illness)",
+      "M. Roman (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Camp Nou",
+  "venue": "Spotify Camp Nou",
   "source_ids": {
     "api_football_fixture": 1570476,
     "home_team": 529,
@@ -106,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.08,

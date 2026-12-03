@@ -12,12 +12,12 @@
   "away_en": "Levante",
   "odds": {
     "line": 2.5,
-    "home": 1.76,
+    "home": 1.77,
     "best_home": 1.86,
-    "draw": 3.83,
-    "best_draw": 4.05,
-    "away": 4.28,
-    "best_away": 4.67,
+    "draw": 3.82,
+    "best_draw": 4.04,
+    "away": 4.27,
+    "best_away": 4.6,
     "over": 1.7,
     "best_over": 1.8,
     "under": 2.12,
@@ -63,16 +63,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Batalla (Broken Fibula)",
+      "S. Camello (Yellow Cards)",
+      "Luiz Felipe (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "P. Ratkov (Muscle Injury)",
+      "O. Rey (Groin Injury)",
+      "M. Sanchez (Knee Injury)",
+      "J. Toljan (Hamstring Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Campo de Futbol de Vallecas",
+  "venue": "Estadio de Vallecas",
   "source_ids": {
     "api_football_fixture": 1570480,
     "home_team": 728,
@@ -98,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

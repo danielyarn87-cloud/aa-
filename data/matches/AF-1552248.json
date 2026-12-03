@@ -63,13 +63,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "R. Bayram (Knee Injury)",
+      "M. Branderhorst (Inactive)",
+      "E. Michut (Inactive)",
+      "O. Romeny (Inactive)",
+      "D. Sinkgraven (Inactive)",
+      "L. Zeefuik (Injury)"
+    ],
+    "home_doubtful": [
+      "Y. Oukili (Inactive)"
+    ],
+    "away_absent": [
+      "F. Krastev (Achilles Tendon Injury)",
+      "G. Rahajaan (Inactive)"
+    ],
+    "away_doubtful": [
+      "R. Thomas (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Fortuna Sittard Stadion",
@@ -98,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.96,

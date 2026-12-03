@@ -13,10 +13,10 @@
   "odds": {
     "line": 2.5,
     "home": 1.51,
-    "best_home": 1.58,
-    "draw": 4.19,
+    "best_home": 1.57,
+    "draw": 4.2,
     "best_draw": 4.45,
-    "away": 6.08,
+    "away": 6.09,
     "best_away": 7.2,
     "over": 1.82,
     "best_over": 1.91,
@@ -64,15 +64,23 @@
   },
   "lineup": {
     "home_absent": [
-      "A. Ueda (Foot Injury)",
-      "Tiago Santos (Jumpers Knee)",
-      "H. Igamane (Jumpers Knee)"
+      "H. Igamane (Knee Injury - ACL)",
+      "T. Nianzou (Leg Injury)",
+      "T. Santos (Knee Injury - ACL)"
     ],
     "home_doubtful": [],
     "away_absent": [
-      "B. Okoh (Jumpers Knee)"
+      "A. Diousse (Knee Injury)",
+      "S. Fofana (Groin Injury)",
+      "D. Namaso (Ankle Injury)",
+      "B. Okoh (Knee Injury - ACL)",
+      "L. Sy (Knee Injury)",
+      "A. Tuanzebe (Red Card)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "K. Danois (Hip Injury)",
+      "M. Senaya (Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -104,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.49,

@@ -14,8 +14,8 @@
     "line": 3.5,
     "home": 14.25,
     "best_home": 17.5,
-    "draw": 7.55,
-    "best_draw": 8.8,
+    "draw": 7.56,
+    "best_draw": 9.0,
     "away": 1.14,
     "best_away": 1.18,
     "over": 1.94,
@@ -76,7 +76,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estádio da Madeira",
   "source_ids": {
     "api_football_fixture": 1575559,
     "home_team": 225,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 18.75,

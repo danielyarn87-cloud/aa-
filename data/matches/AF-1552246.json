@@ -12,11 +12,11 @@
   "away_en": "Twente",
   "odds": {
     "line": 3.5,
-    "home": 5.1,
+    "home": 5.09,
     "best_home": 5.55,
     "draw": 4.52,
     "best_draw": 4.9,
-    "away": 1.5,
+    "away": 1.51,
     "best_away": 1.57,
     "over": 1.89,
     "best_over": 1.94,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-03 11:34 KST",
+  "collected_at": "2026-12-03 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.51,
