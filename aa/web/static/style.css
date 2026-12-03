@@ -1149,3 +1149,15 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 /* 채팅: 운영자 글 삭제 예약 (12/3) */
 .chat .ch-dl{margin-left:auto;font-size:11px;color:#b45309;white-space:nowrap}.chat .ch-dl+.tools{margin-left:6px}
 .chat .ch-delh{font:inherit;font-size:11px;border:1px solid var(--line);border-radius:6px;padding:1px 4px;background:var(--bg);color:var(--ink)}
+/* 오늘의 후보 새 1등급 배너: 누르면 새 경기 목록 펼침 (12/4) */
+details.cd-new-ban{display:block}
+details.cd-new-ban>summary{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 10px;cursor:pointer;list-style:none}
+details.cd-new-ban>summary::-webkit-details-marker{display:none}
+.cw-more{font-size:12px;font-weight:700;color:#8a6500;text-decoration:underline}
+details[open].cd-new-ban .cw-more{visibility:hidden}
+.cw-list{list-style:none;margin:8px 0 2px;padding:0;display:grid;gap:6px}
+.cw-list li{background:#fff;border:1px solid #f0dc8a;border-radius:10px;padding:8px 10px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;justify-content:space-between}
+.cw-list a{color:#3d2e00;text-decoration:none;display:flex;flex-wrap:wrap;gap:2px 6px;align-items:baseline}
+.cw-li-pick{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center;font-size:13px}
+.cd-card.cw-flash{animation:cwFlash 1.6s ease}
+@keyframes cwFlash{0%,40%{box-shadow:0 0 0 4px #f5c518}100%{box-shadow:0 0 0 0 transparent}}
