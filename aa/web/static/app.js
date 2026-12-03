@@ -1910,7 +1910,11 @@ const shortTitleOld = it => { const k = krNames(it); return `${k.length ? '🇰�
 const COPY_FROM = '2026-12-03';
 const newCopy = it => String(it.kickoff || '').slice(0, 10) >= COPY_FROM;
 const cHash = (str, salt = '') => { let h = 2166136261; for (const c of String(str) + salt) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
-const pickC = (arr, it, salt) => arr[cHash(it.id || it.home + it.away, salt) % arr.length];
+/* 12/3 문구 늘림: 12/4 킥오프부터 늘어난 문구 전체, 12/3 경기는 처음 문구 수(V1)만 → 이미 올린 쇼츠 문구가 바뀌지 않게 */
+const COPY_V2 = '2026-12-04';
+const V1N = new WeakMap();
+const v1 = (arr, n) => (V1N.set(arr, n), arr);
+const pickC = (arr, it, salt) => { const n = String(it.kickoff || '').slice(0, 10) < COPY_V2 ? (V1N.get(arr) || arr.length) : arr.length; return arr[cHash(it.id || it.home + it.away, salt) % n]; };
 const isBigMatch = it => { const bh = popIs(it.home, POP_BIG) || popIs(it.home, POP_KR), ba = popIs(it.away, POP_BIG) || popIs(it.away, POP_KR); return (bh && ba) || [1, 4].includes(+it.league_id); };
 const copyKind = it => krOf(it).length ? 'kr' : isBigMatch(it) ? 'big' : 'normal';
 const krWho = it => krOf(it).map(k => k.name).join('·');
@@ -1923,12 +1927,21 @@ const T_POOL = {
     it => `${krWho(it)} 팬이라면 꼭 🇰🇷 ${it.home} vs ${it.away} 누가 이길까? #shorts`,
     it => `🔥 ${krWho(it)} 소속팀 출격 ${it.home} vs ${it.away} 미리 보기 | RAISE #shorts`,
     it => `🇰🇷 ${krWho(it)} 응원하는 날! ${it.home} vs ${it.away} 승부 예측 #shorts`,
+    it => `🇰🇷 ${krWho(it)} 뛰는 경기 ${it.home} vs ${it.away} 결과는? #shorts`,
+    it => `코리안리거 체크 🇰🇷 ${krWho(it)} | ${it.home} vs ${it.away} 예측 #shorts`,
+    it => `🇰🇷 ${krWho(it)} 팀이 웃을까? ${it.home} vs ${it.away} 분석가 4명의 선택 #shorts`,
+    it => `오늘 ${krWho(it)} 경기 🇰🇷 ${it.home} vs ${it.away} 18초 미리 보기 #shorts`,
+    it => `🇰🇷 ${krWho(it)} 소속팀 승리할까? ${it.home} vs ${it.away} | RAISE #shorts`,
   ],
   big: [
     it => `⚡ 빅매치 ${it.home} vs ${it.away} 승자는? 분석가 4명의 예측 #shorts`,
     it => `🔥 ${it.home} vs ${it.away} 결과 미리 보기 | RAISE #shorts`,
     it => `${lgShort(it)} 빅매치! ${it.home} vs ${it.away} 누가 웃을까? #shorts`,
     it => `놓치면 안 될 경기 ⚽ ${it.home} vs ${it.away} 승부 예측 #shorts`,
+    it => `${it.home} vs ${it.away} 빅매치 승자는 누구? 18초 예측 #shorts`,
+    it => `⚡ 이번 주 최고의 맞대결 ${it.home} vs ${it.away} 예측 #shorts`,
+    it => `${lgShort(it)} 주목 경기 🔥 ${it.home} vs ${it.away} 분석가 예측 #shorts`,
+    it => `빅매치 미리 보기 ⚽ ${it.home} vs ${it.away} 누가 웃을까? | RAISE #shorts`,
   ],
   normal: [
     it => `${it.home} vs ${it.away} 승부 예측 | RAISE #shorts`,
@@ -1936,26 +1949,39 @@ const T_POOL = {
     it => `${lgShort(it)} ${it.home} vs ${it.away} 미리 보기 | 승무패·언더오버 #shorts`,
     it => `18초 요약 ⚽ ${it.home} vs ${it.away} 승부 예측 #shorts`,
     it => `이번 경기 ${it.home} vs ${it.away} 누가 이길까? | RAISE #shorts`,
+    it => `${it.home} vs ${it.away} 분석가 4명의 최종 선택은? #shorts`,
+    it => `⚽ ${lgShort(it)} ${it.home} vs ${it.away} 승무패 예측 #shorts`,
+    it => `${it.home} vs ${it.away} 골은 몇 골? 언더오버까지 예측 #shorts`,
+    it => `경기 전 체크 ⚽ ${it.home} vs ${it.away} | RAISE 예측 #shorts`,
+    it => `${it.home} vs ${it.away} 토론 끝에 고른 결과는? #shorts`,
   ],
 };
+v1(T_POOL.kr, 5); v1(T_POOL.big, 4); v1(T_POOL.normal, 5);
 const D_LEAD = {
   kr: [
     it => `🇰🇷 ${krTeams(it)} 소속팀 경기예요!\n코리안리거를 응원하면서 분석가 4명의 예측도 확인해 보세요.`,
     it => `🇰🇷 오늘의 코리안리거: ${krTeams(it)}\n분석가 4명은 이 경기를 어떻게 봤을까요?`,
     it => `🇰🇷 ${krWho(it)} 소속팀 경기 놓치지 마세요!\n처음 판단과 토론 뒤 최종 선택까지 18초에 담았어요.`,
+    it => `🇰🇷 ${krTeams(it)}\n코리안리거 소속팀이 이길까요? 분석가 4명의 생각을 확인해 보세요.`,
+    it => `🇰🇷 ${krWho(it)} 응원하는 분들 주목!\n이 경기 승무패와 언더·오버 예측을 한눈에 보세요.`,
   ],
   big: [
     it => `⚡ 이번 라운드 빅매치!\n분석가 4명이 따로 분석하고 토론해서 낸 예측이에요.`,
     it => `🔥 모두가 기다린 경기, ${it.home} vs ${it.away}\n승무패와 언더·오버 예측을 한눈에 보세요.`,
     it => `⚽ 결과가 궁금한 그 경기!\n분석가들의 처음 판단이 토론 뒤 어떻게 바뀌었는지도 담았어요.`,
+    it => `⚡ ${it.home} vs ${it.away}, 이번 주 가장 뜨거운 맞대결!\n분석가 4명은 누구 손을 들어 줬을까요?`,
+    it => `🔥 빅매치 미리 보기\n서로 다른 자료를 본 분석가 4명의 예측을 18초에 담았어요.`,
   ],
   normal: [
     it => `⚽ 분석가 4명이 따로 분석하고 토론해서 낸 예측이에요.`,
     it => `⚽ 승무패와 언더·오버, 18초 만에 확인하세요.`,
     it => `⚽ 이 경기, 분석가들은 처음에 어떻게 봤고 최종엔 뭘 골랐을까요?`,
     it => `⚽ 경기 전에 미리 보는 RAISE 분석가 예측이에요.`,
+    it => `⚽ ${it.home} vs ${it.away}, 분석가 4명은 어떻게 봤을까요?`,
+    it => `⚽ 따로 분석하고, 토론하고, 다시 고른 예측을 18초에 담았어요.`,
   ],
 };
+v1(D_LEAD.kr, 3); v1(D_LEAD.big, 3); v1(D_LEAD.normal, 4);
 const shortTitle = it => newCopy(it) ? pickC(T_POOL[copyKind(it)], it, 't')(it) : shortTitleOld(it);
 /* 경기 분석 페이지 주소 (tools/export_static.py match_slug 와 같은 규칙, 한글은 %인코딩 → 설명란에서 끊기지 않게) */
 const shortUrl = it => 'https://raise-fulltime.com/yt/' + encodeURIComponent(`${it.home}-vs-${it.away}-${(it.kickoff || '').slice(0, 10)}`.replace(/[^0-9A-Za-z가-힣]+/g, '-').replace(/^-+|-+$/g, ''));
@@ -1980,12 +2006,12 @@ const instaCapOld = it => `${krNames(it).length ? '🇰🇷 ' + krNames(it).join
 const shortDesc = it => newCopy(it)
   ? `${pickC(D_LEAD[copyKind(it)], it, 'd')(it)}\n\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n👉 경기 분석 전체 보기 ${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`
   : shortDescOld(it);
-const IG_END = ['🔗 분석 전체는 프로필 링크에서', '🔗 자세한 분석은 프로필 링크 확인!', '🔗 분석가 4명의 토론 내용은 프로필 링크에서'];
+const IG_END = v1(['🔗 분석 전체는 프로필 링크에서', '🔗 자세한 분석은 프로필 링크 확인!', '🔗 분석가 4명의 토론 내용은 프로필 링크에서', '🔗 경기 분석 전체는 프로필 링크 클릭', '🔗 토론 과정이 궁금하면 프로필 링크로'], 3);
 const instaCap = it => {
   if (!newCopy(it)) return instaCapOld(it);
   const k = copyKind(it);
-  const head = k === 'kr' ? pickC([`🇰🇷 ${krWho(it)} 소속팀 경기!`, `🇰🇷 코리안리거 ${krWho(it)} 응원하는 날`, `🇰🇷 ${krWho(it)} 팬 모여라`], it, 'ih')
-    : k === 'big' ? pickC(['⚡ 이번 라운드 빅매치', '🔥 놓치면 안 될 경기', '⚽ 모두가 기다린 맞대결'], it, 'ih') : pickC(['⚽ 경기 전 미리 보기', '⚽ 이 경기 누가 이길까?', '⚽ 분석가 4명의 선택은?'], it, 'ih');
+  const head = k === 'kr' ? pickC(v1([`🇰🇷 ${krWho(it)} 소속팀 경기!`, `🇰🇷 코리안리거 ${krWho(it)} 응원하는 날`, `🇰🇷 ${krWho(it)} 팬 모여라`, `🇰🇷 ${krWho(it)} 뛰는 경기 체크`, `🇰🇷 오늘의 코리안리거 ${krWho(it)}`, `🇰🇷 ${krWho(it)} 팀 승리할까?`], 3), it, 'ih')
+    : k === 'big' ? pickC(v1(['⚡ 이번 라운드 빅매치', '🔥 놓치면 안 될 경기', '⚽ 모두가 기다린 맞대결', '⚡ 이번 주 최고의 맞대결', '🔥 빅매치 승자는?', '⚽ 주목할 경기'], 3), it, 'ih') : pickC(v1(['⚽ 경기 전 미리 보기', '⚽ 이 경기 누가 이길까?', '⚽ 분석가 4명의 선택은?', '⚽ 오늘의 경기 예측', '⚽ 승무패·언더오버 한눈에', '⚽ 토론 끝에 고른 결과는?'], 3), it, 'ih');
   return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}${pickC(IG_END, it, 'ie')}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
 };
 /* 쇼츠 추천 순위 (11/28): 유튜브 리서치에서 본 검색 수요 기준. 국가대표 > 한국 선수 팀 > 빅클럽 맞대결·챔스 > K리그 인기 팀.
