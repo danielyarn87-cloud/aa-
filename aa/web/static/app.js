@@ -611,11 +611,13 @@ let KPI_DONE = [], kpiOpen = null, kpiAll = false, kdSort = 'n';   // kdSort: �
 const PK = {home: '홈 승', draw: '무', away: '원정 승', over: '오버', under: '언더'};
 const goalsOf = m => { const g = String((m.result || {}).score || '').match(/(\d+)\s*[-:]\s*(\d+)/); return g ? [+g[1], +g[2]] : null; };
 const wonTxt = v => (v >= 0 ? '+' : '−') + Math.abs(Math.round(v)).toLocaleString('ko-KR') + '원';
-/* 이득 장(5,000원씩) 목록: 경기 결과로 맞았는지·손익 */
-function valueTickets(arr) {
+/* 이득 장(5,000원씩) 목록: 경기 결과로 맞았는지·손익
+   12/3: 기본은 '예측+이득'(팀 예측과 같은 선택)만. 예측과 다른 쪽 이득은 off=true 로 따로 센다 (오늘의 후보와 같은 기준) */
+const onPick = (m, k) => k === (k === 'over' || k === 'under' ? m.pick_ou : m.pick_1x2);
+function valueTickets(arr, off = false) {
   const V = [];
   arr.forEach(m => { const g = goalsOf(m); if (!g) return; const line = parseFloat(m.line) || 2.5;
-    (m.value_alerts || []).forEach(k => { const w = {home: g[0] > g[1], draw: g[0] === g[1], away: g[0] < g[1], over: g[0] + g[1] > line, under: g[0] + g[1] < line}[k];
+    (m.value_alerts || []).filter(k => onPick(m, k) !== off).forEach(k => { const w = {home: g[0] > g[1], draw: g[0] === g[1], away: g[0] < g[1], over: g[0] + g[1] > line, under: g[0] + g[1] < line}[k];
       if (w === undefined) return; const o = parseFloat((m.odds || {})[k]) || 0; V.push({m, k, o, w, pl: w ? (o - 1) * UNIT : -UNIT}); }); });
   return V;
 }
@@ -738,19 +740,9 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
   const h1 = p1.filter(m => m.result.hit_1x2).length, ho = po.filter(m => m.result.hit_ou).length;
   const pc = (h, n) => n ? `${(h / n * 100).toFixed(1)}%` : '-';   /* 적중률은 소수점 첫째 자리까지 */
   /* 이득 적중: 결과가 나온 경기에서 이득 표시(하늘색·★)가 붙었던 선택 하나하나가 맞았는지, 5,000원씩 걸었다면 손익 */
-  let vn = 0, vh = 0, vpl = 0;
-  done.forEach(m => {
-    const sc = String(m.result.score || '').match(/(\d+)\s*[-:]\s*(\d+)/);
-    if (!sc) return;
-    const a = +sc[1], b = +sc[2], line = parseFloat(m.line) || 2.5;
-    (m.value_alerts || []).forEach(k => {
-      const win = {home: a > b, draw: a === b, away: a < b, over: a + b > line, under: a + b < line}[k];
-      if (win === undefined) return;
-      const o = parseFloat((m.odds || {})[k]) || 0;
-      vn++; if (win) vh++;
-      vpl += win ? (o - 1) * UNIT : -UNIT;
-    });
-  });
+  const VT = valueTickets(done), VO = valueTickets(done, true);   // 12/3: 예측+이득만 / 예측과 다른 이득(따로)
+  const vn = VT.length, vh = VT.filter(v => v.w).length, vpl = VT.reduce((a, v) => a + v.pl, 0);
+  const on_ = VO.length, oh = VO.filter(v => v.w).length, opl = VO.reduce((a, v) => a + v.pl, 0);
   KPI_DONE = done;   // 카드를 눌렀을 때 자세히 보기용
   /* 전날 대비 (12/1): 오늘(한국 시간) 킥오프한 경기를 빼면 '어제 마감' 누적 적중률. 등락은 % 옆, 아래에 어제 값과 오늘 성적 */
   const todayK = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
@@ -771,7 +763,7 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
     const sc = String(m.result.score || '').match(/(\d+)\s*[-:]\s*(\d+)/);
     if (!sc) return;
     const a = +sc[1], b = +sc[2], line = parseFloat(m.line) || 2.5, tod = isToday(m);
-    (m.value_alerts || []).forEach(k => {
+    (m.value_alerts || []).filter(k => onPick(m, k)).forEach(k => {
       const win = {home: a > b, draw: a === b, away: a < b, over: a + b > line, under: a + b < line}[k];
       if (win === undefined) return;
       const o = parseFloat((m.odds || {})[k]) || 0;
@@ -793,7 +785,7 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
   };
   return `<div class="kpis">
     ${card('k1', '승무패 적중', `<span class="nw">${pc(h1, p1.length)}${d1.badge}</span>`, p1.length ? `${h1} / ${p1.length}경기${d1.sub}` : '결과 대기')}
-    ${card('k5', '이득 적중', `<span class="nw">${pc(vh, vn)}${d5.badge}</span>`, vn ? `<span class="nw">${vh} / ${vn}개</span> · <span class="nw">5,000원씩</span> <b class="nw ${vpl >= 0 ? 'plus' : ''}">${(vpl >= 0 ? '+' : '−') + Math.abs(Math.round(vpl)).toLocaleString('ko-KR')}원</b> <span class="roi ${vpl >= 0 ? 'plus' : 'minus'}">수익률 ${(vpl >= 0 ? '+' : '−') + Math.abs(vpl / (vn * UNIT) * 100).toFixed(1)}%</span>${d5.sub}` : '결과 대기')}
+    ${card('k5', '<span class="nw">이득 적중</span><small class="k5-tag nw">예측+이득</small>', `<span class="nw">${pc(vh, vn)}${d5.badge}</span>`, vn ? `<span class="nw">${vh} / ${vn}개</span> · <span class="nw">5,000원씩</span> <b class="nw ${vpl >= 0 ? 'plus' : ''}">${(vpl >= 0 ? '+' : '−') + Math.abs(Math.round(vpl)).toLocaleString('ko-KR')}원</b> <span class="roi ${vpl >= 0 ? 'plus' : 'minus'}">수익률 ${(vpl >= 0 ? '+' : '−') + Math.abs(vpl / (vn * UNIT) * 100).toFixed(1)}%</span>${d5.sub}${on_ ? `<span class="k5-off"><span class="nw">예측과 다른 이득 ${oh} / ${on_}개</span> · <span class="nw">${wonTxt(opl)}</span> <span class="nw">(따로 셈)</span></span>` : ''}` : '결과 대기')}
     ${card('k2', '언더/오버 적중', `<span class="nw">${pc(ho, po.length)}${d2.badge}</span>`, po.length ? `${ho} / ${po.length}경기${d2.sub}<span class="kd-lines">${[2.5, 3.5, 4.5].map(L => { const x = po.filter(m => +(m.line ?? 2.5) === L); return x.length ? `<span>${L} <b>${pc(x.filter(m => m.result.hit_ou).length, x.length)}</b></span>` : ''; }).join('')}</span>` : '결과 대기')}
     ${card('k3', '채점한 경기', done.length, '누적')}
     ${card('k4', '분석 대기', waiting, `분석 완료 ${analyzed} · 이득 ${vals}`)}

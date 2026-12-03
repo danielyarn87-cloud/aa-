@@ -1128,3 +1128,6 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .row.goal-on .teams,.row.goal-on .time,.row.goal-on .lg,.row.goal-on .mute{color:#1a1a1a!important}
 .skull-chip{display:inline-flex;align-items:center;gap:1px;margin-left:4px;font-size:15px;line-height:1;white-space:nowrap;vertical-align:-.1em}.skull-chip i{font-style:normal;font-size:11px;color:var(--mute);margin-left:3px}
 .bust-msg{margin:6px 0 2px;font-size:13px;color:#7f1d1d;background:#fdecec;border-radius:8px;padding:6px 8px}
+/* 이득 적중 카드: 예측+이득만 (12/3) · 예측과 다른 이득은 아래 회색 줄 */
+.k5-tag{display:block;font-size:.78em;font-weight:400;opacity:.75}
+.k5-off{display:flex;flex-wrap:wrap;gap:0 6px;margin-top:6px;padding-top:5px;border-top:1px solid rgba(0,0,0,.08);font-size:.86em;color:#777}
