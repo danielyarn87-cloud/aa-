@@ -13,7 +13,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 744450,
+      "bankroll": 910500,
       "deposited": 0
     },
     "hogu": {
@@ -10479,10 +10479,10 @@
         "2026-12-03"
       ],
       "placed_at": "2026-12-01 05:47 KST",
-      "stake": 5000,
+      "stake": 50000,
       "combined_odds": 4.69,
       "prob": 0.2162,
-      "expected": 70,
+      "expected": 700,
       "legs": [
         {
           "match_id": "AF-1557488",
@@ -10514,7 +10514,7 @@
         }
       ],
       "status": "won",
-      "payout": 23450,
+      "payout": 234500,
       "settled_at": "2026-12-03 07:47 KST"
     },
     {
