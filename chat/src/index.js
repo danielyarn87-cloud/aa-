@@ -10,6 +10,7 @@
 //   - 1시간 지난 대화는 자동 삭제 (10분마다 정리)
 //   - 단, 최근 100개는 시간이 지나도 남김 (조용한 시간에도 방이 비어 보이지 않게)
 //   - 신고된 메시지·차단 기록은 따로 30일 보관, 운영자만 봄
+//   - 12/3: 운영자 글은 자동 삭제하지 않음 → 운영자가 '삭제' 버튼으로 직접 지움
 // 비용: 대기 모드 WebSocket(Hibernation API) — 말이 없을 때는 사용 시간 요금이 붙지 않는다.
 
 const KEEP_MS = 60 * 60e3;          // 1시간
@@ -57,7 +58,11 @@ export class ChatRoom {
   }
 
   history(admin) {
-    return this.rows(`SELECT * FROM msgs WHERE ts >= ? ORDER BY id DESC LIMIT ${KEEP_MIN}`, Date.now() - KEEP_MS).reverse().map((m) => this.view(m, admin));
+    // 최근 1시간 대화(최대 100개) + 운영자 글은 시간과 상관없이 전부 (12/3)
+    const recent = this.rows(`SELECT * FROM msgs WHERE ts >= ? ORDER BY id DESC LIMIT ${KEEP_MIN}`, Date.now() - KEEP_MS);
+    const seen = new Set(recent.map((m) => m.id));
+    const ops = this.rows(`SELECT * FROM msgs WHERE role = 'admin' ORDER BY id`).filter((m) => !seen.has(m.id));
+    return [...ops, ...recent.reverse()].sort((a, b) => a.id - b.id).map((m) => this.view(m, admin));
   }
 
   send(ws, obj) { try { ws.send(JSON.stringify(obj)); } catch (e) {} }
@@ -161,6 +166,13 @@ export class ChatRoom {
       this.broadcast((admin) => ({ t: "hide", id: m.id }));
       return;
     }
+    if (d.t === "del") {   // 12/3: 운영자 글은 운영자가 직접 지운다 (완전 삭제)
+      const m = this.rows(`SELECT * FROM msgs WHERE id = ? AND role = 'admin'`, Number(d.id))[0];
+      if (!m) return;
+      this.sql.exec(`DELETE FROM msgs WHERE id = ?`, m.id);
+      this.broadcast(() => ({ t: "del", id: m.id }));
+      return;
+    }
     if (d.t === "ban") {
       const m = this.rows(`SELECT * FROM msgs WHERE id = ?`, Number(d.id))[0];
       if (!m || !m.uid || m.role === "admin") return;
@@ -227,14 +239,14 @@ export class ChatRoom {
 
   async webSocketError() { this.online(); }
 
-  // 10분마다: 1시간 지난 대화 삭제(최근 100개는 남김), 30일 지난 신고·차단 기록 삭제
+  // 10분마다: 1시간 지난 대화 삭제(운영자 글은 남김), 30일 지난 신고·차단 기록 삭제
   async alarm() {
     const now = Date.now();
-    this.sql.exec(`DELETE FROM msgs WHERE ts < ?`, now - KEEP_MS);   // 1시간 지난 대화는 개수와 상관없이 삭제
+    this.sql.exec(`DELETE FROM msgs WHERE ts < ? AND role != 'admin'`, now - KEEP_MS);   // 1시간 지난 대화 삭제. 운영자 글은 운영자가 직접 지움 (12/3)
     this.sql.exec(`DELETE FROM reports WHERE ts < ?`, now - LOG_MS);
     this.sql.exec(`DELETE FROM bans WHERE ts < ? AND until < ?`, now - LOG_MS, now);
     this.sql.exec(`DELETE FROM daily WHERE day < ?`, kday(now - 60 * 86400e3));
-    const left = this.rows(`SELECT COUNT(*) AS n FROM msgs`)[0].n;
+    const left = this.rows(`SELECT COUNT(*) AS n FROM msgs WHERE role != 'admin'`)[0].n;
     if (left > 0 || this.ctx.getWebSockets().length) await this.ctx.storage.setAlarm(now + SWEEP_MS);
   }
 }
