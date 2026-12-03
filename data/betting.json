@@ -3,22 +3,22 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 947500,
+      "bankroll": 897500,
       "deposited": 0
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 464000,
+      "bankroll": 414000,
       "deposited": 0
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 660500,
+      "bankroll": 610500,
       "deposited": 0
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 458000,
+      "bankroll": 408000,
       "deposited": 0
     }
   },
@@ -13035,6 +13035,242 @@
           "ev": -0.016,
           "reason": "두 팀 맞대결 5경기 중 0-0은 1번뿐이고 2골 이상 나온 경기가 많습니다. 다만 3.5골 초과는 2번뿐이라 오버는 근소합니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612040618-kim_data-g10",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 10,
+      "size": 3,
+      "days": [
+        "2026-12-06"
+      ],
+      "placed_at": "2026-12-04 06:18 KST",
+      "stake": 50000,
+      "combined_odds": 9.94,
+      "prob": 0.2018,
+      "expected": 50314,
+      "legs": [
+        {
+          "match_id": "AF-1557498",
+          "title": "본머스 vs 헐 시티",
+          "kickoff": "2026-12-06 00:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.31,
+          "prob": 0.58,
+          "ev": 0.3398,
+          "reason": "예상 총 득점은 약 2.0골이라 2.5골 이하가 조금 더 유력합니다. 회사 기록상 골이 많이 나오는 경향을 반영해 오버를 42%까지 올렸습니다."
+        },
+        {
+          "match_id": "AF-1570480",
+          "title": "라요 바예카노 vs 레반테",
+          "kickoff": "2026-12-06 00:15 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.12,
+          "prob": 0.6,
+          "ev": 0.272,
+          "reason": "시장은 2.5골 초과를 55.5%로 봅니다. 저는 레반테의 원정 득점 부진을 근거로 그보다 낮게 봅니다. 이 차이는 오버 쪽 배당이 비싸다는 뜻이고, 언더 쪽은 상대적으로 후하다는 뜻입니다."
+        },
+        {
+          "match_id": "AF-1563306",
+          "title": "포츠머스 vs 웨스트브로미치",
+          "kickoff": "2026-12-06 00:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 2.03,
+          "prob": 0.58,
+          "ev": 0.1774,
+          "reason": "예상 합계 3.1골이면 2.5골 초과는 약 58%, 3.5골 초과는 약 36%입니다. 회사 기록상 골이 예상보다 많이 나오는 편이라는 점도 오버 쪽입니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612040618-park_field-g10",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 10,
+      "size": 3,
+      "days": [
+        "2026-12-06"
+      ],
+      "placed_at": "2026-12-04 06:18 KST",
+      "stake": 50000,
+      "combined_odds": 11.56,
+      "prob": 0.1323,
+      "expected": 26469,
+      "legs": [
+        {
+          "match_id": "AF-1550225",
+          "title": "나폴리 vs 레체",
+          "kickoff": "2026-12-06 04:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.36,
+          "prob": 0.49,
+          "ev": 0.1564,
+          "reason": "총 득점은 약 2.7골 안팎으로 보여 2.5골 기준에서는 오버가 근소하게 앞서고, 회사 기록상 골이 예상보다 많이 나온 점도 오버 쪽입니다. 다만 최근 맞대결 5경기는 1골 차 이하가 4번이라 강하게 밀 수는 없습니다."
+        },
+        {
+          "match_id": "AF-1557498",
+          "title": "본머스 vs 헐 시티",
+          "kickoff": "2026-12-06 00:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.31,
+          "prob": 0.5,
+          "ev": 0.155,
+          "reason": "본머스가 먼저 앞서면 헐 시티가 라인을 올려야 하고, 중원이 얇아 공간이 많이 열립니다. 그래서 골 수가 늘어날 수 있어 오버를 아주 근소하게 앞에 둡니다. 다만 두 팀의 평균 득점이 높지 않아 50% 수준으로만 봅니다."
+        },
+        {
+          "match_id": "AF-1570480",
+          "title": "라요 바예카노 vs 레반테",
+          "kickoff": "2026-12-06 00:15 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.12,
+          "prob": 0.54,
+          "ev": 0.1448,
+          "reason": "결장자의 포지션은 자료가 없어 득점 영향은 단정하지 않습니다. 오버 2.5는 모델(약 33%)과 회사 기록상 골이 많이 나오는 경향을 절충해 46%로 봅니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612040618-lee_contra-g10",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 10,
+      "size": 3,
+      "days": [
+        "2026-12-06"
+      ],
+      "placed_at": "2026-12-04 06:18 KST",
+      "stake": 50000,
+      "combined_odds": 11.56,
+      "prob": 0.1482,
+      "expected": 35646,
+      "legs": [
+        {
+          "match_id": "AF-1557498",
+          "title": "본머스 vs 헐 시티",
+          "kickoff": "2026-12-06 00:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.31,
+          "prob": 0.54,
+          "ev": 0.2474,
+          "reason": "본머스 홈 경기당 실점은 0.6골로 낮고, 헐 시티는 McBurnie와 Gelhardt가 빠져 공격 자원이 줄었습니다. 2.5골 이하를 약하게 예상합니다."
+        },
+        {
+          "match_id": "AF-1570480",
+          "title": "라요 바예카노 vs 레반테",
+          "kickoff": "2026-12-06 00:15 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.12,
+          "prob": 0.56,
+          "ev": 0.1872,
+          "reason": "라요 바예카노가 이길 가능성이 가장 높다는 점은 인정합니다. 레반테가 원정에서 한 번도 못 이긴 팀이니까요. 그래도 원정 4무가 있어 무승부 28%는 시장보다 후하게 봅니다. 골은 레반테 공격이 약해 2.5골 이하를 조금 더 높게 보지만, 시장과 차이가 커서 확신은 낮습니다."
+        },
+        {
+          "match_id": "AF-1550225",
+          "title": "나폴리 vs 레체",
+          "kickoff": "2026-12-06 04:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.36,
+          "prob": 0.49,
+          "ev": 0.1564,
+          "reason": "2.5골은 반반입니다. 나폴리 홈 득점 1.69골과 레체 원정 실점 1.83골, 회사 기록상 평균 2.9골은 오버 쪽입니다. 맞대결 5경기 중 4경기가 1골 이하였던 점은 언더 쪽입니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612040618-hogu-g10",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 10,
+      "size": 3,
+      "days": [
+        "2026-12-06"
+      ],
+      "placed_at": "2026-12-04 06:18 KST",
+      "stake": 50000,
+      "combined_odds": 9.34,
+      "prob": 0.1785,
+      "expected": 33371,
+      "legs": [
+        {
+          "match_id": "AF-1557503",
+          "title": "맨체스터 유나이티드 vs 코번트리",
+          "kickoff": "2026-12-06 00:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 3.5",
+          "line": 3.5,
+          "odds": 2.17,
+          "prob": 0.58,
+          "ev": 0.2586,
+          "reason": "맨유가 홈이라 이길 가능성이 조금 높지만, 주전 결장과 휴식 부족 때문에 확신은 낮습니다. 두 팀 모두 실점이 많아 3골 이상, 오버 쪽으로 봤습니다. 시장보다 맨유 승 확률을 낮게 본 것이 제 판단의 차이입니다."
+        },
+        {
+          "match_id": "AF-1563306",
+          "title": "포츠머스 vs 웨스트브로미치",
+          "kickoff": "2026-12-06 00:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 2.03,
+          "prob": 0.57,
+          "ev": 0.1571,
+          "reason": "순위와 원정 흐름을 보면 웨스트브롬이 조금 앞선다고 봅니다. 다만 포츠머스 홈 이점과 무승부 가능성도 적지 않아 확신은 낮습니다. 골은 두 팀 모두 꾸준히 넣는 편이라 2.5골 이상이 나올 가능성이 조금 더 높다고 봅니다."
+        },
+        {
+          "match_id": "AF-1570480",
+          "title": "라요 바예카노 vs 레반테",
+          "kickoff": "2026-12-06 00:15 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.12,
+          "prob": 0.54,
+          "ev": 0.1448,
+          "reason": "회사 기록상 골이 많이 나오는 편이라 언더는 확신이 낮습니다."
         }
       ],
       "status": "open",
