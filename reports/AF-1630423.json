@@ -7,7 +7,7 @@
     "home": "마치다 젤비아",
     "away": "탐피네스 로버스",
     "odds": {
-      "line": 2.5
+      "line": 3.5
     },
     "data": {
       "league_id": 18,
@@ -100,12 +100,12 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "over",
+      "pick": "under",
       "share": 1.0,
-      "tally": "3:0",
+      "tally": "0:3",
       "probs": {
-        "over": 0.5133294588759449,
-        "under": 0.48667054112405506
+        "over": 0.32134328989600175,
+        "under": 0.6786567101039982
       },
       "market_probs": {},
       "edges": {},
@@ -113,7 +113,7 @@
       "value_alerts": [],
       "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9954095490892825,
       "park_field": 0.9997244937772224,
@@ -133,8 +133,8 @@
         "away": 0.12
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.26,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "기초 득점 모델은 마치다 젤비아 1.92골 : 탐피네스 로버스 0.74골을 예상하고, 마치다 젤비아 승리 가능성을 65.2%로 봅니다. 다만 표본이 2경기뿐이고 리그 평균 쪽으로 보정된 수치라 이 값을 그대로 쓰지 않고 일부만 반영했습니다.",
@@ -169,8 +169,8 @@
         "away": 0.08
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "마치다 젤비아는 G조 1위(12점)로 이 경기장에서 2경기 평균 2골을 넣고 0.5골만 내줬습니다. 탐피네스 로버스는 5경기 전패에 득실 -14로, 수비 안정감이 크게 떨어집니다.",
@@ -204,8 +204,8 @@
         "away": 0.14
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "마치다 젤비아의 승리 가능성은 모델상 65%, 제가 본 것은 64%입니다. 60%를 넘기 때문에 반대 시나리오를 억지로 세우지 않았습니다. 그래도 비기거나 질 가능성은 합쳐서 36% 정도로 봅니다.",
@@ -241,8 +241,8 @@
         "away": 0.18
       },
       "pick_1x2": "home",
-      "over_prob": 0.56,
-      "pick_ou": "over",
+      "over_prob": 0.33,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "마치다 젤비아는 G조 1위(4승0무1패)이고 홈에서 2연승, 실점도 0.5골로 단단합니다.",
@@ -279,8 +279,8 @@
         "away": 0.12
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.26,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "득점 모델은 마치다 젤비아 1.92골, 탐피네스 로버스 0.74골을 예상하고 마치다 승리 가능성을 65.2%로 봅니다.",
@@ -312,8 +312,8 @@
         "away": 0.11
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "마치다 젤비아는 G조 1위(4승 1패)이고 홈 2경기에서 평균 2골을 넣고 0.5골만 내줬습니다. 탐피네스 로버스는 5전 전패에 득실 -14이고, 원정 2경기 평균 득점은 0.5골, 실점은 2.0골입니다.",
@@ -346,8 +346,8 @@
         "away": 0.14
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.27,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "마치다 젤비아는 조 1위(4승 1패)이고 탐피네스 로버스는 5전 전패에 득실 -14라 전력 격차가 큽니다.",
@@ -380,8 +380,8 @@
         "away": 0.16
       },
       "pick_1x2": "home",
-      "over_prob": 0.52,
-      "pick_ou": "over",
+      "over_prob": 0.27,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "마치다 젤비아는 G조 1위(4승0무1패)이고 홈에서 2연승 중이며 실점도 0.5골로 적습니다.",
@@ -412,7 +412,7 @@
       "draw": 0.21083105069335745,
       "away": 0.13686370701678316
     },
-    "over_prob": 0.4971651039952296,
+    "over_prob": 0.2776759559164398,
     "lambdas": [
       1.9200740740740743,
       0.7425068597560975
@@ -435,6 +435,12 @@
       "odds": {
         "line": 2.5
       }
+    }
+  ],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
     }
   ]
 }
