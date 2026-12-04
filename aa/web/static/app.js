@@ -1303,7 +1303,7 @@ function voteBox(x, c, my) {
   const out = voteOutcome(x.res);
   if (MEMBER && !my && !started) return `<div class="vt" data-vt="${esc(x.id)}"><div class="vt-q">누가 이길까? 한 번 눌러 보세요 <small>${n ? `방문자 ${n}명 참여` : '첫 투표를 해 보세요'}</small></div>
     <div class="vt-b">${['home', 'draw', 'away'].map(k => `<button type="button" data-v="${k}">${esc(VLAB(x, k))}</button>`).join('')}</div></div>`;
-  if (!n) return MEMBER || !x.page ? '' : `<div class="vt vt-op vt-0" data-vt="${esc(x.id)}"><div class="vt-q">방문자 예측 <small>아직 투표 없음</small></div></div>`;
+  if (!n) return MEMBER ? '' : `<div class="vt vt-op vt-0" data-vt="${esc(x.id)}"><div class="vt-q">🗳️ 방문자 투표 <small>0명 · 아직 투표 없음</small></div></div>`;
   const pc = k => Math.round((c[k] || 0) / n * 100);
   const bars = ['home', 'draw', 'away'].map(k => `<div><span class="${my === k ? 'me' : ''}${out === k ? ' ok' : ''}">${esc(VLAB(x, k))}</span><i><b style="width:${pc(k)}%;background:${VCOL[k]}"></b></i><span>${pc(k)}%</span></div>`).join('');
   const foot = out ? `결과 <b>${esc(VLAB(x, out))}</b> · 방문자 <b>${pc(out)}%</b>가 맞혔어요${my ? (my === out ? ' · 나도 맞힘 🎉' : ' · 나는 아쉽게 빗나감') : ''}`
