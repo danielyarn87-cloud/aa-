@@ -2085,6 +2085,7 @@ async function renderShorts() {
         <button type="button" class="btn ghost" data-insta="${i}">인스타 글 복사</button>
         <button type="button" class="btn ghost" data-story="${i}" title="인스타 스토리 링크 스티커에 붙여 넣을 주소">🔗 스토리 링크 복사</button>
         <button type="button" class="btn ghost" data-tags="${i}">태그 복사</button>
+        <button type="button" class="btn ghost" data-pin="${i}" title="올린 뒤 이 문구로 댓글을 달고 ⋮ → 고정">📌 고정 댓글 복사</button>
       </div>
       <div class="sh-video" id="shv${i}" hidden></div></li>`;
   /* 추천 순위 TOP 10 (이미 올린 경기 제외) */
@@ -2151,6 +2152,12 @@ async function renderShorts() {
     const i = +b.dataset.play, box = document.getElementById('shv' + i), it = items[i];
     if (box.hidden) { box.innerHTML = `<video controls playsinline preload="metadata" src="/api/shorts/file/${encodeURIComponent(it.file)}"></video>`; box.hidden = false; b.textContent = '닫기'; }
     else { box.innerHTML = ''; box.hidden = true; b.textContent = '미리보기'; }
+  });
+  /* 12/4: 유튜브 고정 댓글 (참여 유도 → 추천에 유리). 올린 뒤 댓글로 달고 ⋮ → 고정 */
+  const pinText = it => `여러분 예측은? 👇\n${it.home} 승 / 무승부 / ${it.away} 승 중 하나만 댓글로!\n경기 끝나면 주간 성적표에서 누가 맞혔는지 공개해요 🔔`;
+  view.querySelectorAll('[data-pin]').forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(pinText(items[+b.dataset.pin])); toast('고정 댓글 문구를 복사했어요. 영상 댓글에 붙여넣고 ⋮ → 고정을 누르세요.'); }
+    catch (e) { toast('복사하지 못했어요. 브라우저 권한을 확인해 주세요.'); }
   });
   view.querySelectorAll('[data-tags]').forEach(b => b.onclick = async () => {
     try { await navigator.clipboard.writeText(ytTagList(items[+b.dataset.tags])); toast('유튜브 태그를 복사했어요. 업로드 화면 "태그" 칸에 붙여넣으세요.'); }

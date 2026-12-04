@@ -80,9 +80,23 @@ def _make(t) -> str:
         return str(e)[:200]
 
 
+def acc_1x2() -> str:
+    """누적 승무패 적중률 (운영자 누적 카드와 같은 기준: 결과 나온 실제 분석 경기). 못 구하면 '' → 배지 안 그림"""
+    try:
+        import sqlite3
+        c = sqlite3.connect(ROOT / "data" / "ledger.sqlite")
+        n, h = c.execute("""SELECT COUNT(*), SUM(CASE WHEN (d.pick_1x2='home' AND r.home_goals>r.away_goals)
+            OR (d.pick_1x2='away' AND r.home_goals<r.away_goals) OR (d.pick_1x2='draw' AND r.home_goals=r.away_goals) THEN 1 ELSE 0 END)
+            FROM decisions d JOIN results r ON r.match_id=d.match_id WHERE d.pick_1x2 IS NOT NULL AND d.mock=0""").fetchone()
+        return f"{h / n * 100:.1f}%" if n and n >= 30 else ""
+    except Exception:
+        return ""
+
+
 def main() -> None:
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
+    os.environ["RAISE_ACC"] = acc_1x2()   # 12/4: 첫 장면 오른쪽 위 '누적 적중률' (자식 프로세스에도 전해짐)
     cfg = json.load(open(ROOT / "data" / "shorts.json", encoding="utf-8"))
     want = set(int(x) for x in cfg.get("leagues", []))
     ids = league_ids()

@@ -37,6 +37,10 @@ ANALYST_STYLE = {"고광렬": "강팀 신뢰형", "고니": "라인업 중시형
 FALLBACK = {"Black": "Bold", "Medium": "Regular"}   # GitHub Actions(fonts-noto-cjk)엔 Regular·Bold 만 있음
 
 
+# 한국 선수 소속팀 (app.js KR_STARS 와 같게 유지 — 이적하면 둘 다 고치기)
+KR_STARS = {"아틀레티코 마드리드": "이강인", "바이에른 뮌헨": "김민재", "LAFC": "손흥민"}
+
+
 @lru_cache(None)
 def font(weight: str, size: int) -> ImageFont.FreeTypeFont:
     for w in (weight, FALLBACK.get(weight, weight)):
@@ -232,7 +236,10 @@ def load(path: str) -> dict:
         if hit:
             goal_reason = hit[0]
             break
+    kr = [KR_STARS[t] for t in (home, away) if t in KR_STARS]
+    hook = (f"{kr[0]} 팀,", "오늘 이길까?") if kr else (f"{home} vs {away}", "누가 이길까?")
     return {
+        "hook": hook, "acc": os.environ.get("RAISE_ACC", ""),
         "league": league_label(m.get("league", "")),
         "kickoff": kickoff_label(m.get("kickoff", "")),
         "home": home, "away": away,
@@ -254,26 +261,35 @@ def header(img, D, t, a=1.0):
 
 
 def scene_title(img, D, t):
-    a = prog(t, 0.0, 0.5)
-    put(img, logo(220), W // 2, 300 - 40 * (1 - a), a, "c")
-    b = prog(t, 0.25)
-    text(img, "RAISE 분석팀 예측", "Black", 64, GOLD, W // 2, 580 + 30 * (1 - b), b, "c")
-    c = prog(t, 0.5)
-    text(img, D["league"], "Bold", 40, MUTED, W // 2, 700 + 30 * (1 - c), c, "c")
+    # 12/4: ① 첫 프레임부터 큰 질문(넘기기 전에 읽히게, 페이드 없음) ③ 오른쪽 위 누적 적중률 배지(유튜브 빨강)
+    put(img, logo(84), LEFT, 110, 1.0)
+    text(img, "RAISE 분석팀", "Black", 40, CHALK, LEFT + 104, 118, 1.0)
+    acc = D.get("acc")
+    if acc:
+        lab = f"누적 적중률 {acc}"
+        sz = 34
+        wpx = font("Black", sz).getbbox(lab)[2] + 44
+        rrect(img, (RIGHT + 60 - wpx, 108, RIGHT + 60, 172), 32, (255, 0, 51, 255), 1.0)
+        text(img, lab, "Black", sz, (255, 255, 255), RIGHT + 60 - wpx // 2, 116, 1.0, "c")
+    q1, q2 = D.get("hook", ("오늘 경기", "누가 이길까?"))
+    text(img, q1, "Black", fit_size(q1, "Black", 112, RIGHT - LEFT + 40), GOLD, W // 2, 300, 1.0, "c")
+    text(img, q2, "Black", 112, CHALK, W // 2, 440, 1.0, "c")
+    c = prog(t, 0.35)
+    text(img, D["league"], "Bold", 40, MUTED, W // 2, 660 + 30 * (1 - c), c, "c")
     maxw = RIGHT - LEFT
-    for i, (nm, y) in enumerate(((D["home"], 820), (D["away"], 1080))):
-        e = prog(t, 0.7 + i * 0.25)
+    for i, (nm, y) in enumerate(((D["home"], 780), (D["away"], 1040))):
+        e = prog(t, 0.5 + i * 0.25)
         sz = fit_size(nm, "Black", 104, maxw)
         dx = (-1 if i == 0 else 1) * 120 * (1 - e)
         text(img, nm, "Black", sz, CHALK, W // 2 + dx, y, e, "c")
-    v = prog(t, 0.95, 0.35)
+    v = prog(t, 0.75, 0.35)
     if v > 0:
         r = int(70 * (0.6 + 0.4 * v))
-        rrect(img, (W // 2 - r, 1000 - r * 0.55, W // 2 + r, 1000 + r * 0.55), 40, GOLD, v)
-        text(img, "VS", "Black", 56, INK, W // 2, 966, v, "c")
-    k = prog(t, 1.3)
-    rrect(img, (W // 2 - 260, 1300, W // 2 + 260, 1390), 45, (0, 0, 0, 90), k)
-    text(img, f"킥오프 {D['kickoff']}", "Bold", 40, CHALK, W // 2, 1318, k, "c")
+        rrect(img, (W // 2 - r, 960 - r * 0.55, W // 2 + r, 960 + r * 0.55), 40, GOLD, v)
+        text(img, "VS", "Black", 56, INK, W // 2, 926, v, "c")
+    k = prog(t, 1.1)
+    rrect(img, (W // 2 - 260, 1260, W // 2 + 260, 1350), 45, (0, 0, 0, 90), k)
+    text(img, f"킥오프 {D['kickoff']}", "Bold", 40, CHALK, W // 2, 1278, k, "c")
 
 
 def scene_probs(img, D, t):
@@ -448,7 +464,7 @@ def frame(fn, D, t, dur) -> Image.Image:
     if t > dur - FADE:
         k = (t - (dur - FADE)) / FADE
         img.alpha_composite(Image.new("RGBA", (W, H), PITCH_D + (int(255 * k * 0.85),)))
-    if t < FADE:
+    if t < FADE and fn is not scene_title:   # 12/4: 첫 장면은 첫 프레임부터 또렷하게(질문이 바로 읽히게)
         k = 1 - t / FADE
         img.alpha_composite(Image.new("RGBA", (W, H), PITCH_D + (int(255 * k * 0.85),)))
     return img.convert("RGB")
