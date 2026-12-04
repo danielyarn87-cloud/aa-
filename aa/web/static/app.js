@@ -132,7 +132,7 @@ function dayHead(d, tag = 'h2', base = 'day') {
 function dayGroup(d, inner) {
   const dt = new Date(d + 'T00:00:00'), w = isNaN(dt) ? -1 : dt.getDay();
   const c = KR_HOL[d] || w === 0 ? ' gsun' : w === 6 ? ' gsat' : '';
-  return `<section class="dayg${c}">${dayHead(d)}${inner}</section>`;
+  return `<section class="dayg${c} gw${w}">${dayHead(d)}${inner}</section>`;
 }
 
 /* ---------- 경기 목록 ---------- */

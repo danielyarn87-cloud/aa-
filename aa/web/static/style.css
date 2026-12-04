@@ -1295,3 +1295,6 @@ h2.day.dhd{font-size:36px}
 .dayg>*:not(h2){margin-left:12px;margin-right:12px}
 .dayg>.row:last-child{border-bottom:0}
 @media(max-width:600px){.dayg{margin:16px 0;border-radius:14px}.dayg>*:not(h2){margin-left:8px;margin-right:8px}.dayg>h2.day{padding:8px 12px}}
+/* 하루 묶음 테두리 무지개 (12/5): 월 빨 · 화 주 · 수 노 · 목 초 · 금 파 · 토 남 · 일 보 */
+.dayg.gw1{--gb:#E03131}.dayg.gw2{--gb:#F76707}.dayg.gw3{--gb:#F5C518}.dayg.gw4{--gb:#2F9E44}.dayg.gw5{--gb:#1C7ED6}.dayg.gw6{--gb:#3B3B98}.dayg.gw0{--gb:#8E44AD}
+.dayg[class*=gw]{border-color:var(--gb,#111)}.dayg[class*=gw]>h2.day{border-bottom-color:var(--gb,#111)}
