@@ -1238,3 +1238,7 @@ details.mr-ls summary:after{content:" ▾"}details[open].mr-ls summary:after{con
 .mr-row .mr-s{font-weight:800;white-space:nowrap;font-size:12px;border-radius:8px;padding:2px 8px}
 .mr-s.ok{background:#18843c;color:#fff}.mr-s.no{background:#d5ccb0;color:#5a4a1a}.mr-s.lv{background:#e5484d;color:#fff}.mr-s.wt{background:#fff;border:1px solid #f0d36a;color:#7a5600}
 .mr-more{display:block;margin:6px auto 0;font:inherit;font-size:12px;font-weight:800;color:#7a5600;background:#fff;border:1px solid #f0d36a;border-radius:8px;padding:4px 14px;cursor:pointer}
+/* 투표 버튼 A안: 아주 연한 빨·노·파 배경 + 같은 색 테두리 (12/4) */
+.vt-b button[data-v=home]{background:#fde4e4;border-color:#f3a5a5}.vt-b button[data-v=home]:hover{background:#fbd3d3}
+.vt-b button[data-v=draw]{background:#fff1bf;border-color:#f0d36a}.vt-b button[data-v=draw]:hover{background:#ffe9a0}
+.vt-b button[data-v=away]{background:#e2ecfd;border-color:#9fbdf3}.vt-b button[data-v=away]:hover{background:#d2e2fc}
