@@ -62,9 +62,17 @@ def kickoff_dt(k: str) -> dt.datetime | None:
     return dt.datetime(y, mo, d, hh, mm, tzinfo=KST)
 
 
-def digest(rep: dict) -> str:
+NEW_LOOK_FROM = dt.datetime(2026, 12, 7, tzinfo=KST)   # 12/5: 이날(월) 킥오프부터 12/4 새 첫 장면으로 다시 만듦 (v6)
+
+
+def design_of(rep: dict) -> str:
+    ko = kickoff_dt(rep["match"].get("kickoff", ""))
+    return "v6" if ko and ko >= NEW_LOOK_FROM else DESIGN
+
+
+def digest(rep: dict, design: str | None = None) -> str:
     keep = {
-        "d": DESIGN,
+        "d": design or design_of(rep),
         "k": rep["match"].get("kickoff"),
         "dec": rep.get("decision"),
         "f": [{k: s.get(k) for k in ("member_name", "pick_1x2", "probs", "pick_ou", "over_prob", "summary", "key_reasons")} for s in rep.get("final", [])],
@@ -122,6 +130,7 @@ def main() -> None:
         if lid not in want:
             continue
         name = f"{m['id']}-{digest(rep)}.mp4"
+        look = design_of(rep) != DESIGN and prev.get(m["id"], {}).get("file") == f"{m['id']}-{digest(rep, DESIGN)}.mp4"
         path = out / name
         if os.environ.get("DRY"):
             print("대상", m["id"], m.get("league", "")[:12], m.get("home"), "vs", m.get("away"))
@@ -132,6 +141,7 @@ def main() -> None:
             "league": make_short.league_label(m.get("league", "")), "league_id": lid,
             "kickoff": m.get("kickoff"),
             "line": (rep.get("decision") or {}).get("line"),   # 이 영상의 언더/오버 기준점 (사이트 기준점과 다르면 '만드는 중')
+            **({"_look": 1} if look else {}),
         })
     if os.environ.get("LIMIT"):   # 시험용
         n = int(os.environ["LIMIT"])
@@ -160,12 +170,15 @@ def main() -> None:
                 it["remade_at"], it["remade_why"] = old["remade_at"], old.get("remade_why", "")
         else:
             it["made_at"] = stamp
-            if old and "line" in old:   # 같은 경기 영상이 바뀜 (기준점 변경·다시 분석) → 이미 올렸다면 다시 올려야 함
+            if it.pop("_look", None):   # 분석은 그대로, 첫 장면 모양만 새로 (12/5)
+                it["remade_at"], it["remade_why"] = stamp, "첫 장면 새 모양 (누가 이길까? + 적중률)"
+            elif old and "line" in old:   # 같은 경기 영상이 바뀜 (기준점 변경·다시 분석) → 이미 올렸다면 다시 올려야 함
                 it["remade_at"] = stamp
                 it["remade_why"] = (f"기준점 {old.get('line')} → {it.get('line')}"
                                     if old.get("line") != it.get("line") else "분석 내용 바뀜")
             elif old and it.get("line") not in (None, 2.5):   # v4 영상은 기준점을 2.5 로 잘못 적었음 (11/28 v5 에서 고침)
                 it["remade_at"], it["remade_why"] = stamp, f"기준점 표시 2.5 → {it.get('line')} 바로잡음"
+        it.pop("_look", None)
         if th.exists():
             it["thumb"] = th.name
         ok.append(it)
