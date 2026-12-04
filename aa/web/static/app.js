@@ -1654,14 +1654,14 @@ async function renderBets() {
     <p class="lead mute"><b>매달 1일</b> 모두 ${W(b.start_bankroll)}으로 다시 시작해서 그 달 손익 1위가 우승합니다. 분석가들이 각자 가상 자금 <b>${W(b.start_bankroll)}</b>으로 자기 예측만 믿고 배팅표를 <b>최대 10장</b> 들고 갑니다. 한 경기라도 틀리면 그 장은 바로 끝나고 다음 경기로 새로 겁니다. 한 장에 <b>2~5경기</b>: 자신 있는 경기부터 담고, 모두 맞을 가능성이 10% 아래로 떨어지기 직전에 멈춥니다. 장끼리는 서로 다른 경기로 채웁니다. 한 장에 ${W(b.min_stake)}~${W(b.max_stake)}, 경기는 이틀 안에서만 고릅니다. 실제 돈이 아닌 실력 비교용입니다.</p>
     <div class="grid4">${b.accounts.map(a => { const bs = a.by_size || {}; return `<div class="panel acc-card" aria-pressed="${pick === a.member_id}" style="--mc:${esc(col(a.member_id))}">
       <span class="who-badge">${esc(a.name)}</span>${suitChip(a.wins)}${skullChip(a.busts)} <span class="small mute">${esc(a.title)}</span>
-      <span class="num acc-value">${W(a.value)}</span>
+      <span class="num acc-value">${W(a.bankroll)}</span>
       <span class="small" style="display:block;margin:2px 0 8px">손익 <b class="num">${a.profit >= 0 ? '+' : ''}${W(a.profit)}</b> (${((a.profit / (b.start_bankroll + (a.deposited || 0))) * 100).toFixed(1)}%)${a.deposited ? ` · <span class="mute">추가로 넣은 돈 ${W(a.deposited)}</span>` : ''}</span>
       <div class="acc-rates">
         <div><span>배팅 적중</span><b class="num">${rate(a.won, a.settled)}</b></div>
         <div><span>경기별 적중</span><b class="num">${rate(a.legs_hit || 0, a.legs_settled || 0)}</b></div>
         ${(ks => ks.length ? `<div class="acc-sizes">${ks.map(k => `<span><i>${k}폴더</i><b class="num">${bs[k].won}/${bs[k].settled}</b></span>`).join('')}</div>` : '<div class="small mute">아직 끝난 배팅 없음</div>')(Object.keys(bs).filter(k => bs[k].settled).sort((x, y) => x - y))}
       </div>
-      <span class="small mute" style="display:block"><span class="nw">남은 돈 ${W(a.bankroll)}</span> · <span class="nw">걸어 둔 돈 ${W(a.at_risk)}</span></span>
+      <span class="small mute" style="display:block"><span class="nw">걸어 둔 돈 ${W(a.at_risk)}</span> · <span class="nw">합치면 ${W(a.value)}</span></span>
       ${bustMsg(a)}
       <div class="acc-actions"><button type="button" class="btn ghost sm" data-who="${esc(a.member_id)}">${pick === a.member_id ? '모두 보기' : '이 사람 배팅만'}</button>
         ${STATIC ? `<button type="button" class="btn ghost sm" data-topup="${esc(a.member_id)}">＋ 금액 넣기</button>` : ''}</div>
