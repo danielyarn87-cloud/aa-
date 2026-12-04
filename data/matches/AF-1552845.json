@@ -12,12 +12,12 @@
   "away_en": "Lyon",
   "odds": {
     "line": 2.5,
-    "home": 3.75,
-    "best_home": 4.0,
+    "home": 3.71,
+    "best_home": 3.95,
     "draw": 3.61,
-    "best_draw": 3.8,
-    "away": 1.92,
-    "best_away": 2.04,
+    "best_draw": 3.85,
+    "away": 1.94,
+    "best_away": 2.06,
     "over": 1.82,
     "best_over": 1.92,
     "under": 1.96,
@@ -76,13 +76,11 @@
       "J. Duranville (Inactive)",
       "C. Mata (Muscle Injury)",
       "T. Morton (Groin Injury)",
+      "L. Openda (Leg Injury)",
       "M. Ouedraogo (Knee Injury - ACL)",
       "P. Sulc (Knee Injury)"
     ],
-    "away_doubtful": [
-      "K. Nakamura (Injury)",
-      "L. Openda (Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -114,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.9,

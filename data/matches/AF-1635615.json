@@ -67,14 +67,14 @@
     "2022-07-19 스포르팅 CP 3-2 AS 로마"
   ],
   "schedule": {
-    "home_prev": "2026-11-30 Serie A",
-    "home_days_rest": 9,
-    "away_prev": "2026-11-30 Primeira Liga",
-    "away_days_rest": 8
+    "home_prev": "2026-12-05 Serie A",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-05 Primeira Liga",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST"
+  "collected_at": "2026-12-05 06:04 KST"
 }

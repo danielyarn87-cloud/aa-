@@ -12,20 +12,20 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 2.85,
-    "best_home": 3.05,
+    "home": 2.98,
+    "best_home": 3.17,
     "draw": 3.4,
-    "best_draw": 3.65,
-    "away": 2.43,
-    "best_away": 2.55,
-    "over": 1.81,
-    "best_over": 1.96,
-    "under": 2.0,
-    "best_under": 2.08,
+    "best_draw": 3.57,
+    "away": 2.36,
+    "best_away": 2.47,
+    "over": 1.85,
+    "best_over": 1.94,
+    "under": 1.95,
+    "best_under": 2.04,
     "totals": {
       "2.5": {
-        "over": 1.81,
-        "under": 2.0
+        "over": 1.85,
+        "under": 1.95
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 17곳 북메이커)",
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.566,
-    "away_goals": 1.194
+    "home_goals": 1.562,
+    "away_goals": 1.192
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.189,
-      "xg_against": 1.065,
+      "xg_for": 1.187,
+      "xg_against": 1.064,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -54,7 +54,7 @@
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.478,
-      "xg_against": 1.24,
+      "xg_against": 1.239,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.1,
       "played": 7,
@@ -73,17 +73,15 @@
       "N. Milenkovic (Illness)"
     ],
     "away_absent": [
+      "L. Dunk (Hip Injury)",
       "E. Ferguson (Ankle Injury)",
       "K. Mitoma (Hamstring Injury)",
       "M. O'Riley (Ankle Injury)",
+      "S. Tzimas (Knee Injury - ACL)",
       "M. Yalcouye (Knee Injury)",
       "Z. Yohanna (Injury)"
     ],
-    "away_doubtful": [
-      "L. Dunk (Hip Injury)",
-      "S. Tzimas (Knee Injury)",
-      "M. Wieffer (Ankle Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -115,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.84,

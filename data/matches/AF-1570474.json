@@ -12,24 +12,24 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 5.06,
+    "home": 5.2,
     "best_home": 5.8,
-    "draw": 4.52,
-    "best_draw": 4.8,
-    "away": 1.56,
-    "best_away": 1.65,
+    "draw": 4.61,
+    "best_draw": 4.9,
+    "away": 1.54,
+    "best_away": 1.61,
     "over": 2.19,
     "best_over": 2.32,
-    "under": 1.66,
+    "under": 1.67,
     "best_under": 1.75,
     "totals": {
       "3.5": {
         "over": 2.19,
-        "under": 1.66
+        "under": 1.67
       },
       "2.5": {
-        "over": 1.48,
-        "under": 2.63
+        "over": 1.46,
+        "under": 2.7
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
@@ -74,12 +74,9 @@
       "M. Sannadi (Muscle Injury)",
       "D. Vivian (Muscle Injury)"
     ],
-    "home_doubtful": [
-      "Y. Berchiche (Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "R. Asencio (Broken Leg)",
-      "Endrick (Groin Injury)",
       "I. Konate (Muscle Injury)",
       "Rodrygo (Knee Injury - ACL)"
     ],
@@ -115,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.61,

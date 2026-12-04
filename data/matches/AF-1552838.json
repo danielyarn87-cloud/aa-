@@ -12,20 +12,20 @@
   "away_en": "Auxerre",
   "odds": {
     "line": 2.5,
-    "home": 1.47,
-    "best_home": 1.54,
-    "draw": 4.38,
-    "best_draw": 4.8,
-    "away": 6.58,
-    "best_away": 8.0,
+    "home": 1.44,
+    "best_home": 1.5,
+    "draw": 4.53,
+    "best_draw": 4.9,
+    "away": 7.04,
+    "best_away": 8.6,
     "over": 1.81,
-    "best_over": 1.91,
-    "under": 1.97,
-    "best_under": 2.03,
+    "best_over": 1.89,
+    "under": 1.99,
+    "best_under": 2.06,
     "totals": {
       "2.5": {
         "over": 1.81,
-        "under": 1.97
+        "under": 1.99
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
@@ -113,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.49,

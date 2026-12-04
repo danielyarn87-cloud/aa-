@@ -12,20 +12,20 @@
   "away_en": "Stade Brestois 29",
   "odds": {
     "line": 2.5,
-    "home": 1.99,
-    "best_home": 2.16,
-    "draw": 3.67,
-    "best_draw": 3.9,
-    "away": 3.47,
-    "best_away": 3.75,
+    "home": 1.96,
+    "best_home": 2.06,
+    "draw": 3.72,
+    "best_draw": 3.92,
+    "away": 3.52,
+    "best_away": 3.74,
     "over": 1.65,
     "best_over": 1.72,
-    "under": 2.19,
-    "best_under": 2.31,
+    "under": 2.21,
+    "best_under": 2.32,
     "totals": {
       "2.5": {
         "over": 1.65,
-        "under": 2.19
+        "under": 2.21
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
@@ -68,11 +68,13 @@
       "B. Samba (Injury)"
     ],
     "home_doubtful": [
-      "D. Cisse (Injury)"
+      "D. Cisse (Injury)",
+      "Q. Merlin (Injury)"
     ],
     "away_absent": [
       "B. Chardonnet (Calf Injury)",
-      "R. Le Guen (Broken Leg)"
+      "R. Le Guen (Broken Leg)",
+      "M. Diambou (Muscle Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -106,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.89,

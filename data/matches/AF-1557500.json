@@ -12,24 +12,24 @@
   "away_en": "Liverpool",
   "odds": {
     "line": 3.5,
-    "home": 3.31,
+    "home": 3.33,
     "best_home": 3.55,
     "draw": 3.81,
     "best_draw": 4.0,
     "away": 2.04,
-    "best_away": 2.17,
+    "best_away": 2.12,
     "over": 2.23,
-    "best_over": 2.38,
+    "best_over": 2.33,
     "under": 1.63,
-    "best_under": 1.74,
+    "best_under": 1.73,
     "totals": {
       "3.5": {
         "over": 2.23,
         "under": 1.63
       },
       "2.5": {
-        "over": 1.48,
-        "under": 2.66
+        "over": 1.5,
+        "under": 2.58
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 10곳 북메이커)",
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.566,
-    "away_goals": 1.194
+    "home_goals": 1.562,
+    "away_goals": 1.192
   },
   "stats": {
     "basis": "venue",
@@ -47,7 +47,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.08,
+      "xg_for": 2.079,
       "xg_against": 1.688,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.9,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.598,
-      "xg_against": 1.055,
+      "xg_for": 1.597,
+      "xg_against": 1.054,
       "raw_goals_for": 1.8,
       "raw_goals_against": 0.8,
       "played": 6,
@@ -96,7 +96,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "첼시 8위 19점 (6승1무6패, 득실 +0) / 리버풀 3위 25점 (7승4무2패, 득실 +9)",
+  "table": "첼시 9위 19점 (6승1무6패, 득실 +0) / 리버풀 3위 25점 (7승4무2패, 득실 +9)",
   "head_to_head": [
     "2026-10-28 리버풀 1-1 첼시",
     "2026-05-09 리버풀 1-1 첼시",
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.08,

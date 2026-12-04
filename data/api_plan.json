@@ -1,8 +1,8 @@
 {
-  "plan": "Mega",
+  "plan": "Ultra",
   "active": true,
-  "end": "2026-12-11T13:21:27+00:00",
-  "limit_day": 150000,
-  "current": 1130,
-  "checked_at": "2026-12-04 14:04 KST"
+  "end": "2027-01-11T13:21:27+00:00",
+  "limit_day": 75000,
+  "current": 4738,
+  "checked_at": "2026-12-05 06:04 KST"
 }

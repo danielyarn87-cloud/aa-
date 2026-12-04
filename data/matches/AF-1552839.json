@@ -12,11 +12,11 @@
   "away_en": "Nice",
   "odds": {
     "line": 3.5,
-    "home": 1.93,
+    "home": 1.94,
     "best_home": 2.08,
-    "draw": 3.86,
+    "draw": 3.85,
     "best_draw": 4.1,
-    "away": 3.53,
+    "away": 3.52,
     "best_away": 3.85,
     "over": 2.31,
     "best_over": 2.43,
@@ -77,6 +77,7 @@
     "away_absent": [
       "L. Abergel (Knee Injury - ACL)",
       "M. Bombito (Leg Injury)",
+      "S. Diop (Ankle Injury)",
       "A. Mendy (Knee Injury - ACL)"
     ],
     "away_doubtful": [],
@@ -111,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.9,

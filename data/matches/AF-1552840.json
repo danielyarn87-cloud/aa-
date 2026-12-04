@@ -12,11 +12,11 @@
   "away_en": "Angers",
   "odds": {
     "line": 3.5,
-    "home": 1.25,
+    "home": 1.26,
     "best_home": 1.31,
-    "draw": 6.02,
+    "draw": 6.04,
     "best_draw": 6.6,
-    "away": 10.44,
+    "away": 10.4,
     "best_away": 12.5,
     "over": 2.2,
     "best_over": 2.32,
@@ -70,17 +70,16 @@
     "home_absent": [
       "P. Brunner (Muscle Injury)",
       "A. Fati (Hamstring Injury)",
-      "A. Golovin (Calf Injury)",
-      "S. Idumbo (Groin Injury)",
-      "P. Kohn (Muscle Injury)",
-      "M. Salisu (Knee Injury)"
+      "A. Golovin (Calf Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "S. Idumbo (Groin Injury)"
+    ],
     "away_absent": [
       "B. Diatta (Ankle Injury)"
     ],
     "away_doubtful": [
-      "J. Lefort (Injury)"
+      "J. Lefort (Muscle Injury)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -113,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.29,

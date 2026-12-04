@@ -12,24 +12,24 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 3.5,
-    "home": 1.14,
-    "best_home": 1.18,
-    "draw": 8.98,
-    "best_draw": 10.5,
-    "away": 14.01,
-    "best_away": 18.0,
-    "over": 1.61,
+    "home": 1.15,
+    "best_home": 1.19,
+    "draw": 8.87,
+    "best_draw": 10.0,
+    "away": 13.89,
+    "best_away": 16.0,
+    "over": 1.63,
     "best_over": 1.68,
-    "under": 2.23,
-    "best_under": 2.38,
+    "under": 2.2,
+    "best_under": 2.39,
     "totals": {
       "3.5": {
-        "over": 1.61,
-        "under": 2.23
+        "over": 1.63,
+        "under": 2.2
       },
       "2.5": {
-        "over": 1.23,
-        "under": 4.08
+        "over": 1.25,
+        "under": 3.98
       },
       "4.5": {
         "over": 2.38,
@@ -74,6 +74,7 @@
     "home_absent": [
       "R. Bardghji (Knee Injury - ACL)",
       "M. Bernal (Injury)",
+      "A. Christensen (Muscle Injury)",
       "F. de Jong (Calf Injury)",
       "X. Espart (Ankle Injury)",
       "Lamine Yamal (Hamstring Injury)"
@@ -117,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.08,

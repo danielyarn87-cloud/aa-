@@ -1,0 +1,112 @@
+{
+  "id": "AF-1575256",
+  "sport": "soccer",
+  "league": "분데스리가 Regular Season - 13",
+  "league_id": 78,
+  "league_name": "분데스리가",
+  "kickoff": "2026-12-12 23:30 KST",
+  "kickoff_iso": "2026-12-12T23:30:00+09:00",
+  "home": "파더보른",
+  "away": "엘버스베르크",
+  "home_en": "SC Paderborn 07",
+  "away_en": "SV Elversberg",
+  "odds": {
+    "line": 3.5,
+    "home": 2.13,
+    "best_home": 2.28,
+    "draw": 3.74,
+    "best_draw": 4.0,
+    "away": 2.94,
+    "best_away": 3.21,
+    "over": 2.25,
+    "best_over": 2.33,
+    "under": 1.62,
+    "best_under": 1.74,
+    "totals": {
+      "3.5": {
+        "over": 2.25,
+        "under": 1.62
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.59
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 7곳 북메이커)",
+    "event_id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
+    "sport": "soccer_germany_bundesliga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.111,
+    "away_goals": 1.354
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.259,
+      "xg_against": 1.229,
+      "raw_goals_for": 2.333,
+      "raw_goals_against": 1.167,
+      "played": 6,
+      "record": "3승 1무 2패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.007,
+      "xg_against": 2.37,
+      "raw_goals_for": 0.833,
+      "raw_goals_against": 2.5,
+      "played": 6,
+      "record": "1승 1무 4패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Home Deluxe Arena",
+  "source_ids": {
+    "api_football_fixture": 1575256,
+    "home_team": 185,
+    "away_team": 1660,
+    "league": 78,
+    "season": 2026
+  },
+  "table": "파더보른 11위 13점 (3승4무4패, 득실 +0) / 엘버스베르크 13위 13점 (4승1무6패, 득실 -7)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-05 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.13,
+    "draw": 3.74,
+    "away": 2.94,
+    "over": 2.25,
+    "under": 1.62,
+    "totals": {
+      "3.5": {
+        "over": 2.25,
+        "under": 1.62
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.59
+      }
+    },
+    "event_id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
+    "sport": "soccer_germany_bundesliga",
+    "at": "2026-12-05 06:04 KST"
+  }
+}

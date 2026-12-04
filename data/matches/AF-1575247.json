@@ -12,14 +12,14 @@
   "away_en": "VfB Stuttgart",
   "odds": {
     "line": 3.5,
-    "home": 3.59,
-    "best_home": 3.95,
-    "draw": 4.25,
-    "best_draw": 4.5,
+    "home": 3.57,
+    "best_home": 3.85,
+    "draw": 4.27,
+    "best_draw": 4.6,
     "away": 1.83,
-    "best_away": 1.93,
+    "best_away": 1.92,
     "over": 1.87,
-    "best_over": 2.02,
+    "best_over": 2.0,
     "under": 1.92,
     "best_under": 2.0,
     "totals": {
@@ -68,12 +68,11 @@
   },
   "lineup": {
     "home_absent": [
+      "C. Campbell (Ankle Injury)",
       "N. Mickelson (Knee Injury)",
       "L. Seifert (Ankle Injury)"
     ],
-    "home_doubtful": [
-      "N. Darvich (Muscle Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "J. Chabot (Thigh Injury)",
       "Y. Spalt (Hip Injury)"
@@ -109,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.58,

@@ -12,27 +12,27 @@
   "away_en": "Deportivo La Coruna",
   "odds": {
     "line": 3.5,
-    "home": 2.32,
-    "best_home": 2.42,
+    "home": 2.34,
+    "best_home": 2.48,
     "draw": 3.68,
     "best_draw": 3.95,
-    "away": 2.81,
-    "best_away": 2.95,
-    "over": 2.26,
+    "away": 2.8,
+    "best_away": 2.94,
+    "over": 2.28,
     "best_over": 2.36,
-    "under": 1.63,
+    "under": 1.59,
     "best_under": 1.69,
     "totals": {
       "3.5": {
-        "over": 2.26,
-        "under": 1.63
+        "over": 2.28,
+        "under": 1.59
       },
       "2.5": {
         "over": 1.51,
-        "under": 2.46
+        "under": 2.54
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 8곳 북메이커)",
     "event_id": "48c892928774ec33befa04f76c52cb4a",
     "sport": "soccer_spain_la_liga"
   },
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.3,

@@ -12,20 +12,20 @@
   "away_en": "Coventry",
   "odds": {
     "line": 3.5,
-    "home": 1.51,
-    "best_home": 1.58,
-    "draw": 4.7,
-    "best_draw": 4.9,
-    "away": 5.54,
+    "home": 1.54,
+    "best_home": 1.61,
+    "draw": 4.57,
+    "best_draw": 4.82,
+    "away": 5.38,
     "best_away": 6.0,
-    "over": 2.17,
-    "best_over": 2.34,
-    "under": 1.67,
+    "over": 2.16,
+    "best_over": 2.3,
+    "under": 1.68,
     "best_under": 1.74,
     "totals": {
       "3.5": {
-        "over": 2.17,
-        "under": 1.67
+        "over": 2.16,
+        "under": 1.68
       },
       "2.5": {
         "over": 1.48,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.566,
-    "away_goals": 1.194
+    "home_goals": 1.562,
+    "away_goals": 1.192
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.655,
-      "xg_against": 2.065,
+      "xg_for": 1.654,
+      "xg_against": 2.064,
       "raw_goals_for": 1.7,
       "raw_goals_against": 2.5,
       "played": 6,
@@ -58,7 +58,7 @@
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.731,
-      "xg_against": 1.989,
+      "xg_against": 1.987,
       "raw_goals_for": 0.5,
       "raw_goals_against": 2.2,
       "played": 6,
@@ -84,7 +84,9 @@
       "L. Woolfenden (Knee Injury)",
       "H. Wright (Muscle Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "C. Yirenkyi (Ankle Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -112,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,

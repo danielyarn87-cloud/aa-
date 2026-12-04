@@ -1,0 +1,119 @@
+{
+  "id": "AF-1575253",
+  "sport": "soccer",
+  "league": "분데스리가 Regular Season - 13",
+  "league_id": 78,
+  "league_name": "분데스리가",
+  "kickoff": "2026-12-12 04:30 KST",
+  "kickoff_iso": "2026-12-12T04:30:00+09:00",
+  "home": "함부르크",
+  "away": "샬케",
+  "home_en": "Hamburger SV",
+  "away_en": "FC Schalke 04",
+  "odds": {
+    "line": 2.5,
+    "home": 2.22,
+    "best_home": 2.38,
+    "draw": 3.48,
+    "best_draw": 3.72,
+    "away": 3.01,
+    "best_away": 3.19,
+    "over": 1.77,
+    "best_over": 1.83,
+    "under": 2.04,
+    "best_under": 2.17,
+    "totals": {
+      "2.5": {
+        "over": 1.77,
+        "under": 2.04
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "event_id": "dd58d91fd38ea068041fc37be366c5eb",
+    "sport": "soccer_germany_bundesliga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.111,
+    "away_goals": 1.354
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.542,
+      "xg_against": 1.383,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 1.4,
+      "played": 5,
+      "record": "3승 1무 1패",
+      "form": "LLWLD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.118,
+      "xg_against": 2.504,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 2.7,
+      "played": 6,
+      "record": "1승 1무 4패",
+      "form": "DLLDL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Volksparkstadion",
+  "source_ids": {
+    "api_football_fixture": 1575253,
+    "home_team": 175,
+    "away_team": 174,
+    "league": 78,
+    "season": 2026
+  },
+  "table": "함부르크 14위 13점 (4승1무6패, 득실 -14) / 샬케 16위 7점 (1승4무6패, 득실 -13)",
+  "head_to_head": [
+    "2025-04-19 샬케 2-2 함부르크",
+    "2024-11-23 함부르크 2-2 샬케",
+    "2024-01-20 샬케 0-2 함부르크",
+    "2023-07-28 함부르크 5-3 샬케",
+    "2021-12-18 함부르크 1-1 샬케"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Bundesliga",
+    "home_days_rest": 13,
+    "away_prev": "2026-11-28 Bundesliga",
+    "away_days_rest": 13
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-05 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.22,
+    "draw": 3.48,
+    "away": 3.01,
+    "over": 1.77,
+    "under": 2.04,
+    "totals": {
+      "2.5": {
+        "over": 1.77,
+        "under": 2.04
+      }
+    },
+    "event_id": "dd58d91fd38ea068041fc37be366c5eb",
+    "sport": "soccer_germany_bundesliga",
+    "at": "2026-12-05 06:04 KST"
+  }
+}

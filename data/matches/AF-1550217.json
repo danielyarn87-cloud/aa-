@@ -13,11 +13,11 @@
   "odds": {
     "line": 3.5,
     "home": 1.2,
-    "best_home": 1.25,
-    "draw": 6.66,
-    "best_draw": 7.4,
-    "away": 13.07,
-    "best_away": 15.5,
+    "best_home": 1.26,
+    "draw": 6.65,
+    "best_draw": 7.36,
+    "away": 13.1,
+    "best_away": 15.0,
     "over": 2.32,
     "best_over": 2.44,
     "under": 1.58,
@@ -28,8 +28,8 @@
         "under": 1.58
       },
       "2.5": {
-        "over": 1.57,
-        "under": 2.36
+        "over": 1.54,
+        "under": 2.42
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 5곳 북메이커)",
@@ -73,8 +73,7 @@
       "M. Gabbia (Thigh Injury)",
       "R. Loftus-Cheek (Thigh Injury)",
       "L. Modric (Thigh Injury)",
-      "A. Saelemaekers (Ankle Injury)",
-      "P. Terracciano (Shoulder Injury)"
+      "A. Saelemaekers (Ankle Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
@@ -115,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.22,

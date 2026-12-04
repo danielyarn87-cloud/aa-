@@ -12,11 +12,11 @@
   "away_en": "Feyenoord",
   "odds": {
     "line": 3.5,
-    "home": 2.59,
+    "home": 2.57,
     "best_home": 2.72,
-    "draw": 3.87,
-    "best_draw": 4.1,
-    "away": 2.39,
+    "draw": 3.89,
+    "best_draw": 4.2,
+    "away": 2.41,
     "best_away": 2.52,
     "over": 1.89,
     "best_over": 1.99,
@@ -87,8 +87,8 @@
   "table": "비킹 27위 4점 (1승1무3패, 득실 -3) / 페예노르트 32위 3점 (1승0무4패, 득실 -8)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-30 Eliteserien",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-05 Eliteserien",
+    "home_days_rest": 3,
     "away_prev": "2026-11-29 Eredivisie",
     "away_days_rest": 9
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.66,

@@ -12,23 +12,23 @@
   "away_en": "Shakhtar Donetsk",
   "odds": {
     "line": 2.5,
-    "home": 4.7,
-    "best_home": 5.2,
-    "draw": 4.14,
-    "best_draw": 4.5,
-    "away": 1.65,
-    "best_away": 1.75,
-    "over": 1.59,
-    "best_over": 1.64,
-    "under": 2.35,
-    "best_under": 2.46,
+    "home": 4.86,
+    "best_home": 5.4,
+    "draw": 4.15,
+    "best_draw": 4.4,
+    "away": 1.63,
+    "best_away": 1.7,
+    "over": 1.6,
+    "best_over": 1.67,
+    "under": 2.31,
+    "best_under": 2.4,
     "totals": {
       "2.5": {
-        "over": 1.59,
-        "under": 2.35
+        "over": 1.6,
+        "under": 2.31
       },
       "3.5": {
-        "over": 2.37,
+        "over": 2.38,
         "under": 1.55
       }
     },
@@ -89,14 +89,14 @@
   "schedule": {
     "home_prev": "2026-12-02 Cup",
     "home_days_rest": 8,
-    "away_prev": "2026-12-01 Premier League",
-    "away_days_rest": 9
+    "away_prev": "2026-12-05 Premier League",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.66,
