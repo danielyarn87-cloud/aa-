@@ -2762,12 +2762,58 @@ const mapi = async (path, body) => {
 const kdt = ms => ms ? new Date(ms).toLocaleString('ko-KR', {month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false}) : '—';
 const kd = ms => ms ? new Date(ms).toLocaleDateString('ko-KR', {year: '2-digit', month: 'numeric', day: 'numeric'}) : '—';
 const BAN_DAYS = [[1, '1일'], [7, '7일'], [30, '30일'], [0, '영구']];
+// 운영자 '투표 현황' (12/4): 집계 중(킥오프 전) · 마감(진행 중) · 결과(끝남)
+let voteAdmTab = 'open';
+function voteAdmin(vt) {
+  const [d, md] = vt || [];
+  if (!d || d.error) return '<p class="mute">투표 현황을 불러오지 못했어요.</p>';
+  const byId = Object.fromEntries((md.matches || []).map(m => [m.id, m]));
+  let live = {}; try { live = (JSON.parse(localStorage.getItem('aa_live') || 'null') || {}).live || {}; } catch (e) {}
+  const now = Date.now(), K = ['home', 'draw', 'away'];
+  const rows = Object.entries(d.counts || {}).map(([id, c]) => {
+    const m = byId[id]; if (!m) return null;
+    const n = K.reduce((a, k) => a + (c[k] || 0), 0); if (!n) return null;
+    const o = m.result ? voteOutcome(m.result) : null, ko = Date.parse(m.kickoff_iso || '');
+    const st = o ? 'done' : ko && ko <= now ? 'live' : 'open';
+    const top = K.slice().sort((a, b) => (c[b] || 0) - (c[a] || 0))[0];
+    return {id, m, c, n, o, st, ko, top};
+  }).filter(Boolean);
+  const grp = {open: rows.filter(r => r.st === 'open').sort((a, b) => a.ko - b.ko), live: rows.filter(r => r.st === 'live').sort((a, b) => a.ko - b.ko), done: rows.filter(r => r.st === 'done').sort((a, b) => b.ko - a.ko)};
+  const done = grp.done, dh = done.filter(r => r.top === r.o).length, ai = done.filter(r => r.m.pick_1x2), ah = ai.filter(r => r.m.pick_1x2 === r.o).length;
+  const vp = done.length ? dh / done.length * 100 : null, ap = ai.length ? ah / ai.length * 100 : null, df = vp != null && ap != null ? ap - vp : null;
+  const f1 = x => x == null ? '—' : x.toFixed(1) + '%';
+  const lab = (m, k) => ({home: `${m.home} 승`, draw: '무승부', away: `${m.away} 승`})[k];
+  const md2 = t => { const x = new Date(t); return isNaN(x) ? '' : `${x.getMonth() + 1}/${x.getDate()} ${String(x.getHours()).padStart(2, '0')}:${String(x.getMinutes()).padStart(2, '0')}`; };
+  const card = r => {
+    const p = k => Math.round((r.c[k] || 0) / r.n * 100), sh = {home: '홈 ', draw: '무 ', away: '원정 '};
+    const seg = k => { const w = p(k); const win = r.o === k; return `<span class="vb-${k}${win ? ' win' : ''}" style="width:${Math.max(w, win ? 9 : r.c[k] ? 4 : 0)}%">${win ? '<i>✓</i>' : ''}${w >= 18 ? sh[k] : ''}${w >= 8 ? w + '%' : ''}</span>`; };
+    const ai = r.m.pick_1x2, lv = live[r.id];
+    const tags = [];
+    if (r.st === 'live') tags.push(`<span class="vt-t lv">진행 중${lv && lv.h != null ? ` ${lv.h}-${lv.a}` : ''}</span>`);
+    if (r.st !== 'done') { tags.push(`<span class="vt-t">방문자 다수: ${esc(lab(r.m, r.top))}</span>`); if (ai) tags.push(ai === r.top ? '<span class="vt-t same">분석가 같음</span>' : `<span class="vt-t diff">분석가 다름 · ${esc(lab(r.m, ai))}</span>`); }
+    else { tags.push(`<span class="vt-t ${r.top === r.o ? 'ok' : 'no'}">방문자 ${p(r.o)}% 맞힘 · 다수 ${r.top === r.o ? '적중' : '빗나감'}</span>`); if (ai) tags.push(`<span class="vt-t ${ai === r.o ? 'ok' : 'no'}">분석가 ${ai === r.o ? '적중' : '빗나감'}</span>`); }
+    const sub = r.st === 'done' ? `${md2(r.ko)} · ${esc(String(r.m.result.score || ''))}` : `${md2(r.ko)} · ${esc(r.m.league_name || '')}`;
+    return `<a class="vr${r.st === 'done' ? ' vr-done' : ''}" href="${matchHref(r.id, r.m.slug)}"><div class="vr-h"><span><b>${esc(r.m.home)} vs ${esc(r.m.away)}</b> <small>${sub}</small></span><span class="vr-n">${r.n}명</span></div>
+      <div class="vr-bar">${K.map(seg).join('')}</div><div class="vr-f">${tags.join('')}</div></a>`;
+  };
+  const T = [['open', '집계 중', 'tr'], ['live', '마감', 'ty'], ['done', '결과', 'tb']];
+  const cur = grp[voteAdmTab] ? voteAdmTab : 'open';
+  const empty = {open: '투표 받는 경기가 없어요.', live: '진행 중인 경기가 없어요.', done: '결과 난 경기가 아직 없어요.'}[cur];
+  return `<div class="vs-sum"><div><b>${(d.today || 0).toLocaleString()}</b><span>오늘 투표</span><small>어제 ${(d.yday || 0).toLocaleString()}</small></div>
+    <div><b>${(d.total || 0).toLocaleString()}</b><span>누적 투표</span><small>${d.games || 0}경기</small></div>
+    <div><b>${f1(vp)}</b><span>방문자 다수 적중률</span><small>결과 난 ${done.length}경기</small></div>
+    <div><b>${f1(ap)}</b><span>분석가 적중률 (같은 경기)</span><small>${df == null ? '—' : `방문자보다 <span class="${df > 0 ? 'vs-up' : df < 0 ? 'vs-dn' : ''}">${df > 0 ? '+' : df < 0 ? '−' : ''}${Math.abs(df).toFixed(1)}%p</span>`}</small></div></div>
+    <div class="vs-tabs">${T.map(([k, t, c]) => `<button type="button" class="${c}${k === cur ? ' on' : ''}" data-vst="${k}" aria-pressed="${k === cur}">${t}<i>${grp[k].length}</i></button>`).join('')}</div>
+    <p class="small mute">집계 중 = 킥오프 전, 투표 받는 중 · 마감 = 경기 진행 중(결과 대기) · 결과 = 끝난 경기 (최근 120일)</p>
+    <div class="vs-list">${grp[cur].map(card).join('') || `<p class="mute">${empty}</p>`}</div>`;
+}
 async function renderMembers() {
   if (!OPERATOR) { location.replace('#'); return; }
   view.innerHTML = '<section class="band"><div class="wrap"><h1>회원 관리</h1><p class="loading">불러오는 중…</p></div></section>';
   const [d, rp, iq, nt] = await Promise.all([mapi('/api/members' + (memQ ? '?q=' + encodeURIComponent(memQ) : '')), mapi('/api/members/reports').catch(() => ({reports: [], bans: []})),
     mapi('/api/inquiry/all?state=' + (memInqDone ? 'done' : 'open')).catch(() => ({inquiries: [], open: 0})),
     memTab === 'notice' ? loadNotices(true) : Promise.resolve([])]);
+  const vt = memTab === 'vote' ? await Promise.all([mapi('/api/vote?all=1').catch(() => null), api('/api/matches').catch(() => ({matches: []}))]) : null;
   const vs = await mapi('/api/members/visits').catch(() => null);
   const s = d.summary || {};
   const nickOf = Object.fromEntries(d.users.map(u => [String(u.id), u.nick]));
@@ -2792,7 +2838,7 @@ async function renderMembers() {
     <h1>회원 관리</h1>
     ${visitHtml(vs)}
     <div class="mg-stats">${stat(s.total, '전체 회원', `카카오 ${s.kakao || 0} · 구글 ${s.google || 0}`)}${stat(s.today, '오늘 가입', `7일 ${s.week || 0}`)}${stat(s.active_today, '오늘 접속')}${stat(s.chatsToday, '오늘 채팅', `지금 ${s.online || 0}명 접속`)}${stat(open, '처리 전 신고')}${stat(iq.open, '답변 전 문의')}</div>
-    <div class="segbar mg-tabs" role="group" aria-label="회원 관리 보기"><button class="seg" data-tab="list" aria-pressed="${memTab === 'list'}">회원 목록</button><button class="seg" data-tab="rep" aria-pressed="${memTab === 'rep'}">신고함${open ? ` (${open})` : ''}</button><button class="seg" data-tab="log" aria-pressed="${memTab === 'log'}">제재 기록</button><button class="seg" data-tab="inq" aria-pressed="${memTab === 'inq'}">1:1 문의${iq.open ? ` (${iq.open})` : ''}</button><button class="seg" data-tab="notice" aria-pressed="${memTab === 'notice'}">공지 관리</button></div>
+    <div class="segbar mg-tabs" role="group" aria-label="회원 관리 보기"><button class="seg" data-tab="list" aria-pressed="${memTab === 'list'}">회원 목록</button><button class="seg" data-tab="rep" aria-pressed="${memTab === 'rep'}">신고함${open ? ` (${open})` : ''}</button><button class="seg" data-tab="log" aria-pressed="${memTab === 'log'}">제재 기록</button><button class="seg" data-tab="inq" aria-pressed="${memTab === 'inq'}">1:1 문의${iq.open ? ` (${iq.open})` : ''}</button><button class="seg" data-tab="notice" aria-pressed="${memTab === 'notice'}">공지 관리</button><button class="seg" data-tab="vote" aria-pressed="${memTab === 'vote'}">🗳️ 투표 현황</button></div>
     ${memTab === 'list' ? `<form class="mg-search" role="search"><input id="mgq" type="search" placeholder="닉네임 검색" value="${esc(memQ)}" aria-label="닉네임 검색"><button class="btn sm">찾기</button></form>
       <p class="small mute">${memQ ? `"${esc(memQ)}" ` : ''}${d.users.length}명 · 최근 가입 순 · 이메일은 앞 두 글자만 보여요</p>
       <div class="mg-list">${d.users.map(card).join('') || '<p class="mute">아직 가입한 회원이 없어요.</p>'}</div>`
@@ -2805,6 +2851,7 @@ async function renderMembers() {
         ${q.answer ? `<div class="inq-a"><b>보낸 답변</b> <small class="mute">${kdt(q.answered_at)}${q.seen ? ' · 회원이 읽음' : ' · 아직 안 읽음'}</small><p>${textHtml(q.answer)}</p></div>` : ''}
         <form class="mg-ans"><textarea rows="3" maxlength="3000" placeholder="답변을 써 주세요. 회원은 고객센터에서 바로 봐요.">${q.answer ? escRaw(q.answer) : ''}</textarea><button class="btn sm">${q.answer ? '답변 고치기' : '답변 보내기'}</button></form></article>`).join('')
         || `<p class="mute">${memInqDone ? '답변한 문의가 없어요.' : '답변 기다리는 문의가 없어요.'}</p>`}</div>`
+    : memTab === 'vote' ? voteAdmin(vt)
     : memTab === 'notice' ? `<form class="mg-note" novalidate><h2>${memEdit ? '공지 고치기' : '새 공지 쓰기'}</h2>
         <input name="title" maxlength="80" placeholder="제목" value="${memEdit ? escRaw(memEdit.title) : ''}">
         <textarea name="body" rows="8" maxlength="5000" placeholder="내용. 줄바꿈과 링크(https://…)는 그대로 보여요.">${memEdit ? escRaw(memEdit.body) : ''}</textarea>
@@ -2818,6 +2865,7 @@ async function renderMembers() {
       <div class="mg-list">${logs.map(r => `<article class="mg-card"><div class="mg-top"><b class="mg-nick">${esc(r.nick || '')}</b><span class="tag">${esc(who(String(r.reporter)))}</span><small class="mute">${kdt(r.ts)}</small></div><p class="mg-text">${esc(r.text || '')}</p></article>`).join('') || '<p class="mute">기록이 없어요.</p>'}</div>`}
   </div></section>`;
   view.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { memTab = b.dataset.tab; memArm = ''; memEdit = null; renderMembers(); });
+  view.querySelectorAll('[data-vst]').forEach(b => b.onclick = () => { voteAdmTab = b.dataset.vst; renderMembers(); });
   view.querySelectorAll('[data-inq]').forEach(b => b.onclick = () => { memInqDone = b.dataset.inq === 'done'; renderMembers(); });
   view.querySelectorAll('.mg-ans').forEach(f => f.onsubmit = async e => {
     e.preventDefault();
