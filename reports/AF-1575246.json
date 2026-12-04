@@ -7,15 +7,15 @@
     "home": "샬케",
     "away": "도르트문트",
     "odds": {
-      "line": 2.5,
+      "line": 3.5,
       "home": 4.88,
       "best_home": 5.4,
       "draw": 4.22,
       "best_draw": 4.6,
       "away": 1.62,
       "best_away": 1.7,
-      "over": 1.57,
-      "under": 2.37,
+      "over": 2.33,
+      "under": 1.62,
       "totals": {
         "2.5": {
           "over": 1.57,
@@ -169,29 +169,27 @@
     "over_under": {
       "market": "over_under",
       "pick": "under",
-      "share": 0.6659667746043584,
-      "tally": "1:2",
+      "share": 1.0,
+      "tally": "0:3",
       "probs": {
-        "over": 0.4973445316063303,
-        "under": 0.5026554683936697
+        "over": 0.307996704178232,
+        "under": 0.692003295821768
       },
       "market_probs": {
-        "over": 0.6015228426395939,
-        "under": 0.398477157360406
+        "over": 0.4101265822784811,
+        "under": 0.589873417721519
       },
       "edges": {
-        "over": -0.21916908537806146,
-        "under": 0.1912934600929972
+        "over": -0.2823676792647194,
+        "under": 0.12104533923126426
       },
       "value_pick": true,
       "value_alerts": [
         "under"
       ],
-      "dissent": [
-        "고니"
-      ]
+      "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9945796967452182,
       "park_field": 1.0021147719768866,
@@ -211,7 +209,7 @@
         "away": 0.54
       },
       "pick_1x2": "away",
-      "over_prob": 0.44,
+      "over_prob": 0.23,
       "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
@@ -245,8 +243,8 @@
         "away": 0.66
       },
       "pick_1x2": "away",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "도르트문트는 리그 1위(7승3무1패, 득실 +9)이고 최근 원정 5경기에서 3승 2무 무패(WDWWL 흐름)입니다. 샬케는 16위(7점, 득실 -13)이고 최근 홈 5경기에서 0승 3무 2패로 이기지 못하고 있습니다. 전력 차는 분명합니다.",
@@ -280,7 +278,7 @@
         "away": 0.55
       },
       "pick_1x2": "away",
-      "over_prob": 0.5,
+      "over_prob": 0.27,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -316,8 +314,8 @@
         "away": 0.46
       },
       "pick_1x2": "away",
-      "over_prob": 0.56,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "도르트문트는 1위(24점, 7승3무1패)로 순위와 최근 흐름 모두 좋고, 원정 5경기에서 3승2무0패로 무패를 이어가고 있습니다.",
@@ -355,7 +353,7 @@
         "away": 0.54
       },
       "pick_1x2": "away",
-      "over_prob": 0.49,
+      "over_prob": 0.26,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -388,8 +386,8 @@
         "away": 0.63
       },
       "pick_1x2": "away",
-      "over_prob": 0.51,
-      "pick_ou": "over",
+      "over_prob": 0.27,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "도르트문트는 리그 1위(7승 3무 1패, 득실 +9)이고 원정 5경기에서 3승 2무로 지지 않았습니다. 샬케는 16위(7점, 득실 -13)이고 홈에서 승리가 없습니다.",
@@ -423,7 +421,7 @@
         "away": 0.55
       },
       "pick_1x2": "away",
-      "over_prob": 0.49,
+      "over_prob": 0.25,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -458,8 +456,8 @@
         "away": 0.27
       },
       "pick_1x2": "away",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "도르트문트는 리그 1위(24점, 7승3무1패)이고 원정 5경기에서 3승2무 무패입니다",
@@ -490,7 +488,7 @@
       "draw": 0.3717087389532334,
       "away": 0.43881219585929765
     },
-    "over_prob": 0.16328333098682452,
+    "over_prob": 0.05223024227615984,
     "lambdas": [
       0.48472951207958315,
       0.9019121122599705
@@ -504,12 +502,18 @@
       "away": 0.5828003486568786
     },
     "ou": {
-      "over": 0.6015228426395939,
-      "under": 0.398477157360406
+      "over": 0.4101265822784811,
+      "under": 0.589873417721519
     },
     "margin_1x2": 0.059168808048718935
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-04 07:13 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
+    }
+  ]
 }
