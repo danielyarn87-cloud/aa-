@@ -70,7 +70,9 @@
     ],
     "home_doubtful": [],
     "away_absent": [
+      "K. Danois (Hip Injury)",
       "A. Diousse (Knee Injury)",
+      "R. Faivre (Hamstring Injury)",
       "S. Fofana (Groin Injury)",
       "D. Namaso (Ankle Injury)",
       "B. Okoh (Knee Injury - ACL)",
@@ -78,7 +80,6 @@
       "A. Tuanzebe (Red Card)"
     ],
     "away_doubtful": [
-      "K. Danois (Hip Injury)",
       "M. Senaya (Injury)"
     ],
     "confirmed": false,
@@ -112,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.49,

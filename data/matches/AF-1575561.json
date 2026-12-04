@@ -12,10 +12,10 @@
   "away_en": "FC Porto",
   "odds": {
     "line": 2.5,
-    "home": 7.43,
+    "home": 7.45,
     "best_home": 9.0,
-    "draw": 4.22,
-    "best_draw": 4.4,
+    "draw": 4.2,
+    "best_draw": 4.5,
     "away": 1.41,
     "best_away": 1.49,
     "over": 1.92,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 6.62,

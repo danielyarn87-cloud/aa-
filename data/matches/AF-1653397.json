@@ -12,11 +12,11 @@
   "away_en": "FC Cincinnati",
   "odds": {
     "line": 3.5,
-    "home": 2.07,
-    "best_home": 2.2,
-    "draw": 3.83,
+    "home": 2.09,
+    "best_home": 2.22,
+    "draw": 3.85,
     "best_draw": 4.1,
-    "away": 2.97,
+    "away": 2.94,
     "best_away": 3.2,
     "over": 1.9,
     "best_over": 1.98,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:11 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.97,

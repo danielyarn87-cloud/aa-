@@ -12,19 +12,19 @@
   "away_en": "Bristol City",
   "odds": {
     "line": 2.5,
-    "home": 2.79,
+    "home": 2.8,
     "best_home": 3.1,
     "draw": 3.22,
     "best_draw": 3.4,
     "away": 2.28,
     "best_away": 2.43,
-    "over": 1.92,
-    "best_over": 1.94,
+    "over": 1.91,
+    "best_over": 1.93,
     "under": 1.75,
     "best_under": 1.78,
     "totals": {
       "2.5": {
-        "over": 1.92,
+        "over": 1.91,
         "under": 1.75
       }
     },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.78,

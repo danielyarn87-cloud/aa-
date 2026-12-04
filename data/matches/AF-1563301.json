@@ -12,11 +12,11 @@
   "away_en": "Preston",
   "odds": {
     "line": 2.5,
-    "home": 1.63,
-    "best_home": 1.75,
-    "draw": 4.01,
-    "best_draw": 4.3,
-    "away": 4.65,
+    "home": 1.65,
+    "best_home": 1.77,
+    "draw": 3.98,
+    "best_draw": 4.2,
+    "away": 4.6,
     "best_away": 5.3,
     "over": 1.6,
     "best_over": 1.65,
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.66,

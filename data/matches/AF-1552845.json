@@ -12,10 +12,10 @@
   "away_en": "Lyon",
   "odds": {
     "line": 2.5,
-    "home": 3.77,
+    "home": 3.75,
     "best_home": 4.0,
     "draw": 3.61,
-    "best_draw": 3.85,
+    "best_draw": 3.8,
     "away": 1.92,
     "best_away": 2.04,
     "over": 1.82,
@@ -63,13 +63,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "N. Donkor (Injury)",
+      "P. Gozzi (Hamstring Injury)",
+      "Y. Kone (Knee Injury)",
+      "Y. Titi (Muscle Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "L. Openda (Leg Injury)",
-      "M. Ouédraogo (Jumpers Knee)"
+      "M. Bidstrup (Foot Injury)",
+      "L. Diarra (Injury)",
+      "J. Duranville (Inactive)",
+      "C. Mata (Muscle Injury)",
+      "T. Morton (Groin Injury)",
+      "M. Ouedraogo (Knee Injury - ACL)",
+      "P. Sulc (Knee Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "K. Nakamura (Injury)",
+      "L. Openda (Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -101,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.9,

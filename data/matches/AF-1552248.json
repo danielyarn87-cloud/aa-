@@ -12,9 +12,9 @@
   "away_en": "PEC Zwolle",
   "odds": {
     "line": 2.5,
-    "home": 2.09,
+    "home": 2.1,
     "best_home": 2.23,
-    "draw": 3.52,
+    "draw": 3.53,
     "best_draw": 3.9,
     "away": 3.12,
     "best_away": 3.4,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.96,

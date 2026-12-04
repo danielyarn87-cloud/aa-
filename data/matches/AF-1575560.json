@@ -16,7 +16,7 @@
     "best_home": 2.3,
     "draw": 3.22,
     "best_draw": 3.34,
-    "away": 3.19,
+    "away": 3.2,
     "best_away": 3.4,
     "over": 2.0,
     "best_over": 2.04,
@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estádio dos Arcos",
   "source_ids": {
     "api_football_fixture": 1575560,
     "home_team": 226,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.07,

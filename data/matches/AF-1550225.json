@@ -12,12 +12,12 @@
   "away_en": "Lecce",
   "odds": {
     "line": 2.5,
-    "home": 1.31,
+    "home": 1.32,
     "best_home": 1.36,
     "draw": 5.45,
     "best_draw": 5.9,
-    "away": 8.78,
-    "best_away": 10.5,
+    "away": 8.73,
+    "best_away": 10.0,
     "over": 1.56,
     "best_over": 1.66,
     "under": 2.36,
@@ -65,10 +65,8 @@
   "lineup": {
     "home_absent": [
       "Alisson Santos (Muscle Injury)",
-      "B. Badiashile (Muscle Injury)",
       "A. Buongiorno (Knee Injury)",
       "K. De Bruyne (Muscle Injury)",
-      "G. Di Lorenzo (Muscle Injury)",
       "S. Lobotka (Ankle Injury)",
       "A. Meret (Back Injury)",
       "A. Vergara (Injury)"
@@ -116,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.33,

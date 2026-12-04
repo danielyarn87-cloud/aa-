@@ -16,7 +16,7 @@
     "best_home": 1.32,
     "draw": 5.76,
     "best_draw": 6.5,
-    "away": 7.64,
+    "away": 7.68,
     "best_away": 9.5,
     "over": 1.75,
     "best_over": 1.84,
@@ -72,9 +72,7 @@
       "J. Mokio (Broken Leg)"
     ],
     "home_doubtful": [
-      "S. Adingra (Lacking Match Fitness)",
-      "Caio Henrique (Thigh Injury)",
-      "V. Tsygankov (Injury)"
+      "Caio Henrique (Thigh Injury)"
     ],
     "away_absent": [
       "A. Alarcon (Inactive)",
@@ -117,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.24,

@@ -12,23 +12,23 @@
   "away_en": "St. Louis City",
   "odds": {
     "line": 2.5,
-    "home": 2.05,
-    "best_home": 2.23,
-    "draw": 3.57,
-    "best_draw": 3.85,
-    "away": 3.22,
-    "best_away": 3.54,
-    "over": 1.6,
+    "home": 1.92,
+    "best_home": 2.12,
+    "draw": 3.62,
+    "best_draw": 3.9,
+    "away": 3.52,
+    "best_away": 3.95,
+    "over": 1.62,
     "best_over": 1.62,
-    "under": 2.23,
-    "best_under": 2.35,
+    "under": 2.21,
+    "best_under": 2.27,
     "totals": {
       "2.5": {
-        "over": 1.6,
-        "under": 2.23
+        "over": 1.62,
+        "under": 2.21
       },
       "3.5": {
-        "over": 2.39,
+        "over": 2.4,
         "under": 1.53
       }
     },
@@ -67,13 +67,20 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "Geovane Jesus (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "A. A. Julio Santos (Lower-Body Injury)"
+    ],
+    "away_absent": [
+      "C. Pompeu (Knee Injury)",
+      "C. Holse (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Toyota Stadium",
@@ -102,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:11 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.05,

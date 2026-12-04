@@ -12,9 +12,9 @@
   "away_en": "Le Havre",
   "odds": {
     "line": 3.5,
-    "home": 1.32,
+    "home": 1.33,
     "best_home": 1.38,
-    "draw": 5.47,
+    "draw": 5.45,
     "best_draw": 6.0,
     "away": 8.22,
     "best_away": 9.2,
@@ -119,7 +119,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.42,

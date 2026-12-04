@@ -12,12 +12,12 @@
   "away_en": "Cagliari",
   "odds": {
     "line": 2.5,
-    "home": 1.63,
+    "home": 1.64,
     "best_home": 1.72,
     "draw": 3.98,
-    "best_draw": 4.22,
-    "away": 5.03,
-    "best_away": 5.6,
+    "best_draw": 4.25,
+    "away": 5.02,
+    "best_away": 5.5,
     "over": 1.7,
     "best_over": 1.79,
     "under": 2.12,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.62,

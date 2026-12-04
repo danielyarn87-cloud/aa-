@@ -12,20 +12,20 @@
   "away_en": "Blackburn",
   "odds": {
     "line": 2.5,
-    "home": 2.29,
+    "home": 2.3,
     "best_home": 2.46,
     "draw": 3.48,
     "best_draw": 3.6,
-    "away": 2.82,
+    "away": 2.81,
     "best_away": 3.0,
     "over": 1.66,
     "best_over": 1.7,
-    "under": 2.1,
+    "under": 2.09,
     "best_under": 2.15,
     "totals": {
       "2.5": {
         "over": 1.66,
-        "under": 2.1
+        "under": 2.09
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.33,

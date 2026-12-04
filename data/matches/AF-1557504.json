@@ -14,12 +14,12 @@
     "line": 2.5,
     "home": 1.78,
     "best_home": 1.84,
-    "draw": 3.74,
-    "best_draw": 3.9,
-    "away": 4.43,
-    "best_away": 4.84,
+    "draw": 3.73,
+    "best_draw": 3.95,
+    "away": 4.42,
+    "best_away": 4.8,
     "over": 1.82,
-    "best_over": 1.95,
+    "best_over": 1.96,
     "under": 1.99,
     "best_under": 2.07,
     "totals": {
@@ -88,7 +88,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "St. James' Park",
+  "venue": "St James' Park",
   "source_ids": {
     "api_football_fixture": 1557504,
     "home_team": 34,
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.89,

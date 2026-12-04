@@ -12,19 +12,19 @@
   "away_en": "Valencia",
   "odds": {
     "line": 2.5,
-    "home": 2.45,
+    "home": 2.46,
     "best_home": 2.62,
     "draw": 2.93,
     "best_draw": 3.16,
     "away": 3.22,
     "best_away": 3.45,
-    "over": 2.7,
-    "best_over": 2.72,
+    "over": 2.74,
+    "best_over": 2.76,
     "under": 1.46,
-    "best_under": 1.47,
+    "best_under": 1.46,
     "totals": {
       "2.5": {
-        "over": 2.7,
+        "over": 2.74,
         "under": 1.46
       }
     },
@@ -74,7 +74,6 @@
       "S. Canos (Knee Injury - ACL)",
       "D. Lopez (Knee Injury)",
       "G. Rodriguez (Yellow Cards)",
-      "R. Sato (Inactive)",
       "J. Vazquez (Muscle Injury)"
     ],
     "away_doubtful": [],
@@ -83,7 +82,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Coliseum",
+  "venue": "Coliseum Alfonso Pérez",
   "source_ids": {
     "api_football_fixture": 1570477,
     "home_team": 546,
@@ -109,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.35,

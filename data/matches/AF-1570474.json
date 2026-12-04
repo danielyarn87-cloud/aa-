@@ -12,27 +12,27 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 5.01,
-    "best_home": 5.7,
-    "draw": 4.5,
+    "home": 5.06,
+    "best_home": 5.8,
+    "draw": 4.52,
     "best_draw": 4.8,
-    "away": 1.57,
+    "away": 1.56,
     "best_away": 1.65,
     "over": 2.19,
-    "best_over": 2.3,
-    "under": 1.65,
-    "best_under": 1.71,
+    "best_over": 2.32,
+    "under": 1.66,
+    "best_under": 1.75,
     "totals": {
       "3.5": {
         "over": 2.19,
-        "under": 1.65
+        "under": 1.66
       },
       "2.5": {
         "over": 1.48,
         "under": 2.63
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
     "event_id": "59e9722830fbf906910c1526eddf110c",
     "sport": "soccer_spain_la_liga"
   },
@@ -89,7 +89,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "San Mamés Stadium",
   "source_ids": {
     "api_football_fixture": 1570474,
     "home_team": 531,
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.61,

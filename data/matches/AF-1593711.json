@@ -12,12 +12,12 @@
   "away_en": "Adelaide United",
   "odds": {
     "line": 3.5,
-    "home": 1.8,
-    "best_home": 1.89,
-    "draw": 3.83,
+    "home": 1.78,
+    "best_home": 1.85,
+    "draw": 3.88,
     "best_draw": 4.2,
-    "away": 3.67,
-    "best_away": 4.0,
+    "away": 3.78,
+    "best_away": 4.1,
     "over": 2.26,
     "best_over": 2.29,
     "under": 1.59,
@@ -69,7 +69,7 @@
   "lineup": {
     "home_absent": [
       "F. Conchie (Inactive)",
-      "J. Smith (Inactive)"
+      "A. Kelly-Heald (Concussion)"
     ],
     "home_doubtful": [],
     "away_absent": [
@@ -83,7 +83,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Sky Stadium",
+  "venue": "Hnry Stadium",
   "source_ids": {
     "api_football_fixture": 1593711,
     "home_team": 942,
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:11 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.78,

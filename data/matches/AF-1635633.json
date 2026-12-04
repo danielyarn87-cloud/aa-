@@ -12,11 +12,11 @@
   "away_en": "Slavia Praha",
   "odds": {
     "line": 3.5,
-    "home": 1.15,
+    "home": 1.16,
     "best_home": 1.2,
-    "draw": 8.21,
-    "best_draw": 10.0,
-    "away": 14.64,
+    "draw": 8.18,
+    "best_draw": 9.8,
+    "away": 14.52,
     "best_away": 19.0,
     "over": 1.65,
     "best_over": 1.72,
@@ -36,7 +36,7 @@
         "under": 1.56
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
     "event_id": "87632464088d5ba058a6778feb2dc1a7",
     "sport": "soccer_uefa_champs_league"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 07:10 KST",
+  "collected_at": "2026-12-04 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.19,
