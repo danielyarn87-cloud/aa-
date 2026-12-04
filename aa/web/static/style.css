@@ -1180,3 +1180,8 @@ background:repeating-linear-gradient(90deg,#1c7a45 0 60px,#18703f 60px 120px)}  
 @media(max-width:600px){.hero-r{height:133px}.hero-r img{width:97px;height:97px;border-width:4px;border-radius:25px}.hero-r:after{width:220px;height:220px;margin-left:-110px;bottom:-90px}}
 /* 예정 경기·경기 결과·리그 신청: 오른쪽으로 (리그 '펼치기' 위) */
 .listhead.mres{justify-content:flex-end}
+/* 오늘의 후보: 1등급 하락 배너 (12/4, 파랑) */
+.cd-down-ban{background:#E3EEFB!important;border-color:#9cc0ef!important}
+.cd-down-ban .cw-more{color:#1565C0}
+.cd-down-ban .cw-list li{border-color:#b9d3f5}
+.cw-dn-g{font-weight:800;color:#1565C0}
