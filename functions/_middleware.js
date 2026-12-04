@@ -74,8 +74,14 @@ async function raise(ctx, url) {
   return out;
 }
 
+// 구글 애드센스 (12/4 가입, 게시자 ID). 회원 주소에만 연결 코드·ads.txt. 운영자 주소와 '내 방문 빼기' 브라우저는 CSP 로 광고 스크립트가 막힘
+const ADSENSE_PUB = "pub-2997993518881431";
+const ADSENSE_TAG = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-${ADSENSE_PUB}" crossorigin="anonymous"></script>`;
+
 export async function onRequest(ctx) {
   const url = new URL(ctx.request.url);
+  if (url.pathname === "/ads.txt" && MEMBER_HOSTS.has(url.hostname))
+    return new Response(`google.com, ${ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n`, {headers: {"content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600"}});
   const base = SITES[url.hostname];
   if (!base) return noStats(ctx, url, await raise(ctx, url));   // RAISE: 회원·운영자 주소별로
   if (!["GET", "HEAD"].includes(ctx.request.method)) return new Response("Method Not Allowed", { status: 405 });
@@ -104,6 +110,7 @@ function noStats(ctx, url, res) {
   const q = url.searchParams.get("notrack");
   const cookie = ctx.request.headers.get("cookie") || "";
   const mine = q === "1" || (q !== "0" && /(?:^|;\s*)aa_nt=1/.test(cookie));
+  if (member) res = new HTMLRewriter().on("head", {element(e) { e.append(ADSENSE_TAG, {html: true}); }}).transform(res);   // 애드센스 연결 코드 (12/4)
   if (member && !mine && q !== "0") return res;
   const out = new Response(res.body, res);
   if (!member || mine) out.headers.set("Content-Security-Policy", NO_STATS_CSP);
