@@ -1241,19 +1241,33 @@ const voteMineLocal = () => { try { return JSON.parse(store.get(VOTE_KEY) || '{}
 const VREC_KEY = 'aa_vrec';   // 내 예측 기록: {경기id: {p 내 선택, ai 분석가 예측, ko 킥오프, o 결과}} — 이 브라우저에만 저장
 const vrecGet = () => { try { return JSON.parse(store.get(VREC_KEY) || '{}'); } catch (e) { return {}; } };
 const vrecSet = r => { try { store.set(VREC_KEY, JSON.stringify(r)); } catch (e) {} };
-let VREC_ALL = [];
+let VREC_ALL = [], MYREC_OPEN = false;
 function myRec(all) {
   if (!MEMBER) return;
   if (all) VREC_ALL = all;
   const el = document.getElementById('myrec'); if (!el) return;
   const r = vrecGet(), mine = voteMineLocal(), byId = Object.fromEntries(VREC_ALL.map(m => [m.id, m]));
-  Object.keys(mine).forEach(id => { if (!r[id] && byId[id]) r[id] = {p: mine[id], ai: byId[id].pick_1x2 || null, ko: byId[id].kickoff_iso || ''}; });
-  Object.entries(r).forEach(([id, v]) => { if (!v.o && byId[id] && byId[id].result) { const o = voteOutcome(byId[id].result); if (o) v.o = o; } });
+  Object.keys(mine).forEach(id => { const m = byId[id]; if (m && (!r[id] || !r[id].h)) r[id] = Object.assign(r[id] || {p: mine[id], ai: m.pick_1x2 || null, ko: m.kickoff_iso || ''}, {h: m.home, a: m.away, s: m.slug || ''}); });
+  Object.entries(r).forEach(([id, v]) => { if (!v.o && byId[id] && byId[id].result) { const o = voteOutcome(byId[id].result); if (o) { v.o = o; v.sc = String(byId[id].result.score || ''); } } });
   vrecSet(r);
-  const list = Object.values(r).sort((a, b) => String(a.ko).localeCompare(String(b.ko)));
+  const list = Object.entries(r).map(([id, v]) => Object.assign({id}, v)).sort((a, b) => String(a.ko).localeCompare(String(b.ko)));
   if (!list.length) { el.innerHTML = '<div class="mr0">🗳️ 경기 아래 투표 버튼을 눌러 보세요<small>결과가 나오면 내 적중률이 여기 쌓여요 · 분석가와 겨뤄 보세요</small></div>'; return; }
   const done = list.filter(v => v.o), wait = list.length - done.length;
-  if (!done.length) { el.innerHTML = `<div class="mr0">🗳️ 내 예측 ${list.length}경기 · 결과 기다리는 중<small>경기가 끝나면 내 적중률이 여기 쌓여요</small></div>`; return; }
+  let live = {}; try { live = (JSON.parse(localStorage.getItem('aa_live') || 'null') || {}).live || {}; } catch (e) {}
+  const now = Date.now(), isLive = v => !v.o && v.ko && Date.parse(v.ko) <= now;
+  const nLive = list.filter(isLive).length, nPre = list.length - done.length - nLive;
+  const stat = `<div class="mr-st"><span>투표 ${list.length}경기</span><span>끝남 ${done.length}</span>${nLive ? `<span class="live">진행 중 ${nLive}</span>` : ''}${nPre ? `<span>예정 ${nPre}</span>` : ''}</div>`;
+  const md = k => { const d = new Date(k); return isNaN(d) ? '' : `${d.getMonth() + 1}/${d.getDate()}<br>${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; };
+  const rows = list.slice().reverse().map((v, i) => {
+    const nm = {home: `${v.h || '홈'} 승`, draw: '무승부', away: `${v.a || '원정'} 승`}[v.p] || '';
+    const lv = live[v.id], sc = v.o ? v.sc : isLive(v) && lv && lv.h != null ? `지금 ${lv.h}-${lv.a}` : '';
+    const st = v.o ? (v.p === v.o ? '<span class="mr-s ok">✓ 맞힘</span>' : '<span class="mr-s no">✗ 빗나감</span>') : isLive(v) ? '<span class="mr-s lv">진행 중</span>' : '<span class="mr-s wt">예정</span>';
+    return `<a class="mr-row${i >= 20 ? ' mr-hide' : ''}" href="${matchHref(v.id, v.s)}"><span class="mr-d">${md(v.ko)}</span><span class="mr-m"><b>${esc(v.h || '경기')} vs ${esc(v.a || '')}</b><small>내 선택 ${esc(nm)}${sc ? ' · ' + esc(sc) : ''}</small></span>${st}</a>`;
+  }).join('');
+  const more = list.length > 20 ? `<button type="button" class="mr-more">더 보기 (${list.length - 20}경기)</button>` : '';
+  const ls = `<details class="mr-ls"${MYREC_OPEN ? ' open' : ''}><summary>내 투표 내역 펼치기</summary>${rows}${more}</details>`;
+  const wire = () => { const dt = el.querySelector('details.mr-ls'); if (dt) dt.ontoggle = () => { MYREC_OPEN = dt.open; }; const b = el.querySelector('.mr-more'); if (b) b.onclick = () => { el.querySelectorAll('.mr-hide').forEach(z => z.classList.remove('mr-hide')); b.remove(); }; };
+  if (!done.length) { el.innerHTML = `<div class="mr mr-w"><div class="mr-t">🗳️ 내 예측 기록 <small>결과 기다리는 중 · 이 기기에 저장돼요</small></div>${stat}${ls}</div>`; wire(); return; }
   const hit = done.filter(v => v.p === v.o).length, pct = Math.round(hit / done.length * 100);
   const aiD = done.filter(v => v.ai), aiPct = aiD.length ? Math.round(aiD.filter(v => v.ai === v.o).length / aiD.length * 100) : null;
   let st = 0; for (let i = done.length - 1; i >= 0 && done[i].p === done[i].o; i--) st++;
@@ -1263,7 +1277,8 @@ function myRec(all) {
     <div class="mr-big">${pct}%<small>${done.length}경기 중 ${hit}적중</small></div>
     <div class="mr-r">${aiPct != null ? `<div class="mr-vs">분석가 같은 경기 <b>${aiPct}%</b> ${df > 0 ? `<span class="mr-up">내가 앞섬 +${df}%p</span>` : df < 0 ? `<span class="mr-dn">분석가가 앞섬 −${-df}%p</span>` : '<span class="mr-eq">동점</span>'}</div>` : ''}
     ${st >= 2 ? `<div class="mr-vs"><span class="mr-fire">🔥 ${st}연속 적중</span></div>` : ''}
-    <div class="mr-dots">최근 ${Math.min(10, done.length)} ${last}${wait ? ` ${'<i class="w8"></i>'.repeat(Math.min(wait, 3))} 결과 대기 ${wait}` : ''}</div></div></div>`;
+    <div class="mr-dots">최근 ${Math.min(10, done.length)} ${last}</div></div>${stat}${ls}</div>`;
+  wire();
 }
 const VLAB = (x, k) => ({home: `${x.home} 승`, draw: '무승부', away: `${x.away} 승`})[k];
 const VCOL = {home: '#e5484d', draw: '#f5c518', away: '#3b82f6'};
