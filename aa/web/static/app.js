@@ -2073,9 +2073,10 @@ async function renderShorts() {
   const byDay = {};
   items.forEach(it => { const d = (it.kickoff || '').slice(0, 10); (byDay[d] = byDay[d] || []).push(it); });
   const wd = d => '일월화수목금토'[new Date(d + 'T00:00:00+09:00').getDay()];
-  const row = (it, i) => `<li class="sh-row" id="shrow${i}">
+  const recRank = {};   // 12/4: 추천 TOP 10 경기는 목록에서도 '쇼츠 추천 n위' 표시
+  const row = (it, i) => `<li class="sh-row${recRank[i] ? ' sh-rec' : ''}" id="shrow${i}">
       <div class="sh-info"><span class="sh-meta"><span class="num">${esc((it.kickoff || '').slice(11, 16))}</span><span>${esc(it.league)}</span>${krBadge(it)}</span>
-        <b class="sh-teams"><span>${esc(it.home)}</span> <span class="mute">vs</span> <span>${esc(it.away)}</span></b>${shState(it)}</div>
+        <b class="sh-teams"><span>${esc(it.home)}</span> <span class="mute">vs</span> <span>${esc(it.away)}</span>${recRank[i] ? ` <span class="sh-recb"><i>★</i>쇼츠 추천 ${recRank[i]}위</span>` : ''}</b>${shState(it)}</div>
       <div class="sh-act">
         <button type="button" class="btn ghost" data-play="${i}">미리보기</button>
         <a class="btn" href="/api/shorts/file/${encodeURIComponent(it.file)}" download>🎬 영상 받기 <span class="num small">${(it.bytes / 1048576).toFixed(1)}MB</span></a>
@@ -2090,6 +2091,7 @@ async function renderShorts() {
   const yt = await ytItems().catch(() => []);
   const up = it => !!ytFor(yt, it);
   const ranked = items.map((it, i) => ({it, i, ...popScore(it)})).filter(x => !up(x.it)).sort((a, b) => b.s - a.s).slice(0, 10);
+  ranked.forEach((x, k) => { recRank[x.i] = k + 1; });
   const topHtml = ranked.length ? `<div class="panel sh-top"><h2>📈 올릴 경기 추천 TOP 10 <span class="small mute">검색 수요 기준${POP_YT.videos ? ` + 우리 채널 조회수(영상 ${POP_YT.videos}개, 평균 ${Math.round(POP_YT.overall)}회)` : ''} · 이미 올린 경기는 빠져요</span></h2>
       <ol class="sh-rank">${ranked.map(x => `<li><a href="#shrow${x.i}"><span class="sh-rk-t"><span class="num">${esc((x.it.kickoff || '').slice(5, 16).replace('-', '/'))}</span> <b><span class="nw">${esc(x.it.home)}</span> vs <span class="nw">${esc(x.it.away)}</span></b></span>
         <span class="sh-rk-w">${[esc(x.it.league), ...x.why.filter(w => w !== x.it.league).map(esc)].map(w => `<span>${w}</span>`).join('')}</span></a></li>`).join('')}</ol>
