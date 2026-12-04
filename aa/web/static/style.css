@@ -1286,3 +1286,5 @@ details.mr-ls summary:after{content:" ▾"}details[open].mr-ls summary:after{con
 .dhd.dsat .dw{color:#1d5fd1}.dhd.dsun .dw{color:#d92d2d}
 h2.day.dsat{border-bottom-color:#1d5fd1}h2.day.dsun{border-bottom-color:#d92d2d}
 .dhd .dhn{font-size:13px;font-weight:800;margin-left:8px;color:#d92d2d;background:#fde4e4;border-radius:7px;padding:2px 8px;vertical-align:3px;white-space:nowrap}
+h2.day.dhd{font-size:36px}
+@media(max-width:600px){h2.day.dhd{font-size:30px}h2.day.dhd .dw{font-size:1.2em}}
