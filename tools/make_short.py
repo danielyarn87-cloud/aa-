@@ -487,7 +487,7 @@ def render_scene(fn, D, dur, out):
 def thumbnail(D) -> Image.Image:
     """유튜브·인스타에 올릴 썸네일(1080x1920) = 쇼츠 첫 화면(리그·팀·킥오프 시각). 예측 결과는 넣지 않는다."""
     img = background().copy()
-    scene_title(img, D, 2.4)   # 첫 장면이 다 나타난 순간 (어둡게 바뀌기 전)
+    scene_title(img, {**D, "acc": ""}, 2.4)   # 첫 장면이 다 나타난 순간 (어둡게 바뀌기 전). 12/5: 썸네일엔 누적 적중률 배지 빼기
     risk_bar(img)
     return img.convert("RGB")
 
