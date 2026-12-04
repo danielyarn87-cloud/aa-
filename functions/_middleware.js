@@ -23,7 +23,17 @@ const MEMBER_BLOCK = /^\/api\/(run|admin|topup|members|shorts|lines)(\/|$)/;   /
 const PAGE = /^\/(about|terms|privacy|help|notice(\/\d+)?)\/?$/;   // help = 고객센터, notice = 공지사항
 // 유입 표시 주소 (/yt 쇼츠 · /ig 인스타 · /tt 틱톡 · /lt 로또 사이트 배너 · /fx 운세 사이트 배너): 주소는 그대로 두고 첫 화면 또는 경기 화면을 보여 준다
 const SRC = /^\/(yt|ig|tt|lt|fx)(?:\/(.+?))?\/?$/;
-const page = (ctx, url) => ctx.env.ASSETS.fetch(new Request(new URL("/", url).toString(), {headers: ctx.request.headers}));
+const page = async (ctx, url) => {
+  const res = await ctx.env.ASSETS.fetch(new Request(new URL("/", url).toString(), {headers: ctx.request.headers}));
+  // 12/3: 안내 페이지(/about 등)는 HTML 의 canonical 을 그 주소로 바꿔 준다.
+  //   index.html 은 canonical 이 '/' 라서, 그대로 두면 구글이 '대체 페이지(표준 태그 있음)'로 보고 색인을 안 한다 (Search Console 12/3 알림)
+  const m = url.pathname.match(PAGE);
+  if (!m || !res.ok || !MEMBER_HOSTS.has(url.hostname)) return res;
+  const canon = MEMBER_ORIGIN + url.pathname.replace(/\/+$/, "");
+  const html = (await res.text()).replace(/(<link rel="canonical" href=")[^"]*(">)/, `$1${canon}$2`).replace(/(<meta property="og:url" content=")[^"]*(">)/, `$1${canon}$2`);
+  const h = new Headers(res.headers); h.delete("content-length"); h.delete("etag");
+  return new Response(html, {status: res.status, headers: h});
+};
 
 async function raise(ctx, url) {
   const host = url.hostname;
