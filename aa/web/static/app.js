@@ -2290,7 +2290,7 @@ async function renderShorts() {
     ${wkHtml}
     ${topHtml}
     <div class="panel"><h2>영상 <span class="small mute">${items.length}개 · 만든 시각 ${esc((S.index && S.index.made_at) || '-')}</span></h2>
-      ${items.length ? Object.keys(byDay).sort().map((d, di) => `<div class="sh-dayblk d${di % 2}"><h3 class="sh-day">${esc(d.slice(5).replace('-', '/'))} (${wd(d)})</h3><ul class="sh-list">${byDay[d].map(it => row(it, idx++)).join('')}</ul></div>`).join('')
+      ${items.length ? Object.keys(byDay).sort().map((d, di) => `<div class="sh-dayblk d${di % 2}">${dayHead(d, 'h3', 'sh-day')}<ul class="sh-list">${byDay[d].map(it => row(it, idx++)).join('')}</ul></div>`).join('')
         : '<p class="mute">아직 만든 영상이 없어요. 다음 분석이 끝나면 여기에 올라와요.</p>'}
     </div>
     <details class="panel"><summary><b>쇼츠 만들 리그</b> <span class="small mute">${picked.size}개 선택</span></summary>

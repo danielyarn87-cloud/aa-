@@ -1298,3 +1298,6 @@ h2.day.dhd{font-size:36px}
 /* 하루 묶음 테두리 무지개 (12/5): 월 빨 · 화 주 · 수 노 · 목 초 · 금 파 · 토 남 · 일 보 */
 .dayg.gw1{--gb:#E03131}.dayg.gw2{--gb:#F76707}.dayg.gw3{--gb:#F5C518}.dayg.gw4{--gb:#2F9E44}.dayg.gw5{--gb:#1C7ED6}.dayg.gw6{--gb:#3B3B98}.dayg.gw0{--gb:#8E44AD}
 .dayg[class*=gw]{border-color:var(--gb,#111)}.dayg[class*=gw]>h2.day{border-bottom-color:var(--gb,#111)}
+/* 쇼츠 화면 날짜도 경기 목록처럼 크게 (12/5) */
+h3.sh-day.dhd{font-family:var(--disp);font-size:36px;font-weight:900;color:var(--ink);margin:8px 0 8px}
+@media(max-width:600px){h3.sh-day.dhd{font-size:30px}h3.sh-day.dhd .dw{font-size:1.2em}}
