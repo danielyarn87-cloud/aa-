@@ -264,7 +264,7 @@ def scene_title(img, D, t):
     # 12/4: ① 첫 프레임부터 큰 질문(넘기기 전에 읽히게, 페이드 없음) ③ 오른쪽 위 누적 적중률 배지(유튜브 빨강)
     put(img, logo(84), LEFT, 110, 1.0)
     text(img, "RAISE 분석팀", "Black", 40, CHALK, LEFT + 104, 118, 1.0)
-    acc = D.get("acc")
+    acc = D.get("acc") and os.environ.get("RAISE_ACC_BADGE")   # 12/5: 누적 적중률 배지 끔 (영상·썸네일 모두, 다시 켜려면 RAISE_ACC_BADGE=1)
     if acc:
         lab = f"누적 적중률 {acc}"
         sz = 34

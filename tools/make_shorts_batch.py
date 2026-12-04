@@ -67,7 +67,7 @@ NEW_LOOK_FROM = dt.datetime(2026, 12, 7, tzinfo=KST)   # 12/5: 이날(월) 킥�
 
 def design_of(rep: dict) -> str:
     ko = kickoff_dt(rep["match"].get("kickoff", ""))
-    return "v6" if ko and ko >= NEW_LOOK_FROM else DESIGN
+    return "v7" if ko and ko >= NEW_LOOK_FROM else DESIGN   # v7 = 12/5 누적 적중률 배지 뺌
 
 
 def digest(rep: dict, design: str | None = None) -> str:
@@ -130,7 +130,7 @@ def main() -> None:
         if lid not in want:
             continue
         name = f"{m['id']}-{digest(rep)}.mp4"
-        look = design_of(rep) != DESIGN and prev.get(m["id"], {}).get("file") == f"{m['id']}-{digest(rep, DESIGN)}.mp4"
+        look = design_of(rep) != DESIGN and prev.get(m["id"], {}).get("file") in {f"{m['id']}-{digest(rep, v)}.mp4" for v in (DESIGN, "v6")}
         path = out / name
         if os.environ.get("DRY"):
             print("대상", m["id"], m.get("league", "")[:12], m.get("home"), "vs", m.get("away"))
@@ -171,7 +171,7 @@ def main() -> None:
         else:
             it["made_at"] = stamp
             if it.pop("_look", None):   # 분석은 그대로, 첫 장면 모양만 새로 (12/5)
-                it["remade_at"], it["remade_why"] = stamp, "첫 장면 새 모양 (누가 이길까? + 적중률)"
+                it["remade_at"], it["remade_why"] = stamp, "첫 장면 새 모양 (누가 이길까?, 적중률 배지 없음)"
             elif old and "line" in old:   # 같은 경기 영상이 바뀜 (기준점 변경·다시 분석) → 이미 올렸다면 다시 올려야 함
                 it["remade_at"] = stamp
                 it["remade_why"] = (f"기준점 {old.get('line')} → {it.get('line')}"
