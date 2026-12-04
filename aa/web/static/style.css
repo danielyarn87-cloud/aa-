@@ -1280,3 +1280,9 @@ details.mr-ls summary:after{content:" ▾"}details[open].mr-ls summary:after{con
 .vt-t{border-radius:7px;padding:2px 8px;background:#fff;border:1px solid #e2dcc0}
 .vt-t.same{border-color:#18843c;color:#18843c}.vt-t.diff{border-color:#e8590c;color:#e8590c}
 .vt-t.ok{background:#18843c;color:#fff;border-color:#18843c}.vt-t.no{background:#d5ccb0;color:#5a4a1a;border-color:#d5ccb0}.vt-t.lv{background:#e5484d;color:#fff;border-color:#e5484d}
+/* 날짜 머리줄 요일 (12/5): 굵게·크게, 토 파랑, 일·공휴일 빨강 */
+.day{font-weight:900}
+.dhd .dw{font-size:1.34em;font-weight:900;margin-left:2px}
+.dhd.dsat .dw{color:#1d5fd1}.dhd.dsun .dw{color:#d92d2d}
+h2.day.dsat{border-bottom-color:#1d5fd1}h2.day.dsun{border-bottom-color:#d92d2d}
+.dhd .dhn{font-size:13px;font-weight:800;margin-left:8px;color:#d92d2d;background:#fde4e4;border-radius:7px;padding:2px 8px;vertical-align:3px;white-space:nowrap}

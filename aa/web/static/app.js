@@ -109,6 +109,25 @@ function dayLabel(d) {
   return `${dt.getMonth() + 1}월 ${dt.getDate()}일 ${'일월화수목금토'[dt.getDay()]}요일`;
 }
 
+// 날짜 머리줄 (12/5): 요일 크게·굵게, 토요일 파랑, 일요일·공휴일 빨강 + 공휴일 이름. 임시공휴일이 생기면 여기에 추가
+const KR_HOL = {
+  '2026-01-01': '신정', '2026-02-16': '설날 연휴', '2026-02-17': '설날', '2026-02-18': '설날 연휴', '2026-03-01': '삼일절', '2026-03-02': '대체공휴일',
+  '2026-05-05': '어린이날', '2026-05-24': '부처님오신날', '2026-05-25': '대체공휴일', '2026-06-03': '지방선거', '2026-06-06': '현충일',
+  '2026-08-15': '광복절', '2026-08-17': '대체공휴일', '2026-09-24': '추석 연휴', '2026-09-25': '추석', '2026-09-26': '추석 연휴',
+  '2026-10-03': '개천절', '2026-10-05': '대체공휴일', '2026-10-09': '한글날', '2026-12-25': '성탄절',
+  '2027-01-01': '신정', '2027-02-06': '설날 연휴', '2027-02-07': '설날', '2027-02-08': '설날 연휴', '2027-02-09': '대체공휴일', '2027-03-01': '삼일절',
+  '2027-05-05': '어린이날', '2027-05-13': '부처님오신날', '2027-06-06': '현충일', '2027-08-15': '광복절', '2027-08-16': '대체공휴일',
+  '2027-09-14': '추석 연휴', '2027-09-15': '추석', '2027-09-16': '추석 연휴', '2027-10-03': '개천절', '2027-10-04': '대체공휴일',
+  '2027-10-09': '한글날', '2027-10-11': '대체공휴일', '2027-12-25': '성탄절', '2027-12-27': '대체공휴일',
+};
+function dayHead(d, tag = 'h2', base = 'day') {
+  const dt = new Date(d + 'T00:00:00');
+  if (isNaN(dt)) return `<${tag} class="${base}">${esc(d)}</${tag}>`;
+  const w = dt.getDay(), hol = KR_HOL[d];
+  const cls = hol || w === 0 ? ' dsun' : w === 6 ? ' dsat' : '';
+  return `<${tag} class="${base} dhd${cls}">${dt.getMonth() + 1}월 ${dt.getDate()}일 <span class="dw">${'일월화수목금토'[w]}요일</span>${hol ? `<span class="dhn">${esc(hol)}</span>` : ''}</${tag}>`;
+}
+
 /* ---------- 경기 목록 ---------- */
 let listFilter = 'all';
 let leagueFilter = store.get('aa_league') || 'all';
@@ -213,7 +232,7 @@ async function renderList() {
   const favEnded = favOnly && !isRes ? inLg.filter(m => FAVS.has(m.id) && !ms.includes(m)).sort((x, y) => (x.kickoff < y.kickoff ? 1 : -1)) : [];
   const favEndedHtml = favEnded.length ? `<div class="fav-ended"><div class="fe-head"><h2 class="day">끝난 관심 경기 <span class="num">${favEnded.length}</span></h2>
       <button type="button" class="btn ghost sm" id="favclear">끝난 경기 별 모두 풀기</button></div>
-      ${[...new Set(favEnded.map(m => dayOf(m.kickoff)))].map(d => `<h3 class="fe-day">${esc(dayLabel(d))}</h3>${favEnded.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')}</div>` : '';
+      ${[...new Set(favEnded.map(m => dayOf(m.kickoff)))].map(d => dayHead(d, 'h3', 'fe-day') + `${favEnded.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')}</div>` : '';
   const chip = (k, t, cls = '') => `<button class="seg ${cls}" data-f="${k}" aria-pressed="${listFilter === k}">${t}</button>`;
   parkAd();
   view.innerHTML = `<section class="band"><div class="wrap">
@@ -236,7 +255,7 @@ async function renderList() {
         <input type="date" id="rd" value="${esc(resDate)}" title="날짜">
         <select id="rh"><option value="all">적중 여부 전체</option><option value="hit">승무패 맞힌 경기</option><option value="miss">승무패 틀린 경기</option></select>
         <button type="button" class="btn ghost sm" id="rclear">초기화</button></div><div id="reslist"></div>`
-      : shown.length ? days.map(d => `<h2 class="day">${esc(dayLabel(d))}</h2>${shown.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('') + favEndedHtml
+      : shown.length ? days.map(d => dayHead(d) + `${shown.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('') + favEndedHtml
       : favEnded.length ? `<p class="empty">다가올 관심 경기는 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>${favEndedHtml}`
       : favOnly ? `<p class="empty">아직 관심 경기가 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>`
       : `<p class="empty">조건에 맞는 경기가 없습니다.${STATIC ? ' <a href="#run">분석 요청</a>에서 리그를 골라 경기를 가져오세요.' : ''}</p>`}`}
@@ -257,7 +276,7 @@ async function renderList() {
       const h1 = list.filter(m => m.result.hit_1x2 != null), ho = list.filter(m => m.result.hit_ou != null);
       document.getElementById('reslist').innerHTML = list.length
         ? (MEMBER ? '' : `<p class="small" style="margin:6px 0 0"><b>${list.length}</b>경기 · 승무패 ${rate(h1.filter(m => m.result.hit_1x2).length, h1.length)} · 언더/오버 ${rate(ho.filter(m => m.result.hit_ou).length, ho.length)}</p>`)
-          + ds.map(d => `<h2 class="day">${esc(dayLabel(d))}</h2>${list.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')
+          + ds.map(d => dayHead(d) + `${list.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')
         : '<p class="empty">조건에 맞는 경기 결과가 없습니다.</p>';
     };
     rq.oninput = draw; rd.onchange = draw; rh.onchange = draw;
@@ -1921,7 +1940,7 @@ async function renderRun() {
   const drawList = () => {
     const ms = open.filter(m => lgF === 'all' || lgName(m) === lgF);
     const days = [...new Set(ms.map(m => dayOf(m.kickoff)))];
-    document.getElementById('pkList').innerHTML = ms.length ? days.map(d => `<h3 class="day">${esc(dayLabel(d))}</h3>${ms.filter(m => dayOf(m.kickoff) === d).map(m => {
+    document.getElementById('pkList').innerHTML = ms.length ? days.map(d => dayHead(d, 'h3') + `${ms.filter(m => dayOf(m.kickoff) === d).map(m => {
       const o = m.odds || {};
       return `<label class="pk-row${chosen.has(m.id) ? ' on' : ''}"><input type="checkbox" data-pk="${esc(m.id)}" ${chosen.has(m.id) ? 'checked' : ''}>
         <span class="time">${esc(timeOf(m.kickoff))}${krBadge(m)}</span>
