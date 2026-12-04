@@ -218,7 +218,7 @@ async function renderList() {
   parkAd();
   view.innerHTML = `<section class="band"><div class="wrap">
     ${MEMBER ? `<div class="hero-r" aria-hidden="true"><img src="/static/logo.svg" alt="" width="151" height="151"></div>` : ''}
-    ${MEMBER ? `<div class="listhead mres"><div class="segbar" role="group" aria-label="예정·결과">${chip('all', '예정 경기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}${chip('lgreq', '＋ 리그 신청', 'lgreq')}</div></div>` : ''}
+    ${MEMBER ? `<div class="listhead mres"><div class="segbar" role="group" aria-label="예정·결과">${chip('all', '예정 경기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}${chip('lgreq', '＋ 리그 신청', 'lgreq')}</div></div><div id="myrec"></div>` : ''}
     ${isBoss() ? `<div class="listhead"><div class="lh-row"><h1>누적 적중률 · 전체</h1><a class="cand-tab${CW_NEW.length ? ' cw-on' : ''}" href="#cand"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="22" fill="#0d5c35" stroke="#f5c518" stroke-width="5"/><path d="M31 40l-3-16 10 8 12-13 12 13 10-8-3 16z" fill="#f5c518"/><path fill-rule="evenodd" fill="#f4f1e8" d="M35 80V44h18a12.5 12.5 0 0 1 4.6 24.1L67 80H57l-8.4-11H43v11zM43 51v11h10a5.5 5.5 0 0 0 0-11z"/></svg>오늘의 후보 <b class="num">${candLegs(all).length}</b>${CW_NEW.length ? `<span class="cw-new">NEW ${CW_NEW.length}</span>` : ''}</a></div>
       <div class="segbar" role="group" aria-label="경기 거르기">${chip('all', '전체')}${chip('analyzed', '분석 완료')}${chip('value', '이득 신호')}${chip('pending', '분석 대기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}</div></div>
     ${kpiCards(all, ms.length - done.length, done.length, vals, credit, lgInfo)}` : ''}
@@ -293,6 +293,7 @@ async function renderList() {
     pickBar();
   });
   pickBar();
+  myRec(all);
   voteMount(all.map(m => ({id: m.id, home: m.home, away: m.away, ko: m.kickoff_iso, res: m.result, ai: m.pick_1x2, el: view.querySelector(`a.row[data-mid="${CSS.escape(m.id)}"]`)})).filter(x => x.el));
   liveTick();
   wireCredit();
@@ -1237,6 +1238,33 @@ async function mountShort(m) {
    운영자: 버튼 없이 결과만. 경기가 끝나면 '방문자 n% 맞힘' */
 const VOTE_KEY = 'aa_votes';
 const voteMineLocal = () => { try { return JSON.parse(store.get(VOTE_KEY) || '{}'); } catch (e) { return {}; } };
+const VREC_KEY = 'aa_vrec';   // 내 예측 기록: {경기id: {p 내 선택, ai 분석가 예측, ko 킥오프, o 결과}} — 이 브라우저에만 저장
+const vrecGet = () => { try { return JSON.parse(store.get(VREC_KEY) || '{}'); } catch (e) { return {}; } };
+const vrecSet = r => { try { store.set(VREC_KEY, JSON.stringify(r)); } catch (e) {} };
+let VREC_ALL = [];
+function myRec(all) {
+  if (!MEMBER) return;
+  if (all) VREC_ALL = all;
+  const el = document.getElementById('myrec'); if (!el) return;
+  const r = vrecGet(), mine = voteMineLocal(), byId = Object.fromEntries(VREC_ALL.map(m => [m.id, m]));
+  Object.keys(mine).forEach(id => { if (!r[id] && byId[id]) r[id] = {p: mine[id], ai: byId[id].pick_1x2 || null, ko: byId[id].kickoff_iso || ''}; });
+  Object.entries(r).forEach(([id, v]) => { if (!v.o && byId[id] && byId[id].result) { const o = voteOutcome(byId[id].result); if (o) v.o = o; } });
+  vrecSet(r);
+  const list = Object.values(r).sort((a, b) => String(a.ko).localeCompare(String(b.ko)));
+  if (!list.length) { el.innerHTML = '<div class="mr0">🗳️ 경기 아래 투표 버튼을 눌러 보세요<small>결과가 나오면 내 적중률이 여기 쌓여요 · 분석가와 겨뤄 보세요</small></div>'; return; }
+  const done = list.filter(v => v.o), wait = list.length - done.length;
+  if (!done.length) { el.innerHTML = `<div class="mr0">🗳️ 내 예측 ${list.length}경기 · 결과 기다리는 중<small>경기가 끝나면 내 적중률이 여기 쌓여요</small></div>`; return; }
+  const hit = done.filter(v => v.p === v.o).length, pct = Math.round(hit / done.length * 100);
+  const aiD = done.filter(v => v.ai), aiPct = aiD.length ? Math.round(aiD.filter(v => v.ai === v.o).length / aiD.length * 100) : null;
+  let st = 0; for (let i = done.length - 1; i >= 0 && done[i].p === done[i].o; i--) st++;
+  const df = aiPct == null ? null : pct - aiPct;
+  const last = done.slice(-10).map(v => `<i class="${v.p === v.o ? '' : 'x'}" title="${v.p === v.o ? '맞힘' : '빗나감'}"></i>`).join('');
+  el.innerHTML = `<div class="mr"><div class="mr-t">🗳️ 내 예측 기록 <small>이 기기에 저장돼요</small></div>
+    <div class="mr-big">${pct}%<small>${done.length}경기 중 ${hit}적중</small></div>
+    <div class="mr-r">${aiPct != null ? `<div class="mr-vs">분석가 같은 경기 <b>${aiPct}%</b> ${df > 0 ? `<span class="mr-up">내가 앞섬 +${df}%p</span>` : df < 0 ? `<span class="mr-dn">분석가가 앞섬 −${-df}%p</span>` : '<span class="mr-eq">동점</span>'}</div>` : ''}
+    ${st >= 2 ? `<div class="mr-vs"><span class="mr-fire">🔥 ${st}연속 적중</span></div>` : ''}
+    <div class="mr-dots">최근 ${Math.min(10, done.length)} ${last}${wait ? ` ${'<i class="w8"></i>'.repeat(Math.min(wait, 3))} 결과 대기 ${wait}` : ''}</div></div></div>`;
+}
 const VLAB = (x, k) => ({home: `${x.home} 승`, draw: '무승부', away: `${x.away} 승`})[k];
 const VCOL = {home: '#e5484d', draw: '#f5c518', away: '#3b82f6'};
 function voteOutcome(res) {
@@ -1279,6 +1307,7 @@ async function voteMount(items) {
         if (!r.ok) throw new Error(j.error || '투표하지 못했어요');
         Object.assign(d.counts, j.counts || {}); Object.assign(d.mine, j.mine || {});
         const l = voteMineLocal(); l[x.id] = (j.mine || {})[x.id] || b.dataset.v; store.set(VOTE_KEY, JSON.stringify(l));
+        const rr = vrecGet(); if (!rr[x.id]) { rr[x.id] = {p: l[x.id], ai: x.ai || null, ko: x.ko || ''}; vrecSet(rr); } myRec();
         put(x);
       } catch (err) { toast(err.message); box.querySelectorAll('button').forEach(z => z.disabled = false); }
     });
