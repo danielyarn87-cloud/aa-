@@ -1241,17 +1241,28 @@ const voteMineLocal = () => { try { return JSON.parse(store.get(VOTE_KEY) || '{}
 const VREC_KEY = 'aa_vrec';   // 내 예측 기록: {경기id: {p 내 선택, ai 분석가 예측, ko 킥오프, o 결과}} — 이 브라우저에만 저장
 const vrecGet = () => { try { return JSON.parse(store.get(VREC_KEY) || '{}'); } catch (e) { return {}; } };
 const vrecSet = r => { try { store.set(VREC_KEY, JSON.stringify(r)); } catch (e) {} };
-let VREC_ALL = [], MYREC_OPEN = false;
+let VREC_ALL = [], MYREC_OPEN = false, VOTE_MOUNTS = [];
+const VOTE_OFF_KEY = 'aa_vote_off';   // 회원이 끈 투표: 이 브라우저에 기억 (12/4)
+const voteOff = () => { try { return MEMBER && localStorage.getItem(VOTE_OFF_KEY) === '1'; } catch (e) { return false; } };
+function voteSetOff(off) {
+  try { off ? localStorage.setItem(VOTE_OFF_KEY, '1') : localStorage.removeItem(VOTE_OFF_KEY); } catch (e) {}
+  if (off) document.querySelectorAll('.vt').forEach(e => e.remove());
+  else { const m = VOTE_MOUNTS; VOTE_MOUNTS = []; m.forEach(items => voteMount(items.filter(x => x.el && x.el.isConnected))); }
+  myRec();
+}
+const vsw = (on, txt) => `<button type="button" class="vsw${on ? '' : ' off'}" data-vsw aria-pressed="${on}"><i></i>${txt}</button>`;
 function myRec(all) {
   if (!MEMBER) return;
   if (all) VREC_ALL = all;
   const el = document.getElementById('myrec'); if (!el) return;
+  const hook = () => { const b = el.querySelector('[data-vsw]'); if (b) b.onclick = () => voteSetOff(!voteOff()); };
+  if (voteOff()) { el.innerHTML = `<div class="mroff"><span>🗳️ 투표 꺼짐 · 경기만 보는 중</span>${vsw(false, '꺼짐')}</div>`; hook(); return; }
   const r = vrecGet(), mine = voteMineLocal(), byId = Object.fromEntries(VREC_ALL.map(m => [m.id, m]));
   Object.keys(mine).forEach(id => { const m = byId[id]; if (m && (!r[id] || !r[id].h)) r[id] = Object.assign(r[id] || {p: mine[id], ai: m.pick_1x2 || null, ko: m.kickoff_iso || ''}, {h: m.home, a: m.away, s: m.slug || ''}); });
   Object.entries(r).forEach(([id, v]) => { if (!v.o && byId[id] && byId[id].result) { const o = voteOutcome(byId[id].result); if (o) { v.o = o; v.sc = String(byId[id].result.score || ''); } } });
   vrecSet(r);
   const list = Object.entries(r).map(([id, v]) => Object.assign({id}, v)).sort((a, b) => String(a.ko).localeCompare(String(b.ko)));
-  if (!list.length) { el.innerHTML = '<div class="mr0">🗳️ 경기 아래 투표 버튼을 눌러 보세요<small>결과가 나오면 내 적중률이 여기 쌓여요 · 분석가와 겨뤄 보세요</small></div>'; return; }
+  if (!list.length) { el.innerHTML = `<div class="mr0 mr0s"><span>🗳️ 경기 아래 투표 버튼을 눌러 보세요<small>결과가 나오면 내 적중률이 여기 쌓여요 · 분석가와 겨뤄 보세요</small></span>${vsw(true, '켜짐')}</div>`; hook(); return; }
   const done = list.filter(v => v.o), wait = list.length - done.length;
   let live = {}; try { live = (JSON.parse(localStorage.getItem('aa_live') || 'null') || {}).live || {}; } catch (e) {}
   const now = Date.now(), isLive = v => !v.o && v.ko && Date.parse(v.ko) <= now;
@@ -1266,14 +1277,14 @@ function myRec(all) {
   }).join('');
   const more = list.length > 20 ? `<button type="button" class="mr-more">더 보기 (${list.length - 20}경기)</button>` : '';
   const ls = `<details class="mr-ls"${MYREC_OPEN ? ' open' : ''}><summary>내 투표 내역 펼치기</summary>${rows}${more}</details>`;
-  const wire = () => { const dt = el.querySelector('details.mr-ls'); if (dt) dt.ontoggle = () => { MYREC_OPEN = dt.open; }; const b = el.querySelector('.mr-more'); if (b) b.onclick = () => { el.querySelectorAll('.mr-hide').forEach(z => z.classList.remove('mr-hide')); b.remove(); }; };
-  if (!done.length) { el.innerHTML = `<div class="mr mr-w"><div class="mr-t">🗳️ 내 예측 기록 <small>결과 기다리는 중 · 이 기기에 저장돼요</small></div>${stat}${ls}</div>`; wire(); return; }
+  const wire = () => { hook(); const dt = el.querySelector('details.mr-ls'); if (dt) dt.ontoggle = () => { MYREC_OPEN = dt.open; }; const b = el.querySelector('.mr-more'); if (b) b.onclick = () => { el.querySelectorAll('.mr-hide').forEach(z => z.classList.remove('mr-hide')); b.remove(); }; };
+  if (!done.length) { el.innerHTML = `<div class="mr mr-w"><div class="mr-t">🗳️ 내 예측 기록 <small>결과 기다리는 중</small>${vsw(true, '투표 켜짐')}</div>${stat}${ls}</div>`; wire(); return; }
   const hit = done.filter(v => v.p === v.o).length, pct = Math.round(hit / done.length * 100);
   const aiD = done.filter(v => v.ai), aiPct = aiD.length ? Math.round(aiD.filter(v => v.ai === v.o).length / aiD.length * 100) : null;
   let st = 0; for (let i = done.length - 1; i >= 0 && done[i].p === done[i].o; i--) st++;
   const df = aiPct == null ? null : pct - aiPct;
   const last = done.slice(-10).map(v => `<i class="${v.p === v.o ? '' : 'x'}" title="${v.p === v.o ? '맞힘' : '빗나감'}"></i>`).join('');
-  el.innerHTML = `<div class="mr"><div class="mr-t">🗳️ 내 예측 기록 <small>이 기기에 저장돼요</small></div>
+  el.innerHTML = `<div class="mr"><div class="mr-t">🗳️ 내 예측 기록 ${vsw(true, '투표 켜짐')}</div>
     <div class="mr-big">${pct}%<small>${done.length}경기 중 ${hit}적중</small></div>
     <div class="mr-r">${aiPct != null ? `<div class="mr-vs">분석가 같은 경기 <b>${aiPct}%</b> ${df > 0 ? `<span class="mr-up">내가 앞섬 +${df}%p</span>` : df < 0 ? `<span class="mr-dn">분석가가 앞섬 −${-df}%p</span>` : '<span class="mr-eq">동점</span>'}</div>` : ''}
     ${st >= 2 ? `<div class="mr-vs"><span class="mr-fire">🔥 ${st}연속 적중</span></div>` : ''}
@@ -1302,6 +1313,8 @@ function voteBox(x, c, my) {
 async function voteMount(items) {
   items = items.filter(x => x.el && x.ai);   // 분석한 경기만
   if (!items.length) return;
+  VOTE_MOUNTS.push(items); if (VOTE_MOUNTS.length > 4) VOTE_MOUNTS.shift();
+  if (voteOff()) return;
   let d = {counts: {}, mine: {}};
   try { const r = await fetch('/api/vote?ids=' + items.slice(0, 100).map(x => x.id).join(','), {cache: 'no-store'}); if (r.ok) d = await r.json(); } catch (e) {}   // Cloudflare 함수가 바로 답함 (정적 파일 아님)
   const loc = voteMineLocal();
@@ -1313,8 +1326,14 @@ async function voteMount(items) {
     if (!html) return;
     x.el.insertAdjacentHTML('afterend', html);
     const box = x.el.nextElementSibling;
-    box.querySelectorAll('[data-v]').forEach(b => b.onclick = async e => {
+    box.querySelectorAll('[data-v]').forEach(b => b.onclick = e => {
       e.preventDefault(); e.stopPropagation();
+      const k = b.dataset.v, row = box.querySelector('.vt-b');
+      row.outerHTML = `<div class="vt-cf vt-cf-${k}"><p><b>${esc(VLAB(x, k))}</b>으로 투표할까요?</p><small>한 번 투표하면 바꿀 수 없어요</small><div><button type="button" class="go">투표하기</button><button type="button" class="no">다시 고르기</button></div></div>`;
+      box.querySelector('.vt-cf .no').onclick = ev => { ev.preventDefault(); ev.stopPropagation(); put(x); };
+      box.querySelector('.vt-cf .go').onclick = ev => { ev.preventDefault(); ev.stopPropagation(); send(b); };
+    });
+    const send = async b => {
       box.querySelectorAll('button').forEach(z => z.disabled = true);
       try {
         const r = await fetch('/api/vote', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({mid: x.id, pick: b.dataset.v})});
@@ -1324,8 +1343,8 @@ async function voteMount(items) {
         const l = voteMineLocal(); l[x.id] = (j.mine || {})[x.id] || b.dataset.v; store.set(VOTE_KEY, JSON.stringify(l));
         const rr = vrecGet(); if (!rr[x.id]) { rr[x.id] = {p: l[x.id], ai: x.ai || null, ko: x.ko || ''}; vrecSet(rr); } myRec();
         put(x);
-      } catch (err) { toast(err.message); box.querySelectorAll('button').forEach(z => z.disabled = false); }
-    });
+      } catch (err) { toast(err.message); put(x); }
+    };
   };
   items.forEach(put);
 }
