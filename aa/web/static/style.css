@@ -1165,3 +1165,9 @@ details[open].cd-new-ban .cw-more{visibility:hidden}
 .sh-recb{display:inline-flex;align-items:center;gap:3px;white-space:nowrap;vertical-align:middle;font-size:12px;font-weight:800;color:#fff;background:#FF0033;border-radius:6px;padding:2px 8px;margin-left:4px}
 .sh-recb i{font-style:normal;color:#FFD43B}
 .sh-row.sh-rec{box-shadow:inset 4px 0 0 #FF0033;padding-left:12px}
+/* 운세 배너 색 (12/4): 9번 연분홍 + A 밝은 노랑 福 · 버튼 빨강 (회원·운영자 같음, 로또 배너 .lad 는 그대로) */
+.fad:not(.lad){background:#FCE4EC;color:#5a1a2a}
+.fad:not(.lad) .fh{color:#F5B800;opacity:1}
+.fad:not(.lad) .fc{border-color:#C62828;color:#C62828}
+.mad-f{background:#FCE4EC;color:#5a1a2a}
+.mad-f .mad-h{color:#F5B800}
