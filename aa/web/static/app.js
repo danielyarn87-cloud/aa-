@@ -217,6 +217,7 @@ async function renderList() {
   const chip = (k, t, cls = '') => `<button class="seg ${cls}" data-f="${k}" aria-pressed="${listFilter === k}">${t}</button>`;
   parkAd();
   view.innerHTML = `<section class="band"><div class="wrap">
+    ${MEMBER ? `<div class="hero-r" aria-hidden="true"><img src="/static/logo.svg" alt="" width="151" height="151"></div>` : ''}
     ${MEMBER ? `<div class="listhead mres"><div class="segbar" role="group" aria-label="예정·결과">${chip('all', '예정 경기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}${chip('lgreq', '＋ 리그 신청', 'lgreq')}</div></div>` : ''}
     ${isBoss() ? `<div class="listhead"><div class="lh-row"><h1>누적 적중률 · 전체</h1><a class="cand-tab${CW_NEW.length ? ' cw-on' : ''}" href="#cand"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="22" fill="#0d5c35" stroke="#f5c518" stroke-width="5"/><path d="M31 40l-3-16 10 8 12-13 12 13 10-8-3 16z" fill="#f5c518"/><path fill-rule="evenodd" fill="#f4f1e8" d="M35 80V44h18a12.5 12.5 0 0 1 4.6 24.1L67 80H57l-8.4-11H43v11zM43 51v11h10a5.5 5.5 0 0 0 0-11z"/></svg>오늘의 후보 <b class="num">${candLegs(all).length}</b>${CW_NEW.length ? `<span class="cw-new">NEW ${CW_NEW.length}</span>` : ''}</a></div>
       <div class="segbar" role="group" aria-label="경기 거르기">${chip('all', '전체')}${chip('analyzed', '분석 완료')}${chip('value', '이득 신호')}${chip('pending', '분석 대기')}${chip('results', `경기 결과 <span class="num">${finished.length}</span>`, 'res')}</div></div>

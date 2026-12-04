@@ -1171,3 +1171,13 @@ details[open].cd-new-ban .cw-more{visibility:hidden}
 .fad:not(.lad) .fc{border-color:#C62828;color:#C62828}
 .mad-f{background:#FCE4EC;color:#5a1a2a}
 .mad-f .mad-h{color:#F5B800}
+/* 회원 첫 화면 배너 (12/4): 경기장 그림 + 가운데 RAISE 로고(노란 테두리)만. PC 187px · 폰 133px */
+.hero-r{position:relative;height:187px;border-radius:16px;overflow:hidden;margin:0 0 14px;display:flex;align-items:center;justify-content:center;
+background:radial-gradient(60% 50% at 15% 0%,rgba(255,255,240,.55),transparent 60%),radial-gradient(60% 50% at 85% 0%,rgba(255,255,240,.55),transparent 60%),
+linear-gradient(180deg,#0b1a12 0%,#123d27 45%,transparent 46%),repeating-linear-gradient(90deg,#1c7a45 0 60px,#18703f 60px 120px)}
+.hero-r:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55))}
+.hero-r:after{content:"";position:absolute;left:50%;bottom:-120px;width:300px;height:300px;margin-left:-150px;border:3px solid rgba(255,255,255,.35);border-radius:50%}
+.hero-r img{position:relative;z-index:1;width:151px;height:151px;border:5px solid #F5C518;border-radius:39px;box-sizing:border-box;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5))}
+@media(max-width:600px){.hero-r{height:133px}.hero-r img{width:97px;height:97px;border-width:4px;border-radius:25px}.hero-r:after{width:220px;height:220px;margin-left:-110px;bottom:-90px}}
+/* 예정 경기·경기 결과·리그 신청: 오른쪽으로 (리그 '펼치기' 위) */
+.listhead.mres{justify-content:flex-end}
