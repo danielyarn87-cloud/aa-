@@ -1185,3 +1185,20 @@ background:repeating-linear-gradient(90deg,#1c7a45 0 60px,#18703f 60px 120px)}  
 .cd-down-ban .cw-more{color:#1565C0}
 .cd-down-ban .cw-list li{border-color:#b9d3f5}
 .cw-dn-g{font-weight:800;color:#1565C0}
+/* 방문자 승부 투표 (12/4, 연노랑) */
+.vt{margin:8px 0 4px;padding:10px 12px;border-radius:12px;background:#FFF8D6;border:1px solid #f5c518}
+.vt-q{font-size:13px;font-weight:800;color:#7a5600;margin-bottom:7px;display:flex;justify-content:space-between;gap:4px 8px;flex-wrap:wrap}
+.vt-q small{font-weight:600;color:#8a7a4a}
+.vt-b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.vt-b button{font:inherit;font-size:13px;font-weight:800;border-radius:10px;padding:8px 4px;border:1.5px solid #f0d36a;background:#fff;color:#1c2b22;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vt-b button:hover{background:#fffbe8}.vt-b button:disabled{opacity:.6;cursor:wait}
+.vt-r{display:grid;gap:5px}
+.vt-r div{display:grid;grid-template-columns:7.5em 1fr 44px;align-items:center;gap:8px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#1c2b22}
+.vt-r span:first-child{overflow:hidden;text-overflow:ellipsis}
+.vt-r i{display:block;height:12px;border-radius:6px;background:#efe8c9;overflow:hidden}.vt-r i b{display:block;height:100%}
+.vt-r span:last-child{text-align:right}
+.vt-r .me{color:#0d5c35}.vt-r .me:after{content:" ✓"}
+.vt-r .ok{text-decoration:underline;text-decoration-color:#0d5c35;text-decoration-thickness:2px}
+.vt-ai{margin-top:7px;font-size:12px;color:#5a4a1a}.vt-ai b{color:#0d5c35}
+.vt-0{padding:6px 12px}.vt-0 .vt-q{margin:0;font-weight:700}
+.board .vt{margin:12px 0 4px}

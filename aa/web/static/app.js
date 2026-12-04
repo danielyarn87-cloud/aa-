@@ -293,6 +293,7 @@ async function renderList() {
     pickBar();
   });
   pickBar();
+  voteMount(all.map(m => ({id: m.id, home: m.home, away: m.away, ko: m.kickoff_iso, res: m.result, ai: m.pick_1x2, el: view.querySelector(`a.row[data-mid="${CSS.escape(m.id)}"]`)})).filter(x => x.el));
   liveTick();
   wireCredit();
   wireApiCard();
@@ -1231,6 +1232,60 @@ async function mountShort(m) {
   let auto = ''; try { auto = sessionStorage.getItem('aa_autoplay') || ''; sessionStorage.removeItem('aa_autoplay'); } catch (e) {}
   if (auto === m.id) { box.scrollIntoView({block: 'center'}); card.click(); }
 }
+/* ===== 방문자 승부 투표 (12/4) =====
+   회원: 킥오프 전 경기마다 [홈 승][무승부][원정 승] 한 번 누르면 지금 결과 막대. 고칠 수 없음.
+   운영자: 버튼 없이 결과만. 경기가 끝나면 '방문자 n% 맞힘' */
+const VOTE_KEY = 'aa_votes';
+const voteMineLocal = () => { try { return JSON.parse(store.get(VOTE_KEY) || '{}'); } catch (e) { return {}; } };
+const VLAB = (x, k) => ({home: `${x.home} 승`, draw: '무승부', away: `${x.away} 승`})[k];
+const VCOL = {home: '#e5484d', draw: '#f5c518', away: '#3b82f6'};
+function voteOutcome(res) {
+  const sc = String((res && res.score) || '').match(/(\d+)\s*[-:]\s*(\d+)/);
+  if (!sc) return null; const a = +sc[1], b = +sc[2]; return a > b ? 'home' : a < b ? 'away' : 'draw';
+}
+function voteBox(x, c, my) {
+  const n = (c.home || 0) + (c.draw || 0) + (c.away || 0);
+  const started = !!x.res || (x.ko && Date.parse(x.ko) <= Date.now());
+  const out = voteOutcome(x.res);
+  if (MEMBER && !my && !started) return `<div class="vt" data-vt="${esc(x.id)}"><div class="vt-q">누가 이길까? 한 번 눌러 보세요 <small>${n ? `방문자 ${n}명 참여` : '첫 투표를 해 보세요'}</small></div>
+    <div class="vt-b">${['home', 'draw', 'away'].map(k => `<button type="button" data-v="${k}">${esc(VLAB(x, k))}</button>`).join('')}</div></div>`;
+  if (!n) return MEMBER || !x.page ? '' : `<div class="vt vt-op vt-0" data-vt="${esc(x.id)}"><div class="vt-q">방문자 예측 <small>아직 투표 없음</small></div></div>`;
+  const pc = k => Math.round((c[k] || 0) / n * 100);
+  const bars = ['home', 'draw', 'away'].map(k => `<div><span class="${my === k ? 'me' : ''}${out === k ? ' ok' : ''}">${esc(VLAB(x, k))}</span><i><b style="width:${pc(k)}%;background:${VCOL[k]}"></b></i><span>${pc(k)}%</span></div>`).join('');
+  const foot = out ? `결과 <b>${esc(VLAB(x, out))}</b> · 방문자 <b>${pc(out)}%</b>가 맞혔어요${my ? (my === out ? ' · 나도 맞힘 🎉' : ' · 나는 아쉽게 빗나감') : ''}`
+    : x.ai ? `분석가 4명 최종 예측: <b>${esc(VLAB(x, x.ai))}</b>${my ? (my === x.ai ? ' · 내 선택과 같아요' : ' · 내 선택과 달라요 👀') : ''}` : '';
+  return `<div class="vt${MEMBER ? '' : ' vt-op'}" data-vt="${esc(x.id)}"><div class="vt-q">방문자 예측 <small>${n}명 참여${my ? ' · 내 선택 반영됨' : ''}${started && !out ? ' · 투표 마감' : ''}</small></div><div class="vt-r">${bars}</div>${foot ? `<div class="vt-ai">${foot}</div>` : ''}</div>`;
+}
+async function voteMount(items) {
+  items = items.filter(x => x.el && x.ai);   // 분석한 경기만
+  if (!items.length) return;
+  let d = {counts: {}, mine: {}};
+  try { const r = await fetch('/api/vote?ids=' + items.slice(0, 100).map(x => x.id).join(','), {cache: 'no-store'}); if (r.ok) d = await r.json(); } catch (e) {}   // Cloudflare 함수가 바로 답함 (정적 파일 아님)
+  const loc = voteMineLocal();
+  const put = x => {
+    const my = (d.mine || {})[x.id] || loc[x.id];
+    const html = voteBox(x, (d.counts || {})[x.id] || {}, my);
+    const old = x.el.nextElementSibling && x.el.nextElementSibling.classList.contains('vt') ? x.el.nextElementSibling : null;
+    if (old) old.remove();
+    if (!html) return;
+    x.el.insertAdjacentHTML('afterend', html);
+    const box = x.el.nextElementSibling;
+    box.querySelectorAll('[data-v]').forEach(b => b.onclick = async e => {
+      e.preventDefault(); e.stopPropagation();
+      box.querySelectorAll('button').forEach(z => z.disabled = true);
+      try {
+        const r = await fetch('/api/vote', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({mid: x.id, pick: b.dataset.v})});
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || '투표하지 못했어요');
+        Object.assign(d.counts, j.counts || {}); Object.assign(d.mine, j.mine || {});
+        const l = voteMineLocal(); l[x.id] = (j.mine || {})[x.id] || b.dataset.v; store.set(VOTE_KEY, JSON.stringify(l));
+        put(x);
+      } catch (err) { toast(err.message); box.querySelectorAll('button').forEach(z => z.disabled = false); }
+    });
+  };
+  items.forEach(put);
+}
+
 async function renderMatch(id) {
   const r = await api('/api/matches/' + encodeURIComponent(id));
   await loadNews();
@@ -1382,6 +1437,7 @@ ${MEMBER ? `        <div class="panel"><h2>숨은 기회</h2><p class="lead">${e
     </div>
     ${!READONLY && store.get('aa_admin') && !s.result ? `<div class="sec panel"><h3>경기 결과 입력</h3><div class="inline" style="margin-top:8px"><input id="score" placeholder="2-1" inputmode="numeric" aria-label="점수"><button class="btn" id="settle">채점</button><span id="settle-msg" class="small mute"></span></div></div>` : ''}
   </div></section>`;
+  voteMount([{id: s.id || id, home: m.home, away: m.away, ko: s.kickoff_iso, res: s.result, ai: s.pick_1x2, page: true, el: view.querySelector('.board .verdicts')}]);   // 방문자 투표 (12/4)
   const b = document.getElementById('settle');
   if (b) b.onclick = async () => {
     const msg = document.getElementById('settle-msg');
