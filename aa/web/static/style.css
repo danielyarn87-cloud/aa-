@@ -1301,3 +1301,5 @@ h2.day.dhd{font-size:36px}
 /* 쇼츠 화면 날짜도 경기 목록처럼 크게 (12/5) */
 h3.sh-day.dhd{font-family:var(--disp);font-size:36px;font-weight:900;color:var(--ink);margin:8px 0 8px}
 @media(max-width:600px){h3.sh-day.dhd{font-size:30px}h3.sh-day.dhd .dw{font-size:1.2em}}
+/* 날짜·요일 일반 글씨 (12/5): 크기·색은 그대로, 굵기만 보통 */
+.dhd,.dhd .dw{font-family:inherit;font-weight:400}
