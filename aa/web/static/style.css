@@ -1288,3 +1288,10 @@ h2.day.dsat{border-bottom-color:#1d5fd1}h2.day.dsun{border-bottom-color:#d92d2d}
 .dhd .dhn{font-size:13px;font-weight:800;margin-left:8px;color:#d92d2d;background:#fde4e4;border-radius:7px;padding:2px 8px;vertical-align:3px;white-space:nowrap}
 h2.day.dhd{font-size:36px}
 @media(max-width:600px){h2.day.dhd{font-size:30px}h2.day.dhd .dw{font-size:1.2em}}
+/* 하루 묶음 박스 (12/5 C안, 검은 굵은 테두리) */
+.dayg{border:3px solid #111;border-radius:16px;margin:22px 0;overflow:hidden;background:#fff}
+.dayg>h2.day{margin:0;padding:10px 14px;border-bottom:3px solid #111;background:#F1F3F2}
+.dayg.gsat>h2.day{background:#E6EEFC;border-bottom-color:#111}.dayg.gsun>h2.day{background:#FDE7E7;border-bottom-color:#111}
+.dayg>*:not(h2){margin-left:12px;margin-right:12px}
+.dayg>.row:last-child{border-bottom:0}
+@media(max-width:600px){.dayg{margin:16px 0;border-radius:14px}.dayg>*:not(h2){margin-left:8px;margin-right:8px}.dayg>h2.day{padding:8px 12px}}

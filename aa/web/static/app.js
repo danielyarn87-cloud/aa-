@@ -128,6 +128,13 @@ function dayHead(d, tag = 'h2', base = 'day') {
   return `<${tag} class="${base} dhd${cls}">${dt.getMonth() + 1}월 ${dt.getDate()}일 <span class="dw">${'일월화수목금토'[w]}요일</span>${hol ? `<span class="dhn">${esc(hol)}</span>` : ''}</${tag}>`;
 }
 
+// 하루치 경기를 박스 하나로 묶음 (12/5 C안): 날짜 줄에 색 띠(평일 회색·토 파랑·일/공휴일 빨강), 검은 굵은 테두리
+function dayGroup(d, inner) {
+  const dt = new Date(d + 'T00:00:00'), w = isNaN(dt) ? -1 : dt.getDay();
+  const c = KR_HOL[d] || w === 0 ? ' gsun' : w === 6 ? ' gsat' : '';
+  return `<section class="dayg${c}">${dayHead(d)}${inner}</section>`;
+}
+
 /* ---------- 경기 목록 ---------- */
 let listFilter = 'all';
 let leagueFilter = store.get('aa_league') || 'all';
@@ -255,7 +262,7 @@ async function renderList() {
         <input type="date" id="rd" value="${esc(resDate)}" title="날짜">
         <select id="rh"><option value="all">적중 여부 전체</option><option value="hit">승무패 맞힌 경기</option><option value="miss">승무패 틀린 경기</option></select>
         <button type="button" class="btn ghost sm" id="rclear">초기화</button></div><div id="reslist"></div>`
-      : shown.length ? days.map(d => dayHead(d) + `${shown.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('') + favEndedHtml
+      : shown.length ? days.map(d => dayGroup(d, shown.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join(''))).join('') + favEndedHtml
       : favEnded.length ? `<p class="empty">다가올 관심 경기는 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>${favEndedHtml}`
       : favOnly ? `<p class="empty">아직 관심 경기가 없어요. 경기 시간 앞 <b style="color:#dc2626">☆</b>을 누르면 여기에 모여요.</p>`
       : `<p class="empty">조건에 맞는 경기가 없습니다.${STATIC ? ' <a href="#run">분석 요청</a>에서 리그를 골라 경기를 가져오세요.' : ''}</p>`}`}
@@ -276,7 +283,7 @@ async function renderList() {
       const h1 = list.filter(m => m.result.hit_1x2 != null), ho = list.filter(m => m.result.hit_ou != null);
       document.getElementById('reslist').innerHTML = list.length
         ? (MEMBER ? '' : `<p class="small" style="margin:6px 0 0"><b>${list.length}</b>경기 · 승무패 ${rate(h1.filter(m => m.result.hit_1x2).length, h1.length)} · 언더/오버 ${rate(ho.filter(m => m.result.hit_ou).length, ho.length)}</p>`)
-          + ds.map(d => dayHead(d) + `${list.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join('')}`).join('')
+          + ds.map(d => dayGroup(d, list.filter(m => dayOf(m.kickoff) === d).map(rowHtml).join(''))).join('')
         : '<p class="empty">조건에 맞는 경기 결과가 없습니다.</p>';
     };
     rq.oninput = draw; rd.onchange = draw; rh.onchange = draw;
@@ -1142,6 +1149,8 @@ function hideEnded(el) {
   const row = el.closest('.row');
   if (!row || row.hidden) return;
   row.hidden = true;
+  const g = row.closest('.dayg');
+  if (g) { g.hidden = ![...g.querySelectorAll('.row')].some(r => !r.hidden); return; }
   let h = row.previousElementSibling;
   while (h && !h.matches('h2.day')) h = h.previousElementSibling;
   if (!h) return;
