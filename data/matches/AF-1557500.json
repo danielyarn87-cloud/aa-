@@ -12,20 +12,20 @@
   "away_en": "Liverpool",
   "odds": {
     "line": 3.5,
-    "home": 3.33,
-    "best_home": 3.55,
-    "draw": 3.81,
-    "best_draw": 4.0,
-    "away": 2.04,
+    "home": 3.4,
+    "best_home": 3.65,
+    "draw": 3.82,
+    "best_draw": 4.1,
+    "away": 2.02,
     "best_away": 2.12,
-    "over": 2.23,
-    "best_over": 2.33,
-    "under": 1.63,
+    "over": 2.21,
+    "best_over": 2.29,
+    "under": 1.64,
     "best_under": 1.73,
     "totals": {
       "3.5": {
-        "over": 2.23,
-        "under": 1.63
+        "over": 2.21,
+        "under": 1.64
       },
       "2.5": {
         "over": 1.5,
@@ -68,7 +68,7 @@
   },
   "lineup": {
     "home_absent": [
-      "J. Gittens (Ankle Injury)",
+      "A. Anselmino (Injury)",
       "J. Hato (Back Injury)",
       "R. James (Knee Injury)",
       "Joao Pedro (Thigh Injury)",
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.08,

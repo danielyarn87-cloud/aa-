@@ -12,20 +12,20 @@
   "away_en": "Wrexham",
   "odds": {
     "line": 2.5,
-    "home": 1.77,
-    "best_home": 1.88,
-    "draw": 3.69,
-    "best_draw": 4.0,
-    "away": 4.19,
-    "best_away": 4.6,
-    "over": 1.75,
-    "best_over": 1.87,
-    "under": 2.0,
+    "home": 1.75,
+    "best_home": 1.85,
+    "draw": 3.75,
+    "best_draw": 3.95,
+    "away": 4.25,
+    "best_away": 4.7,
+    "over": 1.74,
+    "best_over": 1.85,
+    "under": 2.01,
     "best_under": 2.05,
     "totals": {
       "2.5": {
-        "over": 1.75,
-        "under": 2.0
+        "over": 1.74,
+        "under": 2.01
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.231
+    "home_goals": 1.599,
+    "away_goals": 1.23
   },
   "stats": {
     "basis": "venue",
@@ -67,19 +67,21 @@
       "A. Ahmed (Knee Injury - ACL)",
       "P. A. Diallo (Hamstring Injury)",
       "G. Forsyth (Lacking Match Fitness)",
+      "O. Schwartau (Hamstring Injury)",
       "M. Topic (Lacking Match Fitness)",
       "M. Toure (Shoulder Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
-      "N. Broadhead (Thigh Injury)",
+      "L. Cacace (Calf Injury)",
+      "C. O'Hare (Ankle Injury)",
+      "S. Revan (Hamstring Injury)",
+      "B. Sheaf (Muscle Injury)",
       "S. Smith (Knee Injury)",
       "J. Windass (Ankle Injury)"
     ],
     "away_doubtful": [
-      "L. Cacace (Calf Injury)",
-      "C. O'Hare (Lacking Match Fitness)",
-      "S. Revan (Hamstring Injury)"
+      "I. Kabore (Hamstring Injury)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -109,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

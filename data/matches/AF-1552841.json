@@ -12,11 +12,11 @@
   "away_en": "Le Mans",
   "odds": {
     "line": 2.5,
-    "home": 1.43,
+    "home": 1.44,
     "best_home": 1.49,
-    "draw": 4.69,
-    "best_draw": 4.9,
-    "away": 6.73,
+    "draw": 4.67,
+    "best_draw": 5.0,
+    "away": 6.69,
     "best_away": 7.5,
     "over": 1.59,
     "best_over": 1.67,
@@ -67,10 +67,16 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "N. Sangui (Muscle Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
       "A. Bourabaa (Ankle Injury)",
+      "B. Brahimi (Coach's Decision)",
+      "H. Diallo (Coach's Decision)",
+      "T. Eyoum (Coach's Decision)",
+      "E. Quarshie (Coach's Decision)",
       "D. Sidibe (Foot Injury)"
     ],
     "away_doubtful": [],
@@ -103,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.41,

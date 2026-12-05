@@ -14,10 +14,10 @@
     "line": 2.5,
     "home": 2.23,
     "best_home": 2.36,
-    "draw": 3.13,
+    "draw": 3.12,
     "best_draw": 3.35,
     "away": 3.41,
-    "best_away": 3.75,
+    "best_away": 3.7,
     "over": 2.23,
     "best_over": 2.4,
     "under": 1.64,
@@ -64,20 +64,22 @@
   },
   "lineup": {
     "home_absent": [
-      "T. Baldanzi (Calf Injury)",
       "L. Colombo (Knee Injury - ACL)",
       "J. Nuredini (Injury)",
       "L. Ostigard (Illness)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "T. Baldanzi (Calf Injury)"
+    ],
     "away_absent": [
-      "R. Belghali (Knee Injury)",
       "A. Cacciamani (Thigh Injury)",
       "A. Ismajli (Thigh Injury)",
       "F. Israel (Shoulder Injury)",
       "R. Rodriguez (Inactive)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "R. Belghali (Knee Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -109,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.2,

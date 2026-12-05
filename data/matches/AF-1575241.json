@@ -12,24 +12,24 @@
   "away_en": "Borussia Mönchengladbach",
   "odds": {
     "line": 3.5,
-    "home": 1.27,
-    "best_home": 1.35,
-    "draw": 6.33,
-    "best_draw": 6.75,
-    "away": 8.76,
+    "home": 1.28,
+    "best_home": 1.33,
+    "draw": 6.26,
+    "best_draw": 6.7,
+    "away": 8.68,
     "best_away": 10.5,
     "over": 1.75,
     "best_over": 1.84,
-    "under": 2.04,
-    "best_under": 2.11,
+    "under": 2.05,
+    "best_under": 2.16,
     "totals": {
       "3.5": {
         "over": 1.75,
-        "under": 2.04
+        "under": 2.05
       },
       "2.5": {
-        "over": 1.31,
-        "under": 3.48
+        "over": 1.27,
+        "under": 3.73
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 11곳 북메이커)",
@@ -71,7 +71,8 @@
       "R. Andrich (Calf Injury)",
       "K. Eichhorn (Illness)",
       "F. Medina (Red Card)",
-      "M. Terrier (Muscle Injury)"
+      "M. Terrier (Muscle Injury)",
+      "L. Vazquez (Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
@@ -114,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.26,

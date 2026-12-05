@@ -18,13 +18,13 @@
     "best_draw": 4.6,
     "away": 1.83,
     "best_away": 1.92,
-    "over": 1.87,
-    "best_over": 2.0,
+    "over": 1.88,
+    "best_over": 2.02,
     "under": 1.92,
     "best_under": 2.0,
     "totals": {
       "3.5": {
-        "over": 1.87,
+        "over": 1.88,
         "under": 1.92
       },
       "2.5": {
@@ -69,8 +69,7 @@
   "lineup": {
     "home_absent": [
       "C. Campbell (Ankle Injury)",
-      "N. Mickelson (Knee Injury)",
-      "L. Seifert (Ankle Injury)"
+      "N. Mickelson (Knee Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
@@ -108,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.58,

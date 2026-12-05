@@ -13,29 +13,29 @@
   "odds": {
     "line": 2.5,
     "home": 2.3,
-    "best_home": 2.46,
-    "draw": 3.48,
-    "best_draw": 3.6,
-    "away": 2.81,
-    "best_away": 3.0,
-    "over": 1.66,
-    "best_over": 1.7,
+    "best_home": 2.45,
+    "draw": 3.49,
+    "best_draw": 3.7,
+    "away": 2.84,
+    "best_away": 3.1,
+    "over": 1.68,
+    "best_over": 1.73,
     "under": 2.09,
     "best_under": 2.15,
     "totals": {
       "2.5": {
-        "over": 1.66,
+        "over": 1.68,
         "under": 2.09
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "9473461a334be2eeb784cd2bf45636ca",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.231
+    "home_goals": 1.599,
+    "away_goals": 1.23
   },
   "stats": {
     "basis": "venue",
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.208,
+      "xg_for": 1.207,
       "xg_against": 1.675,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.7,
@@ -63,24 +63,25 @@
     }
   },
   "lineup": {
-    "home_absent": [
+    "home_absent": [],
+    "home_doubtful": [
       "E. Erhahon (Thigh Injury)",
       "R. Hardie (Hamstring Injury)",
       "J. McAtee (Knee Injury)",
       "J. Nelson (Hamstring Injury)",
       "E. Toal (Muscle Injury)"
     ],
-    "home_doubtful": [],
     "away_absent": [
       "R. Alebiosu (Injury)",
-      "T. Atcheson (Injury)",
       "A. Forshaw (Hip Injury)",
       "M. Jorgensen (Muscle Injury)",
-      "S. McLoughlin (Red Card)",
       "L. Miller (Achilles Tendon Injury)",
       "B. Toth (Finger Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "T. Atcheson (Injury)",
+      "H. Carter (Health Problems)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -94,7 +95,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "볼턴 15위 21점 (6승3무9패, 득실 -9) / 블랙번 9위 28점 (8승4무6패, 득실 +1)",
+  "table": "볼턴 15위 21점 (6승3무9패, 득실 -9) / 블랙번 11위 28점 (8승4무6패, 득실 +1)",
   "head_to_head": [
     "2021-07-31 볼턴 2-2 블랙번",
     "2020-08-29 볼턴 None-None 블랙번",
@@ -112,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.33,

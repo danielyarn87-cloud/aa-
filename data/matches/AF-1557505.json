@@ -14,18 +14,18 @@
     "line": 2.5,
     "home": 2.98,
     "best_home": 3.17,
-    "draw": 3.4,
+    "draw": 3.38,
     "best_draw": 3.57,
-    "away": 2.36,
-    "best_away": 2.47,
-    "over": 1.85,
-    "best_over": 1.94,
-    "under": 1.95,
-    "best_under": 2.04,
+    "away": 2.37,
+    "best_away": 2.48,
+    "over": 1.87,
+    "best_over": 1.96,
+    "under": 1.94,
+    "best_under": 2.02,
     "totals": {
       "2.5": {
-        "over": 1.85,
-        "under": 1.95
+        "over": 1.87,
+        "under": 1.94
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 17곳 북메이커)",
@@ -69,9 +69,7 @@
       "J. McAtee (Muscle Injury)",
       "N. Savona (Knee Injury)"
     ],
-    "home_doubtful": [
-      "N. Milenkovic (Illness)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "L. Dunk (Hip Injury)",
       "E. Ferguson (Ankle Injury)",
@@ -113,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.84,

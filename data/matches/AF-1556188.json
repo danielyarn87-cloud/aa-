@@ -1,0 +1,84 @@
+{
+  "id": "AF-1556188",
+  "sport": "soccer",
+  "league": "J1리그 Regular Season - 19",
+  "league_id": 98,
+  "league_name": "J1리그",
+  "kickoff": "2026-12-12 14:00 KST",
+  "kickoff_iso": "2026-12-12T14:00:00+09:00",
+  "home": "시미즈 S펄스",
+  "away": "비셀 고베",
+  "home_en": "Shimizu S-pulse",
+  "away_en": "Vissel Kobe",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.533,
+    "away_goals": 1.367
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.431,
+      "xg_against": 1.315,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.3,
+      "played": 10,
+      "record": "5승 1무 4패",
+      "form": "WLLDL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.469,
+      "xg_against": 1.585,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.6,
+      "played": 10,
+      "record": "5승 0무 5패",
+      "form": "WLWWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "IAI Stadium Nihondaira",
+  "source_ids": {
+    "api_football_fixture": 1556188,
+    "home_team": 283,
+    "away_team": 289,
+    "league": 98,
+    "season": 2026
+  },
+  "table": "시미즈 S펄스 서부 7위 24점 (8승0무10패, 득실 -2) / 비셀 고베 서부 1위 35점 (11승0무7패, 득실 +4)",
+  "head_to_head": [
+    "2026-04-01 비셀 고베 2-0 시미즈 S펄스",
+    "2026-02-21 시미즈 S펄스 1-0 비셀 고베",
+    "2025-09-27 비셀 고베 2-1 시미즈 S펄스",
+    "2025-05-25 시미즈 S펄스 3-2 비셀 고베",
+    "2022-07-06 비셀 고베 2-1 시미즈 S펄스"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 J1 League",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-01 AFC Champions League Elite",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-05 14:05 KST"
+}

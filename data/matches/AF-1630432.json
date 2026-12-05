@@ -66,13 +66,13 @@
     "2026-10-14 알파이살리 2-0 알나흐다"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Sultan Cup",
-    "home_days_rest": 10,
-    "away_prev": "2026-11-28 League",
-    "away_days_rest": 11
+    "home_prev": "2026-12-05 Professional League",
+    "home_days_rest": 5,
+    "away_prev": "2026-12-05 League",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-04 14:04 KST"
+  "collected_at": "2026-12-05 14:05 KST"
 }

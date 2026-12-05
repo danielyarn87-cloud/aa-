@@ -12,20 +12,20 @@
   "away_en": "Deportivo La Coruna",
   "odds": {
     "line": 3.5,
-    "home": 2.34,
-    "best_home": 2.48,
-    "draw": 3.68,
-    "best_draw": 3.95,
-    "away": 2.8,
-    "best_away": 2.94,
-    "over": 2.28,
+    "home": 2.33,
+    "best_home": 2.5,
+    "draw": 3.65,
+    "best_draw": 3.88,
+    "away": 2.84,
+    "best_away": 3.02,
+    "over": 2.29,
     "best_over": 2.36,
-    "under": 1.59,
+    "under": 1.58,
     "best_under": 1.69,
     "totals": {
       "3.5": {
-        "over": 2.28,
-        "under": 1.59
+        "over": 2.29,
+        "under": 1.58
       },
       "2.5": {
         "over": 1.51,
@@ -73,9 +73,7 @@
       "A. Mantilla (Knee Injury - ACL)",
       "A. Martin (Muscle Injury)"
     ],
-    "home_doubtful": [
-      "Y. Zabiri (Ankle Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "N. Carrillo (Thigh Injury)",
       "B. Ede (Hamstring Injury)"
@@ -112,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.3,

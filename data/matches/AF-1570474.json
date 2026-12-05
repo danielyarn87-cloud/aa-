@@ -12,27 +12,27 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 5.2,
+    "home": 5.24,
     "best_home": 5.8,
-    "draw": 4.61,
+    "draw": 4.6,
     "best_draw": 4.9,
     "away": 1.54,
     "best_away": 1.61,
-    "over": 2.19,
+    "over": 2.18,
     "best_over": 2.32,
-    "under": 1.67,
-    "best_under": 1.75,
+    "under": 1.66,
+    "best_under": 1.72,
     "totals": {
       "3.5": {
-        "over": 2.19,
-        "under": 1.67
+        "over": 2.18,
+        "under": 1.66
       },
       "2.5": {
-        "over": 1.46,
-        "under": 2.7
+        "over": 1.48,
+        "under": 2.63
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
     "event_id": "59e9722830fbf906910c1526eddf110c",
     "sport": "soccer_spain_la_liga"
   },
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.61,

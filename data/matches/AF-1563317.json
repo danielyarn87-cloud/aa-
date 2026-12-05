@@ -14,7 +14,7 @@
     "line": 3.5,
     "home": 2.15,
     "best_home": 2.35,
-    "draw": 3.59,
+    "draw": 3.6,
     "best_draw": 3.85,
     "away": 2.68,
     "best_away": 2.88,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.231
+    "home_goals": 1.599,
+    "away_goals": 1.23
   },
   "stats": {
     "basis": "venue",
@@ -44,16 +44,16 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 2.05,
-      "xg_against": 1.283,
+      "xg_against": 1.282,
       "raw_goals_for": 2.2,
       "raw_goals_against": 1.3,
       "played": 9,
       "record": "4승 2무 3패",
-      "form": "DLDLW"
+      "form": "LDLWD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.358,
+      "xg_for": 1.357,
       "xg_against": 1.375,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.3,
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "웨스트햄 10위 27점 (7승6무5패, 득실 +14) / 미들즈브러 1위 35점 (10승5무3패, 득실 +12)",
+  "table": "웨스트햄 9위 28점 (7승7무5패, 득실 +14) / 미들즈브러 1위 35점 (10승5무3패, 득실 +12)",
   "head_to_head": [
     "2017-01-21 미들즈브러 1-3 웨스트햄",
     "2016-10-01 웨스트햄 1-1 미들즈브러",
@@ -88,8 +88,8 @@
     "2011-11-29 미들즈브러 0-2 웨스트햄"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Championship",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-05 Championship",
+    "home_days_rest": 4,
     "away_prev": "2026-11-28 Championship",
     "away_days_rest": 11
   },
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.15,

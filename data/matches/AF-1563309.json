@@ -12,20 +12,20 @@
   "away_en": "Millwall",
   "odds": {
     "line": 2.5,
-    "home": 2.89,
-    "best_home": 3.1,
-    "draw": 3.36,
-    "best_draw": 3.5,
-    "away": 2.31,
-    "best_away": 2.44,
+    "home": 2.99,
+    "best_home": 3.3,
+    "draw": 3.4,
+    "best_draw": 3.55,
+    "away": 2.26,
+    "best_away": 2.4,
     "over": 1.79,
-    "best_over": 1.85,
-    "under": 1.95,
-    "best_under": 2.02,
+    "best_over": 1.88,
+    "under": 1.96,
+    "best_under": 2.04,
     "totals": {
       "2.5": {
         "over": 1.79,
-        "under": 1.95
+        "under": 1.96
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 15곳 북메이커)",
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.231
+    "home_goals": 1.599,
+    "away_goals": 1.23
   },
   "stats": {
     "basis": "venue",
@@ -43,7 +43,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.151,
+      "xg_for": 1.15,
       "xg_against": 1.133,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.1,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.058,
+      "xg_for": 1.057,
       "xg_against": 2.05,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.2,
@@ -65,21 +65,26 @@
   "lineup": {
     "home_absent": [
       "M. Antonio (Injury)",
+      "M. Bola (Ankle Injury)",
       "N. Chikovani (Inactive)",
       "K. Diatta (Inactive)",
+      "J. Ngakia (Lacking Match Fitness)",
       "M. Payero (Yellow Cards)"
     ],
     "home_doubtful": [
-      "E. Bove (Health Problems)"
+      "E. Bove (Health Problems)",
+      "S. Coulibaly (Muscle Injury)"
     ],
     "away_absent": [
       "T. Crama (Ankle Injury)",
       "R. Leonard (Muscle Injury)",
       "M. Luongo (Knee Injury)",
       "F. Marschall (Ankle Injury)",
+      "J. Osei-Tutu (Muscle Injury)"
+    ],
+    "away_doubtful": [
       "M. Servais (Hamstring Injury)"
     ],
-    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -111,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.83,

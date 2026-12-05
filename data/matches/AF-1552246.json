@@ -12,19 +12,19 @@
   "away_en": "Twente",
   "odds": {
     "line": 3.5,
-    "home": 4.84,
-    "best_home": 5.6,
-    "draw": 4.43,
-    "best_draw": 4.75,
-    "away": 1.54,
-    "best_away": 1.6,
-    "over": 1.89,
-    "best_over": 1.96,
+    "home": 4.77,
+    "best_home": 5.5,
+    "draw": 4.37,
+    "best_draw": 4.7,
+    "away": 1.56,
+    "best_away": 1.64,
+    "over": 1.9,
+    "best_over": 1.97,
     "under": 1.84,
     "best_under": 1.9,
     "totals": {
       "3.5": {
-        "over": 1.89,
+        "over": 1.9,
         "under": 1.84
       },
       "2.5": {
@@ -32,14 +32,14 @@
         "under": 3.02
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "e16ca74d26d0cc7836959df77eb59649",
     "sport": "soccer_netherlands_eredivisie"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.802,
-    "away_goals": 2.024
+    "home_goals": 1.795,
+    "away_goals": 2.016
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.134,
-      "xg_against": 1.675,
+      "xg_for": 2.132,
+      "xg_against": 1.672,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.5,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.497,
-      "xg_against": 1.031,
+      "xg_for": 2.495,
+      "xg_against": 1.028,
       "raw_goals_for": 2.7,
       "raw_goals_against": 0.7,
       "played": 7,
@@ -76,6 +76,7 @@
     ],
     "away_absent": [
       "M. Bruns (Injury)",
+      "R. Nijstad (Red Card)",
       "F. Thorvaldsen (Injury)",
       "L. Unnerstall (Injury)",
       "T. van den Belt (Injury)"
@@ -112,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.51,

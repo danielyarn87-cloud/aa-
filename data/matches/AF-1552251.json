@@ -12,34 +12,34 @@
   "away_en": "Feyenoord",
   "odds": {
     "line": 3.5,
-    "home": 12.04,
-    "best_home": 15.0,
-    "draw": 7.29,
-    "best_draw": 8.25,
-    "away": 1.17,
-    "best_away": 1.21,
-    "over": 1.78,
-    "best_over": 1.85,
-    "under": 1.97,
-    "best_under": 2.05,
+    "home": 11.26,
+    "best_home": 14.0,
+    "draw": 6.84,
+    "best_draw": 7.6,
+    "away": 1.2,
+    "best_away": 1.24,
+    "over": 1.89,
+    "best_over": 2.02,
+    "under": 1.86,
+    "best_under": 1.91,
     "totals": {
       "3.5": {
-        "over": 1.78,
-        "under": 1.97
+        "over": 1.89,
+        "under": 1.86
       },
       "2.5": {
-        "over": 1.31,
-        "under": 3.33
+        "over": 1.35,
+        "under": 3.02
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
     "event_id": "69aa141b233fae9be6e462098250a8ad",
     "sport": "soccer_netherlands_eredivisie"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.802,
-    "away_goals": 2.024
+    "home_goals": 1.795,
+    "away_goals": 2.016
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.134,
-      "xg_against": 2.541,
+      "xg_for": 1.132,
+      "xg_against": 2.539,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.8,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.987,
-      "xg_against": 1.731,
+      "xg_for": 2.985,
+      "xg_against": 1.728,
       "raw_goals_for": 3.4,
       "raw_goals_against": 1.7,
       "played": 7,
@@ -68,6 +68,7 @@
   },
   "lineup": {
     "home_absent": [
+      "M. Delanghe (Injury)",
       "J. Hoogma (Knee Injury)",
       "A. Lachkar (Groin Injury)"
     ],
@@ -81,11 +82,10 @@
       "J. Bos (Knee Injury)",
       "B. Nieuwkoop (Knee Injury)",
       "J. St. Juste (Leg Injury)",
-      "T. Wessels (Knee Injury)"
-    ],
-    "away_doubtful": [
+      "T. Wessels (Knee Injury)",
       "G. Zechiel (Knee Injury)"
     ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 13.01,

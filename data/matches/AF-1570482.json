@@ -12,16 +12,16 @@
   "away_en": "Real Sociedad",
   "odds": {
     "line": 3.5,
-    "home": 1.87,
+    "home": 1.88,
     "best_home": 1.99,
-    "draw": 4.12,
+    "draw": 4.14,
     "best_draw": 4.35,
-    "away": 3.59,
-    "best_away": 3.84,
+    "away": 3.54,
+    "best_away": 3.85,
     "over": 1.98,
     "best_over": 2.06,
     "under": 1.81,
-    "best_under": 1.9,
+    "best_under": 1.91,
     "totals": {
       "3.5": {
         "over": 1.98,
@@ -29,7 +29,7 @@
       },
       "2.5": {
         "over": 1.4,
-        "under": 2.94
+        "under": 2.97
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
@@ -70,17 +70,15 @@
     "home_absent": [
       "I. Akhomach (Muscle Injury)",
       "A. Diatta (Muscle Injury)",
-      "N. Saliba (Ankle Injury)"
-    ],
-    "home_doubtful": [
       "J. Foyth (Muscle Injury)",
+      "N. Saliba (Ankle Injury)",
       "R. Veiga (Knee Injury)"
     ],
+    "home_doubtful": [],
     "away_absent": [
       "A. Barrenetxea (Hamstring Injury)",
       "Y. Herrera (Foot Injury)",
-      "A. Odriozola (Knee Injury - ACL)",
-      "O. Oskarsson (Injury)"
+      "A. Odriozola (Knee Injury - ACL)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -114,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,

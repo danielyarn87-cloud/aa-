@@ -64,13 +64,13 @@
   "table": "알카디시야 서아시아 2위 11점 (3승2무0패, 득실 +10) / Al Shamal 서아시아 8위 8점 (2승2무1패, 득실 +2)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-27 Pro League",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-05 Pro League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-03 Stars League",
     "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-04 14:04 KST"
+  "collected_at": "2026-12-05 14:05 KST"
 }

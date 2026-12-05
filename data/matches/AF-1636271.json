@@ -12,12 +12,12 @@
   "away_en": "Crystal Palace",
   "odds": {
     "line": 3.5,
-    "home": 4.65,
+    "home": 4.69,
     "best_home": 5.1,
     "draw": 4.18,
-    "best_draw": 4.4,
+    "best_draw": 4.5,
     "away": 1.63,
-    "best_away": 1.69,
+    "best_away": 1.68,
     "over": 2.3,
     "best_over": 2.42,
     "under": 1.58,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.6,

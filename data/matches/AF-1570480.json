@@ -12,20 +12,20 @@
   "away_en": "Levante",
   "odds": {
     "line": 2.5,
-    "home": 1.76,
-    "best_home": 1.86,
+    "home": 1.78,
+    "best_home": 1.87,
     "draw": 3.84,
     "best_draw": 4.1,
-    "away": 4.34,
-    "best_away": 4.7,
-    "over": 1.72,
+    "away": 4.29,
+    "best_away": 4.6,
+    "over": 1.73,
     "best_over": 1.79,
-    "under": 2.1,
+    "under": 2.09,
     "best_under": 2.19,
     "totals": {
       "2.5": {
-        "over": 1.72,
-        "under": 2.1
+        "over": 1.73,
+        "under": 2.09
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
@@ -70,7 +70,6 @@
     ],
     "home_doubtful": [],
     "away_absent": [
-      "P. Ratkov (Muscle Injury)",
       "O. Rey (Groin Injury)",
       "M. Sanchez (Knee Injury)",
       "J. Toljan (Hamstring Injury)"
@@ -107,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.79,

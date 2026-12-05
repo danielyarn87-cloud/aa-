@@ -13,13 +13,13 @@
   "odds": {
     "line": 2.5,
     "home": 1.64,
-    "best_home": 1.74,
+    "best_home": 1.75,
     "draw": 3.98,
     "best_draw": 4.25,
-    "away": 5.03,
+    "away": 4.99,
     "best_away": 5.6,
     "over": 1.7,
-    "best_over": 1.78,
+    "best_over": 1.8,
     "under": 2.12,
     "best_under": 2.25,
     "totals": {
@@ -64,13 +64,22 @@
   },
   "lineup": {
     "home_absent": [
-      "R. Sottil (Back Injury)"
+      "F. Parisi (Knee Injury - ACL)",
+      "M. Pongracic (Muscle Injury)",
+      "R. Sottil (Back Injury)",
+      "Viery (Thigh Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "D. de Gea (Calf Injury)"
+    ],
     "away_absent": [
-      "Riyad Idrissi (Jumpers Knee)"
+      "M. Felici (Knee Injury - ACL)",
+      "J. Liteta (Knee Injury)",
+      "Y. Mina (Thigh Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "R. Kofler (Knee Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -102,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.62,

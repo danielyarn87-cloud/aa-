@@ -18,13 +18,13 @@
     "best_draw": 4.83,
     "away": 7.35,
     "best_away": 8.5,
-    "over": 1.78,
-    "best_over": 1.88,
+    "over": 1.77,
+    "best_over": 1.87,
     "under": 2.03,
     "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.78,
+        "over": 1.77,
         "under": 2.03
       }
     },
@@ -64,6 +64,7 @@
   },
   "lineup": {
     "home_absent": [
+      "J. Cabal (Thigh Injury)",
       "K. Grabara (Knee Injury - ACL)",
       "R. Kolo Muani (Red Card)",
       "M. Locatelli (Knee Injury)",
@@ -72,7 +73,6 @@
       "K. Yildiz (Foot Injury)"
     ],
     "home_doubtful": [
-      "J. Cabal (Injury)",
       "J. Ekhator (Muscle Injury)",
       "L. Kelly (Ankle Injury)"
     ],
@@ -80,7 +80,8 @@
       "N. Bertola (Thigh Injury)",
       "K. Davis (Thigh Injury)",
       "I. Gueye (Ankle Injury)",
-      "J. Piotrowski (Calf Injury)"
+      "J. Piotrowski (Calf Injury)",
+      "A. Zanoli (Thigh Injury)"
     ],
     "away_doubtful": [
       "E. Ebosse (Ankle Injury)"
@@ -116,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.4,

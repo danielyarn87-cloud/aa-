@@ -12,12 +12,12 @@
   "away_en": "Lyon",
   "odds": {
     "line": 2.5,
-    "home": 3.71,
+    "home": 3.72,
     "best_home": 3.95,
     "draw": 3.61,
-    "best_draw": 3.85,
+    "best_draw": 3.8,
     "away": 1.94,
-    "best_away": 2.06,
+    "best_away": 2.04,
     "over": 1.82,
     "best_over": 1.92,
     "under": 1.96,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.9,

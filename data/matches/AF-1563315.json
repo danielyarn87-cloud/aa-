@@ -12,30 +12,30 @@
   "away_en": "Bolton",
   "odds": {
     "line": 2.5,
-    "home": 1.6,
+    "home": 1.59,
     "best_home": 1.7,
-    "draw": 3.82,
+    "draw": 3.7,
     "best_draw": 4.1,
-    "away": 4.39,
+    "away": 4.38,
     "best_away": 5.0,
-    "over": 1.62,
-    "best_over": 1.64,
-    "under": 2.12,
+    "over": 1.68,
+    "best_over": 1.74,
+    "under": 2.1,
     "best_under": 2.15,
     "totals": {
       "2.5": {
-        "over": 1.62,
-        "under": 2.12
+        "over": 1.68,
+        "under": 2.1
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 9곳 북메이커)",
     "event_id": "eb5f38fa6074b27a098b8c534dba4347",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.231
+    "home_goals": 1.599,
+    "away_goals": 1.23
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.75,
-      "xg_against": 0.758,
+      "xg_against": 0.757,
       "raw_goals_for": 1.8,
       "raw_goals_against": 0.6,
       "played": 9,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.583,
+      "xg_for": 1.582,
       "xg_against": 1.75,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.8,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.6,

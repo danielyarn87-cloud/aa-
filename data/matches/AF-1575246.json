@@ -12,14 +12,14 @@
   "away_en": "Borussia Dortmund",
   "odds": {
     "line": 2.5,
-    "home": 4.97,
+    "home": 4.96,
     "best_home": 5.5,
     "draw": 4.2,
     "best_draw": 4.51,
     "away": 1.61,
     "best_away": 1.67,
     "over": 1.58,
-    "best_over": 1.65,
+    "best_over": 1.64,
     "under": 2.36,
     "best_under": 2.49,
     "totals": {
@@ -81,8 +81,7 @@
       "S. Inacio (Knee Injury)",
       "K. Karetsas (Ankle Injury)",
       "G. Konstantelias (Knee Injury - ACL)",
-      "J. Lerma (Muscle Injury)",
-      "M. Sabitzer (Calf Injury)"
+      "J. Lerma (Muscle Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -116,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.5,

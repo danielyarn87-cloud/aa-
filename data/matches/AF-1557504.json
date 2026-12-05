@@ -16,16 +16,16 @@
     "best_home": 1.87,
     "draw": 3.72,
     "best_draw": 3.9,
-    "away": 4.45,
+    "away": 4.47,
     "best_away": 4.9,
-    "over": 1.85,
-    "best_over": 1.96,
-    "under": 1.96,
+    "over": 1.86,
+    "best_over": 2.0,
+    "under": 1.95,
     "best_under": 2.05,
     "totals": {
       "2.5": {
-        "over": 1.85,
-        "under": 1.96
+        "over": 1.86,
+        "under": 1.95
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 17곳 북메이커)",
@@ -64,7 +64,6 @@
   },
   "lineup": {
     "home_absent": [
-      "M. Fernandez-Pardo (Heel Injury)",
       "E. Jaouen (Muscle Injury)"
     ],
     "home_doubtful": [
@@ -114,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.89,

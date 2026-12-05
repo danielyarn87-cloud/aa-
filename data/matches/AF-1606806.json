@@ -1,0 +1,82 @@
+{
+  "id": "AF-1606806",
+  "sport": "soccer",
+  "league": "J2리그 Regular Season - 22",
+  "league_id": 99,
+  "league_name": "J2리그",
+  "kickoff": "2026-12-12 13:30 KST",
+  "kickoff_iso": "2026-12-12T13:30:00+09:00",
+  "home": "반포레 고후",
+  "away": "블라우블리츠 아키타",
+  "home_en": "Ventforet Kofu",
+  "away_en": "Blaublitz Akita",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.41,
+    "away_goals": 1.17
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.877,
+      "xg_against": 1.343,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 1.4,
+      "played": 9,
+      "record": "2승 1무 6패",
+      "form": "LLLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.592,
+      "xg_against": 1.402,
+      "raw_goals_for": 0.4,
+      "raw_goals_against": 1.4,
+      "played": 9,
+      "record": "0승 3무 6패",
+      "form": "WLWDD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "JIT Recycle Ink Stadium",
+  "source_ids": {
+    "api_football_fixture": 1606806,
+    "home_team": 308,
+    "away_team": 4315,
+    "league": 99,
+    "season": 2026
+  },
+  "table": "반포레 고후 20위 12점 (3승3무14패, 득실 -28) / 블라우블리츠 아키타 13위 25점 (6승7무7패, 득실 -2)",
+  "head_to_head": [
+    "2026-08-22 블라우블리츠 아키타 3-0 반포레 고후",
+    "2025-09-20 반포레 고후 1-1 블라우블리츠 아키타",
+    "2025-05-06 블라우블리츠 아키타 0-1 반포레 고후",
+    "2024-11-03 반포레 고후 1-2 블라우블리츠 아키타",
+    "2024-05-06 블라우블리츠 아키타 2-3 반포레 고후"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 J2 League",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-05 J2 League",
+    "away_days_rest": 6
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-05 14:05 KST"
+}

@@ -45,12 +45,9 @@
     }
   },
   "lineup": {
-    "home_absent": [
-      "D. Scherhant (Toe Injury)"
-    ],
+    "home_absent": [],
     "home_doubtful": [],
     "away_absent": [
-      "W. Burger (Rib Injury)",
       "N. De Cat (Knee Injury)",
       "V. Gendrey (Ankle Injury)",
       "A. Hajdari (Foot Injury)",
@@ -58,7 +55,9 @@
       "O. Kabak (Red Card)",
       "M. Rots (Red Card)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "W. Burger (Rib Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -90,5 +89,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST"
+  "collected_at": "2026-12-05 14:04 KST"
 }

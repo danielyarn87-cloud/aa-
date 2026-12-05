@@ -70,13 +70,13 @@
     "2023-10-22 도쿠시마 보르티스 0-3 주빌로 이와타"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 J2 League",
-    "home_days_rest": 6,
-    "away_prev": "2026-11-29 J2 League",
-    "away_days_rest": 6
+    "home_prev": "2026-12-05 J2 League",
+    "home_days_rest": 0,
+    "away_prev": "2026-12-05 J2 League",
+    "away_days_rest": 0
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-04 14:04 KST"
+  "collected_at": "2026-12-05 14:05 KST"
 }

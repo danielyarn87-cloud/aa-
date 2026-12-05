@@ -12,27 +12,27 @@
   "away_en": "San Jose Earthquakes",
   "odds": {
     "line": 3.5,
-    "home": 1.37,
-    "best_home": 1.43,
-    "draw": 5.03,
-    "best_draw": 5.55,
-    "away": 6.54,
-    "best_away": 7.3,
-    "over": 2.02,
-    "best_over": 2.17,
-    "under": 1.74,
-    "best_under": 1.79,
+    "home": 1.39,
+    "best_home": 1.45,
+    "draw": 5.0,
+    "best_draw": 5.35,
+    "away": 6.6,
+    "best_away": 7.4,
+    "over": 2.14,
+    "best_over": 2.34,
+    "under": 1.66,
+    "best_under": 1.75,
     "totals": {
       "3.5": {
-        "over": 2.02,
-        "under": 1.74
+        "over": 2.14,
+        "under": 1.66
       },
       "2.5": {
-        "over": 1.43,
-        "under": 2.75
+        "over": 1.49,
+        "under": 2.58
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
     "event_id": "347e24149335b30b21e64e3e81d3a23e",
     "sport": "soccer_usa_mls"
   },
@@ -67,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "K. G. Cabrera Nakamura (Foot Injury)",
+      "R. Elloumi (Foot Injury)",
+      "B. Halbouni (Illness)",
+      "B. White (Muscle Injury)"
+    ],
+    "home_doubtful": [
+      "S. Adekugbe (Muscle Injury)",
+      "O. Larraz (Groin Injury)"
+    ],
+    "away_absent": [
+      "N. Adimabua (Groin Injury)",
+      "J. A. Gonzalez Mendoza (Lower-Body Injury)",
+      "D. Jones (Achilles Tendon Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "BC Place",
@@ -102,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:06 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.37,

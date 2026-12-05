@@ -66,13 +66,13 @@
     "2024-11-25 알가라파 1-3 알나스르"
   ],
   "schedule": {
-    "home_prev": "2026-11-27 Stars League",
-    "home_days_rest": 11,
-    "away_prev": "2026-11-28 Pro League",
-    "away_days_rest": 10
+    "home_prev": "2026-12-04 Stars League",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-05 Pro League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-04 14:04 KST"
+  "collected_at": "2026-12-05 14:05 KST"
 }

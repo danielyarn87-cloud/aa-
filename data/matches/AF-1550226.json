@@ -12,7 +12,7 @@
   "away_en": "Sassuolo",
   "odds": {
     "line": 2.5,
-    "home": 2.18,
+    "home": 2.19,
     "best_home": 2.28,
     "draw": 3.45,
     "best_draw": 3.7,
@@ -64,22 +64,30 @@
   },
   "lineup": {
     "home_absent": [
-      "M. Šverko (Hip Injury)"
+      "T. Correia (Thigh Injury)",
+      "B. Franjic (Shoulder Injury)",
+      "M. Sverko (Hip Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "M. Moreno (Muscle Injury)"
+    ],
     "away_absent": [
-      "E. Pieragnolo (Jumpers Knee)",
-      "Fali Candé (Jumpers Knee)",
-      "D. Boloca (Muscle Bruise)",
-      "Y. Paz (Jumpers Knee)"
+      "V. Adzic (Knee Injury)",
+      "D. Boloca (Muscle Injury)",
+      "I. Kone (Broken Leg)",
+      "F. Leysen (Knee Injury - ACL)",
+      "S. Turati (Head Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "D. Berardi (Illness)",
+      "K. Thorstvedt (Inactive)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadio Pierluigi Penzo",
+  "venue": "Stadio Pier Luigi Penzo",
   "source_ids": {
     "api_football_fixture": 1550226,
     "home_team": 517,
@@ -102,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.22,

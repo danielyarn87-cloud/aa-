@@ -16,7 +16,7 @@
     "best_home": 2.07,
     "draw": 3.85,
     "best_draw": 4.05,
-    "away": 3.39,
+    "away": 3.4,
     "best_away": 3.7,
     "over": 2.2,
     "best_over": 2.3,
@@ -78,7 +78,6 @@
     "away_absent": [
       "M. Carnesecchi (Knee Injury)",
       "I. Hien (Muscle Injury)",
-      "O. Kossounou (Thigh Injury)",
       "G. Raspadori (Muscle Injury)"
     ],
     "away_doubtful": [],
@@ -113,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.88,

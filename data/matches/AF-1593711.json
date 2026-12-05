@@ -12,10 +12,10 @@
   "away_en": "Adelaide United",
   "odds": {
     "line": 3.5,
-    "home": 1.78,
+    "home": 1.79,
     "best_home": 1.85,
-    "draw": 3.88,
-    "best_draw": 4.2,
+    "draw": 3.9,
+    "best_draw": 4.3,
     "away": 3.78,
     "best_away": 4.1,
     "over": 2.26,
@@ -24,7 +24,7 @@
     "best_under": 1.61,
     "totals": {
       "2.5": {
-        "over": 1.51,
+        "over": 1.5,
         "under": 2.34
       },
       "3.5": {
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:06 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.78,

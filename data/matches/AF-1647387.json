@@ -11,28 +11,28 @@
   "home_en": "Daejeon Citizen",
   "away_en": "Ulsan Hyundai FC",
   "odds": {
-    "line": 3.5,
+    "line": 2.5,
     "home": 2.09,
-    "best_home": 2.16,
+    "best_home": 2.18,
     "draw": 3.5,
     "best_draw": 3.85,
-    "away": 2.93,
-    "best_away": 3.28,
-    "over": 2.27,
-    "best_over": 2.27,
-    "under": 1.58,
-    "best_under": 1.59,
+    "away": 2.99,
+    "best_away": 3.3,
+    "over": 1.55,
+    "best_over": 1.56,
+    "under": 2.24,
+    "best_under": 2.28,
     "totals": {
       "2.5": {
-        "over": 1.54,
-        "under": 2.25
+        "over": 1.55,
+        "under": 2.24
       },
       "3.5": {
-        "over": 2.27,
-        "under": 1.58
+        "over": 2.29,
+        "under": 1.59
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 7곳 북메이커)",
     "event_id": "93a0b6d4f6358a9dc7795c940bacc0f7",
     "sport": "soccer_korea_kleague1"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.1,

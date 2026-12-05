@@ -12,12 +12,12 @@
   "away_en": "Hull City",
   "odds": {
     "line": 2.5,
-    "home": 1.38,
+    "home": 1.37,
     "best_home": 1.43,
-    "draw": 4.98,
+    "draw": 5.05,
     "best_draw": 5.4,
-    "away": 7.88,
-    "best_away": 9.4,
+    "away": 8.08,
+    "best_away": 9.2,
     "over": 1.63,
     "best_over": 1.7,
     "under": 2.24,
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.42,

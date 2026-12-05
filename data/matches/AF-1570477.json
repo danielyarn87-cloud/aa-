@@ -12,11 +12,11 @@
   "away_en": "Valencia",
   "odds": {
     "line": 2.5,
-    "home": 2.46,
-    "best_home": 2.62,
+    "home": 2.48,
+    "best_home": 2.72,
     "draw": 2.93,
     "best_draw": 3.16,
-    "away": 3.22,
+    "away": 3.19,
     "best_away": 3.4,
     "over": 2.74,
     "best_over": 2.76,
@@ -72,13 +72,12 @@
     ],
     "away_absent": [
       "S. Canos (Knee Injury - ACL)",
+      "A. Dieng (Hamstring Injury)",
       "D. Lopez (Knee Injury)",
       "G. Rodriguez (Yellow Cards)",
       "J. Vazquez (Muscle Injury)"
     ],
-    "away_doubtful": [
-      "A. Dieng (Muscle Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -110,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.35,

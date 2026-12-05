@@ -65,13 +65,13 @@
     "2026-10-13 East Bengal 2-3 알쇼르타"
   ],
   "schedule": {
-    "home_prev": "2026-11-30 Iraqi League",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-04 Iraqi League",
+    "home_days_rest": 4,
     "away_prev": "2026-11-24 AFC Champions League Two",
     "away_days_rest": 14
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-04 14:04 KST"
+  "collected_at": "2026-12-05 14:05 KST"
 }

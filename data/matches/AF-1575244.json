@@ -12,14 +12,14 @@
   "away_en": "1. FC Köln",
   "odds": {
     "line": 3.5,
-    "home": 2.01,
+    "home": 2.0,
     "best_home": 2.12,
     "draw": 3.92,
-    "best_draw": 4.2,
-    "away": 3.29,
+    "best_draw": 4.1,
+    "away": 3.3,
     "best_away": 3.6,
     "over": 2.05,
-    "best_over": 2.18,
+    "best_over": 2.16,
     "under": 1.76,
     "best_under": 1.84,
     "totals": {
@@ -28,8 +28,8 @@
         "under": 1.76
       },
       "2.5": {
-        "over": 1.44,
-        "under": 2.8
+        "over": 1.42,
+        "under": 2.88
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
@@ -69,8 +69,6 @@
   "lineup": {
     "home_absent": [
       "N. Banks (Knee Injury)",
-      "J. Gouweleeuw (Thigh Injury)",
-      "H. Massengo (Muscle Injury)",
       "C. Matsima (Groin Injury)",
       "S. Mounie (Injury)"
     ],
@@ -80,13 +78,11 @@
       "T. Dallinga (Knee Injury)",
       "T. Hubers (Knee Injury)",
       "I. Rondic (Muscle Injury)",
+      "J. Schmied (Muscle Injury)",
       "E. Skhiri (Ankle Injury)",
       "R. van den Berg (Muscle Injury)"
     ],
-    "away_doubtful": [
-      "T. Krauss (Muscle Injury)",
-      "M. Schwabe (Back Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -118,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.06,

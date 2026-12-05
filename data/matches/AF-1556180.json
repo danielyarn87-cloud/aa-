@@ -12,23 +12,23 @@
   "away_en": "Shimizu S-pulse",
   "odds": {
     "line": 2.5,
-    "home": 2.68,
-    "best_home": 2.86,
+    "home": 2.81,
+    "best_home": 3.05,
     "draw": 3.14,
-    "best_draw": 3.33,
-    "away": 2.51,
-    "best_away": 2.66,
-    "over": 2.06,
-    "best_over": 2.15,
-    "under": 1.68,
-    "best_under": 1.74,
+    "best_draw": 3.31,
+    "away": 2.47,
+    "best_away": 2.64,
+    "over": 2.09,
+    "best_over": 2.22,
+    "under": 1.67,
+    "best_under": 1.76,
     "totals": {
       "2.5": {
-        "over": 2.06,
-        "under": 1.68
+        "over": 2.09,
+        "under": 1.67
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
     "event_id": "9909cc02529f7ec891c25cffe0c509a0",
     "sport": "soccer_japan_j_league"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-04 14:04 KST",
+  "collected_at": "2026-12-05 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.67,

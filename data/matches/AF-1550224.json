@@ -12,19 +12,19 @@
   "away_en": "Como",
   "odds": {
     "line": 3.5,
-    "home": 7.05,
-    "best_home": 8.0,
-    "draw": 4.74,
+    "home": 6.88,
+    "best_home": 7.6,
+    "draw": 4.69,
     "best_draw": 5.0,
-    "away": 1.42,
+    "away": 1.44,
     "best_away": 1.49,
-    "over": 2.22,
-    "best_over": 2.4,
+    "over": 2.23,
+    "best_over": 2.42,
     "under": 1.64,
     "best_under": 1.72,
     "totals": {
       "3.5": {
-        "over": 2.22,
+        "over": 2.23,
         "under": 1.64
       },
       "2.5": {
@@ -68,20 +68,17 @@
   },
   "lineup": {
     "home_absent": [
+      "E. Akinsanmiro (Injury)",
       "P. Ciurria (Injury)",
-      "M. Folorunsho (Calf Injury)",
-      "Y. Maye (Muscle Injury)",
       "C. Ngonge (Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
       "M. Kean (Leg Injury)",
+      "L. Milla (Thigh Injury)",
       "J. Rodriguez (Muscle Injury)"
     ],
-    "away_doubtful": [
-      "M. Baturina (Injury)",
-      "L. Milla (Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -113,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 06:04 KST",
+  "collected_at": "2026-12-05 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 6.02,

@@ -1,0 +1,67 @@
+{
+  "id": "AF-1606812",
+  "sport": "soccer",
+  "league": "J2리그 Regular Season - 22",
+  "league_id": 99,
+  "league_name": "J2리그",
+  "kickoff": "2026-12-12 15:00 KST",
+  "kickoff_iso": "2026-12-12T15:00:00+09:00",
+  "home": "이와키 FC",
+  "away": "도쿠시마 보르티스",
+  "home_en": "Iwaki",
+  "away_en": "Tokushima Vortis",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.41,
+    "away_goals": 1.17
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.71,
+      "xg_against": 0.962,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 0.9,
+      "played": 10,
+      "record": "6승 1무 3패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.108,
+      "xg_against": 1.374,
+      "raw_goals_for": 1.091,
+      "raw_goals_against": 1.364,
+      "played": 11,
+      "record": "5승 1무 5패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Iwaki Greenfield",
+  "source_ids": {
+    "api_football_fixture": 1606812,
+    "home_team": 7127,
+    "away_team": 299,
+    "league": 99,
+    "season": 2026
+  },
+  "table": "이와키 FC 11위 28점 (8승4무8패, 득실 +5) / 도쿠시마 보르티스 12위 26점 (8승2무10패, 득실 -3)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-05 14:05 KST"
+}
