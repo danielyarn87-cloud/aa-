@@ -1303,3 +1303,9 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 @media(max-width:600px){h3.sh-day.dhd{font-size:30px}h3.sh-day.dhd .dw{font-size:1.2em}}
 /* 날짜·요일 일반 글씨 (12/5): 크기·색은 그대로, 굵기만 보통 */
 .dhd,.dhd .dw{font-family:inherit;font-weight:400}
+/* 채팅 운영자 글 관리 줄 (12/5): 말풍선 아래 한 줄, 줄바꿈 없음 */
+.chat .who b,.chat .who span{white-space:nowrap}
+.chat .ch-opbar{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:5px;font-size:11.5px;flex-wrap:wrap}
+.chat .ch-opbar .ch-dl{margin:0;color:#b45309;font-weight:700;white-space:nowrap}.chat .ch-opbar .ch-dl.none{color:var(--mute);font-weight:600}
+.chat .ch-opbar .tools{margin:0;display:flex;gap:6px}
+.chat .ch-opbar .tools button{font-size:11.5px;font-weight:700;border:1px solid #f3a5a5;background:#fff;border-radius:7px;padding:2px 9px;color:#b91c1c;white-space:nowrap}

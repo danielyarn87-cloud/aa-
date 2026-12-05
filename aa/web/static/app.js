@@ -3058,13 +3058,15 @@ const Chat = {
     const mine = m.nick && m.nick === this.me.nick;
     const t = new Date(m.ts).toLocaleTimeString('ko-KR', {hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Seoul'});
     const op = m.role === 'admin';
-    const dl = admin && op && m.del_at ? `<span class="ch-dl">⏰ ${new Date(m.del_at).toLocaleString('ko-KR', {month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Seoul'})} 삭제</span>` : '';
-    const tools = admin && op ? `${dl}<span class="tools"><button type="button" data-act="sched">${m.del_at ? '예약 변경' : '삭제 예약'}</button><button type="button" data-act="del">삭제</button></span>`
+    const kd = x => { const d = new Date(new Date(x).toLocaleString('en-US', {timeZone: 'Asia/Seoul'})); return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; };
+    // 12/5: 운영자 글 관리 버튼은 말풍선 아래 한 줄로 (머리줄이 줄바꿈으로 깨지지 않게)
+    const opbar = admin && op ? `<div class="ch-opbar">${m.del_at ? `<span class="ch-dl">⏰ ${kd(m.del_at)} 삭제 예정</span>` : '<span class="ch-dl none">삭제 예약 없음</span>'}<span class="tools"><button type="button" data-act="sched">${m.del_at ? '예약 변경' : '삭제 예약'}</button><button type="button" data-act="del">삭제</button></span></div>` : '';
+    const tools = admin && op ? ''
       : admin && !op ? `<span class="tools"><button type="button" data-act="hide">가리기</button><button type="button" data-act="ban">차단</button></span>`
       : (!mine && !op && this.me.role !== 'guest') ? `<button type="button" class="rp" data-act="report">신고</button>` : '';
     return `<div class="m${mine ? ' me' : ''}${op ? ' op' : ''}${m.hidden ? ' wasHid' : ''}" data-mid="${m.id}">
       <div class="who">${op ? '<b class="opname">👑 운영자</b>' : `<b>${esc(m.nick || '')}</b>`}<span>${t}</span>${tools}</div>
-      <div class="txt">${esc(m.text || '')}${m.hidden ? ' <small>(가림)</small>' : ''}</div></div>`;
+      <div class="txt">${esc(m.text || '')}${m.hidden ? ' <small>(가림)</small>' : ''}</div>${opbar}</div>`;
   },
   drawList() {
     const l = document.querySelector('#chat .ch-l'); if (!l) return;
