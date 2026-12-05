@@ -896,7 +896,7 @@ function pickBar() {
   const n = pickSet().size;
   if (MEMBER || !STATIC || !n || location.hash === '#run') { if (bar) bar.remove(); return; }
   if (!bar) { bar = document.createElement('div'); bar.id = 'pickbar'; document.body.appendChild(bar); }
-  bar.innerHTML = `<span><b class="num">${n}</b>경기 담음</span><a class="btn" href="#run">분석 요청하러 가기 →</a><button type="button" class="btn ghost" id="pickClear">비우기</button>`;
+  bar.innerHTML = `<span class="pb-n"><b class="num">${n}</b>경기 담음</span><a class="btn pb-go" href="#run">분석 요청하러 가기 →</a><button type="button" class="btn ghost" id="pickClear">비우기</button>`;
   document.getElementById('pickClear').onclick = () => { store.set('aa_pick_ids', ''); renderList(); };
 }
 /* ---------- 배당 표시 · 변화 ----------

@@ -1311,3 +1311,11 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .chat .ch-opbar .tools button{font-size:11.5px;font-weight:700;border:1px solid #f3a5a5;background:#fff;border-radius:7px;padding:2px 9px;color:#b91c1c;white-space:nowrap}
 /* 예측·이득 엇갈림(박빙) 표시 (12/6) */
 .row .tag.split,.tag.split{background:#FFF3E0!important;color:#B45309!important;border:1.5px solid #F59E0B!important;font-weight:800;white-space:normal;max-width:100%}
+/* 분석 요청 담기 바 정리 (12/6): 글자 한 줄, 폰은 채팅 버튼 위에 가로로 꽉 */
+#pickbar>*{white-space:nowrap}
+#pickbar .pb-n{display:flex;align-items:baseline;gap:3px;font-weight:700}#pickbar .pb-n b{font-size:20px;color:#f5c518}
+#pickbar .pb-go{text-decoration:none;font-weight:800}
+@media(max-width:600px){
+  #pickbar{left:12px;right:12px;transform:none;bottom:calc(150px + env(safe-area-inset-bottom));border-radius:16px;padding:10px 12px;gap:8px;justify-content:space-between;font-size:14px}
+  #pickbar .btn{padding:9px 12px;font-size:14px}
+}
