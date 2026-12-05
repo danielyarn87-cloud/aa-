@@ -749,7 +749,8 @@ function kpiDetail() {
   const group = (arr, key, hit) => { const g = {}; arr.forEach(x => { const k = key(x); (g[k] = g[k] || [0, 0])[1]++; if (hit(x)) g[k][0]++; }); return Object.entries(g).sort((a, b) => b[1][1] - a[1][1]); };
   const bars = (rows, lab = k => k) => `<div class="kd-bars">${rows.map(([k, [h, n]]) => `<div class="kd-bar${n && h / n >= .5 ? ' good' : ''}"><span class="kd-k">${esc(lab(k))}</span><span class="kd-t"><i style="width:${n ? h / n * 100 : 0}%"></i></span><span class="kd-v num">${h}/${n} · ${pct(h, n)}</span></div>`).join('')}</div>`;
   /* 리그별 정렬 바꾸기 (적중률 같으면 경기 많은 쪽 먼저) */
-  const lgSort = rows => kdSort === 'rate' ? [...rows].sort((a, b) => (b[1][0] / b[1][1] - a[1][0] / a[1][1]) || (b[1][1] - a[1][1])) : rows;
+  const KD_HIDE = new Set(['프리메이라리가']);   // 12/6: 리그별 적중률에서 뺌 (사장님 요청)
+  const lgSort = rows => (rows = rows.filter(([k]) => !KD_HIDE.has(k)), kdSort === 'rate' ? [...rows].sort((a, b) => (b[1][0] / b[1][1] - a[1][0] / a[1][1]) || (b[1][1] - a[1][1])) : rows);
   const lgHead = t => `<div class="kd-hd"><h3>${t}</h3><div class="kd-sort" role="group" aria-label="리그별 정렬"><button type="button" data-kds="n" aria-pressed="${kdSort === 'n'}">경기 많은 순</button><button type="button" data-kds="rate" aria-pressed="${kdSort === 'rate'}">적중률 높은 순</button></div></div>`;
   const N = 8;
   const rows = (items, f) => `<div class="kd-rows">${(kpiAll ? items : items.slice(0, N)).map(f).join('')}</div>${items.length > N ? `<button type="button" class="btn ghost sm kd-more">${kpiAll ? '접기' : `전부 보기 (${items.length})`}</button>` : ''}`;
