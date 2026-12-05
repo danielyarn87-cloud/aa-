@@ -2288,7 +2288,7 @@ async function renderShorts() {
   const WK = S.weekly || [];
   const wkRow = (w, j) => `<li class="sh-row wk-row" id="wkrow${j}">
       <div class="sh-info"><span class="sh-meta"><span class="wk-badge">주간</span><span>${esc(w.range)}</span></span>
-        <b class="sh-teams">지난주 ${esc(w.n)}경기 · 승무패 <span class="num">${(w.h1 / Math.max(w.n, 1) * 100).toFixed(1)}%</span>${w.best ? ` · BEST DAY <span class="num">${esc(w.best.date.slice(5).replace('-', '/'))}</span>` : ''}</b>
+        <b class="sh-teams">지난주 ${esc(w.n)}경기 · 승무패 <span class="num">${(w.h1 / Math.max(w.n, 1) * 100).toFixed(1)}%</span>${w.best ? ` · BEST DAY <span class="num">${esc(w.best.date.slice(5).replace('-', '/'))}(${'일월화수목금토'[new Date(w.best.date + 'T00:00:00').getDay()]}) ${w.best.n ? (w.best.h / w.best.n * 100).toFixed(1) + '%' : ''}</span>${w.best.n ? ` <span class="small mute">${esc(w.best.h)}/${esc(w.best.n)}</span>` : ''}` : ''}</b>
         <span class="sh-st ok">만든 시각 ${esc((w.made_at || '').slice(5, 16))}${(w.carry || []).length ? ` · 결과 대기 ${w.carry.length}경기는 다음 주로` : ''}</span></div>
       <div class="sh-act">
         <button type="button" class="btn ghost" data-wplay="${j}">미리보기</button>
