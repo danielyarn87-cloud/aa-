@@ -12,12 +12,12 @@
   "away_en": "Atalanta",
   "odds": {
     "line": 3.5,
-    "home": 1.98,
-    "best_home": 2.07,
-    "draw": 3.85,
-    "best_draw": 4.05,
-    "away": 3.4,
-    "best_away": 3.7,
+    "home": 1.99,
+    "best_home": 2.1,
+    "draw": 3.86,
+    "best_draw": 4.1,
+    "away": 3.38,
+    "best_away": 3.6,
     "over": 2.2,
     "best_over": 2.3,
     "under": 1.65,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.669,
-    "away_goals": 1.415
+    "home_goals": 1.684,
+    "away_goals": 1.414
   },
   "stats": {
     "basis": "venue",
@@ -47,7 +47,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.023,
+      "xg_for": 2.028,
       "xg_against": 1.005,
       "raw_goals_for": 2.2,
       "raw_goals_against": 0.8,
@@ -58,7 +58,7 @@
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.338,
-      "xg_against": 1.69,
+      "xg_against": 1.695,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.7,
       "played": 6,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.88,

@@ -12,24 +12,24 @@
   "away_en": "Galatasaray",
   "odds": {
     "line": 3.5,
-    "home": 2.5,
+    "home": 2.49,
     "best_home": 2.63,
-    "draw": 3.67,
-    "best_draw": 3.88,
+    "draw": 3.68,
+    "best_draw": 3.9,
     "away": 2.58,
     "best_away": 2.75,
     "over": 2.23,
     "best_over": 2.34,
-    "under": 1.63,
+    "under": 1.64,
     "best_under": 1.7,
     "totals": {
       "3.5": {
         "over": 2.23,
-        "under": 1.63
+        "under": 1.64
       },
       "2.5": {
         "over": 1.52,
-        "under": 2.55
+        "under": 2.56
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
@@ -87,8 +87,8 @@
   "table": "AEK 아테네 31위 3점 (1승0무4패, 득실 -7) / 갈라타사라이 14위 9점 (3승0무2패, 득실 +0)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-03 Cup",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-06 Super League 1",
+    "home_days_rest": 3,
     "away_prev": "2026-12-05 Süper Lig",
     "away_days_rest": 4
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.49,

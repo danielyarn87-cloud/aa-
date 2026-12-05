@@ -1,0 +1,119 @@
+{
+  "id": "AF-1558706",
+  "sport": "soccer",
+  "league": "벨기에 프로리그 Regular Season - 14",
+  "league_id": 144,
+  "league_name": "벨기에 프로리그",
+  "kickoff": "2026-12-13 04:45 KST",
+  "kickoff_iso": "2026-12-13T04:45:00+09:00",
+  "home": "쥘테 바레험",
+  "away": "스탕다르 리에주",
+  "home_en": "Zulte Waregem",
+  "away_en": "Standard Liege",
+  "odds": {
+    "line": 2.5,
+    "home": 2.31,
+    "best_home": 2.58,
+    "draw": 3.2,
+    "best_draw": 3.61,
+    "away": 2.48,
+    "best_away": 2.8,
+    "over": 1.67,
+    "best_over": 1.78,
+    "under": 2.12,
+    "best_under": 2.26,
+    "totals": {
+      "2.5": {
+        "over": 1.67,
+        "under": 2.12
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
+    "event_id": "23af5162e573cc8ef3b0329d416d542c",
+    "sport": "soccer_belgium_first_div"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.795,
+    "away_goals": 1.333
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.732,
+      "xg_against": 1.578,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.7,
+      "played": 6,
+      "record": "2승 1무 3패",
+      "form": "LLLDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.644,
+      "xg_against": 2.065,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 2.2,
+      "played": 6,
+      "record": "2승 1무 3패",
+      "form": "LDWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Elindus Arena",
+  "source_ids": {
+    "api_football_fixture": 1558706,
+    "home_team": 600,
+    "away_team": 733,
+    "league": 144,
+    "season": 2026
+  },
+  "table": "쥘테 바레험 10위 15점 (4승3무6패, 득실 -6) / 스탕다르 리에주 6위 21점 (6승3무4패, 득실 +5)",
+  "head_to_head": [
+    "2026-03-08 쥘테 바레험 0-1 스탕다르 리에주",
+    "2025-11-21 스탕다르 리에주 0-0 쥘테 바레험",
+    "2023-03-18 스탕다르 리에주 2-2 쥘테 바레험",
+    "2022-10-29 쥘테 바레험 0-3 스탕다르 리에주",
+    "2021-12-26 스탕다르 리에주 0-1 쥘테 바레험"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Cup",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-06 Cup",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:06 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.31,
+    "draw": 3.2,
+    "away": 2.48,
+    "over": 1.67,
+    "under": 2.12,
+    "totals": {
+      "2.5": {
+        "over": 1.67,
+        "under": 2.12
+      }
+    },
+    "event_id": "23af5162e573cc8ef3b0329d416d542c",
+    "sport": "soccer_belgium_first_div",
+    "at": "2026-12-06 06:06 KST"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "AF-1563333",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 21",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-13 00:00 KST",
+  "kickoff_iso": "2026-12-13T00:00:00+09:00",
+  "home": "웨스트햄",
+  "away": "브리스틀 시티",
+  "home_en": "West Ham",
+  "away_en": "Bristol City",
+  "odds": {
+    "line": 2.5,
+    "home": 1.38,
+    "best_home": 1.54,
+    "draw": 4.13,
+    "best_draw": 4.8,
+    "away": 5.47,
+    "best_away": 6.45,
+    "over": 1.55,
+    "best_over": 1.57,
+    "under": 2.22,
+    "best_under": 2.25,
+    "totals": {
+      "2.5": {
+        "over": 1.55,
+        "under": 2.22
+      },
+      "3.5": {
+        "over": 2.31,
+        "under": 1.57
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 4곳 북메이커)",
+    "event_id": "84c43a2160635de73e52a0f3e7c9a456",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.599,
+    "away_goals": 1.23
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.05,
+      "xg_against": 1.282,
+      "raw_goals_for": 2.2,
+      "raw_goals_against": 1.3,
+      "played": 9,
+      "record": "4승 2무 3패",
+      "form": "LDLWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.282,
+      "xg_against": 1.6,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 1.6,
+      "played": 9,
+      "record": "3승 3무 3패",
+      "form": "LLLDL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "London Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563333,
+    "home_team": 48,
+    "away_team": 56,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "웨스트햄 9위 28점 (7승7무5패, 득실 +14) / 브리스틀 시티 17위 19점 (5승4무9패, 득실 -11)",
+  "head_to_head": [
+    "2024-01-16 브리스틀 시티 1-0 웨스트햄",
+    "2024-01-07 웨스트햄 1-1 브리스틀 시티",
+    "2015-01-25 브리스틀 시티 0-1 웨스트햄",
+    "2012-04-17 브리스틀 시티 1-1 웨스트햄",
+    "2011-11-01 웨스트햄 0-0 브리스틀 시티"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 Championship",
+    "home_days_rest": 7,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.38,
+    "draw": 4.13,
+    "away": 5.47,
+    "over": 1.55,
+    "under": 2.22,
+    "totals": {
+      "2.5": {
+        "over": 1.55,
+        "under": 2.22
+      },
+      "3.5": {
+        "over": 2.31,
+        "under": 1.57
+      }
+    },
+    "event_id": "84c43a2160635de73e52a0f3e7c9a456",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-06 06:05 KST"
+  }
+}

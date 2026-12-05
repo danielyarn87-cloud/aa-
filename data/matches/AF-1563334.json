@@ -1,0 +1,119 @@
+{
+  "id": "AF-1563334",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 21",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-13 00:00 KST",
+  "kickoff_iso": "2026-12-13T00:00:00+09:00",
+  "home": "울버햄프턴",
+  "away": "밀월",
+  "home_en": "Wolves",
+  "away_en": "Millwall",
+  "odds": {
+    "line": 2.5,
+    "home": 1.43,
+    "best_home": 1.56,
+    "draw": 3.87,
+    "best_draw": 4.4,
+    "away": 5.1,
+    "best_away": 6.1,
+    "over": 1.62,
+    "best_over": 1.64,
+    "under": 2.15,
+    "best_under": 2.19,
+    "totals": {
+      "2.5": {
+        "over": 1.62,
+        "under": 2.15
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 6곳 북메이커)",
+    "event_id": "6fb96e16be971464e556f512e0941572",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.599,
+    "away_goals": 1.23
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.9,
+      "xg_against": 0.982,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 0.9,
+      "played": 9,
+      "record": "6승 2무 1패",
+      "form": "WDWWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.057,
+      "xg_against": 2.05,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 2.2,
+      "played": 9,
+      "record": "2승 1무 6패",
+      "form": "LLLLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Molineux Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563334,
+    "home_team": 39,
+    "away_team": 58,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "울버햄프턴 2위 35점 (10승5무3패, 득실 +12) / 밀월 18위 18점 (5승3무10패, 득실 -7)",
+  "head_to_head": [
+    "2017-12-26 밀월 2-2 울버햄프턴",
+    "2017-09-09 울버햄프턴 1-0 밀월",
+    "2015-05-02 울버햄프턴 4-2 밀월",
+    "2014-10-18 밀월 3-3 울버햄프턴",
+    "2013-03-05 밀월 0-2 울버햄프턴"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 14,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.43,
+    "draw": 3.87,
+    "away": 5.1,
+    "over": 1.62,
+    "under": 2.15,
+    "totals": {
+      "2.5": {
+        "over": 1.62,
+        "under": 2.15
+      }
+    },
+    "event_id": "6fb96e16be971464e556f512e0941572",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-06 06:05 KST"
+  }
+}

@@ -12,9 +12,9 @@
   "away_en": "Bodo/Glimt",
   "odds": {
     "line": 3.5,
-    "home": 2.2,
+    "home": 2.19,
     "best_home": 2.33,
-    "draw": 3.84,
+    "draw": 3.85,
     "best_draw": 4.1,
     "away": 2.9,
     "best_away": 3.1,
@@ -87,16 +87,16 @@
   "table": "랑스 34위 3점 (1승0무4패, 득실 -14) / 보되/글림트 20위 7점 (2승1무2패, 득실 -4)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-29 Ligue 1",
-    "home_days_rest": 11,
-    "away_prev": "2026-11-29 Eliteserien",
-    "away_days_rest": 11
+    "home_prev": "2026-12-06 Ligue 1",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-06 Eliteserien",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.2,

@@ -12,19 +12,19 @@
   "away_en": "Lyon",
   "odds": {
     "line": 2.5,
-    "home": 3.72,
+    "home": 3.73,
     "best_home": 3.95,
-    "draw": 3.61,
+    "draw": 3.6,
     "best_draw": 3.8,
     "away": 1.94,
-    "best_away": 2.04,
-    "over": 1.82,
+    "best_away": 2.06,
+    "over": 1.83,
     "best_over": 1.92,
     "under": 1.96,
     "best_under": 2.02,
     "totals": {
       "2.5": {
-        "over": 1.82,
+        "over": 1.83,
         "under": 1.96
       }
     },
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.639,
-    "away_goals": 1.37
+    "home_goals": 1.618,
+    "away_goals": 1.373
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.413,
-      "xg_against": 1.79,
+      "xg_for": 1.406,
+      "xg_against": 1.791,
       "raw_goals_for": 1.3,
       "raw_goals_against": 2.0,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.923,
-      "xg_against": 1.213,
+      "xg_for": 0.924,
+      "xg_against": 1.206,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -94,7 +94,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "트루아 15위 11점 (3승2무7패, 득실 -11) / 리옹 7위 20점 (6승2무4패, 득실 +5)",
+  "table": "트루아 16위 11점 (3승2무7패, 득실 -11) / 리옹 7위 20점 (6승2무4패, 득실 +5)",
   "head_to_head": [
     "2023-02-04 트루아 1-3 리옹",
     "2022-08-19 리옹 4-1 트루아",
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.9,

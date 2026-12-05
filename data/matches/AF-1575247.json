@@ -12,20 +12,20 @@
   "away_en": "VfB Stuttgart",
   "odds": {
     "line": 3.5,
-    "home": 3.57,
+    "home": 3.58,
     "best_home": 3.85,
-    "draw": 4.27,
-    "best_draw": 4.6,
+    "draw": 4.28,
+    "best_draw": 4.5,
     "away": 1.83,
-    "best_away": 1.92,
-    "over": 1.88,
-    "best_over": 2.02,
-    "under": 1.92,
+    "best_away": 1.94,
+    "over": 1.87,
+    "best_over": 1.98,
+    "under": 1.93,
     "best_under": 2.0,
     "totals": {
       "3.5": {
-        "over": 1.88,
-        "under": 1.92
+        "over": 1.87,
+        "under": 1.93
       },
       "2.5": {
         "over": 1.35,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.111,
-    "away_goals": 1.354
+    "home_goals": 2.075,
+    "away_goals": 1.34
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.292,
-      "xg_against": 1.633,
+      "xg_for": 2.278,
+      "xg_against": 1.627,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.8,
       "played": 5,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.318,
-      "xg_against": 1.837,
+      "xg_for": 1.313,
+      "xg_against": 1.825,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.7,
       "played": 6,
@@ -92,7 +92,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "엘버스베르크 13위 13점 (4승1무6패, 득실 -7) / 슈투트가르트 9위 14점 (4승2무5패, 득실 +0)",
+  "table": "엘버스베르크 15위 13점 (4승1무6패, 득실 -7) / 슈투트가르트 11위 14점 (4승2무5패, 득실 +0)",
   "head_to_head": [
     "2025-10-09 슈투트가르트 2-0 엘버스베르크",
     "2024-03-21 슈투트가르트 None-None 엘버스베르크"
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.58,

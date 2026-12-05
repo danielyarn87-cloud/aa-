@@ -12,7 +12,7 @@
   "away_en": "Atletico Madrid",
   "odds": {
     "line": 3.5,
-    "home": 3.37,
+    "home": 3.35,
     "best_home": 3.57,
     "draw": 4.06,
     "best_draw": 4.3,
@@ -93,8 +93,8 @@
     "2016-02-24 PSV 에인트호번 0-0 아틀레티코 마드리드"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Eredivisie",
-    "home_days_rest": 11,
+    "home_prev": "2026-12-06 Eredivisie",
+    "home_days_rest": 4,
     "away_prev": "2026-12-03 La Liga",
     "away_days_rest": 6
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.34,

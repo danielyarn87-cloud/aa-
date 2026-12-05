@@ -12,31 +12,31 @@
   "away_en": "Manchester City",
   "odds": {
     "line": 4.5,
-    "home": 1.82,
-    "best_home": 1.91,
-    "draw": 4.51,
+    "home": 1.87,
+    "best_home": 1.97,
+    "draw": 4.53,
     "best_draw": 4.9,
-    "away": 3.48,
-    "best_away": 3.75,
-    "over": 2.29,
+    "away": 3.3,
+    "best_away": 3.6,
+    "over": 2.25,
     "best_over": 2.38,
-    "under": 1.61,
+    "under": 1.63,
     "best_under": 1.68,
     "totals": {
       "4.5": {
-        "over": 2.29,
-        "under": 1.61
+        "over": 2.25,
+        "under": 1.63
       },
       "3.5": {
-        "over": 1.59,
-        "under": 2.26
+        "over": 1.6,
+        "under": 2.29
       },
       "2.5": {
         "over": 1.23,
-        "under": 4.31
+        "under": 4.22
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 6곳 북메이커)",
     "event_id": "2f13c5da1a2d2a94e4ceb59feca66992",
     "sport": "soccer_uefa_champs_league"
   },
@@ -97,16 +97,16 @@
     "2015-03-18 바르셀로나 1-0 맨체스터 시티"
   ],
   "schedule": {
-    "home_prev": "2026-12-03 La Liga",
-    "home_days_rest": 5,
-    "away_prev": "2026-12-03 Premier League",
-    "away_days_rest": 6
+    "home_prev": "2026-12-06 La Liga",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-06 Premier League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.72,

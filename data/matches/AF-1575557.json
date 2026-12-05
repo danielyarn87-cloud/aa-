@@ -12,19 +12,19 @@
   "away_en": "GIL Vicente",
   "odds": {
     "line": 2.5,
-    "home": 2.78,
-    "best_home": 3.0,
-    "draw": 3.17,
-    "best_draw": 3.32,
-    "away": 2.44,
-    "best_away": 2.58,
-    "over": 2.03,
-    "best_over": 2.08,
+    "home": 2.81,
+    "best_home": 3.05,
+    "draw": 3.18,
+    "best_draw": 3.4,
+    "away": 2.43,
+    "best_away": 2.56,
+    "over": 2.04,
+    "best_over": 2.12,
     "under": 1.72,
-    "best_under": 1.82,
+    "best_under": 1.84,
     "totals": {
       "2.5": {
-        "over": 2.03,
+        "over": 2.04,
         "under": 1.72
       }
     },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:05 KST",
+  "collected_at": "2026-12-06 06:06 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.48,

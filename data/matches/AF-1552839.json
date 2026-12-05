@@ -12,34 +12,34 @@
   "away_en": "Nice",
   "odds": {
     "line": 3.5,
-    "home": 1.94,
-    "best_home": 2.08,
-    "draw": 3.85,
-    "best_draw": 4.1,
-    "away": 3.51,
-    "best_away": 3.85,
-    "over": 2.3,
-    "best_over": 2.4,
-    "under": 1.59,
-    "best_under": 1.68,
+    "home": 1.96,
+    "best_home": 2.1,
+    "draw": 3.84,
+    "best_draw": 4.04,
+    "away": 3.47,
+    "best_away": 3.75,
+    "over": 2.25,
+    "best_over": 2.34,
+    "under": 1.64,
+    "best_under": 1.7,
     "totals": {
       "3.5": {
-        "over": 2.3,
-        "under": 1.59
+        "over": 2.25,
+        "under": 1.64
       },
       "2.5": {
-        "over": 1.51,
-        "under": 2.54
+        "over": 1.52,
+        "under": 2.44
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 5곳 북메이커)",
     "event_id": "2c07c0c3ca22cd045e140f4054b91323",
     "sport": "soccer_france_ligue_one"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.639,
-    "away_goals": 1.37
+    "home_goals": 1.618,
+    "away_goals": 1.373
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.213,
-      "xg_against": 1.657,
+      "xg_for": 2.206,
+      "xg_against": 1.658,
       "raw_goals_for": 2.5,
       "raw_goals_against": 1.8,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.139,
-      "xg_against": 1.49,
+      "xg_for": 1.14,
+      "xg_against": 1.482,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.4,
       "played": 5,
@@ -94,7 +94,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "마르세유 3위 21점 (7승0무5패, 득실 +9) / 니스 6위 20점 (6승2무4패, 득실 +5)",
+  "table": "마르세유 4위 21점 (7승0무5패, 득실 +9) / 니스 6위 20점 (6승2무4패, 득실 +5)",
   "head_to_head": [
     "2026-07-25 마르세유 0-3 니스",
     "2026-04-26 마르세유 1-1 니스",
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.9,

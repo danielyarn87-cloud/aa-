@@ -14,28 +14,28 @@
     "line": 2.5,
     "home": 2.22,
     "best_home": 2.38,
-    "draw": 3.49,
+    "draw": 3.47,
     "best_draw": 3.72,
-    "away": 3.01,
+    "away": 3.02,
     "best_away": 3.19,
-    "over": 1.77,
+    "over": 1.76,
     "best_over": 1.83,
     "under": 2.04,
     "best_under": 2.17,
     "totals": {
       "2.5": {
-        "over": 1.77,
+        "over": 1.76,
         "under": 2.04
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
     "event_id": "dd58d91fd38ea068041fc37be366c5eb",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.111,
-    "away_goals": 1.354
+    "home_goals": 2.075,
+    "away_goals": 1.34
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.542,
-      "xg_against": 1.383,
+      "xg_for": 1.528,
+      "xg_against": 1.377,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.4,
       "played": 5,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.118,
-      "xg_against": 2.504,
+      "xg_for": 1.113,
+      "xg_against": 2.492,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.7,
       "played": 6,
@@ -80,7 +80,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "함부르크 14위 13점 (4승1무6패, 득실 -14) / 샬케 16위 7점 (1승4무6패, 득실 -13)",
+  "table": "함부르크 10위 16점 (5승1무6패, 득실 -13) / 샬케 16위 7점 (1승4무6패, 득실 -13)",
   "head_to_head": [
     "2025-04-19 샬케 2-2 함부르크",
     "2024-11-23 함부르크 2-2 샬케",
@@ -89,8 +89,8 @@
     "2021-12-18 함부르크 1-1 샬케"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 Bundesliga",
-    "home_days_rest": 13,
+    "home_prev": "2026-12-05 Bundesliga",
+    "home_days_rest": 6,
     "away_prev": "2026-11-28 Bundesliga",
     "away_days_rest": 13
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.22,

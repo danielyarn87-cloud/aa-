@@ -12,56 +12,58 @@
   "away_en": "FC Augsburg",
   "odds": {
     "line": 3.5,
-    "home": 1.41,
+    "home": 1.42,
     "best_home": 1.48,
-    "draw": 5.01,
+    "draw": 5.06,
     "best_draw": 5.5,
-    "away": 5.9,
+    "away": 5.95,
     "best_away": 6.75,
     "over": 1.82,
     "best_over": 1.9,
-    "under": 1.96,
+    "under": 1.95,
     "best_under": 2.05,
     "totals": {
       "3.5": {
         "over": 1.82,
-        "under": 1.96
+        "under": 1.95
       },
       "2.5": {
         "over": 1.33,
         "under": 3.28
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "d8cb57580af2597eaa8fff65dce6c22f",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.111,
-    "away_goals": 1.354
+    "home_goals": 2.075,
+    "away_goals": 1.34
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.926,
-      "xg_against": 1.007,
-      "raw_goals_for": 1.833,
-      "raw_goals_against": 0.833,
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.892,
+      "xg_against": 0.98,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 0.8,
       "played": 6,
-      "record": "4승 1무 1패"
+      "record": "4승 1무 1패",
+      "form": "WDWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.383,
-      "xg_against": 2.417,
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.377,
+      "xg_against": 2.403,
       "raw_goals_for": 3.0,
       "raw_goals_against": 2.6,
       "played": 5,
-      "record": "2승 0무 3패"
+      "record": "2승 0무 3패",
+      "form": "DLLWW"
     }
   },
   "lineup": {
@@ -70,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Signal Iduna Park",
   "source_ids": {
     "api_football_fixture": 1575250,
@@ -82,12 +84,25 @@
     "league": 78,
     "season": 2026
   },
-  "table": "도르트문트 1위 24점 (7승3무1패, 득실 +9) / 아우크스부르크 8위 15점 (4승3무4패, 득실 +6)",
+  "table": "도르트문트 4위 24점 (7승3무1패, 득실 +9) / 아우크스부르크 8위 18점 (5승3무4패, 득실 +8)",
+  "head_to_head": [
+    "2026-03-14 도르트문트 2-0 아우크스부르크",
+    "2025-10-31 아우크스부르크 0-1 도르트문트",
+    "2025-03-08 도르트문트 0-1 아우크스부르크",
+    "2024-10-26 아우크스부르크 2-1 도르트문트",
+    "2024-05-04 도르트문트 5-1 아우크스부르크"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-03 DFB Pokal",
+    "home_days_rest": 9,
+    "away_prev": "2026-12-05 Bundesliga",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.41,

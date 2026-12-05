@@ -1,0 +1,119 @@
+{
+  "id": "AF-1563323",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 21",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-13 00:00 KST",
+  "kickoff_iso": "2026-12-13T00:00:00+09:00",
+  "home": "블랙번",
+  "away": "더비",
+  "home_en": "Blackburn",
+  "away_en": "Derby",
+  "odds": {
+    "line": 2.5,
+    "home": 1.9,
+    "best_home": 2.15,
+    "draw": 3.13,
+    "best_draw": 3.6,
+    "away": 3.17,
+    "best_away": 3.95,
+    "over": 1.89,
+    "best_over": 1.93,
+    "under": 1.8,
+    "best_under": 1.87,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.8
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 6곳 북메이커)",
+    "event_id": "60f451039cddfb79a57c480b1f9b4d06",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.599,
+    "away_goals": 1.23
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.675,
+      "xg_against": 1.133,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.1,
+      "played": 9,
+      "record": "6승 0무 3패",
+      "form": "LWDWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.908,
+      "xg_against": 2.05,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 2.2,
+      "played": 9,
+      "record": "1승 2무 6패",
+      "form": "LWLLD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Ewood Park",
+  "source_ids": {
+    "api_football_fixture": 1563323,
+    "home_team": 67,
+    "away_team": 69,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "블랙번 11위 28점 (8승4무6패, 득실 +1) / 더비 24위 11점 (2승5무11패, 득실 -21)",
+  "head_to_head": [
+    "2026-02-28 더비 3-1 블랙번",
+    "2025-11-08 블랙번 1-2 더비",
+    "2025-03-08 더비 2-1 블랙번",
+    "2024-08-09 블랙번 4-2 더비",
+    "2022-03-15 블랙번 3-1 더비"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Championship",
+    "home_days_rest": 14,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.9,
+    "draw": 3.13,
+    "away": 3.17,
+    "over": 1.89,
+    "under": 1.8,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.8
+      }
+    },
+    "event_id": "60f451039cddfb79a57c480b1f9b4d06",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-06 06:05 KST"
+  }
+}

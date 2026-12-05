@@ -1,0 +1,119 @@
+{
+  "id": "AF-1552848",
+  "sport": "soccer",
+  "league": "리그1 Regular Season - 14",
+  "league_id": 61,
+  "league_name": "리그1",
+  "kickoff": "2026-12-13 04:45 KST",
+  "kickoff_iso": "2026-12-13T04:45:00+09:00",
+  "home": "브레스트",
+  "away": "트루아",
+  "home_en": "Stade Brestois 29",
+  "away_en": "Estac Troyes",
+  "odds": {
+    "line": 2.5,
+    "home": 1.8,
+    "best_home": 1.9,
+    "draw": 3.65,
+    "best_draw": 3.85,
+    "away": 4.13,
+    "best_away": 4.4,
+    "over": 1.82,
+    "best_over": 1.91,
+    "under": 1.96,
+    "best_under": 2.03,
+    "totals": {
+      "2.5": {
+        "over": 1.82,
+        "under": 1.96
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
+    "event_id": "a8e014bd2e0d084e5f8aacd32f7e046f",
+    "sport": "soccer_france_ligue_one"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.618,
+    "away_goals": 1.373
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.739,
+      "xg_against": 1.124,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 1.0,
+      "played": 6,
+      "record": "3승 1무 2패",
+      "form": "LWWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.791,
+      "xg_against": 1.673,
+      "raw_goals_for": 0.5,
+      "raw_goals_against": 1.7,
+      "played": 6,
+      "record": "1승 1무 4패",
+      "form": "DWLWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stade Francis-Le-Blé",
+  "source_ids": {
+    "api_football_fixture": 1552848,
+    "home_team": 106,
+    "away_team": 110,
+    "league": 61,
+    "season": 2026
+  },
+  "table": "브레스트 5위 21점 (6승3무3패, 득실 +8) / 트루아 16위 11점 (3승2무7패, 득실 -11)",
+  "head_to_head": [
+    "2025-02-04 트루아 1-2 브레스트",
+    "2023-03-19 트루아 2-2 브레스트",
+    "2022-11-13 브레스트 2-1 트루아",
+    "2022-02-13 브레스트 5-1 트루아",
+    "2021-12-22 트루아 1-1 브레스트"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-28 Ligue 1",
+    "home_days_rest": 15,
+    "away_prev": "2026-11-29 Ligue 1",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.8,
+    "draw": 3.65,
+    "away": 4.13,
+    "over": 1.82,
+    "under": 1.96,
+    "totals": {
+      "2.5": {
+        "over": 1.82,
+        "under": 1.96
+      }
+    },
+    "event_id": "a8e014bd2e0d084e5f8aacd32f7e046f",
+    "sport": "soccer_france_ligue_one",
+    "at": "2026-12-06 06:05 KST"
+  }
+}

@@ -14,18 +14,18 @@
     "line": 2.5,
     "home": 1.42,
     "best_home": 1.48,
-    "draw": 4.58,
-    "best_draw": 4.83,
-    "away": 7.35,
+    "draw": 4.6,
+    "best_draw": 4.9,
+    "away": 7.4,
     "best_away": 8.5,
-    "over": 1.77,
-    "best_over": 1.87,
-    "under": 2.03,
+    "over": 1.78,
+    "best_over": 1.88,
+    "under": 2.04,
     "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.77,
-        "under": 2.03
+        "over": 1.78,
+        "under": 2.04
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 16곳 북메이커)",
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.669,
-    "away_goals": 1.415
+    "home_goals": 1.684,
+    "away_goals": 1.414
   },
   "stats": {
     "basis": "venue",
@@ -43,7 +43,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.756,
+      "xg_for": 1.761,
       "xg_against": 0.938,
       "raw_goals_for": 1.8,
       "raw_goals_against": 0.7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.472,
-      "xg_against": 1.89,
+      "xg_for": 1.471,
+      "xg_against": 1.895,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.0,
       "played": 6,
@@ -99,7 +99,7 @@
     "league": 135,
     "season": 2026
   },
-  "table": "유벤투스 7위 21점 (6승3무4패, 득실 +4) / 우디네세 17위 9점 (2승3무8패, 득실 -12)",
+  "table": "유벤투스 8위 21점 (6승3무4패, 득실 +4) / 우디네세 17위 9점 (2승3무8패, 득실 -12)",
   "head_to_head": [
     "2026-03-14 우디네세 0-1 유벤투스",
     "2025-12-02 유벤투스 2-0 우디네세",
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.4,

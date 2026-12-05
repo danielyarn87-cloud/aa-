@@ -12,19 +12,19 @@
   "away_en": "Arsenal",
   "odds": {
     "line": 2.5,
-    "home": 3.88,
-    "best_home": 4.2,
-    "draw": 3.48,
+    "home": 3.92,
+    "best_home": 4.3,
+    "draw": 3.49,
     "best_draw": 3.65,
-    "away": 1.96,
-    "best_away": 2.08,
-    "over": 1.89,
-    "best_over": 1.98,
+    "away": 1.95,
+    "best_away": 2.07,
+    "over": 1.88,
+    "best_over": 2.0,
     "under": 1.92,
-    "best_under": 2.02,
+    "best_under": 2.03,
     "totals": {
       "2.5": {
-        "over": 1.89,
+        "over": 1.88,
         "under": 1.92
       }
     },
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.562,
-    "away_goals": 1.192
+    "home_goals": 1.574,
+    "away_goals": 1.191
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.449,
-      "xg_against": 1.058,
+      "xg_for": 1.452,
+      "xg_against": 1.057,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.128,
-      "xg_against": 1.099,
+      "xg_for": 1.127,
+      "xg_against": 1.102,
       "raw_goals_for": 1.1,
       "raw_goals_against": 0.9,
       "played": 7,
@@ -89,7 +89,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "토트넘 8위 19점 (5승4무4패, 득실 +3) / 아스널 1위 30점 (9승3무1패, 득실 +10)",
+  "table": "토트넘 10위 19점 (5승4무4패, 득실 +3) / 아스널 1위 30점 (9승3무1패, 득실 +10)",
   "head_to_head": [
     "2026-02-22 토트넘 1-4 아스널",
     "2025-11-23 아스널 4-1 토트넘",
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.49,

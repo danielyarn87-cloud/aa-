@@ -1,0 +1,122 @@
+{
+  "id": "AF-1557514",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 15",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-13 00:00 KST",
+  "kickoff_iso": "2026-12-13T00:00:00+09:00",
+  "home": "리버풀",
+  "away": "리즈",
+  "home_en": "Liverpool",
+  "away_en": "Leeds",
+  "odds": {
+    "line": 2.5,
+    "home": 1.77,
+    "best_home": 1.88,
+    "draw": 3.81,
+    "best_draw": 4.0,
+    "away": 4.24,
+    "best_away": 4.75,
+    "over": 1.7,
+    "best_over": 1.81,
+    "under": 2.13,
+    "best_under": 2.17,
+    "totals": {
+      "2.5": {
+        "over": 1.7,
+        "under": 2.13
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
+    "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.574,
+    "away_goals": 1.191
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.452,
+      "xg_against": 1.057,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.0,
+      "played": 7,
+      "record": "3승 2무 2패",
+      "form": "LWWDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.057,
+      "xg_against": 1.242,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.1,
+      "played": 7,
+      "record": "2승 2무 3패",
+      "form": "WWWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "G. Leoni (Jumpers Knee)",
+      "C. Bradley (Jumpers Knee)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Anfield",
+  "source_ids": {
+    "api_football_fixture": 1557514,
+    "home_team": 40,
+    "away_team": 63,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "리버풀 3위 25점 (7승4무3패, 득실 +6) / 리즈 5위 23점 (6승5무3패, 득실 +7)",
+  "head_to_head": [
+    "2026-08-02 리버풀 2-4 리즈",
+    "2026-01-01 리버풀 0-0 리즈",
+    "2025-12-06 리즈 3-3 리버풀",
+    "2023-04-17 리즈 1-6 리버풀",
+    "2022-10-29 리버풀 1-2 리즈"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-06 Premier League",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.77,
+    "draw": 3.81,
+    "away": 4.24,
+    "over": 1.7,
+    "under": 2.13,
+    "totals": {
+      "2.5": {
+        "over": 1.7,
+        "under": 2.13
+      }
+    },
+    "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "sport": "soccer_epl",
+    "at": "2026-12-06 06:04 KST"
+  }
+}

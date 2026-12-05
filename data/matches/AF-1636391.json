@@ -12,11 +12,11 @@
   "away_en": "SC Braga",
   "odds": {
     "line": 2.5,
-    "home": 3.69,
-    "best_home": 3.94,
-    "draw": 3.61,
-    "best_draw": 3.86,
-    "away": 1.89,
+    "home": 3.71,
+    "best_home": 3.95,
+    "draw": 3.6,
+    "best_draw": 3.79,
+    "away": 1.88,
     "best_away": 1.98,
     "over": 1.7,
     "best_over": 1.75,
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.79,

@@ -1,0 +1,119 @@
+{
+  "id": "AF-1563328",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 21",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-13 00:00 KST",
+  "kickoff_iso": "2026-12-13T00:00:00+09:00",
+  "home": "포츠머스",
+  "away": "버밍엄",
+  "home_en": "Portsmouth",
+  "away_en": "Birmingham",
+  "odds": {
+    "line": 2.5,
+    "home": 2.73,
+    "best_home": 3.05,
+    "draw": 3.07,
+    "best_draw": 3.44,
+    "away": 2.11,
+    "best_away": 2.48,
+    "over": 1.92,
+    "best_over": 1.96,
+    "under": 1.78,
+    "best_under": 1.87,
+    "totals": {
+      "2.5": {
+        "over": 1.92,
+        "under": 1.78
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 6곳 북메이커)",
+    "event_id": "0d60c6ac43379c1c70560c09bf60c69b",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.599,
+    "away_goals": 1.23
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.675,
+      "xg_against": 1.357,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.4,
+      "played": 9,
+      "record": "5승 1무 3패",
+      "form": "WLDWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.207,
+      "xg_against": 1.0,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 0.8,
+      "played": 9,
+      "record": "5승 1무 3패",
+      "form": "WWLWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Fratton Park",
+  "source_ids": {
+    "api_football_fixture": 1563328,
+    "home_team": 1355,
+    "away_team": 54,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "포츠머스 13위 26점 (7승5무6패, 득실 +2) / 버밍엄 5위 32점 (9승5무4패, 득실 +13)",
+  "head_to_head": [
+    "2026-05-02 포츠머스 1-1 버밍엄",
+    "2025-11-01 버밍엄 4-0 포츠머스",
+    "2019-08-06 포츠머스 3-0 버밍엄",
+    "2012-03-20 포츠머스 4-1 버밍엄",
+    "2012-02-07 버밍엄 1-0 포츠머스"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Championship",
+    "home_days_rest": 14,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.73,
+    "draw": 3.07,
+    "away": 2.11,
+    "over": 1.92,
+    "under": 1.78,
+    "totals": {
+      "2.5": {
+        "over": 1.92,
+        "under": 1.78
+      }
+    },
+    "event_id": "0d60c6ac43379c1c70560c09bf60c69b",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-06 06:05 KST"
+  }
+}

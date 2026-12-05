@@ -1,0 +1,127 @@
+{
+  "id": "AF-1552258",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 16",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-13 00:30 KST",
+  "kickoff_iso": "2026-12-13T00:30:00+09:00",
+  "home": "위트레흐트",
+  "away": "포르튀나 시타르트",
+  "home_en": "Utrecht",
+  "away_en": "Fortuna Sittard",
+  "odds": {
+    "line": 3.5,
+    "home": 1.79,
+    "best_home": 1.91,
+    "draw": 3.8,
+    "best_draw": 4.25,
+    "away": 3.69,
+    "best_away": 4.25,
+    "over": 2.27,
+    "best_over": 2.33,
+    "under": 1.57,
+    "best_under": 1.66,
+    "totals": {
+      "3.5": {
+        "over": 2.27,
+        "under": 1.57
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.5
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 6곳 북메이커)",
+    "event_id": "934a2ba8a412b331d1802edeeda65293",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.795,
+    "away_goals": 2.016
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.868,
+      "xg_against": 2.705,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 3.0,
+      "played": 7,
+      "record": "1승 2무 4패",
+      "form": "DLLLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.935,
+      "xg_against": 1.448,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 1.3,
+      "played": 7,
+      "record": "4승 3무 0패",
+      "form": "WDDWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadion Galgenwaard",
+  "source_ids": {
+    "api_football_fixture": 1552258,
+    "home_team": 207,
+    "away_team": 205,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "위트레흐트 13위 15점 (4승3무7패, 득실 -13) / 포르튀나 시타르트 7위 23점 (6승5무3패, 득실 +0)",
+  "head_to_head": [
+    "2026-05-17 위트레흐트 2-0 포르튀나 시타르트",
+    "2025-09-20 포르튀나 시타르트 1-0 위트레흐트",
+    "2025-05-18 포르튀나 시타르트 0-0 위트레흐트",
+    "2024-12-22 위트레흐트 2-5 포르튀나 시타르트",
+    "2024-02-11 위트레흐트 4-0 포르튀나 시타르트"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-04 KNVB Beker",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-03 KNVB Beker",
+    "away_days_rest": 9
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.79,
+    "draw": 3.8,
+    "away": 3.69,
+    "over": 2.27,
+    "under": 1.57,
+    "totals": {
+      "3.5": {
+        "over": 2.27,
+        "under": 1.57
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.5
+      }
+    },
+    "event_id": "934a2ba8a412b331d1802edeeda65293",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-12-06 06:05 KST"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "AF-1552259",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 16",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-13 22:30 KST",
+  "kickoff_iso": "2026-12-13T22:30:00+09:00",
+  "home": "빌럼 2세",
+  "away": "ADO 덴하흐",
+  "home_en": "Willem II",
+  "away_en": "ADO Den Haag",
+  "odds": {
+    "line": 2.5,
+    "home": 3.0,
+    "best_home": 3.25,
+    "draw": 3.62,
+    "best_draw": 3.88,
+    "away": 2.06,
+    "best_away": 2.2,
+    "over": 1.52,
+    "best_over": 1.57,
+    "under": 2.36,
+    "best_under": 2.56,
+    "totals": {
+      "2.5": {
+        "over": 1.52,
+        "under": 2.36
+      },
+      "3.5": {
+        "over": 2.26,
+        "under": 1.63
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 6곳 북메이커)",
+    "event_id": "e3e887e9ac188830d5c0bdd0748355e7",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.795,
+    "away_goals": 2.016
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.154,
+      "xg_against": 2.561,
+      "raw_goals_for": 0.833,
+      "raw_goals_against": 2.833,
+      "played": 6,
+      "record": "0승 2무 4패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.105,
+      "xg_against": 2.039,
+      "raw_goals_for": 0.714,
+      "raw_goals_against": 2.143,
+      "played": 7,
+      "record": "0승 2무 5패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Koning Willem II Stadion",
+  "source_ids": {
+    "api_football_fixture": 1552259,
+    "home_team": 195,
+    "away_team": 198,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "빌럼 2세 18위 4점 (0승4무10패, 득실 -30) / ADO 덴하흐 17위 9점 (2승3무9패, 득실 -13)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.0,
+    "draw": 3.62,
+    "away": 2.06,
+    "over": 1.52,
+    "under": 2.36,
+    "totals": {
+      "2.5": {
+        "over": 1.52,
+        "under": 2.36
+      },
+      "3.5": {
+        "over": 2.26,
+        "under": 1.63
+      }
+    },
+    "event_id": "e3e887e9ac188830d5c0bdd0748355e7",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-12-06 06:05 KST"
+  }
+}

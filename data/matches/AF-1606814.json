@@ -1,0 +1,67 @@
+{
+  "id": "AF-1606814",
+  "sport": "soccer",
+  "league": "J2리그 Regular Season - 22",
+  "league_id": 99,
+  "league_name": "J2리그",
+  "kickoff": "2026-12-13 14:00 KST",
+  "kickoff_iso": "2026-12-13T14:00:00+09:00",
+  "home": "주빌로 이와타",
+  "away": "알비렉스 니가타",
+  "home_en": "Jubilo Iwata",
+  "away_en": "Albirex Niigata",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.41,
+    "away_goals": 1.17
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.172,
+      "xg_against": 0.732,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 0.6,
+      "played": 10,
+      "record": "5승 3무 2패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.292,
+      "xg_against": 1.686,
+      "raw_goals_for": 1.333,
+      "raw_goals_against": 1.778,
+      "played": 9,
+      "record": "4승 2무 3패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Yamaha Stadium",
+  "source_ids": {
+    "api_football_fixture": 1606814,
+    "home_team": 280,
+    "away_team": 311,
+    "league": 99,
+    "season": 2026
+  },
+  "table": "주빌로 이와타 7위 32점 (9승5무6패, 득실 +6) / 알비렉스 니가타 1위 41점 (13승2무5패, 득실 +3)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-06 06:06 KST"
+}

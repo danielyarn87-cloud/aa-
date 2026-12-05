@@ -12,20 +12,20 @@
   "away_en": "Borussia Dortmund",
   "odds": {
     "line": 2.5,
-    "home": 4.96,
+    "home": 5.0,
     "best_home": 5.5,
-    "draw": 4.2,
-    "best_draw": 4.51,
-    "away": 1.61,
-    "best_away": 1.67,
-    "over": 1.58,
+    "draw": 4.19,
+    "best_draw": 4.57,
+    "away": 1.62,
+    "best_away": 1.68,
+    "over": 1.59,
     "best_over": 1.64,
-    "under": 2.36,
-    "best_under": 2.49,
+    "under": 2.34,
+    "best_under": 2.52,
     "totals": {
       "2.5": {
-        "over": 1.58,
-        "under": 2.36
+        "over": 1.59,
+        "under": 2.34
       },
       "3.5": {
         "over": 2.3,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.111,
-    "away_goals": 1.354
+    "home_goals": 2.075,
+    "away_goals": 1.34
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.792,
-      "xg_against": 0.883,
+      "xg_for": 0.778,
+      "xg_against": 0.878,
       "raw_goals_for": 0.0,
       "raw_goals_against": 0.6,
       "played": 5,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.383,
-      "xg_against": 1.292,
+      "xg_for": 1.377,
+      "xg_against": 1.278,
       "raw_goals_for": 1.4,
       "raw_goals_against": 0.8,
       "played": 5,
@@ -97,7 +97,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "샬케 16위 7점 (1승4무6패, 득실 -13) / 도르트문트 1위 24점 (7승3무1패, 득실 +9)",
+  "table": "샬케 16위 7점 (1승4무6패, 득실 -13) / 도르트문트 4위 24점 (7승3무1패, 득실 +9)",
   "head_to_head": [
     "2023-03-11 샬케 2-2 도르트문트",
     "2022-09-17 도르트문트 1-0 샬케",
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.5,

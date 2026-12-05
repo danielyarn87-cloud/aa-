@@ -16,7 +16,7 @@
     "best_home": 1.76,
     "draw": 4.23,
     "best_draw": 4.6,
-    "away": 4.25,
+    "away": 4.23,
     "best_away": 4.51,
     "over": 2.12,
     "best_over": 2.17,
@@ -32,7 +32,7 @@
         "under": 2.68
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
     "event_id": "2de9daab886f1298c62e23c7439b5a81",
     "sport": "soccer_uefa_champs_league"
   },
@@ -89,14 +89,14 @@
   "schedule": {
     "home_prev": "2026-12-02 DFB Pokal",
     "home_days_rest": 8,
-    "away_prev": "2026-11-29 Ligue 1",
-    "away_days_rest": 11
+    "away_prev": "2026-12-06 Ligue 1",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,

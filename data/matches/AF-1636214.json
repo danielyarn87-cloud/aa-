@@ -69,12 +69,12 @@
   "schedule": {
     "home_prev": "2026-11-30 Jupiler Pro League",
     "home_days_rest": 11,
-    "away_prev": "2026-11-30 Bundesliga",
-    "away_days_rest": 11
+    "away_prev": "2026-12-05 Bundesliga",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST"
+  "collected_at": "2026-12-06 06:05 KST"
 }

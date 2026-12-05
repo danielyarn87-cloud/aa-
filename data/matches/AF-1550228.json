@@ -12,64 +12,70 @@
   "away_en": "Venezia",
   "odds": {
     "line": 2.5,
-    "home": 2.48,
-    "best_home": 2.65,
+    "home": 2.51,
+    "best_home": 2.66,
     "draw": 3.26,
     "best_draw": 3.45,
-    "away": 2.75,
+    "away": 2.76,
     "best_away": 2.9,
-    "over": 1.94,
-    "best_over": 2.01,
+    "over": 1.95,
+    "best_over": 2.02,
     "under": 1.83,
     "best_under": 1.93,
     "totals": {
       "2.5": {
-        "over": 1.94,
+        "over": 1.95,
         "under": 1.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 13곳 북메이커)",
     "event_id": "e7d99229906cb5415e41b96f3e1319bc",
     "sport": "soccer_italy_serie_a"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.669,
-    "away_goals": 1.415
+    "home_goals": 1.684,
+    "away_goals": 1.414
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.89,
-      "xg_against": 1.027,
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.895,
+      "xg_against": 1.005,
       "raw_goals_for": 0.5,
-      "raw_goals_against": 0.833,
+      "raw_goals_against": 0.8,
       "played": 6,
-      "record": "2승 1무 3패"
+      "record": "2승 1무 3패",
+      "form": "LLWLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.805,
-      "xg_against": 2.112,
+      "xg_against": 2.095,
       "raw_goals_for": 0.5,
-      "raw_goals_against": 2.333,
+      "raw_goals_against": 2.3,
       "played": 6,
-      "record": "0승 0무 6패"
+      "record": "0승 0무 6패",
+      "form": "LLWLD"
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "Riyad Idrissi (Jumpers Knee)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "M. Šverko (Hip Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Unipol Domus",
   "source_ids": {
     "api_football_fixture": 1550228,
@@ -79,11 +85,24 @@
     "season": 2026
   },
   "table": "칼리아리 12위 16점 (5승1무7패, 득실 -8) / 베네치아 20위 7점 (2승1무10패, 득실 -17)",
+  "head_to_head": [
+    "2025-05-18 칼리아리 3-0 베네치아",
+    "2024-12-22 베네치아 2-1 칼리아리",
+    "2023-05-27 칼리아리 2-1 베네치아",
+    "2023-02-25 베네치아 0-0 칼리아리",
+    "2022-10-01 칼리아리 1-4 베네치아"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-01 Serie A",
+    "home_days_rest": 11,
+    "away_prev": "2026-11-28 Serie A",
+    "away_days_rest": 14
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.48,

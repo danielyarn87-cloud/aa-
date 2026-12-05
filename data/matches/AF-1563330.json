@@ -24,22 +24,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.817,
-      "xg_against": 0.974,
-      "raw_goals_for": 1.889,
-      "raw_goals_against": 0.889,
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.825,
+      "xg_against": 0.982,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 0.9,
       "played": 9,
-      "record": "4승 4무 1패"
+      "record": "4승 4무 1패",
+      "form": "DWWDD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.64,
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.608,
       "xg_against": 1.9,
-      "raw_goals_for": 0.444,
+      "raw_goals_for": 0.4,
       "raw_goals_against": 2.0,
       "played": 9,
-      "record": "0승 2무 7패"
+      "record": "0승 2무 7패",
+      "form": "WDLLD"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Loftus Road",
   "source_ids": {
     "api_football_fixture": 1563330,
@@ -61,9 +63,22 @@
     "season": 2026
   },
   "table": "QPR 8위 29점 (7승8무3패, 득실 +7) / 왓퍼드 20위 16점 (4승4무10패, 득실 -15)",
+  "head_to_head": [
+    "2026-04-03 QPR 2-1 왓퍼드",
+    "2025-08-16 왓퍼드 2-1 QPR",
+    "2025-01-01 QPR 3-1 왓퍼드",
+    "2024-11-30 왓퍼드 0-0 QPR",
+    "2024-01-14 QPR 1-2 왓퍼드"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Championship",
+    "home_days_rest": 13,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 13
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:05 KST"
+  "collected_at": "2026-12-06 06:05 KST"
 }

@@ -12,20 +12,20 @@
   "away_en": "San Jose Earthquakes",
   "odds": {
     "line": 3.5,
-    "home": 1.39,
+    "home": 1.38,
     "best_home": 1.45,
-    "draw": 5.0,
-    "best_draw": 5.35,
-    "away": 6.6,
+    "draw": 4.97,
+    "best_draw": 5.4,
+    "away": 6.65,
     "best_away": 7.4,
     "over": 2.14,
-    "best_over": 2.34,
-    "under": 1.66,
+    "best_over": 2.32,
+    "under": 1.67,
     "best_under": 1.75,
     "totals": {
       "3.5": {
         "over": 2.14,
-        "under": 1.66
+        "under": 1.67
       },
       "2.5": {
         "over": 1.49,
@@ -70,12 +70,10 @@
     "home_absent": [
       "K. G. Cabrera Nakamura (Foot Injury)",
       "R. Elloumi (Foot Injury)",
-      "B. Halbouni (Illness)",
-      "B. White (Muscle Injury)"
+      "B. Halbouni (Illness)"
     ],
     "home_doubtful": [
-      "S. Adekugbe (Muscle Injury)",
-      "O. Larraz (Groin Injury)"
+      "S. Adekugbe (Muscle Injury)"
     ],
     "away_absent": [
       "N. Adimabua (Groin Injury)",
@@ -114,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:06 KST",
+  "collected_at": "2026-12-06 06:06 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.37,

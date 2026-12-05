@@ -12,12 +12,12 @@
   "away_en": "Torino",
   "odds": {
     "line": 2.5,
-    "home": 2.23,
-    "best_home": 2.36,
+    "home": 2.25,
+    "best_home": 2.34,
     "draw": 3.12,
     "best_draw": 3.35,
     "away": 3.41,
-    "best_away": 3.7,
+    "best_away": 3.75,
     "over": 2.23,
     "best_over": 2.4,
     "under": 1.64,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.669,
-    "away_goals": 1.415
+    "home_goals": 1.684,
+    "away_goals": 1.414
   },
   "stats": {
     "basis": "venue",
@@ -43,7 +43,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.271,
+      "xg_for": 1.275,
       "xg_against": 1.404,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.4,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.272,
-      "xg_against": 1.356,
+      "xg_for": 1.271,
+      "xg_against": 1.361,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.2,
       "played": 6,
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.2,

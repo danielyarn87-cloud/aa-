@@ -11,28 +11,28 @@
   "home_en": "Adelaide United",
   "away_en": "Macarthur",
   "odds": {
-    "line": 2.5,
-    "home": 2.09,
-    "best_home": 2.22,
-    "draw": 3.74,
-    "best_draw": 3.92,
-    "away": 2.8,
+    "line": 3.5,
+    "home": 2.12,
+    "best_home": 2.25,
+    "draw": 3.75,
+    "best_draw": 4.0,
+    "away": 2.82,
     "best_away": 3.05,
-    "over": 1.38,
-    "best_over": 1.39,
-    "under": 2.76,
-    "best_under": 2.85,
+    "over": 2.04,
+    "best_over": 2.05,
+    "under": 1.76,
+    "best_under": 1.81,
     "totals": {
       "2.5": {
         "over": 1.38,
         "under": 2.76
       },
       "3.5": {
-        "over": 2.05,
-        "under": 1.73
+        "over": 2.04,
+        "under": 1.76
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 3곳 북메이커)",
     "event_id": "b679cfcc96d8272d4eb39b36a1fd7afe",
     "sport": "soccer_australia_aleague"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:06 KST",
+  "collected_at": "2026-12-06 06:06 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.09,

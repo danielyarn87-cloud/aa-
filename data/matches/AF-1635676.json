@@ -15,17 +15,17 @@
     "home": 2.77,
     "best_home": 2.94,
     "draw": 3.68,
-    "best_draw": 3.95,
+    "best_draw": 4.0,
     "away": 2.33,
     "best_away": 2.44,
-    "over": 2.16,
+    "over": 2.18,
     "best_over": 2.27,
-    "under": 1.67,
+    "under": 1.66,
     "best_under": 1.74,
     "totals": {
       "3.5": {
-        "over": 2.16,
-        "under": 1.67
+        "over": 2.18,
+        "under": 1.66
       },
       "2.5": {
         "over": 1.5,
@@ -89,16 +89,16 @@
     "2026-07-14 LASK 린츠 1-2 페네르바흐체"
   ],
   "schedule": {
-    "home_prev": "2026-11-30 Bundesliga",
-    "home_days_rest": 10,
-    "away_prev": "2026-11-30 Süper Lig",
-    "away_days_rest": 10
+    "home_prev": "2026-12-06 Bundesliga",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-06 Süper Lig",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.73,

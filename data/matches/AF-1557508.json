@@ -1,0 +1,104 @@
+{
+  "id": "AF-1557508",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 15",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-13 23:00 KST",
+  "kickoff_iso": "2026-12-13T23:00:00+09:00",
+  "home": "브라이턴",
+  "away": "에버턴",
+  "home_en": "Brighton",
+  "away_en": "Everton",
+  "odds": {
+    "line": 2.5,
+    "home": 1.61,
+    "best_home": 1.69,
+    "draw": 4.02,
+    "best_draw": 4.26,
+    "away": 4.97,
+    "best_away": 5.34,
+    "over": 1.71,
+    "best_over": 1.77,
+    "under": 2.1,
+    "best_under": 2.22,
+    "totals": {
+      "2.5": {
+        "over": 1.71,
+        "under": 2.1
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "event_id": "4ca33aecfb8b326b3972b8d72f3ee179",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.574,
+    "away_goals": 1.191
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.191,
+      "xg_against": 0.619,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.333,
+      "played": 6,
+      "record": "4승 1무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.857,
+      "xg_against": 1.572,
+      "raw_goals_for": 0.714,
+      "raw_goals_against": 1.571,
+      "played": 7,
+      "record": "1승 3무 3패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Amex Stadium",
+  "source_ids": {
+    "api_football_fixture": 1557508,
+    "home_team": 51,
+    "away_team": 45,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "브라이턴 4위 24점 (7승3무4패, 득실 +16) / 에버턴 13위 17점 (4승5무4패, 득실 -3)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.61,
+    "draw": 4.02,
+    "away": 4.97,
+    "over": 1.71,
+    "under": 2.1,
+    "totals": {
+      "2.5": {
+        "over": 1.71,
+        "under": 2.1
+      }
+    },
+    "event_id": "4ca33aecfb8b326b3972b8d72f3ee179",
+    "sport": "soccer_epl",
+    "at": "2026-12-06 06:04 KST"
+  }
+}

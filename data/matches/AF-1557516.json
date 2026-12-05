@@ -1,0 +1,104 @@
+{
+  "id": "AF-1557516",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 15",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-13 23:00 KST",
+  "kickoff_iso": "2026-12-13T23:00:00+09:00",
+  "home": "선덜랜드",
+  "away": "노팅엄 포리스트",
+  "home_en": "Sunderland",
+  "away_en": "Nottingham Forest",
+  "odds": {
+    "line": 2.5,
+    "home": 3.05,
+    "best_home": 3.22,
+    "draw": 3.2,
+    "best_draw": 3.4,
+    "away": 2.32,
+    "best_away": 2.47,
+    "over": 2.1,
+    "best_over": 2.23,
+    "under": 1.71,
+    "best_under": 1.76,
+    "totals": {
+      "2.5": {
+        "over": 2.1,
+        "under": 1.71
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "event_id": "34d1c7380c6c304f12e434c3c87e430f",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.574,
+    "away_goals": 1.191
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.747,
+      "xg_against": 1.064,
+      "raw_goals_for": 0.333,
+      "raw_goals_against": 1.0,
+      "played": 6,
+      "record": "2승 1무 3패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.057,
+      "xg_against": 1.672,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.714,
+      "played": 7,
+      "record": "1승 3무 3패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Stadium of Light",
+  "source_ids": {
+    "api_football_fixture": 1557516,
+    "home_team": 746,
+    "away_team": 65,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "선덜랜드 19위 9점 (2승3무8패, 득실 -12) / 노팅엄 포리스트 15위 14점 (3승5무6패, 득실 -5)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.05,
+    "draw": 3.2,
+    "away": 2.32,
+    "over": 2.1,
+    "under": 1.71,
+    "totals": {
+      "2.5": {
+        "over": 2.1,
+        "under": 1.71
+      }
+    },
+    "event_id": "34d1c7380c6c304f12e434c3c87e430f",
+    "sport": "soccer_epl",
+    "at": "2026-12-06 06:04 KST"
+  }
+}

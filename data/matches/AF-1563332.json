@@ -12,7 +12,25 @@
   "away_en": "West Brom",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.37,
+    "best_home": 2.65,
+    "draw": 2.99,
+    "best_draw": 3.35,
+    "away": 2.44,
+    "best_away": 2.8,
+    "over": 1.97,
+    "best_over": 2.0,
+    "under": 1.74,
+    "best_under": 1.78,
+    "totals": {
+      "2.5": {
+        "over": 1.97,
+        "under": 1.74
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 6곳 북메이커)",
+    "event_id": "163a6afd12f192b494588d0d0fee75d8",
+    "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -24,22 +42,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.65,
-      "xg_against": 0.891,
-      "raw_goals_for": 1.667,
-      "raw_goals_against": 0.778,
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.675,
+      "xg_against": 0.908,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 0.8,
       "played": 9,
-      "record": "6승 1무 2패"
+      "record": "6승 1무 2패",
+      "form": "WWWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.558,
-      "xg_against": 1.316,
-      "raw_goals_for": 1.667,
-      "raw_goals_against": 1.222,
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.582,
+      "xg_against": 1.3,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.2,
       "played": 9,
-      "record": "5승 2무 2패"
+      "record": "5승 2무 2패",
+      "form": "DWDWW"
     }
   },
   "lineup": {
@@ -48,10 +68,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Bet365 Stadium",
   "source_ids": {
     "api_football_fixture": 1563332,
@@ -61,9 +81,39 @@
     "season": 2026
   },
   "table": "스토크 4위 35점 (11승2무5패, 득실 +7) / 웨스트브로미치 3위 35점 (10승5무3패, 득실 +11)",
+  "head_to_head": [
+    "2026-02-07 웨스트브로미치 0-0 스토크",
+    "2025-08-30 스토크 0-1 웨스트브로미치",
+    "2025-01-18 웨스트브로미치 1-1 스토크",
+    "2024-08-24 스토크 1-2 웨스트브로미치",
+    "2024-04-06 스토크 2-2 웨스트브로미치"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Championship",
+    "home_days_rest": 13,
+    "away_prev": "2026-11-29 Championship",
+    "away_days_rest": 13
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:05 KST"
+  "collected_at": "2026-12-06 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.37,
+    "draw": 2.99,
+    "away": 2.44,
+    "over": 1.97,
+    "under": 1.74,
+    "totals": {
+      "2.5": {
+        "over": 1.97,
+        "under": 1.74
+      }
+    },
+    "event_id": "163a6afd12f192b494588d0d0fee75d8",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-06 06:05 KST"
+  }
 }

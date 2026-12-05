@@ -13,9 +13,9 @@
   "odds": {
     "line": 2.5,
     "home": 2.38,
-    "best_home": 2.56,
-    "draw": 3.33,
-    "best_draw": 3.55,
+    "best_home": 2.54,
+    "draw": 3.35,
+    "best_draw": 3.6,
     "away": 2.88,
     "best_away": 3.08,
     "over": 1.93,
@@ -85,14 +85,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Ligue 1",
     "home_days_rest": 11,
-    "away_prev": "2026-12-03 Copa del Rey",
-    "away_days_rest": 7
+    "away_prev": "2026-12-06 La Liga",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.38,

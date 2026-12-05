@@ -1,0 +1,118 @@
+{
+  "id": "AF-1550229",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 15",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2026-12-13 04:45 KST",
+  "kickoff_iso": "2026-12-13T04:45:00+09:00",
+  "home": "코모",
+  "away": "볼로냐",
+  "home_en": "Como",
+  "away_en": "Bologna",
+  "odds": {
+    "line": 2.5,
+    "home": 1.53,
+    "best_home": 1.61,
+    "draw": 4.15,
+    "best_draw": 4.4,
+    "away": 5.67,
+    "best_away": 6.4,
+    "over": 1.69,
+    "best_over": 1.77,
+    "under": 2.14,
+    "best_under": 2.22,
+    "totals": {
+      "2.5": {
+        "over": 1.69,
+        "under": 2.14
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
+    "event_id": "2b8890e5bd604e0c0a81a306d2e26db5",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.684,
+    "away_goals": 1.414
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.695,
+      "xg_against": 0.605,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 0.2,
+      "played": 6,
+      "record": "5승 1무 0패",
+      "form": "WLWWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.404,
+      "xg_against": 1.135,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 0.9,
+      "played": 7,
+      "record": "4승 1무 2패",
+      "form": "WWDDW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadio Giuseppe Sinigaglia",
+  "source_ids": {
+    "api_football_fixture": 1550229,
+    "home_team": 895,
+    "away_team": 500,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "코모 5위 29점 (9승2무3패, 득실 +11) / 볼로냐 7위 22점 (6승4무4패, 득실 +3)",
+  "head_to_head": [
+    "2026-01-10 코모 1-1 볼로냐",
+    "2025-08-30 볼로냐 1-0 코모",
+    "2025-02-01 볼로냐 2-0 코모",
+    "2024-09-14 코모 2-2 볼로냐"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 Serie A",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-05 Serie A",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.53,
+    "draw": 4.15,
+    "away": 5.67,
+    "over": 1.69,
+    "under": 2.14,
+    "totals": {
+      "2.5": {
+        "over": 1.69,
+        "under": 2.14
+      }
+    },
+    "event_id": "2b8890e5bd604e0c0a81a306d2e26db5",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-06 06:04 KST"
+  }
+}

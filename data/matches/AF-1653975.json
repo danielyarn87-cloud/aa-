@@ -4,8 +4,8 @@
   "league": "MLS Quarter-finals",
   "league_id": 253,
   "league_name": "MLS",
-  "kickoff": "2026-12-07 05:30 KST",
-  "kickoff_iso": "2026-12-07T05:30:00+09:00",
+  "kickoff": "2026-12-07 05:45 KST",
+  "kickoff_iso": "2026-12-07T05:45:00+09:00",
   "home": "FC 댄러스",
   "away": "세인트루이스 시티",
   "home_en": "FC Dallas",
@@ -13,26 +13,22 @@
   "odds": {
     "line": 2.5,
     "home": 1.92,
-    "best_home": 2.05,
-    "draw": 3.65,
-    "best_draw": 3.9,
-    "away": 3.59,
+    "best_home": 2.02,
+    "draw": 3.64,
+    "best_draw": 3.85,
+    "away": 3.61,
     "best_away": 3.9,
-    "over": 1.64,
-    "best_over": 1.69,
-    "under": 2.21,
+    "over": 1.66,
+    "best_over": 1.74,
+    "under": 2.17,
     "best_under": 2.33,
     "totals": {
       "2.5": {
-        "over": 1.64,
-        "under": 2.21
-      },
-      "3.5": {
-        "over": 2.39,
-        "under": 1.5
+        "over": 1.66,
+        "under": 2.17
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
     "event_id": "95622484947c0af81949b13e0eef6326",
     "sport": "soccer_usa_mls"
   },
@@ -109,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:06 KST",
+  "collected_at": "2026-12-06 06:06 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.05,

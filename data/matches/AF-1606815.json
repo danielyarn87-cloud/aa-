@@ -1,0 +1,67 @@
+{
+  "id": "AF-1606815",
+  "sport": "soccer",
+  "league": "J2리그 Regular Season - 22",
+  "league_id": 99,
+  "league_name": "J2리그",
+  "kickoff": "2026-12-13 14:00 KST",
+  "kickoff_iso": "2026-12-13T14:00:00+09:00",
+  "home": "쇼난 벨마레",
+  "away": "이마바리",
+  "home_en": "Shonan Bellmare",
+  "away_en": "Imabari",
+  "odds": {
+    "line": 2.5
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.41,
+    "away_goals": 1.17
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.095,
+      "xg_against": 0.962,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 0.9,
+      "played": 10,
+      "record": "4승 3무 3패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.036,
+      "xg_against": 1.659,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.727,
+      "played": 11,
+      "record": "3승 1무 7패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Lemon Gas Stadium",
+  "source_ids": {
+    "api_football_fixture": 1606815,
+    "home_team": 284,
+    "away_team": 10075,
+    "league": 99,
+    "season": 2026
+  },
+  "table": "쇼난 벨마레 8위 32점 (8승8무4패, 득실 +4) / 이마바리 18위 18점 (5승3무12패, 득실 -17)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-06 06:06 KST"
+}

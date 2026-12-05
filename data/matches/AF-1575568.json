@@ -1,0 +1,84 @@
+{
+  "id": "AF-1575568",
+  "sport": "soccer",
+  "league": "프리메이라리가 Regular Season - 14",
+  "league_id": 94,
+  "league_name": "프리메이라리가",
+  "kickoff": "2026-12-13 05:30 KST",
+  "kickoff_iso": "2026-12-13T05:30:00+09:00",
+  "home": "질 비센트",
+  "away": "스포르팅 CP",
+  "home_en": "GIL Vicente",
+  "away_en": "Sporting CP",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.306,
+    "away_goals": 1.343
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.162,
+      "xg_against": 0.823,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 0.6,
+      "played": 7,
+      "record": "3승 2무 2패",
+      "form": "WLDWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.781,
+      "xg_against": 1.102,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.0,
+      "played": 6,
+      "record": "3승 2무 1패",
+      "form": "LWWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1575568,
+    "home_team": 762,
+    "away_team": 228,
+    "league": 94,
+    "season": 2026
+  },
+  "table": "질 비센트 5위 21점 (6승3무3패, 득실 +5) / 스포르팅 CP 3위 27점 (8승3무2패, 득실 +12)",
+  "head_to_head": [
+    "2026-05-16 스포르팅 CP 3-0 질 비센트",
+    "2026-01-02 질 비센트 1-1 스포르팅 CP",
+    "2025-05-04 스포르팅 CP 2-1 질 비센트",
+    "2025-02-27 질 비센트 0-1 스포르팅 CP",
+    "2024-12-22 질 비센트 0-0 스포르팅 CP"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-30 Primeira Liga",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-05 Primeira Liga",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-06 06:06 KST"
+}

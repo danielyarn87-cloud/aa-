@@ -12,12 +12,12 @@
   "away_en": "Stade Brestois 29",
   "odds": {
     "line": 2.5,
-    "home": 2.0,
-    "best_home": 2.1,
-    "draw": 3.71,
-    "best_draw": 3.9,
-    "away": 3.42,
-    "best_away": 3.7,
+    "home": 2.01,
+    "best_home": 2.12,
+    "draw": 3.72,
+    "best_draw": 3.95,
+    "away": 3.38,
+    "best_away": 3.6,
     "over": 1.64,
     "best_over": 1.71,
     "under": 2.2,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.639,
-    "away_goals": 1.37
+    "home_goals": 1.618,
+    "away_goals": 1.373
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.08,
-      "xg_against": 1.257,
+      "xg_for": 2.073,
+      "xg_against": 1.258,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.2,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.457,
-      "xg_against": 1.213,
+      "xg_for": 1.458,
+      "xg_against": 1.206,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -65,11 +65,10 @@
   "lineup": {
     "home_absent": [
       "M. Camara (Ankle Injury)",
+      "Q. Merlin (Groin Injury)",
       "B. Samba (Injury)"
     ],
-    "home_doubtful": [
-      "Q. Merlin (Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "M. Diambou (Muscle Injury)",
       "R. Le Guen (Broken Leg)"
@@ -88,7 +87,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "렌 11위 17점 (5승2무5패, 득실 -1) / 브레스트 4위 21점 (6승3무3패, 득실 +8)",
+  "table": "렌 11위 17점 (5승2무5패, 득실 -1) / 브레스트 5위 21점 (6승3무3패, 득실 +8)",
   "head_to_head": [
     "2026-04-04 브레스트 3-4 렌",
     "2025-12-13 렌 3-1 브레스트",
@@ -106,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-05 14:04 KST",
+  "collected_at": "2026-12-06 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.89,
