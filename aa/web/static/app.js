@@ -1041,6 +1041,9 @@ function rowHtml(m) {
   tags.push(`<span class="tag ${both(m.pick_ou) ? 'both' : ''}">${m.pick_ou ? (both(m.pick_ou) ? star : '') + lab(m.pick_ou) + at(m.pick_ou) : '골 수 판단 보류'}</span>`);
   const rest = va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou);
   if (rest.length) tags.push(`<span class="tag value">${GAIN} ${rest.map(k => lab(k) + at(k)).join(' · ')}</span>`);
+  // 12/6: 이득이 예측의 반대팀이면 '엇갈림(박빙)' 표시 — 이런 경기는 무승부가 잦은지 12/13 점검에서 따로 셈
+  if ({home: 'away', away: 'home'}[m.pick_1x2] && va.includes({home: 'away', away: 'home'}[m.pick_1x2]))
+    tags.push(`<span class="tag split" title="우리 예측과 시장이 반대팀을 봄 — 전력이 비슷한 경기일 수 있어요">⚠️ ${MEMBER ? '박빙 · 예측·숨은 기회 엇갈림' : '예측·이득 엇갈림 · 박빙'}</span>`);
   const chg = pickChange(m);
   if (chg) tags.push(`<span class="tag chg" title="다시 분석하면서 예측이 바뀜">${chg}</span>`);
   if (m.result) {

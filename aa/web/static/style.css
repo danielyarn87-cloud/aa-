@@ -1034,7 +1034,7 @@ details.tk-explain summary{cursor:pointer;font-weight:700;font-size:14px;padding
 .cd-cb h3{margin:0 0 8px;font-size:16px;color:#FFD54A}.cd-cb.off h3{color:#888}.cd-cb p{margin:0;font-size:13.5px}
 .cd-cb ul{margin:0 0 10px;padding-left:18px;font-size:13.5px;line-height:1.6}
 .cd-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:6px}.cd-nums div{background:rgba(255,255,255,.1);border-radius:8px;padding:6px 8px}.cd-nums small{display:block;font-size:11px;opacity:.8;white-space:nowrap}.cd-nums b{font-size:16px;white-space:nowrap}
-.cd-past{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.cd-past div{background:#fff;border:1px solid #e5e1d6;border-radius:10px;padding:8px 10px}.cd-past small{display:block;font-size:11.5px;color:#777}.cd-past b{font-size:16px;white-space:nowrap}.cd-past span{font-weight:800;white-space:nowrap}.cd-past .plus{color:#15803d}.cd-past .minus{color:#b91c1c}
+.cd-past{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.cd-past div{background:#fff;border:1px solid #e5e1d6;border-radius:10px;padding:8px 10px}.cd-past small{display:block;font-size:11.5px;color:#777}.cd-past b{font-size:16px;white-space:nowrap}.cd-past span{font-weight:800;white-space:normal;max-width:100%}.cd-past .plus{color:#15803d}.cd-past .minus{color:#b91c1c}
 .cd-warn{margin-top:14px;font-size:12.5px;color:#7a5b00;background:#fff7e0;border:1px solid #f5c518;border-radius:10px;padding:8px 12px;line-height:1.6}
 @media(max-width:760px){.cd-grid,.cd-past{grid-template-columns:repeat(2,minmax(0,1fr))}.cd-combos{grid-template-columns:1fr}}
 .cd-range{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;background:#fff;border:1px solid #e5e1d6;border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:14px;font-weight:700}
@@ -1309,3 +1309,5 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .chat .ch-opbar .ch-dl{margin:0;color:#b45309;font-weight:700;white-space:nowrap}.chat .ch-opbar .ch-dl.none{color:var(--mute);font-weight:600}
 .chat .ch-opbar .tools{margin:0;display:flex;gap:6px}
 .chat .ch-opbar .tools button{font-size:11.5px;font-weight:700;border:1px solid #f3a5a5;background:#fff;border-radius:7px;padding:2px 9px;color:#b91c1c;white-space:nowrap}
+/* 예측·이득 엇갈림(박빙) 표시 (12/6) */
+.row .tag.split,.tag.split{background:#FFF3E0!important;color:#B45309!important;border:1.5px solid #F59E0B!important;font-weight:800;white-space:normal;max-width:100%}
