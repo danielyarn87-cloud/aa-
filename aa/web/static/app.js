@@ -2001,6 +2001,23 @@ async function renderRun() {
     } catch (err) { msg(err.message); }
     btn.disabled = false;
   };
+  // 12/6: 스크롤 따라다니는 '바로 분석' 바 — 고른 경기가 있고 원래 버튼이 화면에 안 보일 때만
+  document.getElementById('rgoFloat')?.remove();
+  const fl = document.createElement('div'); fl.id = 'rgoFloat'; fl.hidden = true;
+  fl.innerHTML = '<span>고른 경기 <b class="num" id="rgoN">0</b>개</span><button type="button" class="btn">바로 분석 ▶</button>';
+  document.body.appendChild(fl);
+  const rgoBtn = document.getElementById('rgo');
+  let rgoSeen = false;
+  const flSync = () => { const n = +(document.getElementById('pkCount')?.textContent || 0); fl.querySelector('#rgoN').textContent = n; fl.hidden = !n || rgoSeen || location.hash !== '#run'; };
+  new IntersectionObserver(es => { rgoSeen = es[0].isIntersecting; flSync(); }).observe(rgoBtn);
+  new MutationObserver(flSync).observe(document.getElementById('pkCount'), {childList: true, characterData: true, subtree: true});
+  window.addEventListener('hashchange', () => { if (location.hash !== '#run') fl.remove(); }, {once: true});
+  fl.querySelector('button').onclick = () => {
+    const pw = document.getElementById('rpw');
+    if (!pw.value.trim()) { pw.scrollIntoView({block: 'center', behavior: 'smooth'}); setTimeout(() => pw.focus(), 300); return; }
+    rgoBtn.click(); document.getElementById('rmsg').scrollIntoView({block: 'center', behavior: 'smooth'});
+  };
+  flSync();
   document.getElementById('rgo').onclick = e => {
     if (!chosen.size) { msg('분석할 경기를 하나 이상 체크하세요.'); return; }
     if (chosen.size > 40) { msg('한 번에 40경기까지 고를 수 있습니다.'); return; }
