@@ -1324,3 +1324,9 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 #rgoFloat[hidden]{display:none}#rgoFloat b{font-size:20px;color:#f5c518}#rgoFloat>*{white-space:nowrap}
 #rgoFloat .btn{padding:10px 18px;font-weight:800}
 @media(max-width:600px){#rgoFloat{left:12px;right:12px;transform:none;bottom:calc(150px + env(safe-area-inset-bottom));justify-content:space-between}}
+/* 회원 '시장 예상' 크게 한 줄 (12/6): 제목은 작게 위, 승·무·패 % 는 한 줄 */
+.oddsline.mk1 .mk{display:block;font-size:12px;font-weight:700;opacity:.75;line-height:1.2}
+.oddsline.mk1 .mv{display:block;white-space:nowrap;font-size:14px}
+.oddsline.mk1 b{font-weight:800;font-size:18px}
+.oddsline.mk1 i{font-style:normal;margin:0 4px;opacity:.5}
+@media(max-width:370px){.oddsline.mk1 .mv{font-size:11.5px;letter-spacing:-.2px}.oddsline.mk1 b{font-size:13.5px}.oddsline.mk1 i{margin:0 1px}}

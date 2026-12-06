@@ -917,7 +917,7 @@ function arrow(now, base) {
 function oddsLine(m) {
   const o = oddsNow(m), b = oddsBase(m);
   if (!o || !o.home) return `<span class="oddsline mute">${MEMBER ? '시장 예상 없음' : '배당 없음'}</span>`;
-  if (MEMBER) { const q = mkt(o, ['home', 'draw', 'away']); return `<span class="oddsline">시장 예상 · 승 <b class="num">${pct(q.home)}</b> · 무 <b class="num">${pct(q.draw)}</b> · 패 <b class="num">${pct(q.away)}</b></span>`; }
+  if (MEMBER) { const q = mkt(o, ['home', 'draw', 'away']); return `<span class="oddsline mk1"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`; }
   const c = (lab, k) => `${lab} <b class="num">${esc(o[k])}</b>${arrow(o[k], b[k])}`;
   return `<span class="oddsline">${c('승', 'home')} · ${c('무', 'draw')} · ${c('패', 'away')}</span>`;
 }
