@@ -1336,3 +1336,6 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 /* 운영자 시장 예상 주황 (12/6) */
 .oddsline.opq{color:#E8590C}.oddsline.opq .mk{opacity:1}
 .row.val .oddsline.opq,.row.hot .oddsline.opq{color:#FFC078}
+/* 운영자 배당 줄도 시장 예상과 같은 모양 (12/6): 제목 '배당' 위, 숫자 한 줄 — 화살표 자리만큼 조금 작게 */
+.oddsline.opo .mv{font-size:12.5px}.oddsline.opo b{font-size:15px}.oddsline.opo .oa{font-size:11px}
+@media(max-width:370px){.oddsline.opo .mv{font-size:11px;letter-spacing:-.2px}.oddsline.opo b{font-size:13px}.oddsline.opo .oa{font-size:9px}}
