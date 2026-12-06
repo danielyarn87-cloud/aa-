@@ -1357,3 +1357,12 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .k8 .k8-sub{display:block;margin-top:2px;opacity:.85}
 @media(min-width:721px){.kpis>.k3,.kpis>.k4,.kpis>.k7{grid-column:span 2}.kpis>.k8,.kpis>.k6{grid-column:span 3}.kpis>.k3 .kn,.kpis>.k4 .kn{font-size:clamp(24px,2.2vw,34px)}}
 @media(max-width:720px){.kpis>.k8{order:1;grid-column:1/-1}}
+/* 로그인 연장 창 (12/6) */
+#aa-ext{z-index:10000}
+.ext-md{text-align:center;max-width:340px}.ext-md .ext-ic{font-size:34px}.ext-md h2{margin:6px 0 4px;font-size:20px}
+.ext-md p{margin:0 0 14px;color:#555;font-size:14px;line-height:1.5}
+.ext-ring{--p:100%;width:92px;height:92px;margin:4px auto 14px;border-radius:50%;background:conic-gradient(#e8590c 0 var(--p),#f1f1f1 var(--p) 100%);display:flex;align-items:center;justify-content:center}
+.ext-ring b{width:74px;height:74px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;color:#e8590c}
+.ext-go{display:block;width:100%;padding:13px;border:0;border-radius:12px;background:#0d5c35;color:#fff;font:inherit;font-size:16px;font-weight:800;margin-bottom:8px;cursor:pointer}
+.ext-no{display:block;width:100%;padding:11px;border:1.5px solid #ddd;border-radius:12px;background:#fff;color:#555;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.ext-md small{display:block;margin-top:10px;color:#999;font-size:12px}

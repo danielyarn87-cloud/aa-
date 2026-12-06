@@ -3175,6 +3175,51 @@ const Chat = {
   scroll(force) { const l = document.querySelector('#chat .ch-l'); if (l && force) l.scrollTop = l.scrollHeight; },
 };
 
+/* 로그인 5시간 규칙 (12/6): 사장님 계정 말고는 로그인 5시간 뒤 끝남. 끝나기 1분 전에 연장을 묻고, 누르지 않으면 로그아웃 */
+let extT = 0, extTick = 0;
+function extWatch() {
+  clearTimeout(extT); clearInterval(extTick);
+  const u = ME.user;
+  if (!u || u.long || !u.exp) return;
+  const wait = u.exp - 60e3 - Date.now();
+  extT = setTimeout(extAsk, Math.max(0, Math.min(wait, 2 ** 31 - 1)));
+}
+let extOut = false;
+async function extLogout() {
+  if (extOut) return; extOut = true;
+  clearInterval(extTick); document.getElementById('aa-ext')?.remove();
+  await fetch('/api/auth/logout', {method: 'POST'}).catch(() => null);
+  location.reload();
+}
+function extAsk() {
+  if (!ME.user || document.getElementById('aa-ext')) return;
+  const d = document.createElement('div'); d.id = 'aa-ext'; d.className = 'modal-bg';
+  d.innerHTML = `<div class="modal ext-md" role="alertdialog" aria-modal="true" aria-labelledby="extH"><div class="ext-ic">⏰</div><h2 id="extH">로그인을 연장할까요?</h2>
+    <p>로그인한 지 5시간이 지났어요.<br>1분 안에 누르지 않으면 자동으로 로그아웃돼요.</p>
+    <div class="ext-ring"><b id="extS">60</b></div>
+    <button type="button" class="ext-go">로그인 연장하기 (5시간 더)</button><button type="button" class="ext-no">지금 로그아웃</button>
+    <small>로그아웃돼도 경기 정보는 그대로 볼 수 있어요</small></div>`;
+  document.body.appendChild(d);
+  const end = Math.min(ME.user.exp, Date.now() + 60e3);
+  const draw = () => {
+    const left = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+    d.querySelector('#extS').textContent = left;
+    d.querySelector('.ext-ring').style.setProperty('--p', (left / 60 * 100) + '%');
+    if (!left) extLogout();
+  };
+  draw(); extTick = setInterval(draw, 250);
+  d.querySelector('.ext-no').onclick = extLogout;
+  d.querySelector('.ext-go').onclick = async () => {
+    const b = d.querySelector('.ext-go'); b.disabled = true; b.textContent = '연장하는 중…';
+    try {
+      const r = await fetch('/api/auth/extend', {method: 'POST'}); const j = await r.json();
+      if (!r.ok || !j.exp) throw new Error(j.error || '연장하지 못했어요');
+      ME.user.exp = j.exp; clearInterval(extTick); d.remove(); toast('로그인을 5시간 연장했어요'); extWatch();
+    } catch (e) { toast(e.message); extLogout(); }
+  };
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && ME.user && !ME.user.long && ME.user.exp) { if (Date.now() >= ME.user.exp) extLogout(); else extWatch(); } });
+
 /* 시작: 회원 상태 받고 → 계정 버튼, ☆, 채팅방 */
 (async function startMembers() {
   if (!(MEMBER || OPERATOR)) return;
@@ -3186,6 +3231,7 @@ const Chat = {
     try { const f = await fetch('/api/fav', {cache: 'no-store'}).then(r => r.json()); FAVS = new Set(f.ids || []); } catch (e) {}
   }
   drawAccount();
+  extWatch();
   const h = location.hash.replace(/^#\/?/, '');
   const onPage = onSubPage();   // 소개·약관·경기 주소면 목록으로 덮지 않음
   if ((!h || h === 'list') && !onPage) renderList().catch(() => {});

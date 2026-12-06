@@ -9,7 +9,7 @@
 // POST /api/auth/logout
 // POST /api/auth/delete  → 회원 탈퇴 (회원 정보·관심 경기·세션 모두 삭제)
 // GET  /api/auth/nick?n= → 닉네임 사용 가능 여부
-import { PENDING_COOKIE, SESSION_COOKIE, STATE_COOKIE, cookie, currentUser, json, randomToken, setCookie, sha, startSession } from "../../../lib/members.js";
+import { PENDING_COOKIE, SESSION_COOKIE, STATE_COOKIE, cookie, currentUser, json, randomToken, setCookie, sha, startSession, extendSession } from "../../../lib/members.js";
 
 const PROVIDERS = {
   kakao: {
@@ -129,6 +129,12 @@ export async function onRequest({ request, env, params }) {
     h.append("Set-Cookie", await startSession(env, uid));
     h.append("Set-Cookie", setCookie(PENDING_COOKIE, "", 0));
     return new Response(JSON.stringify({ ok: true, nick }), { headers: h });
+  }
+
+  if (name === "extend") {   // 12/6: 로그인 5시간 연장
+    const me = await extendSession(env, request);
+    if (!me) return json({ error: "로그인이 끝났어요. 다시 로그인해 주세요." }, 401);
+    return json({ ok: true, exp: me.exp });
   }
 
   if (name === "logout") {
