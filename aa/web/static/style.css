@@ -1330,3 +1330,6 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .oddsline.mk1 b{font-weight:800;font-size:18px}
 .oddsline.mk1 i{font-style:normal;margin:0 4px;opacity:.5}
 @media(max-width:370px){.oddsline.mk1 .mv{font-size:11.5px;letter-spacing:-.2px}.oddsline.mk1 b{font-size:13.5px}.oddsline.mk1 i{margin:0 1px}}
+/* 해골 표시 검정 배경 (12/6) */
+.skull-chip{background:#111;border-radius:999px;padding:3px 7px}.skull-chip i{color:#fff}
+.bust-msg{background:#111!important;color:#fff!important;border-color:#111!important}
