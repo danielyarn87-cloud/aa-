@@ -20,12 +20,12 @@
     "best_away": 2.71,
     "over": 1.86,
     "best_over": 1.88,
-    "under": 1.77,
-    "best_under": 1.79,
+    "under": 1.78,
+    "best_under": 1.8,
     "totals": {
       "2.5": {
         "over": 1.86,
-        "under": 1.77
+        "under": 1.78
       }
     },
     "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.306,
-    "away_goals": 1.343
+    "home_goals": 1.315,
+    "away_goals": 1.378
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.235,
-      "xg_against": 1.448,
+      "xg_for": 1.238,
+      "xg_against": 1.459,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.5,
       "played": 6,
@@ -52,14 +52,14 @@
       "form": "WWWLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.914,
-      "xg_against": 0.969,
-      "raw_goals_for": 0.7,
-      "raw_goals_against": 0.8,
-      "played": 6,
-      "record": "2승 2무 2패",
-      "form": "WWWLD"
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.043,
+      "xg_against": 1.165,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.1,
+      "played": 7,
+      "record": "2승 2무 3패",
+      "form": "WWLDL"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 94,
     "season": 2026
   },
-  "table": "아카데미쿠 비제우 7위 20점 (6승2무4패, 득실 +1) / 아로카 6위 21점 (6승3무3패, 득실 +5)",
+  "table": "아카데미쿠 비제우 8위 20점 (6승2무4패, 득실 +1) / 아로카 6위 21점 (6승3무4패, 득실 +4)",
   "head_to_head": [
     "2025-07-19 아카데미쿠 비제우 0-2 아로카",
     "2024-08-03 아로카 0-2 아카데미쿠 비제우",
@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-11-29 Primeira Liga",
     "home_days_rest": 13,
-    "away_prev": "2026-11-29 Primeira Liga",
-    "away_days_rest": 13
+    "away_prev": "2026-12-06 Primeira Liga",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.41,

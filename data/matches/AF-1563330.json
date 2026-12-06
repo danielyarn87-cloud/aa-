@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.599,
-    "away_goals": 1.23
+    "home_goals": 1.608,
+    "away_goals": 1.242
   },
   "stats": {
     "basis": "venue",
@@ -25,23 +25,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.825,
-      "xg_against": 0.982,
+      "xg_for": 1.827,
+      "xg_against": 0.986,
       "raw_goals_for": 1.9,
       "raw_goals_against": 0.9,
       "played": 9,
       "record": "4승 4무 1패",
-      "form": "DWWDD"
+      "form": "WWDDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.608,
-      "xg_against": 1.9,
+      "xg_for": 0.611,
+      "xg_against": 1.902,
       "raw_goals_for": 0.4,
       "raw_goals_against": 2.0,
       "played": 9,
       "record": "0승 2무 7패",
-      "form": "WDLLD"
+      "form": "DLLDL"
     }
   },
   "lineup": {
@@ -62,7 +62,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "QPR 8위 29점 (7승8무3패, 득실 +7) / 왓퍼드 20위 16점 (4승4무10패, 득실 -15)",
+  "table": "QPR 8위 29점 (7승8무4패, 득실 +6) / 왓퍼드 20위 16점 (4승4무11패, 득실 -16)",
   "head_to_head": [
     "2026-04-03 QPR 2-1 왓퍼드",
     "2025-08-16 왓퍼드 2-1 QPR",
@@ -71,14 +71,14 @@
     "2024-01-14 QPR 1-2 왓퍼드"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Championship",
-    "home_days_rest": 13,
-    "away_prev": "2026-11-29 Championship",
-    "away_days_rest": 13
+    "home_prev": "2026-12-06 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-05 Championship",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

@@ -12,9 +12,9 @@
   "away_en": "Atalanta",
   "odds": {
     "line": 3.5,
-    "home": 4.63,
+    "home": 4.66,
     "best_home": 5.02,
-    "draw": 4.11,
+    "draw": 4.13,
     "best_draw": 4.41,
     "away": 1.62,
     "best_away": 1.66,
@@ -32,7 +32,7 @@
         "under": 2.42
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 4곳 북메이커)",
     "event_id": "23d7ab98be2847a627ca6657665ce228",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.48,

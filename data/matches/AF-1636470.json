@@ -67,8 +67,8 @@
     "2024-07-09 아약스 4-0 신트트라위던"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Jupiler Pro League",
-    "home_days_rest": 11,
+    "home_prev": "2026-12-06 Cup",
+    "home_days_rest": 5,
     "away_prev": "2026-12-04 KNVB Beker",
     "away_days_rest": 7
   },
@@ -76,5 +76,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:04 KST"
 }

@@ -71,14 +71,14 @@
     "2025-07-02 비셀 고베 1-0 산프레체 히로시마"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 J1 League",
-    "home_days_rest": 7,
-    "away_prev": "2026-12-01 AFC Champions League Elite",
-    "away_days_rest": 4
+    "home_prev": "2026-12-06 J1 League",
+    "home_days_rest": 0,
+    "away_prev": "2026-12-06 J1 League",
+    "away_days_rest": 0
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

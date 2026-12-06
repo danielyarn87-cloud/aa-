@@ -12,11 +12,11 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 2.0,
+    "home": 1.99,
     "best_home": 2.1,
     "draw": 3.44,
     "best_draw": 3.62,
-    "away": 3.78,
+    "away": 3.81,
     "best_away": 4.1,
     "over": 2.08,
     "best_over": 2.22,
@@ -68,7 +68,9 @@
       "A. Fernandez (Calf Injury)",
       "R. Yeboah (Knee Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "M. Gomez (Inactive)"
+    ],
     "away_absent": [
       "F. Buonanotte (Suspended)",
       "R. Sanchez (Groin Injury)"
@@ -107,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.03,

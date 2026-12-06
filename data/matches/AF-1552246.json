@@ -12,20 +12,20 @@
   "away_en": "Twente",
   "odds": {
     "line": 3.5,
-    "home": 4.84,
+    "home": 5.0,
     "best_home": 5.5,
-    "draw": 4.43,
-    "best_draw": 4.75,
-    "away": 1.56,
-    "best_away": 1.63,
-    "over": 1.95,
-    "best_over": 2.08,
-    "under": 1.81,
+    "draw": 4.45,
+    "best_draw": 4.8,
+    "away": 1.54,
+    "best_away": 1.61,
+    "over": 1.94,
+    "best_over": 2.06,
+    "under": 1.82,
     "best_under": 1.9,
     "totals": {
       "3.5": {
-        "over": 1.95,
-        "under": 1.81
+        "over": 1.94,
+        "under": 1.82
       },
       "2.5": {
         "over": 1.38,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.795,
-    "away_goals": 2.016
+    "home_goals": 1.756,
+    "away_goals": 1.992
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.132,
-      "xg_against": 1.672,
+      "xg_for": 2.119,
+      "xg_against": 1.664,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.5,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.495,
-      "xg_against": 1.028,
+      "xg_for": 2.488,
+      "xg_against": 1.017,
       "raw_goals_for": 2.7,
       "raw_goals_against": 0.7,
       "played": 7,
@@ -113,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.51,

@@ -12,14 +12,14 @@
   "away_en": "St. Louis City",
   "odds": {
     "line": 2.5,
-    "home": 1.92,
+    "home": 1.93,
     "best_home": 2.02,
     "draw": 3.64,
     "best_draw": 3.85,
-    "away": 3.61,
-    "best_away": 3.9,
+    "away": 3.62,
+    "best_away": 3.95,
     "over": 1.66,
-    "best_over": 1.74,
+    "best_over": 1.77,
     "under": 2.17,
     "best_under": 2.33,
     "totals": {
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.05,

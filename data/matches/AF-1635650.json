@@ -12,11 +12,11 @@
   "away_en": "Inter",
   "odds": {
     "line": 3.5,
-    "home": 2.51,
+    "home": 2.49,
     "best_home": 2.65,
-    "draw": 3.74,
-    "best_draw": 4.1,
-    "away": 2.53,
+    "draw": 3.77,
+    "best_draw": 4.0,
+    "away": 2.55,
     "best_away": 2.65,
     "over": 2.02,
     "best_over": 2.08,
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.52,

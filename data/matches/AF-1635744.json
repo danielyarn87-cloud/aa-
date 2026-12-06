@@ -12,11 +12,11 @@
   "away_en": "Feyenoord",
   "odds": {
     "line": 3.5,
-    "home": 2.57,
+    "home": 2.58,
     "best_home": 2.72,
-    "draw": 3.9,
-    "best_draw": 4.2,
-    "away": 2.4,
+    "draw": 3.84,
+    "best_draw": 4.1,
+    "away": 2.42,
     "best_away": 2.52,
     "over": 1.9,
     "best_over": 1.99,
@@ -67,13 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "S. Bjorshol (Knee Injury)",
+      "H. Falchener (Red Card)",
+      "K. Frimpong (Off the Roster)",
+      "M. Roseth (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "N. D'Agostino (Knee Injury)"
+    ],
+    "away_absent": [
+      "T. Beelen (Broken Leg)",
+      "J. Bos (Knee Injury)",
+      "B. Nieuwkoop (Knee Injury)",
+      "J. St. Juste (Leg Injury)",
+      "T. Wessels (Knee Injury)",
+      "G. Zechiel (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Lyse Arena",
@@ -96,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.66,

@@ -12,30 +12,30 @@
   "away_en": "Norwich",
   "odds": {
     "line": 2.5,
-    "home": 3.21,
+    "home": 3.22,
     "best_home": 3.36,
     "draw": 3.55,
     "best_draw": 3.75,
-    "away": 2.0,
+    "away": 2.03,
     "best_away": 2.18,
     "over": 1.68,
     "best_over": 1.71,
     "under": 2.08,
-    "best_under": 2.14,
+    "best_under": 2.15,
     "totals": {
       "2.5": {
         "over": 1.68,
         "under": 2.08
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "efdccc2a1cc95b14be2d59c1097e90e4",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.599,
-    "away_goals": 1.23
+    "home_goals": 1.608,
+    "away_goals": 1.242
   },
   "stats": {
     "basis": "venue",
@@ -43,33 +43,48 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.675,
-      "xg_against": 1.133,
+      "xg_for": 1.677,
+      "xg_against": 1.136,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.1,
       "played": 9,
       "record": "6승 0무 3패",
-      "form": "LWDWW"
+      "form": "WDWWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.958,
-      "xg_against": 1.45,
+      "xg_for": 1.96,
+      "xg_against": 1.452,
       "raw_goals_for": 2.2,
       "raw_goals_against": 1.4,
       "played": 9,
       "record": "4승 1무 4패",
-      "form": "WWWDD"
+      "form": "WWDDD"
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "R. Alebiosu (Injury)",
+      "A. Forshaw (Hip Injury)",
+      "M. Jorgensen (Muscle Injury)",
+      "L. Miller (Achilles Tendon Injury)",
+      "B. Toth (Finger Injury)"
+    ],
+    "home_doubtful": [
+      "H. Carter (Health Problems)"
+    ],
+    "away_absent": [
+      "A. Ahmed (Knee Injury - ACL)",
+      "P. A. Diallo (Hamstring Injury)",
+      "G. Forsyth (Lacking Match Fitness)",
+      "O. Schwartau (Hamstring Injury)",
+      "M. Topic (Lacking Match Fitness)",
+      "M. Toure (Shoulder Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Ewood Park",
@@ -80,7 +95,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "블랙번 11위 28점 (8승4무6패, 득실 +1) / 노리치 12위 26점 (8승2무8패, 득실 +9)",
+  "table": "블랙번 11위 28점 (8승4무7패, 득실 -1) / 노리치 12위 27점 (8승3무8패, 득실 +9)",
   "head_to_head": [
     "2026-02-07 노리치 2-0 블랙번",
     "2025-08-30 블랙번 0-2 노리치",
@@ -89,16 +104,16 @@
     "2024-02-24 블랙번 1-1 노리치"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 Championship",
-    "home_days_rest": 10,
-    "away_prev": "2026-11-28 Championship",
-    "away_days_rest": 10
+    "home_prev": "2026-12-05 Championship",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-06 Championship",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.08,

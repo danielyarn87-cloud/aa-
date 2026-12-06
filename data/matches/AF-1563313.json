@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.599,
-    "away_goals": 1.23
+    "home_goals": 1.608,
+    "away_goals": 1.242
   },
   "stats": {
     "basis": "venue",
@@ -25,18 +25,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.675,
-      "xg_against": 1.207,
+      "xg_for": 1.677,
+      "xg_against": 1.21,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.2,
       "played": 9,
       "record": "3승 2무 4패",
-      "form": "LLLLL"
+      "form": "LLLLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.357,
-      "xg_against": 1.45,
+      "xg_for": 1.361,
+      "xg_against": 1.452,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.4,
       "played": 9,
@@ -45,13 +45,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "T. Crama (Ankle Injury)",
+      "R. Leonard (Muscle Injury)",
+      "M. Luongo (Knee Injury)",
+      "F. Marschall (Ankle Injury)",
+      "J. Osei-Tutu (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "M. Doherty (Muscle Injury)",
+      "R. One (Hamstring Injury)",
+      "J. Rothwell (Muscle Injury)",
+      "F. Seriki (Injury)",
+      "J. Tanganga (Red Card)"
+    ],
+    "away_doubtful": [
+      "J. Shackleton (Inactive)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "The Den",
@@ -62,7 +76,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "밀월 18위 18점 (5승3무10패, 득실 -7) / 셰필드 유나이티드 10위 28점 (7승7무5패, 득실 +6)",
+  "table": "밀월 17위 21점 (6승3무10패, 득실 -6) / 셰필드 유나이티드 10위 28점 (7승7무5패, 득실 +6)",
   "head_to_head": [
     "2026-01-31 밀월 1-1 셰필드 유나이티드",
     "2025-08-23 셰필드 유나이티드 0-1 밀월",
@@ -71,8 +85,8 @@
     "2023-02-18 밀월 3-2 셰필드 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Championship",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-05 Championship",
+    "home_days_rest": 3,
     "away_prev": "2026-12-05 Championship",
     "away_days_rest": 3
   },
@@ -80,5 +94,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:04 KST"
 }

@@ -11,31 +11,53 @@
   "home_en": "Western Sydney Wanderers",
   "away_en": "Wellington Phoenix",
   "odds": {
-    "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "line": 3.5,
+    "home": 1.79,
+    "best_home": 1.87,
+    "draw": 3.77,
+    "best_draw": 4.0,
+    "away": 3.52,
+    "best_away": 3.95,
+    "over": 2.23,
+    "best_over": 2.23,
+    "under": 1.61,
+    "best_under": 1.61,
+    "totals": {
+      "2.5": {
+        "over": 1.52,
+        "under": 2.42
+      },
+      "3.5": {
+        "over": 2.23,
+        "under": 1.61
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 1곳 북메이커)",
+    "event_id": "7913ef691a7527e4272843f724b16066",
+    "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.7,
-    "away_goals": 1.067
+    "home_goals": 1.677,
+    "away_goals": 1.032
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.82,
-      "xg_against": 1.44,
-      "raw_goals_for": 4.5,
-      "raw_goals_against": 2.0,
-      "played": 2,
-      "record": "2승 0무 0패"
+      "설명": "홈 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.505,
+      "xg_against": 1.182,
+      "raw_goals_for": 3.333,
+      "raw_goals_against": 1.333,
+      "played": 3,
+      "record": "3승 0무 0패"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.24,
-      "xg_against": 1.02,
+      "xg_for": 1.219,
+      "xg_against": 1.006,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.0,
       "played": 2,
@@ -60,10 +82,31 @@
     "league": 188,
     "season": 2026
   },
-  "table": "웨스턴 시드니 원더러스 4위 8점 (2승2무1패, 득실 +4) / 웰링턴 피닉스 2위 10점 (3승1무1패, 득실 +5)",
+  "table": "웨스턴 시드니 원더러스 1위 11점 (3승2무1패, 득실 +5) / 웰링턴 피닉스 3위 10점 (3승1무1패, 득실 +5)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.79,
+    "draw": 3.77,
+    "away": 3.52,
+    "over": 2.23,
+    "under": 1.61,
+    "totals": {
+      "2.5": {
+        "over": 1.52,
+        "under": 2.42
+      },
+      "3.5": {
+        "over": 2.23,
+        "under": 1.61
+      }
+    },
+    "event_id": "7913ef691a7527e4272843f724b16066",
+    "sport": "soccer_australia_aleague",
+    "at": "2026-12-06 14:05 KST"
+  }
 }

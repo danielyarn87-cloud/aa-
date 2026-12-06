@@ -12,7 +12,7 @@
   "away_en": "Twente",
   "odds": {
     "line": 2.5,
-    "home": 4.04,
+    "home": 4.05,
     "best_home": 4.25,
     "draw": 3.73,
     "best_draw": 3.92,
@@ -32,7 +32,7 @@
         "under": 1.51
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 3곳 북메이커)",
     "event_id": "53c0f3973337086defe6726f48f1cd98",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -87,8 +87,8 @@
   "table": "오르후스 17위 5점 (1승2무1패, 득실 +2) / 트벤테 7위 9점 (3승0무1패, 득실 +5)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-02 DBU Pokalen",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-06 Superliga",
+    "home_days_rest": 5,
     "away_prev": "2026-12-03 KNVB Beker",
     "away_days_rest": 8
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.29,

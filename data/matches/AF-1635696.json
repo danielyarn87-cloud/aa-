@@ -13,19 +13,19 @@
   "odds": {
     "line": 3.5,
     "home": 1.98,
-    "best_home": 2.06,
+    "best_home": 2.08,
     "draw": 4.12,
     "best_draw": 4.4,
     "away": 3.19,
     "best_away": 3.43,
-    "over": 1.84,
+    "over": 1.83,
     "best_over": 1.94,
-    "under": 1.95,
+    "under": 1.96,
     "best_under": 2.02,
     "totals": {
       "3.5": {
-        "over": 1.84,
-        "under": 1.95
+        "over": 1.83,
+        "under": 1.96
       },
       "2.5": {
         "over": 1.34,
@@ -67,13 +67,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "C. Baleba (Thigh Injury)",
+      "M. Rashford (Hip Injury)",
+      "B. Sesko (Leg Injury)",
+      "Y. Tielemans (Red Card)",
+      "M. Ugarte (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "M. de Ligt (Injury)",
+      "L. Yoro (Injury)"
+    ],
+    "away_absent": [
+      "M. Guiu (Hamstring Injury)",
+      "A. Ouedraogo (Shoulder Injury)",
+      "L. Zingerle (Off the Roster)"
+    ],
+    "away_doubtful": [
+      "M. Esteve (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Old Trafford",
@@ -99,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.9,

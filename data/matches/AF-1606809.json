@@ -15,7 +15,7 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.41,
+    "home_goals": 1.398,
     "away_goals": 1.17
   },
   "stats": {
@@ -24,7 +24,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.795,
+      "xg_for": 1.792,
       "xg_against": 1.351,
       "raw_goals_for": 1.9,
       "raw_goals_against": 1.4,
@@ -35,7 +35,7 @@
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.347,
-      "xg_against": 1.095,
+      "xg_against": 1.092,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.0,
       "played": 10,
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "오미야 아르디자 4위 36점 (10승6무4패, 득실 +11) / 베갈타 센다이 3위 37점 (11승4무5패, 득실 +19)",
+  "table": "오미야 아르디자 5위 36점 (10승6무4패, 득실 +11) / 베갈타 센다이 4위 37점 (11승4무5패, 득실 +19)",
   "head_to_head": [
     "2026-10-31 베갈타 센다이 1-2 오미야 아르디자",
     "2025-10-04 베갈타 센다이 1-2 오미야 아르디자",
@@ -70,13 +70,13 @@
     "2023-05-21 오미야 아르디자 1-1 베갈타 센다이"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 J2 League",
-    "home_days_rest": 14,
-    "away_prev": "2026-11-29 J2 League",
-    "away_days_rest": 13
+    "home_prev": "2026-12-06 J2 League",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-06 J2 League",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

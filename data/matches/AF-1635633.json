@@ -20,12 +20,12 @@
     "best_away": 18.0,
     "over": 1.63,
     "best_over": 1.72,
-    "under": 2.24,
-    "best_under": 2.34,
+    "under": 2.25,
+    "best_under": 2.38,
     "totals": {
       "3.5": {
         "over": 1.63,
-        "under": 2.24
+        "under": 2.25
       },
       "2.5": {
         "over": 1.23,
@@ -71,13 +71,35 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Davies (Hamstring Injury)",
+      "S. Gnabry (Muscle Injury)",
+      "H. Kane (Ankle Injury)",
+      "K. Laimer (Ankle Injury)",
+      "J. Musiala (Muscle Injury)",
+      "M. Neuer (Foot Injury)",
+      "I. Saibari (Ankle Injury)",
+      "D. Upamecano (Knee Injury)",
+      "J. Urbig (Head Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "S. Chaloupek (Muscle Injury)",
+      "T. Chory (Disciplinary Reasons)",
+      "H. Kante (Injury)",
+      "O. Kolar (Off the Roster)",
+      "D. Moses (Hamstring Injury)",
+      "I. Ogbu (Achilles Tendon Injury)",
+      "A. Ouanda (Injury)",
+      "L. Provod (Surgery)",
+      "D. Sturm (Muscle Injury)"
+    ],
+    "away_doubtful": [
+      "T. Diakite (Health Problems)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Allianz Arena",
@@ -100,7 +122,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.19,

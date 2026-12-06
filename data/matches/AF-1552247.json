@@ -12,24 +12,24 @@
   "away_en": "Cambuur",
   "odds": {
     "line": 3.5,
-    "home": 1.54,
-    "best_home": 1.63,
-    "draw": 4.55,
-    "best_draw": 4.9,
-    "away": 4.91,
-    "best_away": 5.75,
-    "over": 1.85,
+    "home": 1.57,
+    "best_home": 1.65,
+    "draw": 4.45,
+    "best_draw": 4.8,
+    "away": 4.76,
+    "best_away": 5.4,
+    "over": 1.87,
     "best_over": 1.99,
-    "under": 1.9,
+    "under": 1.88,
     "best_under": 1.96,
     "totals": {
       "3.5": {
-        "over": 1.85,
-        "under": 1.9
+        "over": 1.87,
+        "under": 1.88
       },
       "2.5": {
-        "over": 1.33,
-        "under": 3.17
+        "over": 1.35,
+        "under": 3.02
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.795,
-    "away_goals": 2.016
+    "home_goals": 1.756,
+    "away_goals": 1.992
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.868,
-      "xg_against": 1.375,
+      "xg_for": 1.857,
+      "xg_against": 1.368,
       "raw_goals_for": 1.9,
       "raw_goals_against": 1.1,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.205,
-      "xg_against": 1.598,
+      "xg_for": 2.197,
+      "xg_against": 1.585,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.5,
       "played": 6,
@@ -87,7 +87,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "헤이렌베인 5위 27점 (8승3무3패, 득실 +11) / 캄뷔르 8위 19점 (5승4무5패, 득실 -1)",
+  "table": "헤이렌베인 4위 27점 (8승3무3패, 득실 +11) / 캄뷔르 8위 19점 (5승4무5패, 득실 -1)",
   "head_to_head": [
     "2023-02-19 캄뷔르 1-2 헤이렌베인",
     "2022-11-13 헤이렌베인 2-1 캄뷔르",
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.47,

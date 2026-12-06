@@ -12,20 +12,20 @@
   "away_en": "Borussia Dortmund",
   "odds": {
     "line": 2.5,
-    "home": 5.0,
-    "best_home": 5.5,
-    "draw": 4.19,
+    "home": 5.12,
+    "best_home": 5.7,
+    "draw": 4.26,
     "best_draw": 4.57,
-    "away": 1.62,
+    "away": 1.6,
     "best_away": 1.68,
     "over": 1.59,
     "best_over": 1.64,
-    "under": 2.34,
-    "best_under": 2.52,
+    "under": 2.35,
+    "best_under": 2.54,
     "totals": {
       "2.5": {
         "over": 1.59,
-        "under": 2.34
+        "under": 2.35
       },
       "3.5": {
         "over": 2.3,
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.5,

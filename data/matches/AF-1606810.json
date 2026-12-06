@@ -15,7 +15,7 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.41,
+    "home_goals": 1.398,
     "away_goals": 1.17
   },
   "stats": {
@@ -23,24 +23,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.018,
-      "xg_against": 0.808,
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.007,
+      "xg_against": 0.722,
       "raw_goals_for": 0.9,
-      "raw_goals_against": 0.7,
-      "played": 10,
-      "record": "3승 4무 3패",
-      "form": "LWLLL"
+      "raw_goals_against": 0.6,
+      "played": 11,
+      "record": "4승 4무 3패",
+      "form": "WLLLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.424,
-      "xg_against": 1.556,
+      "xg_against": 1.553,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.6,
       "played": 10,
       "record": "3승 1무 6패",
-      "form": "LWLDL"
+      "form": "WLDLL"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "후지에다 MYFC 17위 19점 (4승7무9패, 득실 -6) / 도치기 시티 19위 16점 (4승4무12패, 득실 -9)",
+  "table": "후지에다 MYFC 15위 22점 (5승7무9패, 득실 -5) / 도치기 시티 19위 16점 (4승4무13패, 득실 -10)",
   "head_to_head": [
     "2026-10-21 도치기 시티 2-2 후지에다 MYFC"
   ],
@@ -74,5 +74,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

@@ -65,14 +65,14 @@
   "table": "이베리아 1999 24위 4점 (1승1무2패, 득실 -2) / 츠르베나 즈베즈다 19위 5점 (1승2무1패, 득실 +0)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-02 Erovnuli Liga",
-    "home_days_rest": 9,
-    "away_prev": "2026-12-02 Cup",
-    "away_days_rest": 8
+    "home_prev": "2026-12-05 Erovnuli Liga",
+    "home_days_rest": 5,
+    "away_prev": "2026-12-06 Super Liga",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:04 KST"
 }

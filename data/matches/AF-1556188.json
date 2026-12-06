@@ -71,14 +71,14 @@
     "2022-07-06 비셀 고베 2-1 시미즈 S펄스"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 J1 League",
-    "home_days_rest": 14,
-    "away_prev": "2026-12-01 AFC Champions League Elite",
-    "away_days_rest": 10
+    "home_prev": "2026-12-05 J1 League",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-06 J1 League",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

@@ -12,16 +12,16 @@
   "away_en": "Sunderland",
   "odds": {
     "line": 2.5,
-    "home": 1.8,
-    "best_home": 1.91,
-    "draw": 3.7,
-    "best_draw": 3.9,
-    "away": 4.18,
+    "home": 1.78,
+    "best_home": 1.87,
+    "draw": 3.72,
+    "best_draw": 3.95,
+    "away": 4.24,
     "best_away": 4.6,
     "over": 1.79,
-    "best_over": 1.91,
+    "best_over": 1.9,
     "under": 1.99,
-    "best_under": 2.08,
+    "best_under": 2.1,
     "totals": {
       "2.5": {
         "over": 1.79,
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.84,

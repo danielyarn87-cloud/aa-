@@ -15,7 +15,7 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.41,
+    "home_goals": 1.398,
     "away_goals": 1.17
   },
   "stats": {
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.633,
+      "xg_for": 1.63,
       "xg_against": 1.039,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.0,
       "played": 10,
       "record": "6승 1무 3패",
-      "form": "LWDWW"
+      "form": "WDWWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.272,
-      "xg_against": 1.245,
+      "xg_against": 1.242,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.2,
       "played": 11,
       "record": "4승 4무 3패",
-      "form": "WLLWD"
+      "form": "LLWDW"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "사간 도스 10위 30점 (9승3무8패, 득실 +3) / 요코하마 FC 5위 35점 (10승5무5패, 득실 +12)",
+  "table": "사간 도스 8위 33점 (10승3무8패, 득실 +5) / 요코하마 FC 3위 38점 (11승5무5패, 득실 +14)",
   "head_to_head": [
     "2026-08-29 요코하마 FC 2-2 사간 도스",
     "2024-07-10 사간 도스 3-1 요코하마 FC",
@@ -78,5 +78,5 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

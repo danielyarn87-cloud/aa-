@@ -16,7 +16,7 @@
     "best_home": 1.15,
     "draw": 9.27,
     "best_draw": 10.5,
-    "away": 17.01,
+    "away": 16.95,
     "best_away": 21.0,
     "over": 1.66,
     "best_over": 1.71,
@@ -87,8 +87,8 @@
   "table": "벤피카 5위 12점 (4승0무1패, 득실 +6) / OFI 크레타 21위 6점 (2승0무3패, 득실 -1)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-01 Primeira Liga",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-06 Primeira Liga",
+    "home_days_rest": 5,
     "away_prev": "2026-12-03 Cup",
     "away_days_rest": 8
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.12,

@@ -66,13 +66,13 @@
     "2026-10-14 알타아운 2-1 알라이얀"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Stars League",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-06 Stars League",
+    "home_days_rest": 4,
     "away_prev": "2026-12-03 Pro League",
     "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

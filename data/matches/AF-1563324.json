@@ -12,54 +12,54 @@
   "away_en": "Wrexham",
   "odds": {
     "line": 2.5,
-    "home": 2.69,
-    "best_home": 3.0,
-    "draw": 3.2,
-    "best_draw": 3.59,
-    "away": 2.13,
+    "home": 2.74,
+    "best_home": 3.05,
+    "draw": 3.25,
+    "best_draw": 3.61,
+    "away": 2.14,
     "best_away": 2.43,
-    "over": 1.77,
+    "over": 1.76,
     "best_over": 1.83,
-    "under": 1.95,
-    "best_under": 2.08,
+    "under": 1.98,
+    "best_under": 2.09,
     "totals": {
       "2.5": {
-        "over": 1.77,
-        "under": 1.95
+        "over": 1.76,
+        "under": 1.98
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
     "event_id": "b33fa812848bb6e14c4524862fbeb6c0",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.599,
-    "away_goals": 1.23
+    "home_goals": 1.608,
+    "away_goals": 1.242
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.3,
-      "xg_against": 1.883,
-      "raw_goals_for": 1.2,
-      "raw_goals_against": 2.1,
-      "played": 9,
-      "record": "2승 1무 6패",
-      "form": "WLDLW"
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.448,
+      "xg_against": 1.825,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 2.0,
+      "played": 10,
+      "record": "3승 1무 6패",
+      "form": "LDLWW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.908,
-      "xg_against": 1.375,
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.902,
+      "xg_against": 1.371,
       "raw_goals_for": 0.8,
       "raw_goals_against": 1.3,
-      "played": 9,
-      "record": "2승 4무 3패",
-      "form": "WDWDW"
+      "played": 10,
+      "record": "2승 5무 3패",
+      "form": "DWDWD"
     }
   },
   "lineup": {
@@ -80,23 +80,23 @@
     "league": 40,
     "season": 2026
   },
-  "table": "볼턴 15위 21점 (6승3무9패, 득실 -9) / 렉섬 14위 25점 (6승7무5패, 득실 +0)",
+  "table": "볼턴 15위 24점 (7승3무9패, 득실 -7) / 렉섬 14위 26점 (6승8무5패, 득실 +0)",
   "head_to_head": [
     "2025-03-01 렉섬 0-0 볼턴",
     "2025-02-11 렉섬 1-0 볼턴",
     "2024-08-18 볼턴 0-0 렉섬"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Championship",
-    "home_days_rest": 13,
-    "away_prev": "2026-11-29 Championship",
-    "away_days_rest": 13
+    "home_prev": "2026-12-05 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-06 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.79,

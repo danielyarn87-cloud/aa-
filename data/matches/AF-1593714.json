@@ -11,35 +11,35 @@
   "home_en": "Adelaide United",
   "away_en": "Macarthur",
   "odds": {
-    "line": 3.5,
-    "home": 2.12,
-    "best_home": 2.25,
-    "draw": 3.75,
+    "line": 2.5,
+    "home": 2.15,
+    "best_home": 2.29,
+    "draw": 3.73,
     "best_draw": 4.0,
     "away": 2.82,
     "best_away": 3.05,
-    "over": 2.04,
-    "best_over": 2.05,
-    "under": 1.76,
-    "best_under": 1.81,
+    "over": 1.41,
+    "best_over": 1.5,
+    "under": 2.65,
+    "best_under": 2.75,
     "totals": {
       "2.5": {
-        "over": 1.38,
-        "under": 2.76
+        "over": 1.41,
+        "under": 2.65
       },
       "3.5": {
-        "over": 2.04,
-        "under": 1.76
+        "over": 2.11,
+        "under": 1.69
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
     "event_id": "b679cfcc96d8272d4eb39b36a1fd7afe",
     "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.7,
-    "away_goals": 1.067
+    "home_goals": 1.677,
+    "away_goals": 1.032
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (1경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.775,
-      "xg_against": 1.3,
+      "xg_for": 1.758,
+      "xg_against": 1.274,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.0,
       "played": 1,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.24,
-      "xg_against": 1.42,
+      "xg_for": 1.219,
+      "xg_against": 1.406,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.0,
       "played": 2,
@@ -84,7 +84,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "애들레이드 유나이티드 12위 1점 (0승1무3패, 득실 -7) / 맥아서 FC 1위 11점 (3승2무1패, 득실 +3)",
+  "table": "애들레이드 유나이티드 12위 1점 (0승1무3패, 득실 -7) / 맥아서 FC 2위 11점 (3승2무1패, 득실 +3)",
   "head_to_head": [
     "2026-04-19 애들레이드 유나이티드 3-1 맥아서 FC",
     "2026-01-30 애들레이드 유나이티드 1-1 맥아서 FC",
@@ -93,8 +93,8 @@
     "2025-01-06 맥아서 FC 1-2 애들레이드 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-12-03 AFC Champions League Two",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-06 A-League",
+    "home_days_rest": 5,
     "away_prev": "2026-11-27 A-League",
     "away_days_rest": 14
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.09,

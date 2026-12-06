@@ -12,54 +12,54 @@
   "away_en": "Millwall",
   "odds": {
     "line": 2.5,
-    "home": 1.43,
+    "home": 1.44,
     "best_home": 1.56,
-    "draw": 3.87,
+    "draw": 3.91,
     "best_draw": 4.4,
-    "away": 5.1,
+    "away": 5.16,
     "best_away": 6.1,
-    "over": 1.62,
-    "best_over": 1.64,
+    "over": 1.63,
+    "best_over": 1.65,
     "under": 2.15,
-    "best_under": 2.19,
+    "best_under": 2.21,
     "totals": {
       "2.5": {
-        "over": 1.62,
+        "over": 1.63,
         "under": 2.15
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 7곳 북메이커)",
     "event_id": "6fb96e16be971464e556f512e0941572",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.599,
-    "away_goals": 1.23
+    "home_goals": 1.608,
+    "away_goals": 1.242
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.9,
-      "xg_against": 0.982,
-      "raw_goals_for": 2.0,
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.063,
+      "xg_against": 0.979,
+      "raw_goals_for": 2.2,
       "raw_goals_against": 0.9,
-      "played": 9,
-      "record": "6승 2무 1패",
-      "form": "WDWWD"
+      "played": 10,
+      "record": "7승 2무 1패",
+      "form": "DWWDW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.057,
-      "xg_against": 2.05,
-      "raw_goals_for": 1.0,
-      "raw_goals_against": 2.2,
-      "played": 9,
-      "record": "2승 1무 6패",
-      "form": "LLLLL"
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.133,
+      "xg_against": 1.986,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 2.1,
+      "played": 10,
+      "record": "3승 1무 6패",
+      "form": "LLLLW"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "울버햄프턴 2위 35점 (10승5무3패, 득실 +12) / 밀월 18위 18점 (5승3무10패, 득실 -7)",
+  "table": "울버햄프턴 1위 38점 (11승5무3패, 득실 +15) / 밀월 17위 21점 (6승3무10패, 득실 -6)",
   "head_to_head": [
     "2017-12-26 밀월 2-2 울버햄프턴",
     "2017-09-09 울버햄프턴 1-0 밀월",
@@ -89,16 +89,16 @@
     "2013-03-05 밀월 0-2 울버햄프턴"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 Championship",
-    "home_days_rest": 14,
-    "away_prev": "2026-11-29 Championship",
-    "away_days_rest": 14
+    "home_prev": "2026-12-06 Championship",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-05 Championship",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.43,

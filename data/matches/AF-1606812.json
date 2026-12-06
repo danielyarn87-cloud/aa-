@@ -15,7 +15,7 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.41,
+    "home_goals": 1.398,
     "away_goals": 1.17
   },
   "stats": {
@@ -24,7 +24,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.71,
+      "xg_for": 1.707,
       "xg_against": 0.962,
       "raw_goals_for": 1.8,
       "raw_goals_against": 0.9,
@@ -35,12 +35,12 @@
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.115,
-      "xg_against": 1.402,
+      "xg_against": 1.4,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.4,
       "played": 11,
       "record": "5승 1무 5패",
-      "form": "LWLWW"
+      "form": "WLWWD"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "이와키 FC 11위 28점 (8승4무8패, 득실 +5) / 도쿠시마 보르티스 12위 26점 (8승2무10패, 득실 -3)",
+  "table": "이와키 FC 11위 28점 (8승4무8패, 득실 +5) / 도쿠시마 보르티스 12위 27점 (8승3무10패, 득실 -3)",
   "head_to_head": [
     "2026-09-05 도쿠시마 보르티스 1-0 이와키 FC",
     "2026-06-07 도쿠시마 보르티스 2-0 이와키 FC",
@@ -70,13 +70,13 @@
     "2024-09-22 도쿠시마 보르티스 0-1 이와키 FC"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 J2 League",
-    "home_days_rest": 13,
+    "home_prev": "2026-12-06 J2 League",
+    "home_days_rest": 6,
     "away_prev": "2026-12-05 J2 League",
     "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-06 07:49 KST"
+  "collected_at": "2026-12-06 14:05 KST"
 }

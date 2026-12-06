@@ -12,12 +12,12 @@
   "away_en": "Feyenoord",
   "odds": {
     "line": 3.5,
-    "home": 3.71,
+    "home": 3.65,
     "best_home": 4.4,
-    "draw": 4.01,
+    "draw": 4.0,
     "best_draw": 4.4,
-    "away": 1.75,
-    "best_away": 1.88,
+    "away": 1.77,
+    "best_away": 1.93,
     "over": 1.95,
     "best_over": 2.02,
     "under": 1.78,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.795,
-    "away_goals": 2.016
+    "home_goals": 1.756,
+    "away_goals": 1.992
   },
   "stats": {
     "basis": "venue",
@@ -47,21 +47,21 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.853,
-      "xg_against": 2.186,
+      "xg_for": 1.843,
+      "xg_against": 2.18,
       "raw_goals_for": 1.875,
       "raw_goals_against": 2.25,
       "played": 8,
       "record": "2승 2무 4패"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 3.005,
-      "xg_against": 1.738,
-      "raw_goals_for": 3.429,
-      "raw_goals_against": 1.714,
-      "played": 7,
-      "record": "5승 1무 1패"
+      "설명": "원정 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.725,
+      "xg_against": 1.661,
+      "raw_goals_for": 3.0,
+      "raw_goals_against": 1.625,
+      "played": 8,
+      "record": "5승 1무 2패"
     }
   },
   "lineup": {
@@ -82,12 +82,12 @@
     "league": 88,
     "season": 2026
   },
-  "table": "흐로닝언 11위 17점 (4승5무6패, 득실 -1) / 페예노르트 6위 26점 (7승5무2패, 득실 +18)",
+  "table": "흐로닝언 11위 17점 (4승5무6패, 득실 -1) / 페예노르트 6위 26점 (7승5무3패, 득실 +17)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.71,

@@ -12,10 +12,10 @@
   "away_en": "FC Schalke 04",
   "odds": {
     "line": 2.5,
-    "home": 2.22,
+    "home": 2.23,
     "best_home": 2.38,
-    "draw": 3.47,
-    "best_draw": 3.72,
+    "draw": 3.5,
+    "best_draw": 3.75,
     "away": 3.02,
     "best_away": 3.19,
     "over": 1.76,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 07:49 KST",
+  "collected_at": "2026-12-06 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.22,
