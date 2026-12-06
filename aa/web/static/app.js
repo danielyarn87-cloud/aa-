@@ -135,6 +135,17 @@ function dayGroup(d, inner) {
   return `<section class="dayg${c} gw${w}">${dayHead(d)}${inner}</section>`;
 }
 
+// 폰: '무승부 가능' 도장을 시간 아래 왼쪽 빈칸, 승무패 막대 높이에 맞춤 (12/6)
+function dpPlace() {
+  const mob = matchMedia('(max-width:600px)').matches;
+  document.querySelectorAll('a.row .dp-stamp').forEach(s => {
+    const row = s.closest('a.row'), bar = row.querySelector('.mid .tri, .mid .bar, .mid');
+    if (!mob || !bar) { s.style.top = ''; return; }
+    s.style.top = (bar.getBoundingClientRect().top - row.getBoundingClientRect().top) + 'px';
+  });
+}
+addEventListener('resize', () => { clearTimeout(dpPlace.t); dpPlace.t = setTimeout(dpPlace, 150); });
+
 // '무승부 가능' 도장 (12/6): 팀 결론은 그대로, 박빙 경기에만 표시. 박빙 = 우리 모델 1순위 팀과 시장 1순위 팀이 엇갈림
 // 또는 모델의 1·2위 확률 차 10%p 미만 (aa/pipeline.py view_text 의 아귀 지시와 같은 기준). 12/13 점검에서 적중을 따로 셈
 function drawPossible(m) {
@@ -333,6 +344,7 @@ async function renderList() {
   });
   pickBar();
   myRec(all);
+  dpPlace();
   voteMount(all.map(m => ({id: m.id, home: m.home, away: m.away, ko: m.kickoff_iso, res: m.result, ai: m.pick_1x2, el: view.querySelector(`a.row[data-mid="${CSS.escape(m.id)}"]`)})).filter(x => x.el));
   liveTick();
   wireCredit();

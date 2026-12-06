@@ -1349,3 +1349,6 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .dp-stamp small{font-size:10px;font-weight:800;letter-spacing:1px}
 @media(min-width:601px){.dp-stamp{right:-4px}}
 @media(min-width:1100px){.tags.dp-host{padding-right:70px}.dp-stamp{width:72px;height:72px;margin-top:-36px;font-size:13px;right:-4px;background:rgba(255,255,255,.95)}.dp-stamp small{font-size:8px}}
+/* 폰: 도장은 시간 아래 왼쪽 빈칸, 위쪽을 승무패 막대에 맞춤 (top 은 dpPlace 가 넣음) (12/6) */
+@media(max-width:600px){a.row:has(.dp-stamp){position:relative}.tags.dp-host{position:static}
+ .dp-stamp{right:auto;left:10px;top:auto;margin-top:0;width:82px;height:82px;font-size:15px}.dp-stamp small{font-size:9px}}
