@@ -875,12 +875,26 @@ function kpiCards(all, waiting, analyzed, vals, credit, lgInfo) {
     ${card('k1', '승무패 적중', `<span class="nw">${pc(h1, p1.length)}${d1.badge}</span>`, p1.length ? `${h1} / ${p1.length}경기${d1.sub}` : '결과 대기')}
     ${card('k5', '<span class="nw">이득 적중</span><small class="k5-tag nw">예측+이득</small>', `<span class="nw">${pc(vh, vn)}${d5.badge}</span>`, vn ? `<span class="nw">${vh} / ${vn}개</span> · <span class="nw">5,000원씩</span> <span class="k5-pl"><b class="${vpl >= 0 ? 'plus' : ''}">${(vpl >= 0 ? '+' : '−') + Math.abs(Math.round(vpl)).toLocaleString('ko-KR')}원</b> <span class="roi ${vpl >= 0 ? 'plus' : 'minus'}">수익률 ${(vpl >= 0 ? '+' : '−') + Math.abs(vpl / (vn * UNIT) * 100).toFixed(1)}%</span></span>${d5.sub}${on_ ? `<span class="k5-off"><span class="nw">예측과 다른 이득 ${oh} / ${on_}개</span> · <span class="nw">${wonTxt(opl)}</span> <span class="nw">(따로 셈)</span></span>` : ''}` : '결과 대기')}
     ${card('k2', '언더/오버 적중', `<span class="nw">${pc(ho, po.length)}${d2.badge}</span>`, po.length ? `${ho} / ${po.length}경기${d2.sub}<span class="kd-lines">${[2.5, 3.5, 4.5].map(L => { const x = po.filter(m => +(m.line ?? 2.5) === L); return x.length ? `<span><i>U/O ${L}</i><b>${pc(x.filter(m => m.result.hit_ou).length, x.length)}</b></span>` : ''; }).join('')}</span>` : '결과 대기')}
-    ${card('k3', '채점한 경기', done.length, '누적')}
-    ${card('k4', '분석 대기', waiting, `분석 완료 ${analyzed} · 이득 ${vals}`)}
+    ${drawCard(done)}
+    ${card('k3', '채점', done.length, '누적')}
+    ${card('k4', '분석 대기', waiting, `완료 ${analyzed} · 이득 ${vals}`)}
     ${creditCard(credit)}
     ${apiCard(lgInfo)}
     <div id="kpiDetail">${kpiDetail()}</div>
   </div>`;
+}
+/* 박빙 무승부 카드 (12/6): '무승부 가능' 도장이 찍힐 경기(drawPossible)의 실제 무승부 비율 — 팀 결론 적중·전체 무 비율과 비교 */
+function drawCard(done) {
+  const ok = m => ['home', 'draw', 'away'].includes((m.result || {}).outcome);
+  const all = done.filter(ok), dp = all.filter(m => drawPossible(m));
+  const opp = {home: 'away', away: 'home'};
+  const sp = all.filter(m => opp[m.pick_1x2] && (m.value_alerts || []).includes(opp[m.pick_1x2]));
+  const r = (a, f) => a.length ? (a.filter(f).length / a.length * 100).toFixed(1) + '%' : '-';
+  const isD = m => m.result.outcome === 'draw';
+  return `<div class="kpi k8"><span class="kl">박빙 무승부 <small class="k8-tag nw">무승부 가능 도장</small></span>
+    <span class="kn"><span class="nw">${r(dp, isD)}</span></span>
+    <span class="ks"><span class="nw">무 ${dp.filter(isD).length} / ${dp.length}경기</span> · <span class="nw">팀 결론 적중 ${r(dp, m => m.result.outcome === m.pick_1x2)}</span>
+    <span class="k8-sub"><span class="nw">전체 무 ${r(all, isD)}</span> · <span class="nw">엇갈림 무 ${sp.filter(isD).length}/${sp.length} ${r(sp, isD)}</span></span></span></div>`;
 }
 /* Claude 크레딧: Console 잔액은 밖에서 못 읽어서, 입력한 잔액에서 분석할 때 쓴 만큼(실제 토큰 수 × 가격)을 뺀 추정값 */
 const usd = v => '$' + (+v).toFixed(2);

@@ -1352,3 +1352,8 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 /* 폰: 도장은 시간 아래 왼쪽 빈칸, 위쪽을 승무패 막대에 맞춤 (top 은 dpPlace 가 넣음) (12/6) */
 @media(max-width:600px){a.row:has(.dp-stamp){position:relative}.tags.dp-host{position:static}
  .dp-stamp{right:auto;left:10px;top:auto;margin-top:0;width:82px;height:82px;font-size:15px}.dp-stamp small{font-size:9px}}
+/* 채점·분석 대기 칸 줄이고 '박빙 무승부' 카드 (12/6) */
+.k8{background:#FDE7E7;color:#8A1F1F}.k8 .ks{color:#9B2C2C}.k8 .kl small{font-size:11px;font-weight:800;margin-left:6px;padding:1px 7px;border-radius:999px;border:1.5px solid #e03131;color:#e03131;background:#fff}
+.k8 .k8-sub{display:block;margin-top:2px;opacity:.85}
+@media(min-width:721px){.kpis>.k3,.kpis>.k4,.kpis>.k7{grid-column:span 2}.kpis>.k8,.kpis>.k6{grid-column:span 3}.kpis>.k3 .kn,.kpis>.k4 .kn{font-size:clamp(24px,2.2vw,34px)}}
+@media(max-width:720px){.kpis>.k8{order:1;grid-column:1/-1}}
