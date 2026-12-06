@@ -1341,3 +1341,5 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 @media(max-width:370px){.oddsline.opo .mv{font-size:11px;letter-spacing:-.2px}.oddsline.opo b{font-size:13px}.oddsline.opo .oa{font-size:9px}}
 /* 분석가 픽 다가오는 경기 팀 이름 크게 (12/6 A안) */
 .ap-mt b{font-size:20px}.ap-mt small{font-size:13px;margin-top:2px}
+/* PC: 가운데 열이 좁아 배당·시장 예상 숫자가 옆 칸을 덮던 것 고침 (12/6) */
+@media(min-width:601px){.oddsline.mk1 .mv{font-size:12px}.oddsline.mk1 b{font-size:14px}.oddsline.mk1 i{margin:0 2px}.oddsline.opo .mv{font-size:11px}.oddsline.opo b{font-size:12px}.oddsline.opo .oa{font-size:8px}.oddsline.opo i{margin:0 1px}}
