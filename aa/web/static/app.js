@@ -135,6 +135,19 @@ function dayGroup(d, inner) {
   return `<section class="dayg${c} gw${w}">${dayHead(d)}${inner}</section>`;
 }
 
+// '무승부 가능' 도장 (12/6): 팀 결론은 그대로, 박빙 경기에만 표시. 박빙 = 우리 모델 1순위 팀과 시장 1순위 팀이 엇갈림
+// 또는 모델의 1·2위 확률 차 10%p 미만 (aa/pipeline.py view_text 의 아귀 지시와 같은 기준). 12/13 점검에서 적중을 따로 셈
+function drawPossible(m) {
+  const p = m.probs || {}, q = m.market_probs || {};
+  if (!m.pick_1x2 || p.home == null) return '';
+  const v = ['home', 'draw', 'away'].map(k => +p[k] || 0).sort((a, b) => b - a);
+  const bf = (+p.home || 0) >= (+p.away || 0) ? 'home' : 'away';
+  const mf = q.home != null && q.away != null ? ((+q.home) >= (+q.away) ? 'home' : 'away') : bf;
+  if (bf !== mf) return '우리 예측과 시장이 다른 팀을 1순위로 봄';
+  if (v[0] - v[1] < 0.10) return '1·2위 확률 차가 10%p 안쪽인 박빙 경기';
+  return '';
+}
+
 /* ---------- 경기 목록 ---------- */
 let listFilter = 'all';
 let leagueFilter = store.get('aa_league') || 'all';
@@ -1055,7 +1068,8 @@ function rowHtml(m) {
   if (m.mock) tags.push('<span class="tag wait">모의</span>');
   const hot = both(m.pick_1x2) || both(m.pick_ou);   /* 예측+이득(★) 경기는 줄 전체를 진한 회색으로 */
   const val = !hot && (m.value_alerts || []).length > 0;   /* 이득만 있는 경기는 연분홍 */
-  return `<a class="row${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${head}<span class="mid">${m.result ? finalSlot(m) : liveSlot(m)}${tri(m.probs, m.pick_1x2)}</span><span class="tags">${tags.join('')}</span></a>`;
+  const dp = drawPossible(m);
+  return `<a class="row${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${head}<span class="mid">${m.result ? finalSlot(m) : liveSlot(m)}${tri(m.probs, m.pick_1x2)}</span><span class="tags${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${tags.join('')}</span></a>`;
 }
 
 /* ---------- 실시간 스코어 ----------

@@ -1343,3 +1343,9 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .ap-mt b{font-size:20px}.ap-mt small{font-size:13px;margin-top:2px}
 /* PC: 가운데 열이 좁아 배당·시장 예상 숫자가 옆 칸을 덮던 것 고침 (12/6) */
 @media(min-width:601px){.oddsline.mk1 .mv{font-size:12px}.oddsline.mk1 b{font-size:14px}.oddsline.mk1 i{margin:0 2px}.oddsline.opo .mv{font-size:11px}.oddsline.opo b{font-size:12px}.oddsline.opo .oa{font-size:8px}.oddsline.opo i{margin:0 1px}}
+/* '무승부 가능' 빨간 도장 (12/6): 예측 칸 뒤에 찍혀 글씨를 가리지 않음 */
+.tags.dp-host{position:relative}.tags.dp-host>*:not(.dp-stamp){position:relative;z-index:1}
+.dp-stamp{position:absolute;z-index:0;pointer-events:none;right:-10px;top:50%;width:96px;height:96px;margin-top:-48px;border:5px double #e03131;border-radius:50%;color:#e03131;background:rgba(255,255,255,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:17px;line-height:1.15;transform:rotate(-14deg);box-shadow:0 0 0 2px rgba(224,49,49,.25)}
+.dp-stamp small{font-size:10px;font-weight:800;letter-spacing:1px}
+@media(min-width:601px){.dp-stamp{right:-4px}}
+@media(min-width:1100px){.tags.dp-host{padding-right:70px}.dp-stamp{width:72px;height:72px;margin-top:-36px;font-size:13px;right:-4px;background:rgba(255,255,255,.95)}.dp-stamp small{font-size:8px}}
