@@ -149,17 +149,11 @@ function dpPlace() {
 }
 addEventListener('resize', () => { clearTimeout(dpPlace.t); dpPlace.t = setTimeout(dpPlace, 150); });
 
-// '무승부 가능' 도장 (12/6): 팀 결론은 그대로, 박빙 경기에만 표시. 박빙 = 우리 모델 1순위 팀과 시장 1순위 팀이 엇갈림
-// 또는 모델의 1·2위 확률 차 10%p 미만 (aa/pipeline.py view_text 의 아귀 지시와 같은 기준). 12/13 점검에서 적중을 따로 셈
+// '무승부 가능' 도장 (12/6): 팀 결론은 그대로, 예측·이득 엇갈림 경기에만 표시. 12/13 점검에서 적중을 따로 셈
 function drawPossible(m) {
-  const p = m.probs || {}, q = m.market_probs || {};
-  if (!m.pick_1x2 || p.home == null) return '';
-  const v = ['home', 'draw', 'away'].map(k => +p[k] || 0).sort((a, b) => b - a);
-  const bf = (+p.home || 0) >= (+p.away || 0) ? 'home' : 'away';
-  const mf = q.home != null && q.away != null ? ((+q.home) >= (+q.away) ? 'home' : 'away') : bf;
-  if (bf !== mf) return '우리 예측과 시장이 다른 팀을 1순위로 봄';
-  if (v[0] - v[1] < 0.10) return '1·2위 확률 차가 10%p 안쪽인 박빙 경기';
-  return '';
+  // 12/6 사장님: 도장은 '예측·이득 엇갈림' 경기만 — 이득(숨은 기회)이 우리 예측의 반대팀에 뜬 경기
+  const o = {home: 'away', away: 'home'}[m.pick_1x2];
+  return o && (m.value_alerts || []).includes(o) ? '우리 예측과 이득(숨은 기회)이 서로 다른 팀' : '';
 }
 
 /* ---------- 경기 목록 ---------- */
@@ -888,13 +882,15 @@ function drawCard(done) {
   const ok = m => ['home', 'draw', 'away'].includes((m.result || {}).outcome);
   const all = done.filter(ok), dp = all.filter(m => drawPossible(m));
   const opp = {home: 'away', away: 'home'};
-  const sp = all.filter(m => opp[m.pick_1x2] && (m.value_alerts || []).includes(opp[m.pick_1x2]));
+  const sp = all.filter(m => { const p = m.probs || {}, q = m.market_probs || {}; if (!opp[m.pick_1x2] || p.home == null) return false;
+    const v = ['home', 'draw', 'away'].map(k => +p[k] || 0).sort((a, b) => b - a); const bf = +p.home >= +p.away ? 'home' : 'away';
+    return (q.home != null && (+q.home >= +q.away ? 'home' : 'away') !== bf) || v[0] - v[1] < 0.10; });   // 넓은 박빙(참고)
   const r = (a, f) => a.length ? (a.filter(f).length / a.length * 100).toFixed(1) + '%' : '-';
   const isD = m => m.result.outcome === 'draw';
-  return `<div class="kpi k8"><span class="kl">박빙 무승부 <small class="k8-tag nw">무승부 가능 도장</small></span>
+  return `<div class="kpi k8"><span class="kl">엇갈림 무승부 <small class="k8-tag nw">무승부 가능 도장</small></span>
     <span class="kn"><span class="nw">${r(dp, isD)}</span></span>
     <span class="ks"><span class="nw">무 ${dp.filter(isD).length} / ${dp.length}경기</span> · <span class="nw">팀 결론 적중 ${r(dp, m => m.result.outcome === m.pick_1x2)}</span>
-    <span class="k8-sub"><span class="nw">전체 무 ${r(all, isD)}</span> · <span class="nw">엇갈림 무 ${sp.filter(isD).length}/${sp.length} ${r(sp, isD)}</span></span></span></div>`;
+    <span class="k8-sub"><span class="nw">전체 무 ${r(all, isD)}</span> · <span class="nw">넓은 박빙 무 ${sp.filter(isD).length}/${sp.length} ${r(sp, isD)}</span></span></span></div>`;
 }
 /* Claude 크레딧: Console 잔액은 밖에서 못 읽어서, 입력한 잔액에서 분석할 때 쓴 만큼(실제 토큰 수 × 가격)을 뺀 추정값 */
 const usd = v => '$' + (+v).toFixed(2);
