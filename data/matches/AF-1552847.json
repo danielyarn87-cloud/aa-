@@ -12,9 +12,9 @@
   "away_en": "Toulouse",
   "odds": {
     "line": 2.5,
-    "home": 4.01,
+    "home": 4.0,
     "best_home": 4.36,
-    "draw": 3.7,
+    "draw": 3.69,
     "best_draw": 3.9,
     "away": 1.83,
     "best_away": 1.93,
@@ -28,7 +28,7 @@
         "under": 2.05
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
     "event_id": "04006bf5491b1c28063fcc8f2dfeda90",
     "sport": "soccer_france_ligue_one"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:04 KST",
+  "collected_at": "2026-12-06 23:40 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.5,

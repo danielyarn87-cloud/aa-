@@ -12,20 +12,20 @@
   "away_en": "Udinese",
   "odds": {
     "line": 2.5,
-    "home": 1.42,
-    "best_home": 1.48,
-    "draw": 4.61,
-    "best_draw": 4.9,
-    "away": 7.43,
-    "best_away": 8.5,
-    "over": 1.78,
-    "best_over": 1.89,
-    "under": 2.03,
-    "best_under": 2.12,
+    "home": 1.48,
+    "best_home": 1.54,
+    "draw": 4.17,
+    "best_draw": 4.4,
+    "away": 7.01,
+    "best_away": 7.8,
+    "over": 2.01,
+    "best_over": 2.11,
+    "under": 1.79,
+    "best_under": 1.85,
     "totals": {
       "2.5": {
-        "over": 1.78,
-        "under": 2.03
+        "over": 2.01,
+        "under": 1.79
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 16곳 북메이커)",
@@ -72,10 +72,7 @@
       "K. Thuram (Knee Injury)",
       "K. Yildiz (Foot Injury)"
     ],
-    "home_doubtful": [
-      "J. Ekhator (Muscle Injury)",
-      "L. Kelly (Ankle Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "N. Bertola (Thigh Injury)",
       "K. Davis (Thigh Injury)",
@@ -117,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:04 KST",
+  "collected_at": "2026-12-06 23:40 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.4,

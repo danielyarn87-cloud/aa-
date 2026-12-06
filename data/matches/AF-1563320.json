@@ -12,20 +12,20 @@
   "away_en": "Stoke City",
   "odds": {
     "line": 2.5,
-    "home": 2.99,
+    "home": 3.03,
     "best_home": 3.35,
     "draw": 3.24,
-    "best_draw": 3.4,
-    "away": 2.29,
-    "best_away": 2.5,
-    "over": 2.03,
-    "best_over": 2.06,
-    "under": 1.72,
-    "best_under": 1.77,
+    "best_draw": 3.45,
+    "away": 2.26,
+    "best_away": 2.41,
+    "over": 2.04,
+    "best_over": 2.09,
+    "under": 1.71,
+    "best_under": 1.76,
     "totals": {
       "2.5": {
-        "over": 2.03,
-        "under": 1.72
+        "over": 2.04,
+        "under": 1.71
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:05 KST",
+  "collected_at": "2026-12-06 23:41 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.63,

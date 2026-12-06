@@ -12,12 +12,12 @@
   "away_en": "AS Roma",
   "odds": {
     "line": 2.5,
-    "home": 3.39,
+    "home": 3.35,
     "best_home": 3.69,
-    "draw": 3.51,
+    "draw": 3.54,
     "best_draw": 3.85,
-    "away": 2.01,
-    "best_away": 2.11,
+    "away": 2.05,
+    "best_away": 2.14,
     "over": 1.6,
     "best_over": 1.66,
     "under": 2.28,
@@ -32,7 +32,7 @@
         "under": 2.28
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "e13b3fcbc90c658c72551d15ac24dbff",
     "sport": "soccer_italy_serie_a"
   },
@@ -46,22 +46,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.006,
-      "xg_against": 1.027,
-      "raw_goals_for": 2.167,
-      "raw_goals_against": 0.833,
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.028,
+      "xg_against": 1.005,
+      "raw_goals_for": 2.2,
+      "raw_goals_against": 0.8,
       "played": 6,
-      "record": "5승 1무 0패"
+      "record": "5승 1무 0패",
+      "form": "WWDWW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.324,
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.314,
       "xg_against": 1.205,
-      "raw_goals_for": 2.714,
+      "raw_goals_for": 2.7,
       "raw_goals_against": 1.0,
       "played": 7,
-      "record": "4승 2무 1패"
+      "record": "4승 2무 1패",
+      "form": "WWWWL"
     }
   },
   "lineup": {
@@ -70,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Stadio Olimpico",
   "source_ids": {
     "api_football_fixture": 1550232,
@@ -83,11 +85,24 @@
     "season": 2026
   },
   "table": "라치오 1위 35점 (11승2무0패, 득실 +20) / AS 로마 2위 33점 (10승3무1패, 득실 +28)",
+  "head_to_head": [
+    "2026-05-17 AS 로마 2-0 라치오",
+    "2025-09-21 라치오 0-1 AS 로마",
+    "2025-04-13 라치오 1-1 AS 로마",
+    "2025-01-05 AS 로마 2-0 라치오",
+    "2024-04-06 AS 로마 1-0 라치오"
+  ],
+  "schedule": {
+    "home_prev": "2026-11-29 Serie A",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-05 Serie A",
+    "away_days_rest": 8
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:04 KST",
+  "collected_at": "2026-12-06 23:40 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.39,

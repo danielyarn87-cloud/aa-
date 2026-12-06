@@ -12,12 +12,12 @@
   "away_en": "Moreirense",
   "odds": {
     "line": 2.5,
-    "home": 1.85,
-    "best_home": 1.94,
-    "draw": 3.38,
-    "best_draw": 3.6,
-    "away": 4.04,
-    "best_away": 4.5,
+    "home": 1.82,
+    "best_home": 1.88,
+    "draw": 3.39,
+    "best_draw": 3.65,
+    "away": 4.18,
+    "best_away": 4.8,
     "over": 1.98,
     "best_over": 2.1,
     "under": 1.75,
@@ -95,7 +95,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:05 KST",
+  "collected_at": "2026-12-06 23:41 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.77,

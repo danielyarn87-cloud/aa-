@@ -12,9 +12,9 @@
   "away_en": "Como",
   "odds": {
     "line": 3.5,
-    "home": 2.66,
-    "best_home": 2.76,
-    "draw": 3.76,
+    "home": 2.67,
+    "best_home": 2.88,
+    "draw": 3.77,
     "best_draw": 4.0,
     "away": 2.39,
     "best_away": 2.54,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:04 KST",
+  "collected_at": "2026-12-06 23:40 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.63,

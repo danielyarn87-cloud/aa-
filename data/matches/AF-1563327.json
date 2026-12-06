@@ -12,23 +12,23 @@
   "away_en": "Norwich",
   "odds": {
     "line": 2.5,
-    "home": 3.25,
+    "home": 3.28,
     "best_home": 3.7,
-    "draw": 3.21,
+    "draw": 3.31,
     "best_draw": 3.7,
-    "away": 1.71,
-    "best_away": 1.91,
-    "over": 1.7,
+    "away": 1.81,
+    "best_away": 2.08,
+    "over": 1.67,
     "best_over": 1.7,
-    "under": 2.08,
+    "under": 2.05,
     "best_under": 2.08,
     "totals": {
       "2.5": {
-        "over": 1.7,
-        "under": 2.08
+        "over": 1.67,
+        "under": 2.05
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 2곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 6곳 북메이커)",
     "event_id": "b16e0c6ab2e156fd65b3d09740a82282",
     "sport": "soccer_efl_champ"
   },
@@ -42,22 +42,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.069,
-      "xg_against": 1.727,
-      "raw_goals_for": 0.889,
-      "raw_goals_against": 1.889,
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.077,
+      "xg_against": 1.735,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.9,
       "played": 9,
-      "record": "1승 3무 5패"
+      "record": "1승 3무 5패",
+      "form": "LLLDL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.977,
-      "xg_against": 1.485,
-      "raw_goals_for": 2.222,
-      "raw_goals_against": 1.444,
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.96,
+      "xg_against": 1.452,
+      "raw_goals_for": 2.2,
+      "raw_goals_against": 1.4,
       "played": 9,
-      "record": "4승 1무 4패"
+      "record": "4승 1무 4패",
+      "form": "WWDDD"
     }
   },
   "lineup": {
@@ -66,10 +68,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "LNER stadium",
   "source_ids": {
     "api_football_fixture": 1563327,
@@ -79,11 +81,20 @@
     "season": 2026
   },
   "table": "링컨 시티 21위 16점 (4승4무11패, 득실 -17) / 노리치 12위 27점 (8승3무8패, 득실 +9)",
+  "head_to_head": [
+    "2021-07-20 노리치 1-0 링컨 시티"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Championship",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-06 Championship",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:05 KST",
+  "collected_at": "2026-12-06 23:41 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.56,

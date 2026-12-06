@@ -12,7 +12,25 @@
   "away_en": "Tokyo Verdy",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 1.64,
+    "best_home": 1.72,
+    "draw": 3.67,
+    "best_draw": 3.93,
+    "away": 4.61,
+    "best_away": 5.0,
+    "over": 1.94,
+    "best_over": 1.98,
+    "under": 1.82,
+    "best_under": 1.88,
+    "totals": {
+      "2.5": {
+        "over": 1.94,
+        "under": 1.82
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 7곳 북메이커)",
+    "event_id": "0a6acc3ba3bc55a87bf2fe5b4f1c1d1b",
+    "sport": "soccer_japan_j_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -80,5 +98,22 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:05 KST"
+  "collected_at": "2026-12-06 23:41 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.64,
+    "draw": 3.67,
+    "away": 4.61,
+    "over": 1.94,
+    "under": 1.82,
+    "totals": {
+      "2.5": {
+        "over": 1.94,
+        "under": 1.82
+      }
+    },
+    "event_id": "0a6acc3ba3bc55a87bf2fe5b4f1c1d1b",
+    "sport": "soccer_japan_j_league",
+    "at": "2026-12-06 23:41 KST"
+  }
 }

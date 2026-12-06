@@ -12,27 +12,27 @@
   "away_en": "Real Betis",
   "odds": {
     "line": 2.5,
-    "home": 1.58,
-    "best_home": 1.66,
-    "draw": 4.36,
-    "best_draw": 4.6,
-    "away": 5.28,
-    "best_away": 5.8,
-    "over": 1.6,
-    "best_over": 1.67,
+    "home": 1.5,
+    "best_home": 1.56,
+    "draw": 4.48,
+    "best_draw": 4.8,
+    "away": 6.14,
+    "best_away": 6.65,
+    "over": 1.58,
+    "best_over": 1.69,
     "under": 2.34,
-    "best_under": 2.46,
+    "best_under": 2.5,
     "totals": {
-      "3.5": {
-        "over": 2.34,
-        "under": 1.58
-      },
       "2.5": {
-        "over": 1.6,
+        "over": 1.58,
         "under": 2.34
+      },
+      "3.5": {
+        "over": 2.54,
+        "under": 1.53
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
     "event_id": "24d5861f7f820bd4e070deaaa063fac9",
     "sport": "soccer_spain_la_liga"
   },
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:04 KST",
+  "collected_at": "2026-12-06 23:40 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.58,

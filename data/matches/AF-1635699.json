@@ -12,20 +12,20 @@
   "away_en": "Club Brugge KV",
   "odds": {
     "line": 3.5,
-    "home": 1.76,
+    "home": 1.75,
     "best_home": 1.85,
-    "draw": 4.18,
-    "best_draw": 4.5,
-    "away": 3.96,
+    "draw": 4.21,
+    "best_draw": 4.6,
+    "away": 4.0,
     "best_away": 4.25,
     "over": 2.02,
     "best_over": 2.15,
-    "under": 1.77,
-    "best_under": 1.82,
+    "under": 1.78,
+    "best_under": 1.83,
     "totals": {
       "3.5": {
         "over": 2.02,
-        "under": 1.77
+        "under": 1.78
       },
       "2.5": {
         "over": 1.42,
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:04 KST",
+  "collected_at": "2026-12-06 23:40 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.75,

@@ -12,9 +12,9 @@
   "away_en": "Crystal Palace",
   "odds": {
     "line": 3.5,
-    "home": 4.56,
+    "home": 4.51,
     "best_home": 5.1,
-    "draw": 4.15,
+    "draw": 4.17,
     "best_draw": 4.4,
     "away": 1.65,
     "best_away": 1.73,
@@ -24,15 +24,15 @@
     "best_under": 1.62,
     "totals": {
       "2.5": {
-        "over": 1.54,
-        "under": 2.44
+        "over": 1.56,
+        "under": 2.45
       },
       "3.5": {
         "over": 2.3,
         "under": 1.58
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 7곳 북메이커)",
     "event_id": "7a3ee787c3b9e721e3198a75f1c73f6c",
     "sport": "soccer_uefa_europa_league"
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 14:04 KST",
+  "collected_at": "2026-12-06 23:40 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.6,
