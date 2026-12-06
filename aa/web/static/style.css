@@ -1333,3 +1333,6 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 /* 해골 표시 검정 배경 (12/6) */
 .skull-chip{background:#111;border-radius:999px;padding:3px 7px}.skull-chip i{color:#fff}
 .bust-msg{background:#111!important;color:#fff!important;border-color:#111!important}
+/* 운영자 시장 예상 주황 (12/6) */
+.oddsline.opq{color:#E8590C}.oddsline.opq .mk{opacity:1}
+.row.val .oddsline.opq,.row.hot .oddsline.opq{color:#FFC078}

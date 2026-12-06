@@ -919,7 +919,8 @@ function oddsLine(m) {
   if (!o || !o.home) return `<span class="oddsline mute">${MEMBER ? '시장 예상 없음' : '배당 없음'}</span>`;
   if (MEMBER) { const q = mkt(o, ['home', 'draw', 'away']); return `<span class="oddsline mk1"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`; }
   const c = (lab, k) => `${lab} <b class="num">${esc(o[k])}</b>${arrow(o[k], b[k])}`;
-  return `<span class="oddsline">${c('승', 'home')} · ${c('무', 'draw')} · ${c('패', 'away')}</span>`;
+  const q = mkt(o, ['home', 'draw', 'away']);   // 12/6: 운영자도 시장 예상 % (주황)
+  return `<span class="oddsline">${c('승', 'home')} · ${c('무', 'draw')} · ${c('패', 'away')}</span><span class="oddsline mk1 opq"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`;
 }
 function oddsTable(r) {
   const rows = [];
