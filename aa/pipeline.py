@@ -100,6 +100,33 @@ VIEWS = {
     "common": ("당신은 일반 팬의 상식으로 판단하는 역할입니다. 순위표와 최근 5경기 흐름, 홈·원정 정도만 보고 판단하세요. "
                "기초 모델 숫자는 일부러 보여 주지 않습니다."),
 }
+
+
+def view_text(view: str, base_probs: dict, market_probs: dict) -> str:
+    """분석가별 1차 지시. 12/6: 아귀(contra)는 '박빙' 경기면 무·역배를 적극 검토하라는 지시를 덧붙인다.
+    박빙 = 모델 1순위 팀과 시장 1순위 팀이 엇갈리거나, 모델의 1·2위 확률 차가 10%p 미만.
+    (12/6 기준 엇갈림 경기 무승부 32~38%, 전체 평균 24%)"""
+    txt = VIEWS.get(view, VIEWS["model"])
+    if view != "contra":
+        return txt
+    try:
+        bp = {k: float(base_probs.get(k) or 0) for k in ("home", "draw", "away")}
+        mp = {k: float((market_probs or {}).get(k) or 0) for k in ("home", "draw", "away")}
+        top = sorted(bp, key=bp.get, reverse=True)
+        b_fav = max(("home", "away"), key=bp.get)
+        m_fav = max(("home", "away"), key=mp.get) if any(mp.values()) else b_fav
+        close = bp[top[0]] - bp[top[1]] < 0.10
+        split = b_fav != m_fav
+    except Exception:
+        return txt
+    if not (close or split):
+        return txt
+    why = "모델 1순위 팀과 시장 1순위 팀이 서로 다릅니다" if split else "모델이 본 1·2위 결과 확률 차가 10%p 미만입니다"
+    return txt + (f" 【박빙 경기】 {why}. 우리 기록에서 이런 경기는 무승부가 32~38%(전체 평균 24%)였습니다. "
+                  "이 경기에서는 무승부와 역배(시장이 약하게 본 쪽)를 정배보다 먼저, 적극적으로 검토하세요. "
+                  "근거가 서면 무나 역배를 고르는 것을 주저하지 마세요. 근거가 약하면 정배를 골라도 됩니다.")
+
+
 NO_MODEL = "(이 분석가에게는 기초 모델 숫자를 보여 주지 않습니다. 경기 자료만으로 당신의 관점에서 가능성을 내세요. 숫자는 토론 때 동료 의견으로 보게 됩니다.)"
 
 BLIND_MARKET = ("(1차 분석에서는 배당을 일부러 보여 주지 않습니다. 시장이 누구를 밀고 있는지 짐작해 맞추지 말고, "
@@ -167,7 +194,7 @@ def analyze(company: Company, match: Match, client, ledger: Ledger, dept_id: str
         prompt = t_init.safe_substitute(
             member_name=member.name, member_title=member.title, match_brief=brief,
             base_model=base["detail"] if view in ("model", "contra") else NO_MODEL,
-            market=market if member.sees_market else BLIND_MARKET, line=line, view=VIEWS[view],
+            market=market if member.sees_market else BLIND_MARKET, line=line, view=view_text(view, base["probs"], m1),
         )
         return Opinion.from_dict(member.id, member.name, "initial",
                                  {**_ask(client, company, member, "initial", prompt, ctx), "_line": line})
@@ -230,7 +257,7 @@ def join_member(company: Company, run: dict, member: Member, client) -> tuple[Op
            "data": match.data}
     view = member.view if member.view in VIEWS else "model"
     prompt = _template(company, "analysis").safe_substitute(
-        member_name=member.name, member_title=member.title, match_brief=brief, view=VIEWS[view],
+        member_name=member.name, member_title=member.title, match_brief=brief, view=view_text(view, base["probs"], m1),
         base_model=base["detail"] if view in ("model", "contra") else NO_MODEL,
         market=market if member.sees_market else BLIND_MARKET, line=line,
     )
