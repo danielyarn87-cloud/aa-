@@ -13,13 +13,13 @@
   "odds": {
     "line": 2.5,
     "home": 2.38,
-    "best_home": 2.52,
-    "draw": 3.33,
-    "best_draw": 3.45,
+    "best_home": 2.5,
+    "draw": 3.34,
+    "best_draw": 3.49,
     "away": 2.9,
     "best_away": 3.1,
     "over": 1.93,
-    "best_over": 1.98,
+    "best_over": 2.02,
     "under": 1.85,
     "best_under": 1.91,
     "totals": {
@@ -83,8 +83,8 @@
   "table": "마르세유 24위 6점 (2승0무3패, 득실 -3) / 셀타 비고 32위 3점 (1승0무4패, 득실 -3)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-11-29 Ligue 1",
-    "home_days_rest": 11,
+    "home_prev": "2026-12-07 Ligue 1",
+    "home_days_rest": 3,
     "away_prev": "2026-12-06 La Liga",
     "away_days_rest": 4
   },
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.38,

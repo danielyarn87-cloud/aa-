@@ -1,0 +1,135 @@
+{
+  "id": "AF-1558700",
+  "sport": "soccer",
+  "league": "벨기에 프로리그 Regular Season - 14",
+  "league_id": 144,
+  "league_name": "벨기에 프로리그",
+  "kickoff": "2026-12-14 00:00 KST",
+  "kickoff_iso": "2026-12-14T00:00:00+09:00",
+  "home": "클뤼프 브뤼허",
+  "away": "베스테를로",
+  "home_en": "Club Brugge KV",
+  "away_en": "KVC Westerlo",
+  "odds": {
+    "line": 3.5,
+    "home": 1.18,
+    "best_home": 1.23,
+    "draw": 6.54,
+    "best_draw": 8.5,
+    "away": 9.33,
+    "best_away": 12.5,
+    "over": 1.59,
+    "best_over": 1.64,
+    "under": 2.2,
+    "best_under": 2.38,
+    "totals": {
+      "4.5": {
+        "over": 2.21,
+        "under": 1.64
+      },
+      "3.5": {
+        "over": 1.59,
+        "under": 2.2
+      },
+      "2.5": {
+        "over": 1.19,
+        "under": 4.45
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 5곳 북메이커)",
+    "event_id": "71e8d55ba1d608a285e814bdff609a12",
+    "sport": "soccer_belgium_first_div"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.795,
+    "away_goals": 1.333
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.132,
+      "xg_against": 0.911,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 0.7,
+      "played": 6,
+      "record": "5승 1무 0패",
+      "form": "WWDWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.444,
+      "xg_against": 1.932,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 2.0,
+      "played": 6,
+      "record": "2승 0무 4패",
+      "form": "DLLLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Jan Breydel Stadion",
+  "source_ids": {
+    "api_football_fixture": 1558700,
+    "home_team": 569,
+    "away_team": 261,
+    "league": 144,
+    "season": 2026
+  },
+  "table": "클뤼프 브뤼허 2위 31점 (10승1무2패, 득실 +20) / 베스테를로 11위 14점 (4승2무7패, 득실 -7)",
+  "head_to_head": [
+    "2026-03-14 베스테를로 1-2 클뤼프 브뤼허",
+    "2025-09-24 클뤼프 브뤼허 5-5 베스테를로",
+    "2024-12-26 클뤼프 브뤼허 4-3 베스테를로",
+    "2024-10-19 베스테를로 1-2 클뤼프 브뤼허",
+    "2024-01-20 클뤼프 브뤼허 3-0 베스테를로"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 Cup",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-05 Cup",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.18,
+    "draw": 6.54,
+    "away": 9.33,
+    "over": 1.59,
+    "under": 2.2,
+    "totals": {
+      "4.5": {
+        "over": 2.21,
+        "under": 1.64
+      },
+      "3.5": {
+        "over": 1.59,
+        "under": 2.2
+      },
+      "2.5": {
+        "over": 1.19,
+        "under": 4.45
+      }
+    },
+    "event_id": "71e8d55ba1d608a285e814bdff609a12",
+    "sport": "soccer_belgium_first_div",
+    "at": "2026-12-07 06:05 KST"
+  }
+}

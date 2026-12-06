@@ -12,10 +12,10 @@
   "away_en": "Paris Saint Germain",
   "odds": {
     "line": 3.5,
-    "home": 3.7,
+    "home": 3.72,
     "best_home": 3.94,
-    "draw": 4.04,
-    "best_draw": 4.3,
+    "draw": 4.07,
+    "best_draw": 4.35,
     "away": 1.85,
     "best_away": 1.96,
     "over": 2.1,
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.64,

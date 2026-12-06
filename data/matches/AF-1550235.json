@@ -1,0 +1,121 @@
+{
+  "id": "AF-1550235",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 15",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2026-12-14 02:00 KST",
+  "kickoff_iso": "2026-12-14T02:00:00+09:00",
+  "home": "파르마",
+  "away": "피오렌티나",
+  "home_en": "Parma",
+  "away_en": "Fiorentina",
+  "odds": {
+    "line": 2.5,
+    "home": 4.75,
+    "best_home": 5.25,
+    "draw": 3.96,
+    "best_draw": 4.22,
+    "away": 1.66,
+    "best_away": 1.73,
+    "over": 1.68,
+    "best_over": 1.75,
+    "under": 2.13,
+    "best_under": 2.25,
+    "totals": {
+      "2.5": {
+        "over": 1.68,
+        "under": 2.13
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
+    "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.693,
+    "away_goals": 1.409
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.998,
+      "xg_against": 1.753,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 1.9,
+      "played": 7,
+      "record": "1승 2무 4패",
+      "form": "DWLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.403,
+      "xg_against": 2.118,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 2.3,
+      "played": 7,
+      "record": "2승 0무 5패",
+      "form": "DWDLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [
+      "R. Sottil (Back Injury)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadio Ennio Tardini",
+  "source_ids": {
+    "api_football_fixture": 1550235,
+    "home_team": 523,
+    "away_team": 502,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "파르마 19위 8점 (2승2무9패, 득실 -15) / 피오렌티나 16위 9점 (2승3무8패, 득실 -12)",
+  "head_to_head": [
+    "2026-03-08 피오렌티나 0-0 파르마",
+    "2025-12-27 파르마 1-0 피오렌티나",
+    "2025-04-13 피오렌티나 0-0 파르마",
+    "2024-08-17 파르마 1-1 피오렌티나",
+    "2023-12-06 피오렌티나 2-2 파르마"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-07 Serie A",
+    "home_days_rest": 6,
+    "away_prev": "2026-11-29 Serie A",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 4.75,
+    "draw": 3.96,
+    "away": 1.66,
+    "over": 1.68,
+    "under": 2.13,
+    "totals": {
+      "2.5": {
+        "over": 1.68,
+        "under": 2.13
+      }
+    },
+    "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-07 06:04 KST"
+  }
+}

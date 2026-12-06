@@ -12,9 +12,9 @@
   "away_en": "Plzen",
   "odds": {
     "line": 3.5,
-    "home": 1.18,
+    "home": 1.19,
     "best_home": 1.23,
-    "draw": 7.27,
+    "draw": 7.28,
     "best_draw": 8.0,
     "away": 12.23,
     "best_away": 15.0,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.18,

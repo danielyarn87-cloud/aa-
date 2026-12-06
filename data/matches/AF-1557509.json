@@ -1,0 +1,127 @@
+{
+  "id": "AF-1557509",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 15",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-14 01:30 KST",
+  "kickoff_iso": "2026-12-14T01:30:00+09:00",
+  "home": "코번트리",
+  "away": "애스턴 빌라",
+  "home_en": "Coventry",
+  "away_en": "Aston Villa",
+  "odds": {
+    "line": 2.5,
+    "home": 3.61,
+    "best_home": 3.85,
+    "draw": 3.74,
+    "best_draw": 3.96,
+    "away": 1.93,
+    "best_away": 2.02,
+    "over": 1.6,
+    "best_over": 1.64,
+    "under": 2.28,
+    "best_under": 2.46,
+    "totals": {
+      "2.5": {
+        "over": 1.6,
+        "under": 2.28
+      },
+      "3.5": {
+        "over": 2.46,
+        "under": 1.56
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
+    "event_id": "df7807df6be2c01cc46b590122c1cd7c",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.557,
+    "away_goals": 1.193
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.657,
+      "xg_against": 1.478,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.6,
+      "played": 7,
+      "record": "4승 0무 3패",
+      "form": "LWLWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.531,
+      "xg_against": 1.852,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 2.0,
+      "played": 6,
+      "record": "2승 3무 1패",
+      "form": "DDDWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "H. Wright (Muscle Bruise)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [
+      "A. Onana (Jumpers Knee)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Coventry Building Society Arena",
+  "source_ids": {
+    "api_football_fixture": 1557509,
+    "home_team": 1346,
+    "away_team": 66,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "코번트리 14위 15점 (5승0무9패, 득실 -11) / 애스턴 빌라 11위 19점 (4승7무3패, 득실 -2)",
+  "head_to_head": [
+    "2026-09-16 코번트리 1-3 애스턴 빌라"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-06 Premier League",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.61,
+    "draw": 3.74,
+    "away": 1.93,
+    "over": 1.6,
+    "under": 2.28,
+    "totals": {
+      "2.5": {
+        "over": 1.6,
+        "under": 2.28
+      },
+      "3.5": {
+        "over": 2.46,
+        "under": 1.56
+      }
+    },
+    "event_id": "df7807df6be2c01cc46b590122c1cd7c",
+    "sport": "soccer_epl",
+    "at": "2026-12-07 06:04 KST"
+  }
+}

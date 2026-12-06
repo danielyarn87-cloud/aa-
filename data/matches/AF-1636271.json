@@ -24,8 +24,8 @@
     "best_under": 1.62,
     "totals": {
       "2.5": {
-        "over": 1.56,
-        "under": 2.45
+        "over": 1.57,
+        "under": 2.42
       },
       "3.5": {
         "over": 2.3,
@@ -87,8 +87,8 @@
   "table": "야기엘로니아 30위 4점 (1승1무3패, 득실 -3) / 크리스털 팰리스 12위 8점 (2승2무1패, 득실 +4)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-04 Cup",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-07 Ekstraklasa",
+    "home_days_rest": 4,
     "away_prev": "2026-12-06 Premier League",
     "away_days_rest": 5
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.6,

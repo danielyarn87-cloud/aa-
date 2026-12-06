@@ -12,9 +12,9 @@
   "away_en": "Juventus",
   "odds": {
     "line": 3.5,
-    "home": 8.38,
+    "home": 8.51,
     "best_home": 10.0,
-    "draw": 5.81,
+    "draw": 5.83,
     "best_draw": 6.3,
     "away": 1.29,
     "best_away": 1.33,
@@ -87,16 +87,16 @@
   "table": "하포엘 베에르셰바 35위 1점 (0승1무4패, 득실 -8) / 유벤투스 2위 13점 (4승1무0패, 득실 +10)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-04 Ligat Ha'al",
-    "home_days_rest": 7,
-    "away_prev": "2026-12-04 Coppa Italia",
-    "away_days_rest": 6
+    "home_prev": "2026-12-07 Ligat Ha'al",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-07 Serie A",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 8.29,

@@ -12,16 +12,16 @@
   "away_en": "Paris FC",
   "odds": {
     "line": 3.5,
-    "home": 1.44,
-    "best_home": 1.52,
-    "draw": 4.94,
-    "best_draw": 5.6,
-    "away": 5.88,
-    "best_away": 6.4,
+    "home": 1.43,
+    "best_home": 1.5,
+    "draw": 5.04,
+    "best_draw": 5.8,
+    "away": 6.1,
+    "best_away": 6.8,
     "over": 2.06,
-    "best_over": 2.19,
+    "best_over": 2.14,
     "under": 1.73,
-    "best_under": 1.79,
+    "best_under": 1.83,
     "totals": {
       "3.5": {
         "over": 2.06,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.618,
-    "away_goals": 1.373
+    "home_goals": 1.595,
+    "away_goals": 1.379
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.732,
-      "xg_against": 0.89,
+      "xg_for": 1.723,
+      "xg_against": 0.892,
       "raw_goals_for": 1.8,
       "raw_goals_against": 0.6,
       "played": 5,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.991,
-      "xg_against": 1.206,
+      "xg_for": 0.993,
+      "xg_against": 1.198,
       "raw_goals_for": 0.8,
       "raw_goals_against": 1.0,
       "played": 6,
       "record": "2승 1무 3패",
-      "form": "LWWWL"
+      "form": "WWWLD"
     }
   },
   "lineup": {
@@ -86,7 +86,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "파리 생제르맹 1위 32점 (10승2무1패, 득실 +17) / 파리 FC 2위 23점 (7승2무3패, 득실 +10)",
+  "table": "파리 생제르맹 1위 32점 (10승2무1패, 득실 +17) / 파리 FC 2위 24점 (7승3무3패, 득실 +10)",
   "head_to_head": [
     "2026-05-17 파리 FC 2-1 파리 생제르맹",
     "2026-01-12 파리 생제르맹 0-1 파리 FC",
@@ -103,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.44,

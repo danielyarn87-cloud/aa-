@@ -12,19 +12,19 @@
   "away_en": "Como",
   "odds": {
     "line": 3.5,
-    "home": 2.67,
+    "home": 2.68,
     "best_home": 2.88,
     "draw": 3.77,
     "best_draw": 4.0,
     "away": 2.39,
     "best_away": 2.54,
-    "over": 2.29,
-    "best_over": 2.42,
+    "over": 2.31,
+    "best_over": 2.46,
     "under": 1.6,
     "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.29,
+        "over": 2.31,
         "under": 1.6
       },
       "2.5": {
@@ -89,8 +89,8 @@
     "2025-08-06 레알 베티스 2-3 코모"
   ],
   "schedule": {
-    "home_prev": "2026-12-02 Copa del Rey",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-07 La Liga",
+    "home_days_rest": 2,
     "away_prev": "2026-12-05 Serie A",
     "away_days_rest": 4
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.63,

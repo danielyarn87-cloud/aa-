@@ -12,27 +12,27 @@
   "away_en": "ADO Den Haag",
   "odds": {
     "line": 2.5,
-    "home": 2.92,
-    "best_home": 3.25,
-    "draw": 3.54,
-    "best_draw": 3.8,
-    "away": 2.16,
-    "best_away": 2.35,
-    "over": 1.59,
+    "home": 2.78,
+    "best_home": 3.1,
+    "draw": 3.52,
+    "best_draw": 3.75,
+    "away": 2.25,
+    "best_away": 2.43,
+    "over": 1.61,
     "best_over": 1.66,
     "under": 2.23,
-    "best_under": 2.32,
+    "best_under": 2.3,
     "totals": {
       "2.5": {
-        "over": 1.59,
+        "over": 1.61,
         "under": 2.23
       },
       "3.5": {
-        "over": 2.5,
-        "under": 1.49
+        "over": 2.37,
+        "under": 1.52
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
     "event_id": "e3e887e9ac188830d5c0bdd0748355e7",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:41 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.0,

@@ -12,12 +12,12 @@
   "away_en": "Lille",
   "odds": {
     "line": 2.5,
-    "home": 3.2,
+    "home": 3.21,
     "best_home": 3.41,
-    "draw": 3.14,
+    "draw": 3.15,
     "best_draw": 3.31,
-    "away": 2.28,
-    "best_away": 2.42,
+    "away": 2.29,
+    "best_away": 2.4,
     "over": 2.3,
     "best_over": 2.36,
     "under": 1.6,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.618,
-    "away_goals": 1.373
+    "home_goals": 1.595,
+    "away_goals": 1.379
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.206,
-      "xg_against": 1.258,
+      "xg_for": 1.198,
+      "xg_against": 1.26,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.2,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.324,
-      "xg_against": 1.206,
+      "xg_for": 1.326,
+      "xg_against": 1.198,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -82,7 +82,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "로리앙 12위 16점 (4승4무4패, 득실 -1) / 릴 3위 22점 (6승4무3패, 득실 +5)",
+  "table": "로리앙 10위 19점 (5승4무4패, 득실 +1) / 릴 5위 22점 (6승4무3패, 득실 +5)",
   "head_to_head": [
     "2026-03-08 릴 1-1 로리앙",
     "2025-08-30 로리앙 1-7 릴",
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.21,

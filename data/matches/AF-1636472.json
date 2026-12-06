@@ -12,9 +12,9 @@
   "away_en": "Gent",
   "odds": {
     "line": 2.5,
-    "home": 3.22,
-    "best_home": 3.4,
-    "draw": 3.56,
+    "home": 3.21,
+    "best_home": 3.35,
+    "draw": 3.57,
     "best_draw": 3.76,
     "away": 2.07,
     "best_away": 2.16,
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:41 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.19,

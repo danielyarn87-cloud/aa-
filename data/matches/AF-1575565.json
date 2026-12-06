@@ -1,0 +1,119 @@
+{
+  "id": "AF-1575565",
+  "sport": "soccer",
+  "league": "프리메이라리가 Regular Season - 14",
+  "league_id": 94,
+  "league_name": "프리메이라리가",
+  "kickoff": "2026-12-14 00:30 KST",
+  "kickoff_iso": "2026-12-14T00:30:00+09:00",
+  "home": "카사 피아",
+  "away": "나시오날",
+  "home_en": "Casa Pia",
+  "away_en": "Nacional",
+  "odds": {
+    "line": 2.5,
+    "home": 2.3,
+    "best_home": 2.41,
+    "draw": 3.11,
+    "best_draw": 3.3,
+    "away": 2.88,
+    "best_away": 3.1,
+    "over": 2.06,
+    "best_over": 2.08,
+    "under": 1.67,
+    "best_under": 1.72,
+    "totals": {
+      "2.5": {
+        "over": 2.06,
+        "under": 1.67
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 8곳 북메이커)",
+    "event_id": "659645942c8b7fcd1db92e052dc6beb9",
+    "sport": "soccer_portugal_primeira_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.315,
+    "away_goals": 1.378
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.638,
+      "xg_against": 2.259,
+      "raw_goals_for": 0.3,
+      "raw_goals_against": 2.7,
+      "played": 6,
+      "record": "0승 1무 5패",
+      "form": "LWLDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.126,
+      "xg_against": 1.572,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.7,
+      "played": 6,
+      "record": "1승 1무 4패",
+      "form": "WLWWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1575565,
+    "home_team": 4716,
+    "away_team": 225,
+    "league": 94,
+    "season": 2026
+  },
+  "table": "카사 피아 15위 9점 (2승3무7패, 득실 -14) / 나시오날 12위 13점 (4승1무8패, 득실 -11)",
+  "head_to_head": [
+    "2026-02-08 나시오날 0-0 카사 피아",
+    "2025-08-30 카사 피아 0-2 나시오날",
+    "2025-03-16 나시오날 3-1 카사 피아",
+    "2024-10-25 카사 피아 1-0 나시오날",
+    "2023-11-25 나시오날 0-0 카사 피아"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-01 Primeira Liga",
+    "home_days_rest": 12,
+    "away_prev": "2026-12-06 Primeira Liga",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.3,
+    "draw": 3.11,
+    "away": 2.88,
+    "over": 2.06,
+    "under": 1.67,
+    "totals": {
+      "2.5": {
+        "over": 2.06,
+        "under": 1.67
+      }
+    },
+    "event_id": "659645942c8b7fcd1db92e052dc6beb9",
+    "sport": "soccer_portugal_primeira_liga",
+    "at": "2026-12-07 06:05 KST"
+  }
+}

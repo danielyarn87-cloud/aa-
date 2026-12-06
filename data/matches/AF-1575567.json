@@ -1,0 +1,119 @@
+{
+  "id": "AF-1575567",
+  "sport": "soccer",
+  "league": "프리메이라리가 Regular Season - 14",
+  "league_id": 94,
+  "league_name": "프리메이라리가",
+  "kickoff": "2026-12-14 05:30 KST",
+  "kickoff_iso": "2026-12-14T05:30:00+09:00",
+  "home": "포르투",
+  "away": "이스트렐라",
+  "home_en": "FC Porto",
+  "away_en": "Estrela",
+  "odds": {
+    "line": 3.5,
+    "home": 1.12,
+    "best_home": 1.13,
+    "draw": 6.62,
+    "best_draw": 6.9,
+    "away": 13.22,
+    "best_away": 14.25,
+    "over": 2.08,
+    "best_over": 2.1,
+    "under": 1.62,
+    "best_under": 1.64,
+    "totals": {
+      "3.5": {
+        "over": 2.08,
+        "under": 1.62
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 4곳 북메이커)",
+    "event_id": "42c4e357e6ddcbfa0323f47bdd473cc4",
+    "sport": "soccer_portugal_primeira_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.315,
+    "away_goals": 1.378
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.105,
+      "xg_against": 0.659,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.3,
+      "played": 6,
+      "record": "6승 0무 0패",
+      "form": "WWWWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.593,
+      "xg_against": 1.638,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.8,
+      "played": 6,
+      "record": "1승 3무 2패",
+      "form": "LLLLD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1575567,
+    "home_team": 212,
+    "away_team": 15130,
+    "league": 94,
+    "season": 2026
+  },
+  "table": "포르투 1위 37점 (12승1무0패, 득실 +24) / 이스트렐라 13위 11점 (2승5무5패, 득실 -5)",
+  "head_to_head": [
+    "2026-04-26 이스트렐라 1-2 포르투",
+    "2025-12-15 포르투 3-1 이스트렐라",
+    "2025-04-26 이스트렐라 2-0 포르투",
+    "2024-12-16 포르투 2-0 이스트렐라",
+    "2024-02-17 포르투 2-0 이스트렐라"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Primeira Liga",
+    "home_days_rest": 8,
+    "away_prev": "2026-11-29 Primeira Liga",
+    "away_days_rest": 15
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.12,
+    "draw": 6.62,
+    "away": 13.22,
+    "over": 2.08,
+    "under": 1.62,
+    "totals": {
+      "3.5": {
+        "over": 2.08,
+        "under": 1.62
+      }
+    },
+    "event_id": "42c4e357e6ddcbfa0323f47bdd473cc4",
+    "sport": "soccer_portugal_primeira_liga",
+    "at": "2026-12-07 06:05 KST"
+  }
+}

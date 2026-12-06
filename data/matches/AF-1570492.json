@@ -1,0 +1,127 @@
+{
+  "id": "AF-1570492",
+  "sport": "soccer",
+  "league": "라리가 Regular Season - 16",
+  "league_id": 140,
+  "league_name": "라리가",
+  "kickoff": "2026-12-14 01:00 KST",
+  "kickoff_iso": "2026-12-14T01:00:00+09:00",
+  "home": "비야레알",
+  "away": "라요 바예카노",
+  "home_en": "Villarreal",
+  "away_en": "Rayo Vallecano",
+  "odds": {
+    "line": 3.5,
+    "home": 1.63,
+    "best_home": 1.71,
+    "draw": 4.19,
+    "best_draw": 4.42,
+    "away": 4.8,
+    "best_away": 5.2,
+    "over": 2.32,
+    "best_over": 2.38,
+    "under": 1.57,
+    "best_under": 1.68,
+    "totals": {
+      "2.5": {
+        "over": 1.56,
+        "under": 2.42
+      },
+      "3.5": {
+        "over": 2.32,
+        "under": 1.57
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 5곳 북메이커)",
+    "event_id": "b98705db1a69c7166527803c3fb333fb",
+    "sport": "soccer_spain_la_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.577,
+    "away_goals": 1.383
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.593,
+      "xg_against": 1.185,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.1,
+      "played": 7,
+      "record": "3승 1무 3패",
+      "form": "LWLWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.115,
+      "xg_against": 1.873,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 2.0,
+      "played": 7,
+      "record": "1승 2무 4패",
+      "form": "WLLWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Estadio de la Ceramica",
+  "source_ids": {
+    "api_football_fixture": 1570492,
+    "home_team": 533,
+    "away_team": 728,
+    "league": 140,
+    "season": 2026
+  },
+  "table": "비야레알 7위 21점 (6승3무6패, 득실 +4) / 라요 바예카노 13위 18점 (5승3무6패, 득실 -5)",
+  "head_to_head": [
+    "2026-05-17 라요 바예카노 2-0 비야레알",
+    "2025-11-01 비야레알 4-0 라요 바예카노",
+    "2025-02-22 라요 바예카노 0-1 비야레알",
+    "2024-12-18 비야레알 1-1 라요 바예카노",
+    "2024-04-28 비야레알 3-0 라요 바예카노"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 La Liga",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-06 La Liga",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.63,
+    "draw": 4.19,
+    "away": 4.8,
+    "over": 2.32,
+    "under": 1.57,
+    "totals": {
+      "2.5": {
+        "over": 1.56,
+        "under": 2.42
+      },
+      "3.5": {
+        "over": 2.32,
+        "under": 1.57
+      }
+    },
+    "event_id": "b98705db1a69c7166527803c3fb333fb",
+    "sport": "soccer_spain_la_liga",
+    "at": "2026-12-07 06:04 KST"
+  }
+}

@@ -12,11 +12,11 @@
   "away_en": "FC Augsburg",
   "odds": {
     "line": 3.5,
-    "home": 1.42,
+    "home": 1.43,
     "best_home": 1.48,
-    "draw": 5.09,
-    "best_draw": 5.6,
-    "away": 5.93,
+    "draw": 5.12,
+    "best_draw": 5.7,
+    "away": 5.88,
     "best_away": 6.75,
     "over": 1.82,
     "best_over": 1.9,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.075,
-    "away_goals": 1.34
+    "home_goals": 2.083,
+    "away_goals": 1.343
   },
   "stats": {
     "basis": "venue",
@@ -47,23 +47,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.892,
-      "xg_against": 0.98,
+      "xg_for": 1.894,
+      "xg_against": 0.981,
       "raw_goals_for": 1.8,
       "raw_goals_against": 0.8,
       "played": 6,
       "record": "4승 1무 1패",
-      "form": "WDWWL"
+      "form": "DWWLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.377,
-      "xg_against": 2.403,
+      "xg_for": 2.379,
+      "xg_against": 2.406,
       "raw_goals_for": 3.0,
       "raw_goals_against": 2.6,
       "played": 5,
       "record": "2승 0무 3패",
-      "form": "DLLWW"
+      "form": "LLWWW"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "도르트문트 4위 24점 (7승3무1패, 득실 +9) / 아우크스부르크 8위 18점 (5승3무4패, 득실 +8)",
+  "table": "도르트문트 1위 27점 (8승3무1패, 득실 +10) / 아우크스부르크 8위 18점 (5승3무4패, 득실 +8)",
   "head_to_head": [
     "2026-03-14 도르트문트 2-0 아우크스부르크",
     "2025-10-31 아우크스부르크 0-1 도르트문트",
@@ -93,8 +93,8 @@
     "2024-05-04 도르트문트 5-1 아우크스부르크"
   ],
   "schedule": {
-    "home_prev": "2026-12-03 DFB Pokal",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-06 Bundesliga",
+    "home_days_rest": 6,
     "away_prev": "2026-12-05 Bundesliga",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.41,

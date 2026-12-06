@@ -12,11 +12,11 @@
   "away_en": "FC Midtjylland",
   "odds": {
     "line": 3.5,
-    "home": 7.76,
+    "home": 7.72,
     "best_home": 9.25,
-    "draw": 5.19,
+    "draw": 5.21,
     "best_draw": 5.75,
-    "away": 1.34,
+    "away": 1.33,
     "best_away": 1.41,
     "over": 2.15,
     "best_over": 2.18,
@@ -99,7 +99,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 7.89,

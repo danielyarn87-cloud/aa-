@@ -12,11 +12,11 @@
   "away_en": "Cercle Brugge",
   "odds": {
     "line": 2.5,
-    "home": 2.31,
+    "home": 2.3,
     "best_home": 2.48,
     "draw": 3.29,
     "best_draw": 3.57,
-    "away": 2.74,
+    "away": 2.75,
     "best_away": 2.96,
     "over": 1.72,
     "best_over": 1.8,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:41 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.24,

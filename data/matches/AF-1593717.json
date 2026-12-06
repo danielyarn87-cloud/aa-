@@ -12,11 +12,11 @@
   "away_en": "Brisbane Roar",
   "odds": {
     "line": 2.5,
-    "home": 3.27,
+    "home": 3.26,
     "best_home": 3.45,
     "draw": 3.53,
-    "best_draw": 3.75,
-    "away": 1.99,
+    "best_draw": 3.67,
+    "away": 2.0,
     "best_away": 2.08,
     "over": 1.59,
     "best_over": 1.68,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:41 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.25,

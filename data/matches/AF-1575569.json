@@ -12,23 +12,23 @@
   "away_en": "Rio Ave",
   "odds": {
     "line": 2.5,
-    "home": 2.05,
+    "home": 2.07,
     "best_home": 2.17,
-    "draw": 3.17,
-    "best_draw": 3.32,
-    "away": 3.18,
-    "best_away": 3.37,
-    "over": 2.03,
+    "draw": 3.22,
+    "best_draw": 3.4,
+    "away": 3.32,
+    "best_away": 3.5,
+    "over": 2.0,
     "best_over": 2.06,
-    "under": 1.65,
-    "best_under": 1.66,
+    "under": 1.73,
+    "best_under": 1.81,
     "totals": {
       "2.5": {
-        "over": 2.03,
-        "under": 1.65
+        "over": 2.0,
+        "under": 1.73
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
     "event_id": "6cf42e174408365b3794529061e114f8",
     "sport": "soccer_portugal_primeira_liga"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:41 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.04,

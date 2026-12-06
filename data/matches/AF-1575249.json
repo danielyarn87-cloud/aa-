@@ -12,16 +12,16 @@
   "away_en": "Eintracht Frankfurt",
   "odds": {
     "line": 3.5,
-    "home": 2.7,
-    "best_home": 2.88,
-    "draw": 3.78,
+    "home": 2.82,
+    "best_home": 2.94,
+    "draw": 3.82,
     "best_draw": 4.1,
-    "away": 2.31,
-    "best_away": 2.45,
+    "away": 2.25,
+    "best_away": 2.39,
     "over": 2.01,
-    "best_over": 2.07,
+    "best_over": 2.08,
     "under": 1.77,
-    "best_under": 1.88,
+    "best_under": 1.87,
     "totals": {
       "3.5": {
         "over": 2.01,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.075,
-    "away_goals": 1.34
+    "home_goals": 2.083,
+    "away_goals": 1.343
   },
   "stats": {
     "basis": "venue",
@@ -47,23 +47,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.653,
-      "xg_against": 1.877,
+      "xg_for": 1.656,
+      "xg_against": 1.879,
       "raw_goals_for": 1.4,
       "raw_goals_against": 2.2,
       "played": 5,
       "record": "0승 1무 4패",
-      "form": "WDLLD"
+      "form": "DLLDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.58,
-      "xg_against": 2.358,
+      "xg_for": 1.581,
+      "xg_against": 2.361,
       "raw_goals_for": 1.7,
       "raw_goals_against": 2.5,
       "played": 6,
       "record": "1승 3무 2패",
-      "form": "LWDWD"
+      "form": "WDWDW"
     }
   },
   "lineup": {
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.69,

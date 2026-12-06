@@ -16,7 +16,7 @@
     "best_home": 1.43,
     "draw": 4.99,
     "best_draw": 5.6,
-    "away": 7.02,
+    "away": 7.03,
     "best_away": 8.2,
     "over": 2.14,
     "best_over": 2.26,
@@ -24,8 +24,8 @@
     "best_under": 1.71,
     "totals": {
       "2.5": {
-        "over": 1.5,
-        "under": 2.59
+        "over": 1.48,
+        "under": 2.63
       },
       "3.5": {
         "over": 2.14,
@@ -89,14 +89,14 @@
   "schedule": {
     "home_prev": "2026-12-06 Eredivisie",
     "home_days_rest": 4,
-    "away_prev": "2026-11-29 Bundesliga",
-    "away_days_rest": 11
+    "away_prev": "2026-12-07 Bundesliga",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.44,

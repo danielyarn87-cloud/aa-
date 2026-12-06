@@ -12,19 +12,19 @@
   "away_en": "Union Berlin",
   "odds": {
     "line": 3.5,
-    "home": 1.32,
-    "best_home": 1.38,
-    "draw": 5.7,
+    "home": 1.33,
+    "best_home": 1.39,
+    "draw": 5.68,
     "best_draw": 6.25,
-    "away": 7.41,
+    "away": 7.32,
     "best_away": 8.5,
-    "over": 1.86,
-    "best_over": 1.96,
+    "over": 1.87,
+    "best_over": 1.97,
     "under": 1.91,
     "best_under": 2.0,
     "totals": {
       "3.5": {
-        "over": 1.86,
+        "over": 1.87,
         "under": 1.91
       },
       "2.5": {
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.075,
-    "away_goals": 1.34
+    "home_goals": 2.083,
+    "away_goals": 1.343
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.903,
-      "xg_against": 1.377,
+      "xg_for": 1.906,
+      "xg_against": 1.379,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.4,
       "played": 5,
       "record": "2승 1무 2패",
-      "form": "LWWDD"
+      "form": "WWDDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.753,
-      "xg_against": 2.778,
+      "xg_for": 0.754,
+      "xg_against": 2.781,
       "raw_goals_for": 0.4,
       "raw_goals_against": 3.2,
       "played": 5,
@@ -84,7 +84,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "슈투트가르트 11위 14점 (4승2무5패, 득실 +0) / 우니온 베를린 17위 7점 (1승4무7패, 득실 -20)",
+  "table": "슈투트가르트 12위 14점 (4승2무6패, 득실 -3) / 우니온 베를린 17위 7점 (1승4무7패, 득실 -20)",
   "head_to_head": [
     "2026-01-18 슈투트가르트 1-1 우니온 베를린",
     "2025-08-23 우니온 베를린 2-1 슈투트가르트",
@@ -93,8 +93,8 @@
     "2024-03-08 슈투트가르트 2-0 우니온 베를린"
   ],
   "schedule": {
-    "home_prev": "2026-12-02 DFB Pokal",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-07 Bundesliga",
+    "home_days_rest": 5,
     "away_prev": "2026-12-05 Bundesliga",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.31,

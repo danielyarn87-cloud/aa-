@@ -14,9 +14,9 @@
     "line": 2.5,
     "home": 1.78,
     "best_home": 1.87,
-    "draw": 3.72,
+    "draw": 3.73,
     "best_draw": 3.95,
-    "away": 4.26,
+    "away": 4.27,
     "best_away": 4.7,
     "over": 1.8,
     "best_over": 1.9,
@@ -83,16 +83,16 @@
   "table": "AC 밀란 20위 6점 (2승0무3패, 득실 -1) / 선덜랜드 13위 8점 (2승2무1패, 득실 +0)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-01 Serie A",
-    "home_days_rest": 10,
-    "away_prev": "2026-12-03 Premier League",
-    "away_days_rest": 8
+    "home_prev": "2026-12-07 Serie A",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-06 Premier League",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.84,

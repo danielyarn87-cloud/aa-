@@ -12,12 +12,12 @@
   "away_en": "Frosinone",
   "odds": {
     "line": 3.5,
-    "home": 2.82,
-    "best_home": 2.96,
-    "draw": 3.74,
+    "home": 2.9,
+    "best_home": 3.0,
+    "draw": 3.76,
     "best_draw": 4.0,
-    "away": 2.25,
-    "best_away": 2.38,
+    "away": 2.2,
+    "best_away": 2.36,
     "over": 2.18,
     "best_over": 2.3,
     "under": 1.64,
@@ -32,14 +32,14 @@
         "under": 2.63
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 11곳 북메이커)",
     "event_id": "1b63a3566be0565c98f62582f98a34e3",
     "sport": "soccer_italy_serie_a"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.684,
-    "away_goals": 1.414
+    "home_goals": 1.693,
+    "away_goals": 1.409
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.995,
-      "xg_against": 1.824,
+      "xg_for": 0.998,
+      "xg_against": 1.823,
       "raw_goals_for": 0.7,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.471,
-      "xg_against": 2.095,
+      "xg_for": 1.47,
+      "xg_against": 2.098,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.3,
       "played": 6,
       "record": "1승 2무 3패",
-      "form": "WWLLW"
+      "form": "WLLWD"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 135,
     "season": 2026
   },
-  "table": "우디네세 17위 9점 (2승3무8패, 득실 -12) / 프로시노네 6위 24점 (7승3무4패, 득실 +8)",
+  "table": "우디네세 18위 9점 (2승3무9패, 득실 -16) / 프로시노네 6위 24점 (7승3무4패, 득실 +8)",
   "head_to_head": [
     "2024-05-26 프로시노네 0-1 우디네세",
     "2023-09-02 우디네세 0-0 프로시노네",
@@ -93,8 +93,8 @@
     "2017-08-12 우디네세 3-2 프로시노네"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 Serie A",
-    "home_days_rest": 12,
+    "home_prev": "2026-12-07 Serie A",
+    "home_days_rest": 5,
     "away_prev": "2026-12-06 Serie A",
     "away_days_rest": 6
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:40 KST",
+  "collected_at": "2026-12-07 06:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.79,

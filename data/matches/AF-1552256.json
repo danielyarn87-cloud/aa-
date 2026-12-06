@@ -13,26 +13,26 @@
   "odds": {
     "line": 4.5,
     "home": 1.11,
-    "best_home": 1.14,
-    "draw": 9.35,
+    "best_home": 1.15,
+    "draw": 8.99,
     "best_draw": 11.0,
-    "away": 15.31,
+    "away": 14.48,
     "best_away": 21.0,
-    "over": 1.98,
+    "over": 1.97,
     "best_over": 2.09,
-    "under": 1.76,
+    "under": 1.75,
     "best_under": 1.8,
     "totals": {
       "4.5": {
-        "over": 1.98,
-        "under": 1.76
+        "over": 1.97,
+        "under": 1.75
       },
       "2.5": {
         "over": 1.17,
         "under": 4.61
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
     "event_id": "1f18c4cf2536a1408b75cb4b177fdd8b",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-06 23:41 KST",
+  "collected_at": "2026-12-07 06:05 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.09,

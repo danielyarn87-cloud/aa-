@@ -1,0 +1,84 @@
+{
+  "id": "AF-1558704",
+  "sport": "soccer",
+  "league": "벨기에 프로리그 Regular Season - 14",
+  "league_id": 144,
+  "league_name": "벨기에 프로리그",
+  "kickoff": "2026-12-14 02:30 KST",
+  "kickoff_iso": "2026-12-14T02:30:00+09:00",
+  "home": "메헬렌",
+  "away": "위니옹 생질루아즈",
+  "home_en": "KV Mechelen",
+  "away_en": "Union St. Gilloise",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.795,
+    "away_goals": 1.333
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.598,
+      "xg_against": 2.244,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 2.7,
+      "played": 6,
+      "record": "2승 1무 3패",
+      "form": "WWLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.244,
+      "xg_against": 1.065,
+      "raw_goals_for": 2.7,
+      "raw_goals_against": 0.7,
+      "played": 6,
+      "record": "6승 0무 0패",
+      "form": "WWWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Achter de Kazerne",
+  "source_ids": {
+    "api_football_fixture": 1558704,
+    "home_team": 266,
+    "away_team": 1393,
+    "league": 144,
+    "season": 2026
+  },
+  "table": "메헬렌 16위 12점 (3승3무7패, 득실 -13) / 위니옹 생질루아즈 1위 35점 (11승2무0패, 득실 +26)",
+  "head_to_head": [
+    "2026-05-10 위니옹 생질루아즈 3-0 메헬렌",
+    "2026-04-12 메헬렌 0-1 위니옹 생질루아즈",
+    "2026-01-17 위니옹 생질루아즈 1-0 메헬렌",
+    "2025-11-09 메헬렌 1-1 위니옹 생질루아즈",
+    "2025-02-16 위니옹 생질루아즈 0-1 메헬렌"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Cup",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-05 Cup",
+    "away_days_rest": 8
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:05 KST"
+}

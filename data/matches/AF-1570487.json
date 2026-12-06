@@ -1,0 +1,119 @@
+{
+  "id": "AF-1570487",
+  "sport": "soccer",
+  "league": "라리가 Regular Season - 16",
+  "league_id": 140,
+  "league_name": "라리가",
+  "kickoff": "2026-12-14 01:00 KST",
+  "kickoff_iso": "2026-12-14T01:00:00+09:00",
+  "home": "에스파뇰",
+  "away": "셀타 비고",
+  "home_en": "Espanyol",
+  "away_en": "Celta Vigo",
+  "odds": {
+    "line": 2.5,
+    "home": 2.56,
+    "best_home": 2.74,
+    "draw": 3.2,
+    "best_draw": 3.38,
+    "away": 2.74,
+    "best_away": 2.85,
+    "over": 2.05,
+    "best_over": 2.14,
+    "under": 1.73,
+    "best_under": 1.83,
+    "totals": {
+      "2.5": {
+        "over": 2.05,
+        "under": 1.73
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
+    "event_id": "1d1a2c119065ac2e071edcbb245bed65",
+    "sport": "soccer_spain_la_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.577,
+    "away_goals": 1.383
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.103,
+      "xg_against": 1.115,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.0,
+      "played": 7,
+      "record": "1승 3무 3패",
+      "form": "WDWDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.695,
+      "xg_against": 1.453,
+      "raw_goals_for": 0.4,
+      "raw_goals_against": 1.4,
+      "played": 7,
+      "record": "0승 4무 3패",
+      "form": "LDLLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "RCDE Stadium",
+  "source_ids": {
+    "api_football_fixture": 1570487,
+    "home_team": 540,
+    "away_team": 538,
+    "league": 140,
+    "season": 2026
+  },
+  "table": "에스파뇰 14위 17점 (4승5무6패, 득실 +0) / 셀타 비고 16위 13점 (2승7무6패, 득실 -5)",
+  "head_to_head": [
+    "2026-02-14 에스파뇰 2-2 셀타 비고",
+    "2025-11-30 셀타 비고 0-1 에스파뇰",
+    "2025-04-12 셀타 비고 0-2 에스파뇰",
+    "2024-11-30 에스파뇰 3-1 셀타 비고",
+    "2023-03-18 에스파뇰 1-3 셀타 비고"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 La Liga",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-06 La Liga",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-07 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.56,
+    "draw": 3.2,
+    "away": 2.74,
+    "over": 2.05,
+    "under": 1.73,
+    "totals": {
+      "2.5": {
+        "over": 2.05,
+        "under": 1.73
+      }
+    },
+    "event_id": "1d1a2c119065ac2e071edcbb245bed65",
+    "sport": "soccer_spain_la_liga",
+    "at": "2026-12-07 06:04 KST"
+  }
+}
