@@ -139,9 +139,12 @@ function dayGroup(d, inner) {
 function dpPlace() {
   const mob = matchMedia('(max-width:600px)').matches;
   document.querySelectorAll('a.row .dp-stamp').forEach(s => {
-    const row = s.closest('a.row'), bar = row.querySelector('.mid .tri, .mid .bar, .mid');
-    if (!mob || !bar) { s.style.top = ''; return; }
-    s.style.top = (bar.getBoundingClientRect().top - row.getBoundingClientRect().top) + 'px';
+    const row = s.closest('a.row'), tm = row.querySelector('.time'), pk = row.querySelector('.tags .tag');
+    if (!mob || !tm || !pk) { s.style.cssText = ''; return; }
+    // 위: 시간 바로 아래 · 아래: 첫 예측 칸 아래 끝 · 가로: 시간 칸 가운데 (12/6 사장님이 노란 선으로 정해 줌)
+    const r = row.getBoundingClientRect(), t = tm.getBoundingClientRect(), p = pk.getBoundingClientRect();
+    const top = t.bottom - r.top + 10, size = Math.max(70, Math.min(p.bottom - r.top - top, t.width + 6, 120));
+    s.style.cssText = `top:${top}px;width:${size}px;height:${size}px;left:${t.left - r.left + (t.width - size) / 2}px;font-size:${Math.round(size / 5.3)}px`;
   });
 }
 addEventListener('resize', () => { clearTimeout(dpPlace.t); dpPlace.t = setTimeout(dpPlace, 150); });
