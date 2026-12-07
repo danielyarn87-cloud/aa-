@@ -7,7 +7,7 @@
     "home": "알카디시야",
     "away": "Al Shamal",
     "odds": {
-      "line": 2.5
+      "line": 3.5
     },
     "data": {
       "league_id": 17,
@@ -102,21 +102,19 @@
     "over_under": {
       "market": "over_under",
       "pick": "under",
-      "share": 0.6665203191265391,
-      "tally": "1:2",
+      "share": 1.0,
+      "tally": "0:3",
       "probs": {
-        "over": 0.4840461534553876,
-        "under": 0.5159538465446124
+        "over": 0.3026867342730799,
+        "under": 0.6973132657269201
       },
       "market_probs": {},
       "edges": {},
       "value_pick": false,
       "value_alerts": [],
-      "dissent": [
-        "고니"
-      ]
+      "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9975578453540525,
       "park_field": 1.0004424461291948,
@@ -136,7 +134,7 @@
         "away": 0.23
       },
       "pick_1x2": "home",
-      "over_prob": 0.42,
+      "over_prob": 0.22,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -171,8 +169,8 @@
         "away": 0.15
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "알카디시야는 서아시아 2위(3승 2무 무패, 득실 +10)로 경기당 2골 안팎을 꾸준히 넣는 팀입니다. 홈 2경기에서 1승 1무에 경기당 1.5골을 넣었습니다. Al Shamal은 8위에 득실 +2로 전력 차가 큽니다.",
@@ -205,7 +203,7 @@
         "away": 0.22
       },
       "pick_1x2": "home",
-      "over_prob": 0.45,
+      "over_prob": 0.25,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -242,8 +240,8 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.52,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "알카디시야는 순위 2위(11점)로 Al Shamal(8위, 8점)보다 위에 있고, 홈 2경기에서 1승 1무로 아직 패배가 없습니다.",
@@ -280,7 +278,7 @@
         "away": 0.23
       },
       "pick_1x2": "home",
-      "over_prob": 0.42,
+      "over_prob": 0.22,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -315,8 +313,8 @@
         "away": 0.18
       },
       "pick_1x2": "home",
-      "over_prob": 0.54,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "알카디시야는 서아시아 2위(득실 +10)이고 Al Shamal은 8위(득실 +2)입니다. 홈 득점 보정치도 1.70골 대 0.81골로 앞섭니다.",
@@ -351,7 +349,7 @@
         "away": 0.22
       },
       "pick_1x2": "home",
-      "over_prob": 0.48,
+      "over_prob": 0.24,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -384,8 +382,8 @@
         "away": 0.26
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.32,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "알카디시야가 순위 2위(11점, 득실 +10)로 Al Shamal(8위, 8점, 득실 +2)보다 위에 있습니다.",
@@ -416,7 +414,7 @@
       "draw": 0.30228370698595597,
       "away": 0.2221606202732992
     },
-    "over_prob": 0.30461130933449715,
+    "over_prob": 0.13061733917289486,
     "lambdas": [
       1.2066389342033712,
       0.7242000000000002
@@ -430,5 +428,11 @@
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-06 07:50 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
+    }
+  ]
 }
