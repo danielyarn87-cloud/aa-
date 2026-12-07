@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 월요일 주간 성적표(weekly.yml) 시작용 (12/7 사장님 승인)
 
 concurrency:
   group: results
@@ -21,6 +22,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+
+      # 12/7: GitHub 예약 실행이 월요일 주간 성적표를 건너뛰어서, 월요일 10시(한국) 이후 첫 결과 확인 때
+      # 이번 주 주간 성적표가 아직 없으면 여기서 시작시킨다 (한 주에 한 번만)
+      - name: 월요일 주간 성적표 시작
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" -ge 1 ]; then
+            since="$(date -u +%Y-%m-%dT00:00:00Z)"
+            n=$(gh run list -R "$GITHUB_REPOSITORY" -w weekly.yml -L 20 --json createdAt --jq "[.[] | select(.createdAt >= \"$since\")] | length")
+            if [ "${n:-0}" = "0" ]; then gh workflow run weekly.yml -R "$GITHUB_REPOSITORY" --ref main && echo "주간 성적표 시작함"; else echo "이번 주 주간 성적표 이미 있음"; fi
+          fi
 
       - uses: actions/setup-python@v5
         with:
