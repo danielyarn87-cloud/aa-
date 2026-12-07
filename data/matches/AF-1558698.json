@@ -12,11 +12,11 @@
   "away_en": "Charleroi",
   "odds": {
     "line": 2.5,
-    "home": 1.73,
+    "home": 1.74,
     "best_home": 1.83,
-    "draw": 3.63,
+    "draw": 3.6,
     "best_draw": 3.92,
-    "away": 3.89,
+    "away": 3.88,
     "best_away": 4.31,
     "over": 1.68,
     "best_over": 1.73,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.02,

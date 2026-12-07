@@ -18,14 +18,14 @@
     "best_draw": 4.1,
     "away": 4.21,
     "best_away": 4.55,
-    "over": 1.64,
+    "over": 1.65,
     "best_over": 1.7,
-    "under": 2.21,
+    "under": 2.2,
     "best_under": 2.32,
     "totals": {
       "2.5": {
-        "over": 1.64,
-        "under": 2.21
+        "over": 1.65,
+        "under": 2.2
       }
     },
     "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
@@ -85,14 +85,14 @@
   "schedule": {
     "home_prev": "2026-12-07 Ligue 1",
     "home_days_rest": 4,
-    "away_prev": "2026-12-04 HNL",
-    "away_days_rest": 7
+    "away_prev": "2026-12-07 HNL",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.75,

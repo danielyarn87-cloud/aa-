@@ -13,7 +13,7 @@
   "odds": {
     "line": 2.5,
     "home": 1.53,
-    "best_home": 1.57,
+    "best_home": 1.56,
     "draw": 4.41,
     "best_draw": 4.67,
     "away": 5.25,
@@ -87,8 +87,8 @@
   "table": "트라브존스포르 8위 9점 (3승0무1패, 득실 +4) / 야블로네츠 18위 5점 (1승2무1패, 득실 +1)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-01 Süper Lig",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-07 Süper Lig",
+    "home_days_rest": 4,
     "away_prev": "2026-12-05 Czech Liga",
     "away_days_rest": 5
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.51,

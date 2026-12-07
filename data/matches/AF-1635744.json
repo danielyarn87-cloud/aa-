@@ -18,13 +18,13 @@
     "best_draw": 4.2,
     "away": 2.57,
     "best_away": 2.74,
-    "over": 1.91,
+    "over": 1.9,
     "best_over": 2.0,
     "under": 1.89,
     "best_under": 1.98,
     "totals": {
       "3.5": {
-        "over": 1.91,
+        "over": 1.9,
         "under": 1.89
       },
       "2.5": {
@@ -90,7 +90,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Lyse Arena",
+  "venue": "SR-Bank Arena",
   "source_ids": {
     "api_football_fixture": 1635744,
     "home_team": 759,
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.66,

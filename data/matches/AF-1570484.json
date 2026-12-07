@@ -12,19 +12,19 @@
   "away_en": "Racing Santander",
   "odds": {
     "line": 3.5,
-    "home": 1.38,
+    "home": 1.37,
     "best_home": 1.44,
-    "draw": 5.45,
+    "draw": 5.49,
     "best_draw": 5.9,
-    "away": 6.53,
+    "away": 6.61,
     "best_away": 7.4,
-    "over": 1.73,
+    "over": 1.72,
     "best_over": 1.81,
     "under": 2.06,
     "best_under": 2.17,
     "totals": {
       "3.5": {
-        "over": 1.73,
+        "over": 1.72,
         "under": 2.06
       },
       "2.5": {
@@ -101,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.38,

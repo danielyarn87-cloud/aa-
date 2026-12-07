@@ -24,8 +24,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.756,
-    "away_goals": 1.992
+    "home_goals": 1.784,
+    "away_goals": 1.97
   },
   "stats": {
     "basis": "venue",
@@ -33,18 +33,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.927,
-      "xg_against": 1.368,
+      "xg_for": 1.935,
+      "xg_against": 1.361,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.1,
       "played": 7,
       "record": "5승 1무 1패",
-      "form": "WWDWW"
+      "form": "WDWWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.998,
-      "xg_against": 2.207,
+      "xg_for": 1.991,
+      "xg_against": 2.215,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.4,
       "played": 7,
@@ -70,7 +70,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "트벤테 2위 30점 (9승3무2패, 득실 +20) / 스파르타 로테르담 15위 13점 (3승4무8패, 득실 -15)",
+  "table": "트벤테 3위 30점 (9승3무3패, 득실 +19) / 스파르타 로테르담 15위 13점 (3승4무8패, 득실 -15)",
   "head_to_head": [
     "2026-05-10 트벤테 4-0 스파르타 로테르담",
     "2025-09-19 스파르타 로테르담 1-5 트벤테",
@@ -79,8 +79,8 @@
     "2024-03-09 트벤테 2-1 스파르타 로테르담"
   ],
   "schedule": {
-    "home_prev": "2026-12-03 KNVB Beker",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-06 Eredivisie",
+    "home_days_rest": 7,
     "away_prev": "2026-12-06 Eredivisie",
     "away_days_rest": 7
   },
@@ -88,7 +88,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.21,

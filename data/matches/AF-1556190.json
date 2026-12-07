@@ -89,8 +89,8 @@
     "2018-05-19 요코하마 F. 마리노스 5-2 V-바렌 나가사키"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 J1 League",
-    "home_days_rest": 13,
+    "home_prev": "2026-12-06 J1 League",
+    "home_days_rest": 6,
     "away_prev": "2026-12-05 J1 League",
     "away_days_rest": 7
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.61,

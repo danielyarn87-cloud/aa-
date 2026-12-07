@@ -12,14 +12,14 @@
   "away_en": "Brentford",
   "odds": {
     "line": 2.5,
-    "home": 2.84,
+    "home": 2.83,
     "best_home": 3.05,
-    "draw": 3.49,
+    "draw": 3.5,
     "best_draw": 3.65,
     "away": 2.37,
     "best_away": 2.5,
     "over": 1.71,
-    "best_over": 1.87,
+    "best_over": 1.86,
     "under": 2.11,
     "best_under": 2.17,
     "totals": {
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.55,

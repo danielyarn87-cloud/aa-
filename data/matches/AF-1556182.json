@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-12-05 J1 League",
     "home_days_rest": 6,
-    "away_prev": "2026-12-03 AFC Champions League Two",
-    "away_days_rest": 8
+    "away_prev": "2026-12-06 J1 League",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.58,

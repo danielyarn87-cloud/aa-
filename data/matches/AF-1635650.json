@@ -67,13 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "W. Anton (Injury)",
+      "E. Can (Knee Injury)",
+      "S. Inacio (Knee Injury)",
+      "K. Karetsas (Ankle Injury)",
+      "G. Konstantelias (Knee Injury - ACL)",
+      "J. Lerma (Muscle Injury)",
+      "L. Reggiani (Foot Injury)",
+      "D. Svensson (Hip Injury)"
+    ],
+    "home_doubtful": [
+      "J. Ryerson (Illness)"
+    ],
+    "away_absent": [
+      "A. Bastoni (Muscle Injury)",
+      "H. Calhanoglu (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Signal Iduna Park",
@@ -100,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.52,

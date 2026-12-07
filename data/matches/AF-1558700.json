@@ -12,15 +12,15 @@
   "away_en": "KVC Westerlo",
   "odds": {
     "line": 3.5,
-    "home": 1.18,
-    "best_home": 1.23,
-    "draw": 6.54,
+    "home": 1.17,
+    "best_home": 1.21,
+    "draw": 6.63,
     "best_draw": 8.5,
-    "away": 9.33,
+    "away": 9.51,
     "best_away": 12.5,
-    "over": 1.59,
-    "best_over": 1.64,
-    "under": 2.2,
+    "over": 1.56,
+    "best_over": 1.6,
+    "under": 2.26,
     "best_under": 2.38,
     "totals": {
       "4.5": {
@@ -28,8 +28,8 @@
         "under": 1.64
       },
       "3.5": {
-        "over": 1.59,
-        "under": 2.2
+        "over": 1.56,
+        "under": 2.26
       },
       "2.5": {
         "over": 1.19,
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.18,

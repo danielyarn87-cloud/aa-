@@ -16,8 +16,8 @@
     "best_home": 3.15,
     "draw": 3.18,
     "best_draw": 3.4,
-    "away": 2.34,
-    "best_away": 2.5,
+    "away": 2.35,
+    "best_away": 2.52,
     "over": 2.03,
     "best_over": 2.15,
     "under": 1.71,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.608,
-    "away_goals": 1.242
+    "home_goals": 1.605,
+    "away_goals": 1.241
   },
   "stats": {
     "basis": "venue",
@@ -43,18 +43,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.152,
-      "xg_against": 1.511,
+      "xg_for": 1.151,
+      "xg_against": 1.51,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.6,
       "played": 9,
       "record": "2승 2무 5패",
-      "form": "LWDWD"
+      "form": "WDWDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.91,
-      "xg_against": 1.002,
+      "xg_against": 1.001,
       "raw_goals_for": 0.8,
       "raw_goals_against": 0.8,
       "played": 9,
@@ -100,7 +100,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "프레스턴 23위 13점 (3승4무11패, 득실 -13) / 포츠머스 13위 26점 (7승5무7패, 득실 +0)",
+  "table": "프레스턴 23위 14점 (3승5무11패, 득실 -13) / 포츠머스 13위 26점 (7승5무7패, 득실 +0)",
   "head_to_head": [
     "2026-02-07 프레스턴 1-0 포츠머스",
     "2025-08-30 포츠머스 1-0 프레스턴",
@@ -109,8 +109,8 @@
     "2013-03-29 프레스턴 1-1 포츠머스"
   ],
   "schedule": {
-    "home_prev": "2026-11-28 Championship",
-    "home_days_rest": 11,
+    "home_prev": "2026-12-06 Championship",
+    "home_days_rest": 3,
     "away_prev": "2026-12-06 Championship",
     "away_days_rest": 4
   },
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.85,

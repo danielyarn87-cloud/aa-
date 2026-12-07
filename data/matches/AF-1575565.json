@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.315,
-    "away_goals": 1.378
+    "home_goals": 1.322,
+    "away_goals": 1.357
   },
   "stats": {
     "basis": "venue",
@@ -43,18 +43,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.638,
-      "xg_against": 2.259,
+      "xg_for": 0.641,
+      "xg_against": 2.252,
       "raw_goals_for": 0.3,
       "raw_goals_against": 2.7,
       "played": 6,
       "record": "0승 1무 5패",
-      "form": "LWLDD"
+      "form": "WLDDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.126,
-      "xg_against": 1.572,
+      "xg_for": 1.119,
+      "xg_against": 1.574,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.7,
       "played": 6,
@@ -80,7 +80,7 @@
     "league": 94,
     "season": 2026
   },
-  "table": "카사 피아 15위 9점 (2승3무7패, 득실 -14) / 나시오날 12위 13점 (4승1무8패, 득실 -11)",
+  "table": "카사 피아 15위 10점 (2승4무7패, 득실 -14) / 나시오날 13위 13점 (4승1무8패, 득실 -11)",
   "head_to_head": [
     "2026-02-08 나시오날 0-0 카사 피아",
     "2025-08-30 카사 피아 0-2 나시오날",
@@ -89,8 +89,8 @@
     "2023-11-25 나시오날 0-0 카사 피아"
   ],
   "schedule": {
-    "home_prev": "2026-12-01 Primeira Liga",
-    "home_days_rest": 12,
+    "home_prev": "2026-12-07 Primeira Liga",
+    "home_days_rest": 7,
     "away_prev": "2026-12-06 Primeira Liga",
     "away_days_rest": 8
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.3,

@@ -12,7 +12,7 @@
   "away_en": "GO Ahead Eagles",
   "odds": {
     "line": 3.5,
-    "home": 1.67,
+    "home": 1.66,
     "best_home": 1.78,
     "draw": 4.17,
     "best_draw": 4.6,
@@ -38,32 +38,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.756,
-    "away_goals": 1.992
+    "home_goals": 1.784,
+    "away_goals": 1.97
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.857,
-      "xg_against": 1.368,
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.868,
+      "xg_against": 1.337,
       "raw_goals_for": 1.9,
       "raw_goals_against": 1.1,
-      "played": 7,
-      "record": "4승 1무 2패",
+      "played": 8,
+      "record": "5승 1무 2패",
       "form": "WWWWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.489,
-      "xg_against": 2.588,
+      "xg_for": 1.483,
+      "xg_against": 2.596,
       "raw_goals_for": 1.3,
       "raw_goals_against": 2.9,
       "played": 8,
       "record": "1승 3무 4패",
-      "form": "WLWLL"
+      "form": "LWLLW"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "헤이렌베인 4위 27점 (8승3무3패, 득실 +11) / 고 어헤드 이글스 9위 17점 (4승5무5패, 득실 -8)",
+  "table": "헤이렌베인 4위 30점 (9승3무3패, 득실 +12) / 고 어헤드 이글스 8위 20점 (5승5무5패, 득실 -7)",
   "head_to_head": [
     "2026-02-11 고 어헤드 이글스 1-3 헤이렌베인",
     "2025-08-30 헤이렌베인 2-2 고 어헤드 이글스",
@@ -93,16 +93,16 @@
     "2024-02-17 헤이렌베인 0-2 고 어헤드 이글스"
   ],
   "schedule": {
-    "home_prev": "2026-12-03 KNVB Beker",
-    "home_days_rest": 10,
-    "away_prev": "2026-12-02 KNVB Beker",
-    "away_days_rest": 10
+    "home_prev": "2026-12-06 Eredivisie",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-06 Eredivisie",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,

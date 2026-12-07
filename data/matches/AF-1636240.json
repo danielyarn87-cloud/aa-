@@ -14,14 +14,14 @@
     "line": 2.5,
     "home": 5.42,
     "best_home": 6.4,
-    "draw": 4.18,
+    "draw": 4.19,
     "best_draw": 4.6,
     "away": 1.56,
     "best_away": 1.61,
     "over": 1.66,
     "best_over": 1.72,
     "under": 2.17,
-    "best_under": 2.26,
+    "best_under": 2.28,
     "totals": {
       "2.5": {
         "over": 1.66,
@@ -83,8 +83,8 @@
   "table": "첼레 28위 5점 (1승2무2패, 득실 -4) / 올림피아코스 9위 10점 (3승1무1패, 득실 +1)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-04 1. SNL",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-07 1. SNL",
+    "home_days_rest": 4,
     "away_prev": "2026-12-06 Super League 1",
     "away_days_rest": 5
   },
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 5.3,

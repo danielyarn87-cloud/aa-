@@ -12,20 +12,20 @@
   "away_en": "OH Leuven",
   "odds": {
     "line": 3.5,
-    "home": 1.51,
+    "home": 1.52,
     "best_home": 1.57,
     "draw": 4.28,
     "best_draw": 4.7,
-    "away": 5.03,
+    "away": 5.0,
     "best_away": 5.39,
-    "over": 2.21,
+    "over": 2.18,
     "best_over": 2.24,
-    "under": 1.64,
+    "under": 1.66,
     "best_under": 1.67,
     "totals": {
       "3.5": {
-        "over": 2.21,
-        "under": 1.64
+        "over": 2.18,
+        "under": 1.66
       },
       "2.5": {
         "over": 1.51,
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-06 Cup",
     "home_days_rest": 6,
-    "away_prev": "2026-11-28 Jupiler Pro League",
-    "away_days_rest": 14
+    "away_prev": "2026-12-07 Cup",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.48,

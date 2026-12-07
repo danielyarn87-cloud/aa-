@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 1.18,
     "best_home": 1.24,
-    "draw": 6.98,
+    "draw": 6.97,
     "best_draw": 8.0,
-    "away": 13.96,
-    "best_away": 19.5,
+    "away": 13.92,
+    "best_away": 19.0,
     "over": 1.77,
     "best_over": 1.83,
     "under": 2.0,
@@ -89,14 +89,14 @@
   "schedule": {
     "home_prev": "2026-12-06 La Liga",
     "home_days_rest": 5,
-    "away_prev": "2026-12-01 Segunda Liga",
-    "away_days_rest": 10
+    "away_prev": "2026-12-07 Segunda Liga",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.21,

@@ -12,9 +12,9 @@
   "away_en": "Juventus",
   "odds": {
     "line": 3.5,
-    "home": 8.51,
+    "home": 8.54,
     "best_home": 10.0,
-    "draw": 5.83,
+    "draw": 5.85,
     "best_draw": 6.3,
     "away": 1.29,
     "best_away": 1.33,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 8.29,

@@ -12,12 +12,12 @@
   "away_en": "Twente",
   "odds": {
     "line": 2.5,
-    "home": 3.98,
+    "home": 4.0,
     "best_home": 4.25,
-    "draw": 3.73,
-    "best_draw": 3.92,
-    "away": 1.82,
-    "best_away": 1.92,
+    "draw": 3.74,
+    "best_draw": 4.0,
+    "away": 1.81,
+    "best_away": 1.9,
     "over": 1.68,
     "best_over": 1.68,
     "under": 2.18,
@@ -89,14 +89,14 @@
   "schedule": {
     "home_prev": "2026-12-06 Superliga",
     "home_days_rest": 5,
-    "away_prev": "2026-12-03 KNVB Beker",
-    "away_days_rest": 8
+    "away_prev": "2026-12-06 Eredivisie",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 4.29,

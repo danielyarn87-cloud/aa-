@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.13,
     "best_home": 1.15,
-    "draw": 9.11,
+    "draw": 9.0,
     "best_draw": 10.5,
-    "away": 16.15,
+    "away": 16.22,
     "best_away": 21.0,
     "over": 1.66,
     "best_over": 1.71,
@@ -89,14 +89,14 @@
   "schedule": {
     "home_prev": "2026-12-06 Primeira Liga",
     "home_days_rest": 5,
-    "away_prev": "2026-12-03 Cup",
-    "away_days_rest": 8
+    "away_prev": "2026-12-07 Super League 1",
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.12,

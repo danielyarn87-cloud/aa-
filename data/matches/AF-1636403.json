@@ -65,8 +65,8 @@
   "table": "에그나티아 21위 5점 (1승2무1패, 득실 -1) / 카우노 잘기리스 31위 3점 (1승0무3패, 득실 -8)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-04 Superliga",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-07 Superliga",
+    "home_days_rest": 4,
     "away_prev": "2026-11-27 UEFA Europa Conference League",
     "away_days_rest": 14
   },
@@ -74,5 +74,5 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-07 14:04 KST"
 }

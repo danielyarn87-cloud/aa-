@@ -12,11 +12,11 @@
   "away_en": "Manchester City",
   "odds": {
     "line": 3.5,
-    "home": 1.98,
-    "best_home": 2.06,
+    "home": 1.96,
+    "best_home": 2.05,
     "draw": 4.39,
-    "best_draw": 4.7,
-    "away": 3.12,
+    "best_draw": 4.6,
+    "away": 3.14,
     "best_away": 3.31,
     "over": 1.62,
     "best_over": 1.67,
@@ -29,7 +29,7 @@
       },
       "2.5": {
         "over": 1.25,
-        "under": 4.0
+        "under": 3.97
       },
       "4.5": {
         "over": 2.34,
@@ -92,7 +92,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Camp Nou",
+  "venue": "Spotify Camp Nou",
   "source_ids": {
     "api_football_fixture": 1635626,
     "home_team": 529,
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.72,

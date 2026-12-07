@@ -85,14 +85,14 @@
   "schedule": {
     "home_prev": "2026-11-27 UEFA Europa Conference League",
     "home_days_rest": 14,
-    "away_prev": "2026-12-04 Cupa României",
-    "away_days_rest": 6
+    "away_prev": "2026-12-07 Liga I",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.84,

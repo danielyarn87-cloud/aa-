@@ -19,13 +19,13 @@
     "away": 4.02,
     "best_away": 4.4,
     "over": 2.16,
-    "best_over": 2.24,
-    "under": 1.69,
+    "best_over": 2.26,
+    "under": 1.68,
     "best_under": 1.76,
     "totals": {
       "3.5": {
         "over": 2.16,
-        "under": 1.69
+        "under": 1.68
       },
       "2.5": {
         "over": 1.48,
@@ -67,13 +67,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Chabot (Thigh Injury)",
+      "J. Diehl (Off the Roster)",
+      "S. Drljaca (Off the Roster)",
+      "F. Jeltsch (Muscle Injury)",
+      "M. Mittelstadt (Muscle Injury)",
+      "Y. Spalt (Hip Injury)",
+      "L. Stergiou (Off the Roster)",
+      "D. Zagadou (Off the Roster)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "H. Igamane (Knee Injury - ACL)",
+      "T. Nianzou (Leg Injury)",
+      "T. Santos (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "MHPArena",
@@ -96,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-07 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,
