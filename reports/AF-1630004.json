@@ -7,7 +7,7 @@
     "home": "알사드",
     "away": "Al Quwa Al Jawiya",
     "odds": {
-      "line": 2.5
+      "line": 3.5
     },
     "data": {
       "league_id": 17,
@@ -98,12 +98,12 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "over",
+      "pick": "under",
       "share": 1.0,
-      "tally": "3:0",
+      "tally": "0:3",
       "probs": {
-        "over": 0.5106713497879507,
-        "under": 0.4893286502120493
+        "over": 0.33733918723493844,
+        "under": 0.6626608127650615
       },
       "market_probs": {},
       "edges": {},
@@ -111,7 +111,7 @@
       "value_alerts": [],
       "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9975578453540525,
       "park_field": 1.0004424461291948,
@@ -131,8 +131,8 @@
         "away": 0.35
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "기초 득점 모델의 예상 득점은 알사드 1.26 : Al Quwa Al Jawiya 1.26으로 같습니다. 승 36.5%, 무 26.9%, 패 36.6%로 사실상 대등합니다. 모델이 무승부를 약간 낮게 보는 경향이 있어 무승부를 1.1%p 올렸습니다.",
@@ -167,8 +167,8 @@
         "away": 0.32
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "알사드는 AFC 엘리트 5경기에서 2점(0승 2무 3패)으로 서아시아 14위입니다. 그래도 카타르 홈 경기장에서 휴식 4일을 확보했고, 지금 순위보다 선수단 질이 높다고 봅니다. 동기도 분명해서 이 경기는 반드시 잡으려 나올 겁니다.",
@@ -203,8 +203,8 @@
         "away": 0.35
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "가장 유력한 결과가 뚜렷하지 않습니다. 득점 모델은 알사드 승 36.5%, 무승부 26.9%, Al Quwa Al Jawiya 승 36.6%로 거의 3등분이고, 배당 자료는 없어 시장과 비교할 수 없습니다. 그래서 무승부와 이변 경로를 따로 따졌습니다.",
@@ -240,7 +240,7 @@
         "away": 0.3
       },
       "pick_1x2": "home",
-      "over_prob": 0.52,
+      "over_prob": 0.28,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -277,8 +277,8 @@
         "away": 0.35
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "기초 득점 모델의 예상 득점은 알사드 1.26 대 Al Quwa Al Jawiya 1.26으로 같아 승부는 거의 3등분입니다. 알사드는 홈 실점 1.207로 Al Quwa Al Jawiya의 원정 실점 2.103보다 낮아 근소하게 앞섭니다.",
@@ -311,8 +311,8 @@
         "away": 0.34
       },
       "pick_1x2": "home",
-      "over_prob": 0.54,
-      "pick_ou": "over",
+      "over_prob": 0.33,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "Al Quwa Al Jawiya는 원정 2경기에서 경기당 2.5실점(보정 후 2.10)이라 수비가 약합니다. 알사드는 보정 홈 실점이 1.21이라 이쪽이 더 안정적입니다. 알사드가 근소하게 앞서는 이유입니다.",
@@ -346,8 +346,8 @@
         "away": 0.35
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "두 팀의 예상 득점이 1.26 대 1.26으로 같아 승부는 거의 3등분이고, 배당 자료가 없어 시장과 비교할 수 없습니다.",
@@ -380,8 +380,8 @@
         "away": 0.29
       },
       "pick_1x2": "home",
-      "over_prob": 0.52,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "순위표에서 알사드(14위)가 원정팀(11위)보다 낮지만, 홈 경기라는 점과 원정팀의 원정 2연패를 함께 보면 알사드가 근소하게 앞섭니다.",
@@ -411,7 +411,7 @@
       "draw": 0.2685371075413482,
       "away": 0.3660390465614673
     },
-    "over_prob": 0.462323529714808,
+    "over_prob": 0.24756224499101898,
     "lambdas": [
       1.2613425774877653,
       1.2626386617100374
@@ -425,5 +425,11 @@
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-06 07:53 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
+    }
+  ]
 }
