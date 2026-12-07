@@ -2253,6 +2253,13 @@ const instaCap = it => {
     : k === 'big' ? pickC(v1(['⚡ 이번 라운드 빅매치', '🔥 놓치면 안 될 경기', '⚽ 모두가 기다린 맞대결', '⚡ 이번 주 최고의 맞대결', '🔥 빅매치 승자는?', '⚽ 주목할 경기'], 3), it, 'ih') : pickC(v1(['⚽ 경기 전 미리 보기', '⚽ 이 경기 누가 이길까?', '⚽ 분석가 4명의 선택은?', '⚽ 오늘의 경기 예측', '⚽ 승무패·언더오버 한눈에', '⚽ 토론 끝에 고른 결과는?'], 3), it, 'ih');
   return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}${pickC(IG_END, it, 'ie')}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
 };
+/* 네이버 클립 글 (12/7): 프로필 링크가 없어서 '레이즈풀타임' 검색 안내, 해시태그는 8개까지 */
+const naverCap = it => {
+  const head = instaCap(it).split('\n')[0];
+  const k = copyKind(it);
+  const tags = [...new Set([hTag(it.home), hTag(it.away), ...shortTags(it).split(' ')])].filter(t => t !== '#레이즈풀타임' && t !== '#').slice(0, 7).concat('#레이즈풀타임').join(' ');
+  return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}🔎 전체 분석은 네이버에서 '레이즈풀타임' 검색\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${tags}`;
+};
 /* 쇼츠 추천 순위 (11/28): 유튜브 리서치에서 본 검색 수요 기준. 국가대표 > 한국 선수 팀 > 빅클럽 맞대결·챔스 > K리그 인기 팀.
    점수만 매기고 고르는 건 운영자가 한다. 이미 채널에 올린 경기는 순위에서 뺀다. */
 const POP_LEAGUE = {1: 60, 4: 45, 2: 40, 39: 35, 292: 30, 140: 25, 78: 20, 135: 20, 3: 18, 848: 12, 61: 15, 293: 12, 253: 12, 98: 10, 40: 8, 88: 6, 99: 5, 188: 5};
@@ -2311,6 +2318,7 @@ async function renderShorts() {
         ${it.thumb ? `<a class="btn ghost" href="/api/shorts/file/${encodeURIComponent(it.thumb)}" download>🖼 썸네일 받기</a>` : ''}
         <button type="button" class="btn ghost" data-copy="${i}">유튜브 글 복사</button>
         <button type="button" class="btn ghost" data-insta="${i}">인스타 글 복사</button>
+        <button type="button" class="btn ghost" data-naver="${i}">네이버 글 복사</button>
         <button type="button" class="btn ghost" data-story="${i}" title="인스타 스토리 링크 스티커에 붙여 넣을 주소">🔗 스토리 링크 복사</button>
         <button type="button" class="btn ghost" data-tags="${i}">태그 복사</button>
         <button type="button" class="btn ghost" data-pin="${i}" title="올린 뒤 이 문구로 댓글을 달고 ⋮ → 고정">📌 고정 댓글 복사</button>
@@ -2361,7 +2369,7 @@ async function renderShorts() {
       </div></fieldset>`).join('')}
       <p class="inline"><button class="btn" id="shSave" type="button">리그 저장</button><span id="shMsg" class="small mute" role="status"></span></p>
     </details>
-    <div class="panel small mute"><b>올리는 방법</b><br>1. 영상 받기 (+ 썸네일 받기) → 2. 유튜브 앱에서 쇼츠 올리기 (썸네일은 '썸네일 수정 → 갤러리'에서 받은 그림 고르기) → 3. 음악은 유튜브 안의 무료 음악으로 → 4. '유튜브 글 복사'한 글 붙여넣기 (인스타 릴스는 '인스타 글 복사')<br>같은 모양 영상을 하루에 너무 많이 올리면 유튜브가 자동 생성 영상으로 보고 수익 창출을 막을 수 있어요. 큰 경기 위주로 골라 올리세요.</div>
+    <div class="panel small mute"><b>올리는 방법</b><br>1. 영상 받기 (+ 썸네일 받기) → 2. 유튜브 앱에서 쇼츠 올리기 (썸네일은 '썸네일 수정 → 갤러리'에서 받은 그림 고르기) → 3. 음악은 유튜브 안의 무료 음악으로 → 4. '유튜브 글 복사'한 글 붙여넣기 (인스타 릴스는 '인스타 글 복사', 네이버 클립은 '네이버 글 복사')<br>페이스북은 인스타 계정 센터에서 '릴스 자동 공유'를 켜 두면 인스타에 올릴 때 같이 올라가요.<br>같은 모양 영상을 하루에 너무 많이 올리면 유튜브가 자동 생성 영상으로 보고 수익 창출을 막을 수 있어요. 큰 경기 위주로 골라 올리세요.</div>
   </div></section>`;
   view.querySelectorAll('[data-sl]').forEach(b => b.onclick = () => {
     const id = +b.dataset.sl; picked.has(id) ? picked.delete(id) : picked.add(id); b.setAttribute('aria-pressed', picked.has(id));
@@ -2393,6 +2401,10 @@ async function renderShorts() {
   });
   view.querySelectorAll('[data-insta]').forEach(b => b.onclick = async () => {
     try { await navigator.clipboard.writeText(instaCap(items[+b.dataset.insta])); toast('인스타 릴스 글을 복사했어요.'); }
+    catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); }
+  });
+  view.querySelectorAll('[data-naver]').forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(naverCap(items[+b.dataset.naver])); toast('네이버 클립 글을 복사했어요.'); }
     catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); }
   });
   const wcp = async (txt, msg) => { try { await navigator.clipboard.writeText(txt); toast(msg); } catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); } };
