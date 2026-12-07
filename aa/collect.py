@@ -210,11 +210,18 @@ def build_match(af: ApiFootball, league_cfg: dict, fixture: dict, odds_events: l
         ev = OddsApi.find_event(odds_events, home["name"], away["name"], aliases)
         if ev:
             data["odds"] = OddsApi.consensus(ev, fallback_line=line)  # 기준점은 경기마다 시장의 주 기준점
-            # 1시간마다 배당을 다시 받을 때(functions/api/odds.js) 이 경기를 바로 찾도록
-            data["odds"]["event_id"], data["odds"]["sport"] = ev.get("id"), league_cfg.get("odds_key")
-        else:
+            if ev.get("af_fixture"):   # 12/8: API-Football 배당 (1시간마다 다시 받기는 The Odds API 경기만)
+                data["odds"]["source"] = data["odds"]["source"].replace("The Odds API", "API-Football")
+                data["odds"]["provider"] = "api_football"
+            else:
+                # 1시간마다 배당을 다시 받을 때(functions/api/odds.js) 이 경기를 바로 찾도록
+                data["odds"]["event_id"], data["odds"]["sport"] = ev.get("id"), league_cfg.get("odds_key")
+        elif league_cfg.get("odds_key"):
             data["odds"]["note"] = "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
-    data["sources"] = ["API-Football (일정·순위·팀 통계·부상자·상대 전적)"] + (["The Odds API (배당)"] if odds_events is not None else [])
+        else:
+            data["odds"]["note"] = "API-Football 에 이 경기 배당이 아직 없음"
+    src = "The Odds API (배당)" if league_cfg.get("odds_key") else "API-Football (배당)"
+    data["sources"] = ["API-Football (일정·순위·팀 통계·부상자·상대 전적)"] + ([src] if odds_events else [])
     data["collected_at"] = datetime.now(ZoneInfo(tz)).strftime("%Y-%m-%d %H:%M KST")
     return data
 
@@ -302,6 +309,18 @@ def _collect_league(af, od, lc, ds, dept, out_dir, now, start, end, tz, light, w
             events = od.odds(lc["odds_key"])
         except Exception as e:  # 배당이 없어도 경기 자료는 만든다
             log(f"  배당 수집 실패 ({lc['name']}): {e}")
+    elif with_odds and not light:   # 12/8: The Odds API 에 없는 리그 → API-Football 배당 (경기마다 1회)
+        events = []
+        for f in fixtures:
+            try:
+                ev = af.odds_event(f)
+            except BudgetExceeded:
+                break
+            except Exception as e:
+                log(f"  API-Football 배당 실패 ({lc['name']} {f['fixture']['id']}): {e}")
+                continue
+            if ev:
+                events.append(ev)
     log(f"{lc['name']}: 예정 경기 {len(fixtures)}개")
     for f in fixtures:
         if room is not None and len(written) >= room:

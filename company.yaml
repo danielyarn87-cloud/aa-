@@ -54,11 +54,11 @@ data_sources:
     - {name: 벨기에 프로리그, api_football_id: 144, season: 2026, odds_key: soccer_belgium_first_div, group: 유럽 기타 리그}
     - {name: 스코틀랜드 프리미어십, api_football_id: 179, hidden: true, season: 2026, odds_key: soccer_spl, group: 유럽 기타 리그}   # hidden: 11/30 사장님 — 분석 안 하는 리그. 수집 안 하고 화면(목록·결과·기록)에서도 숨김
     - {name: K리그1, api_football_id: 292, season: 2026, odds_key: soccer_korea_kleague1, group: 아시아}
-    - {name: K리그2, api_football_id: 293, season: 2026, group: 아시아}            # 배당 API 에 없음 → 배당·이득·배팅 게임 제외
+    - {name: K리그2, api_football_id: 293, season: 2026, group: 아시아}            # The Odds API 에 없음 → 12/8부터 API-Football 배당
     - {name: J1리그, api_football_id: 98, season: 2026, odds_key: soccer_japan_j_league, group: 아시아}
-    - {name: J2리그, api_football_id: 99, season: 2026, group: 아시아}             # 배당 API 에 없음
-    - {name: AFC챔피언스리그 엘리트, api_football_id: 17, season: 2026, group: 아시아}  # 배당 API 에 없음 → 분석만
-    - {name: AFC챔피언스리그 2, api_football_id: 18, season: 2026, group: 아시아}       # 배당 API 에 없음 → 분석만
+    - {name: J2리그, api_football_id: 99, season: 2026, group: 아시아}             # The Odds API 에 없음 → 12/8부터 API-Football 배당
+    - {name: AFC챔피언스리그 엘리트, api_football_id: 17, season: 2026, group: 아시아}  # The Odds API 에 없음 → 12/8부터 API-Football 배당
+    - {name: AFC챔피언스리그 2, api_football_id: 18, season: 2026, group: 아시아}       # The Odds API 에 없음 → 12/8부터 API-Football 배당
     - {name: MLS, api_football_id: 253, season: 2026, odds_key: soccer_usa_mls, group: 아메리카}
     - {name: A리그, api_football_id: 188, season: 2026, odds_key: soccer_australia_aleague, group: 아시아}   # 호주 A리그 (10월~5월)
   team_aliases:               # 두 API 의 팀 이름이 다를 때 맞춰 주는 표 (API-Football 이름: The Odds API 이름)

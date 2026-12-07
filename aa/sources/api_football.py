@@ -107,3 +107,36 @@ class ApiFootball:
     def last_fixture(self, team: int, timezone: str = "Asia/Seoul") -> dict | None:
         res = self.get("/fixtures", cache_hours=20, team=team, last=1, timezone=timezone)
         return res[0] if res else None
+
+    def odds_event(self, fixture: dict) -> dict | None:
+        """12/8: The Odds API 에 없는 리그(AFC 2개·K리그2·J2)는 API-Football 배당을 쓴다.
+        The Odds API 이벤트와 같은 모양으로 바꿔서 OddsApi.consensus 를 그대로 쓴다 (승무패·언더오버, 경기당 1회 호출)."""
+        res = self.get("/odds", cache_hours=1, fixture=fixture["fixture"]["id"])
+        if not res:
+            return None
+        home, away = fixture["teams"]["home"]["name"], fixture["teams"]["away"]["name"]
+        books = []
+        for b in res[0].get("bookmakers", []):
+            mk = []
+            for bt in b.get("bets", []):
+                vals = bt.get("values", [])
+                if bt.get("name") == "Match Winner":
+                    nm = {"Home": home, "Away": away, "Draw": "Draw"}
+                    outs = [{"name": nm[v["value"]], "price": float(v["odd"])} for v in vals if v.get("value") in nm]
+                    if len(outs) == 3:
+                        mk.append({"key": "h2h", "outcomes": outs})
+                elif bt.get("name") == "Goals Over/Under":
+                    outs = []
+                    for v in vals:
+                        side, _, pt = str(v.get("value", "")).partition(" ")
+                        try:
+                            outs.append({"name": side, "price": float(v["odd"]), "point": float(pt)})
+                        except (TypeError, ValueError):
+                            continue
+                    if outs:
+                        mk.append({"key": "totals", "outcomes": outs})
+            if mk:
+                books.append({"key": b.get("name"), "markets": mk})
+        if not books:
+            return None
+        return {"id": None, "home_team": home, "away_team": away, "bookmakers": books, "af_fixture": fixture["fixture"]["id"]}

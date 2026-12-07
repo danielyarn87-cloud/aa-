@@ -315,7 +315,7 @@ def create_app(company: Company) -> Flask:
             last = json.loads(lines[-1]) if lines else None
         return jsonify({
             "leagues": [{"id": lc["api_football_id"], "name": lc["name"], "group": lc.get("group", "기타"),
-                         "has_odds": bool(lc.get("odds_key"))} for lc in ds.get("leagues", []) if not lc.get("hidden")],
+                         "has_odds": True} for lc in ds.get("leagues", []) if not lc.get("hidden")],
             "defaults": default_leagues(company),
             "max_per_run": int(auto.get("max_analyses_per_day", 10)),
             "usage": {"api_football_today": c.used("api_football", "day"),
