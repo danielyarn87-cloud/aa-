@@ -958,7 +958,11 @@ function oddsLine(m) {
   if (MEMBER) { const q = mkt(o, ['home', 'draw', 'away']); return `<span class="oddsline mk1"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`; }
   const c = (lab, k) => `${lab} <b class="num">${esc(o[k])}</b>${arrow(o[k], b[k])}`;
   const q = mkt(o, ['home', 'draw', 'away']);   // 12/6: 운영자도 시장 예상 % (주황)
-  return `<span class="oddsline mk1 opo"><span class="mk">배당</span><span class="mv">${c('승', 'home')}<i>·</i>${c('무', 'draw')}<i>·</i>${c('패', 'away')}</span></span><span class="oddsline mk1 opq"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`;
+  /* 12/8: 배당 출처(OA The Odds API / AF API-Football) + 두 곳 시장 예상이 5%p 넘게 다르면 '배당 확인 필요' (운영자만) */
+  const af = o.src === 'af' || (!histOf(m.id).length && (m.odds_now || m.odds || {}).provider === 'api_football');
+  const ck = ((ODDS_H && ODDS_H.check) || {})[m.id];
+  const warn = ck && ck.diff >= 0.05 ? `<span class="oddchk" title="API-Football 승 ${esc(ck.af.home)} · 무 ${esc(ck.af.draw)} · 패 ${esc(ck.af.away)}">⚠️ 배당 확인 필요 · 두 곳 ${Math.round(ck.diff * 100)}%p 차이</span>` : '';
+  return `${warn}<span class="oddsline mk1 opo"><span class="mk">배당 <i class="osrc">${af ? 'AF' : 'OA'}</i></span><span class="mv">${c('승', 'home')}<i>·</i>${c('무', 'draw')}<i>·</i>${c('패', 'away')}</span></span><span class="oddsline mk1 opq"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`;
 }
 function oddsTable(r) {
   const rows = [];

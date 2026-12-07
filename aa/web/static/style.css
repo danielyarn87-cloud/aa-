@@ -1368,3 +1368,7 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .ext-md small{display:block;margin-top:10px;color:#999;font-size:12px}
 /* 판단 보류 빨간 배경 (12/7) */
 .row .tag.hold,.tag.hold{background:#e03131!important;color:#fff!important;border-color:#e03131!important}
+
+/* 12/8 배당 출처 표시 · 교차 확인 경고 (운영자만) */
+.osrc{font-style:normal;font-size:10px;font-weight:700;color:#475569;background:#e2e8f0;border-radius:4px;padding:0 4px;margin-left:3px;vertical-align:1px}
+.oddchk{display:inline-block;margin:2px 0;font-size:12px;font-weight:700;color:#9a3412;background:#ffedd5;border:1px solid #fdba74;border-radius:6px;padding:1px 6px}

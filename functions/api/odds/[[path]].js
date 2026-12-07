@@ -13,12 +13,21 @@
 // Cloudflare Pages → 설정에 필요한 것 (코드에 쓰지 않음):
 //   KV 바인딩 ODDS       (Workers 및 Pages → KV 에서 만든 저장 공간)
 //   ODDS_API_KEY        The Odds API 키 (GitHub 비밀과 같은 값) — 2026-11-26 새 키로 교체(옛 키 401)
+//   API_FOOTBALL_KEY    API-Football 키 (실시간 점수와 같은 값)
+//
+// 12/8 API-Football 배당 (울트라 요금제 포함, Claude 비용 없음):
+//   - The Odds API 에 없는 리그(odds.provider = "api_football")는 경기마다 /odds?fixture= 로 1시간마다·마감 직전 갱신 (src: "af")
+//   - 교차 확인: The Odds API 경기도 1시간에 한 번 API-Football 배당을 받아 시장 예상(마진 뺀 %)을 비교 → check[id] = {diff, af}
+//     어느 결과든 5%p 넘게 차이 나면 운영자 화면에 '배당 확인 필요'. The Odds API 에서 경기를 못 찾으면 이 배당으로 대신.
+//   - Cloudflare 함수는 한 번에 바깥 호출 50번까지라 API-Football 은 한 번 부를 때 40경기까지, 킥오프 가까운 순.
 
 const BASE = "https://api.the-odds-api.com/v4";
 const STATE = "state-v1";
 const HOUR_GAP = 50 * 60e3;          // 1시간 갱신 사이 최소 간격
 const AHEAD = 48 * 3600e3;           // 이 안에 시작하는 경기만
 const KEEP = 3 * 24 * 3600e3;        // 시작하고 3일 지난 기록은 지운다
+const AF = "https://v3.football.api-sports.io";
+const AF_MAX = 40;                   // 한 번에 부르는 API-Football 경기 수 (함수 바깥 호출 50번 한도)
 
 const json = (data, status = 200, cache = "no-store") =>
   new Response(JSON.stringify(data), {
@@ -28,7 +37,8 @@ const json = (data, status = 200, cache = "no-store") =>
 
 async function loadState(env) {
   const s = (await env.ODDS.get(STATE, "json")) || {};
-  return { hist: s.hist || {}, final: s.final || {}, last_hour: s.last_hour || 0, usage: s.usage || null, at: s.at || null };
+  return { hist: s.hist || {}, final: s.final || {}, last_hour: s.last_hour || 0, usage: s.usage || null, at: s.at || null,
+           af_t: s.af_t || {}, check: s.check || {}, af_usage: s.af_usage || null };
 }
 
 function readUsage(r, state) {
@@ -67,9 +77,40 @@ async function trackedMatches(env, request) {
   return ((await r.json()).matches || []).filter((m) => {
     const o = m.odds_now || m.odds || {};
     const ko = Date.parse(m.kickoff_iso || "");
-    return m.status === "analyzed" && !m.result && o.event_id && o.sport && ko > now && ko - now < AHEAD;
+    return m.status === "analyzed" && !m.result && ((o.event_id && o.sport) || /^AF-\d+$/.test(m.id || "")) && ko > now && ko - now < AHEAD;
   });
 }
+const isOA = (m) => { const o = m.odds_now || m.odds || {}; return !!(o.event_id && o.sport); };
+
+// API-Football /odds?fixture= → The Odds API 이벤트 모양 (consensus 를 그대로 쓰려고)
+async function fetchAF(env, m, state) {
+  const r = await fetch(`${AF}/odds?fixture=${m.id.slice(3)}`, { headers: { "x-apisports-key": env.API_FOOTBALL_KEY } });
+  const rem = r.headers.get("x-ratelimit-requests-remaining");
+  if (rem != null) state.af_usage = { remaining: +rem, at: new Date().toISOString() };
+  if (!r.ok) throw new Error(`API-Football ${r.status}`);
+  const body = await r.json();
+  const x = (body.response || [])[0];
+  if (!x) return null;
+  const books = [];
+  for (const b of x.bookmakers || []) {
+    const markets = [];
+    for (const bt of b.bets || []) {
+      if (bt.name === "Match Winner") {
+        const nm = { Home: "H", Away: "A", Draw: "Draw" };
+        const outs = (bt.values || []).filter((v) => nm[v.value]).map((v) => ({ name: nm[v.value], price: +v.odd }));
+        if (outs.length === 3) markets.push({ key: "h2h", outcomes: outs });
+      } else if (bt.name === "Goals Over/Under") {
+        const outs = (bt.values || []).map((v) => { const [side, pt] = String(v.value).split(" "); return { name: side, price: +v.odd, point: +pt }; })
+          .filter((o) => o.price && !isNaN(o.point));
+        if (outs.length) markets.push({ key: "totals", outcomes: outs });
+      }
+    }
+    if (markets.length) books.push({ key: b.name, markets });
+  }
+  return books.length ? { home_team: "H", away_team: "A", bookmakers: books } : null;
+}
+// 배당 → 마진 뺀 시장 예상 (승무패)
+const mk3 = (o) => { const s = 1 / o.home + 1 / o.draw + 1 / o.away; return { home: 1 / o.home / s, draw: 1 / o.draw / s, away: 1 / o.away / s }; };
 
 async function fetchSport(env, sport, ids, state) {
   const q = new URLSearchParams({ apiKey: env.ODDS_API_KEY, regions: "eu", markets: "h2h,totals", oddsFormat: "decimal", eventIds: ids.join(",") });
@@ -89,7 +130,7 @@ async function refresh(env, request) {
   const done = { hour: 0, final: 0, sports: 0 };
   if (want.length) {
     const bySport = {};
-    for (const m of want) (bySport[(m.odds_now || m.odds).sport] ||= []).push(m);
+    for (const m of want.filter(isOA)) (bySport[(m.odds_now || m.odds).sport] ||= []).push(m);
     for (const [sport, ms] of Object.entries(bySport)) {
       let events;
       try { events = await fetchSport(env, sport, ms.map((m) => (m.odds_now || m.odds).event_id), state); } catch (e) { continue; }
@@ -107,12 +148,45 @@ async function refresh(env, request) {
     }
     if (hourly) state.last_hour = now;
   }
+  // API-Football: AF 전용 경기 갱신 + The Odds API 경기 교차 확인 (경기마다 50분에 한 번, 마감 직전 한 번 더)
+  done.af = 0; done.checked = 0;
+  if (env.API_FOOTBALL_KEY) {
+    const last = (id) => (state.hist[id] || []).at(-1);
+    const due = matches.filter((m) => {
+      const fin = finals.some((f) => f.id === m.id);
+      return (!isOA(m) && fin) || now - (state.af_t[m.id] || 0) >= HOUR_GAP;
+    }).sort((a, b) => Date.parse(a.kickoff_iso) - Date.parse(b.kickoff_iso)).slice(0, Math.max(0, Math.min(AF_MAX, 46 - done.sports)));
+    for (const m of due) {
+      let ev;
+      try { ev = await fetchAF(env, m, state); } catch (e) { continue; }
+      state.af_t[m.id] = now;
+      if (!ev) continue;
+      const line = m.line ?? (m.odds_now || m.odds || {}).line ?? 2.5;
+      const c = consensus(ev, line);
+      if (c.home == null) continue;
+      const isFinal = finals.some((f) => f.id === m.id);
+      const oaHere = isOA(m) && (last(m.id) || {}).src !== "af" && last(m.id) && now - Date.parse(last(m.id).t) < 2 * HOUR_GAP;
+      if (!isOA(m) || !oaHere) {   // AF 전용 경기, 또는 The Odds API 에서 이번에 못 받은 경기 → 이 배당으로
+        (state.hist[m.id] ||= []).push({ t: new Date(now).toISOString(), k: isFinal ? "final" : "hour", src: "af", ...c });
+        if (isFinal) state.final[m.id] = true;
+        done.af++;
+      }
+      const oa = isOA(m) ? (oaHere ? last(m.id) : (m.odds_now || m.odds)) : null;
+      if (oa && oa.home && oa.draw && oa.away) {
+        const p = mk3(oa), q = mk3(c);
+        const diff = Math.max(...["home", "draw", "away"].map((k) => Math.abs(p[k] - q[k])));
+        state.check[m.id] = { t: new Date(now).toISOString(), diff: Math.round(diff * 1000) / 1000, af: { home: c.home, draw: c.draw, away: c.away } };
+        done.checked++;
+      }
+    }
+  }
   // 오래된 기록 정리
   const live = new Set(matches.map((m) => m.id));
   for (const id of Object.keys(state.hist)) {
     const last = state.hist[id][state.hist[id].length - 1];
     if (!live.has(id) && last && now - Date.parse(last.t) > KEEP) { delete state.hist[id]; delete state.final[id]; }
   }
+  for (const id of Object.keys(state.af_t)) if (!live.has(id) && now - state.af_t[id] > KEEP) { delete state.af_t[id]; delete state.check[id]; }
   state.at = new Date(now).toISOString();
   await env.ODDS.put(STATE, JSON.stringify(state));
   return { ok: true, tracked: matches.length, hourly, ...done, usage: state.usage };
@@ -123,7 +197,7 @@ export async function onRequest({ request, env, params }) {
   const action = (params.path || [])[0] || "";
   if (request.method === "GET" && !action) {
     const s = await loadState(env);
-    return json({ hist: s.hist, usage: s.usage, at: s.at }, 200, "public, max-age=60");
+    return json({ hist: s.hist, check: s.check, usage: s.usage, at: s.at }, 200, "public, max-age=60");
   }
   if (request.method !== "POST") return json({ error: "method" }, 405);
   if (!env.ODDS_API_KEY) return json({ error: "no_key" }, 503);
