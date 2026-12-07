@@ -4,38 +4,38 @@
   "league": "라리가 Regular Season - 16",
   "league_id": 140,
   "league_name": "라리가",
-  "kickoff": "2026-12-14 01:00 KST",
-  "kickoff_iso": "2026-12-14T01:00:00+09:00",
+  "kickoff": "2026-12-14 02:30 KST",
+  "kickoff_iso": "2026-12-14T02:30:00+09:00",
   "home": "레알 소시에다드",
   "away": "헤타페",
   "home_en": "Real Sociedad",
   "away_en": "Getafe",
   "odds": {
     "line": 2.5,
-    "home": 1.56,
+    "home": 1.57,
     "best_home": 1.65,
-    "draw": 4.11,
+    "draw": 4.12,
     "best_draw": 4.37,
-    "away": 5.58,
+    "away": 5.52,
     "best_away": 6.2,
     "over": 1.78,
     "best_over": 1.86,
-    "under": 2.0,
+    "under": 2.01,
     "best_under": 2.1,
     "totals": {
       "2.5": {
         "over": 1.78,
-        "under": 2.0
+        "under": 2.01
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
     "event_id": "b3903b03cf419718be3c7cdb35cc803d",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.577,
-    "away_goals": 1.383
+    "home_goals": 1.6,
+    "away_goals": 1.413
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.376,
-      "xg_against": 1.759,
+      "xg_for": 1.382,
+      "xg_against": 1.767,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.9,
       "played": 8,
@@ -53,13 +53,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.415,
-      "xg_against": 1.873,
+      "xg_for": 0.424,
+      "xg_against": 1.88,
       "raw_goals_for": 0.0,
       "raw_goals_against": 2.0,
       "played": 7,
       "record": "0승 1무 6패",
-      "form": "LWLLD"
+      "form": "WLLDL"
     }
   },
   "lineup": {
@@ -90,15 +90,15 @@
   ],
   "schedule": {
     "home_prev": "2026-12-06 La Liga",
-    "home_days_rest": 7,
+    "home_days_rest": 8,
     "away_prev": "2026-12-07 La Liga",
-    "away_days_rest": 6
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:28 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.57,

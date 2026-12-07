@@ -11,7 +11,33 @@
   "home_en": "Arkadag",
   "away_en": "Al-Jazira",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 3.18,
+    "best_home": 3.26,
+    "draw": 3.08,
+    "best_draw": 3.16,
+    "away": 2.16,
+    "best_away": 2.21,
+    "over": 1.72,
+    "best_over": 1.72,
+    "under": 2.02,
+    "best_under": 2.02,
+    "totals": {
+      "2.5": {
+        "over": 1.72,
+        "under": 2.02
+      },
+      "3.5": {
+        "over": 2.71,
+        "under": 1.38
+      },
+      "4.5": {
+        "over": 4.84,
+        "under": 1.11
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 2곳, 언더/오버 1곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -53,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Arkadag Stadium",
   "source_ids": {
     "api_football_fixture": 1630429,
     "home_team": 21232,
@@ -72,7 +98,32 @@
     "away_days_rest": 5
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.18,
+    "draw": 3.08,
+    "away": 2.16,
+    "over": 1.72,
+    "under": 2.02,
+    "totals": {
+      "2.5": {
+        "over": 1.72,
+        "under": 2.02
+      },
+      "3.5": {
+        "over": 2.71,
+        "under": 1.38
+      },
+      "4.5": {
+        "over": 4.84,
+        "under": 1.11
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

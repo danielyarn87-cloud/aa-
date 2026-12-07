@@ -12,27 +12,27 @@
   "away_en": "Estrela",
   "odds": {
     "line": 3.5,
-    "home": 1.16,
-    "best_home": 1.2,
-    "draw": 6.6,
-    "best_draw": 7.24,
-    "away": 12.46,
-    "best_away": 14.0,
+    "home": 1.15,
+    "best_home": 1.19,
+    "draw": 6.81,
+    "best_draw": 7.8,
+    "away": 13.04,
+    "best_away": 14.75,
     "over": 2.16,
     "best_over": 2.32,
-    "under": 1.6,
+    "under": 1.61,
     "best_under": 1.64,
     "totals": {
       "3.5": {
         "over": 2.16,
-        "under": 1.6
+        "under": 1.61
       },
       "2.5": {
         "over": 1.52,
         "under": 2.48
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 7곳 북메이커)",
     "event_id": "42c4e357e6ddcbfa0323f47bdd473cc4",
     "sport": "soccer_portugal_primeira_liga"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:30 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.12,

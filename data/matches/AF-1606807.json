@@ -11,7 +11,33 @@
   "home_en": "Consadole Sapporo",
   "away_en": "Kataller Toyama",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 2.7,
+    "best_home": 2.77,
+    "draw": 3.34,
+    "best_draw": 3.51,
+    "away": 2.3,
+    "best_away": 2.41,
+    "over": 1.69,
+    "best_over": 1.72,
+    "under": 2.05,
+    "best_under": 2.09,
+    "totals": {
+      "2.5": {
+        "over": 1.69,
+        "under": 2.05
+      },
+      "3.5": {
+        "over": 2.69,
+        "under": 1.4
+      },
+      "4.5": {
+        "over": 4.9,
+        "under": 1.14
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 8곳, 언더/오버 5곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -40,7 +66,7 @@
       "raw_goals_against": 0.6,
       "played": 10,
       "record": "9승 0무 1패",
-      "form": "WLDWW"
+      "form": "LDWWD"
     }
   },
   "lineup": {
@@ -76,7 +102,32 @@
     "away_days_rest": 5
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.7,
+    "draw": 3.34,
+    "away": 2.3,
+    "over": 1.69,
+    "under": 2.05,
+    "totals": {
+      "2.5": {
+        "over": 1.69,
+        "under": 2.05
+      },
+      "3.5": {
+        "over": 2.69,
+        "under": 1.4
+      },
+      "4.5": {
+        "over": 4.9,
+        "under": 1.14
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

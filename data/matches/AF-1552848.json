@@ -12,30 +12,30 @@
   "away_en": "Estac Troyes",
   "odds": {
     "line": 2.5,
-    "home": 1.76,
+    "home": 1.75,
     "best_home": 1.85,
     "draw": 3.74,
     "best_draw": 3.95,
-    "away": 4.38,
+    "away": 4.4,
     "best_away": 4.8,
-    "over": 1.81,
+    "over": 1.8,
     "best_over": 1.89,
     "under": 1.98,
     "best_under": 2.06,
     "totals": {
       "2.5": {
-        "over": 1.81,
+        "over": 1.8,
         "under": 1.98
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 14곳 북메이커)",
     "event_id": "a8e014bd2e0d084e5f8aacd32f7e046f",
     "sport": "soccer_france_ligue_one"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.595,
-    "away_goals": 1.379
+    "home_goals": 1.59,
+    "away_goals": 1.368
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.732,
-      "xg_against": 1.126,
+      "xg_for": 1.73,
+      "xg_against": 1.123,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.793,
-      "xg_against": 1.665,
+      "xg_for": 0.789,
+      "xg_against": 1.663,
       "raw_goals_for": 0.5,
       "raw_goals_against": 1.7,
       "played": 6,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.8,

@@ -11,7 +11,33 @@
   "home_en": "Al Hussein",
   "away_en": "Al Seeb",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 1.79,
+    "best_home": 1.84,
+    "draw": 3.44,
+    "best_draw": 3.63,
+    "away": 3.95,
+    "best_away": 4.2,
+    "over": 1.9,
+    "best_over": 1.95,
+    "under": 1.83,
+    "best_under": 1.85,
+    "totals": {
+      "2.5": {
+        "over": 1.9,
+        "under": 1.83
+      },
+      "3.5": {
+        "over": 3.11,
+        "under": 1.28
+      },
+      "4.5": {
+        "over": 6.35,
+        "under": 1.06
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 7곳, 언더/오버 5곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -53,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Amman International Stadium",
   "source_ids": {
     "api_football_fixture": 1630427,
     "home_team": 4532,
@@ -72,7 +98,32 @@
     "away_days_rest": 5
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.79,
+    "draw": 3.44,
+    "away": 3.95,
+    "over": 1.9,
+    "under": 1.83,
+    "totals": {
+      "2.5": {
+        "over": 1.9,
+        "under": 1.83
+      },
+      "3.5": {
+        "over": 3.11,
+        "under": 1.28
+      },
+      "4.5": {
+        "over": 6.35,
+        "under": 1.06
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

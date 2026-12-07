@@ -11,12 +11,38 @@
   "home_en": "Al-Ahli Jeddah",
   "away_en": "Shabab Al Ahli Dubai",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 1.52,
+    "best_home": 1.55,
+    "draw": 4.27,
+    "best_draw": 4.57,
+    "away": 5.1,
+    "best_away": 5.44,
+    "over": 2.21,
+    "best_over": 2.3,
+    "under": 1.62,
+    "best_under": 1.67,
+    "totals": {
+      "2.5": {
+        "over": 1.49,
+        "under": 2.49
+      },
+      "3.5": {
+        "over": 2.21,
+        "under": 1.62
+      },
+      "4.5": {
+        "over": 3.68,
+        "under": 1.24
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.839,
-    "away_goals": 1.345
+    "home_goals": 1.852,
+    "away_goals": 1.352
   },
   "stats": {
     "basis": "venue",
@@ -24,8 +50,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.703,
-      "xg_against": 1.207,
+      "xg_for": 1.711,
+      "xg_against": 1.211,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.0,
       "played": 2,
@@ -34,8 +60,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.207,
-      "xg_against": 1.703,
+      "xg_for": 1.211,
+      "xg_against": 1.711,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 2,
@@ -53,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Alinma Stadium",
+  "venue": "Prince Abdullah Al-Faisal Sports City Stadium",
   "source_ids": {
     "api_football_fixture": 1630006,
     "home_team": 2929,
@@ -75,7 +101,32 @@
     "away_days_rest": 4
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.52,
+    "draw": 4.27,
+    "away": 5.1,
+    "over": 2.21,
+    "under": 1.62,
+    "totals": {
+      "2.5": {
+        "over": 1.49,
+        "under": 2.49
+      },
+      "3.5": {
+        "over": 2.21,
+        "under": 1.62
+      },
+      "4.5": {
+        "over": 3.68,
+        "under": 1.24
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

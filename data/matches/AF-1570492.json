@@ -4,22 +4,22 @@
   "league": "라리가 Regular Season - 16",
   "league_id": 140,
   "league_name": "라리가",
-  "kickoff": "2026-12-14 01:00 KST",
-  "kickoff_iso": "2026-12-14T01:00:00+09:00",
+  "kickoff": "2026-12-13 00:15 KST",
+  "kickoff_iso": "2026-12-13T00:15:00+09:00",
   "home": "비야레알",
   "away": "라요 바예카노",
   "home_en": "Villarreal",
   "away_en": "Rayo Vallecano",
   "odds": {
     "line": 2.5,
-    "home": 1.62,
+    "home": 1.63,
     "best_home": 1.71,
-    "draw": 4.19,
+    "draw": 4.17,
     "best_draw": 4.42,
-    "away": 4.79,
+    "away": 4.78,
     "best_away": 5.2,
     "over": 1.54,
-    "best_over": 1.6,
+    "best_over": 1.59,
     "under": 2.41,
     "best_under": 2.5,
     "totals": {
@@ -32,14 +32,14 @@
         "under": 1.61
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 8곳 북메이커)",
     "event_id": "b98705db1a69c7166527803c3fb333fb",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.577,
-    "away_goals": 1.383
+    "home_goals": 1.6,
+    "away_goals": 1.413
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.593,
-      "xg_against": 1.185,
+      "xg_for": 1.6,
+      "xg_against": 1.194,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.1,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.115,
-      "xg_against": 1.873,
+      "xg_for": 1.124,
+      "xg_against": 1.88,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -94,15 +94,15 @@
   ],
   "schedule": {
     "home_prev": "2026-12-06 La Liga",
-    "home_days_rest": 7,
+    "home_days_rest": 6,
     "away_prev": "2026-12-06 La Liga",
-    "away_days_rest": 8
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:28 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.63,

@@ -11,7 +11,33 @@
   "home_en": "Fujieda MYFC",
   "away_en": "Tochigi City",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 2.32,
+    "best_home": 2.4,
+    "draw": 3.42,
+    "best_draw": 3.63,
+    "away": 2.62,
+    "best_away": 2.72,
+    "over": 1.67,
+    "best_over": 1.71,
+    "under": 2.07,
+    "best_under": 2.12,
+    "totals": {
+      "2.5": {
+        "over": 1.67,
+        "under": 2.07
+      },
+      "3.5": {
+        "over": 2.67,
+        "under": 1.4
+      },
+      "4.5": {
+        "over": 4.83,
+        "under": 1.14
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 8곳, 언더/오버 5곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -72,7 +98,32 @@
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.32,
+    "draw": 3.42,
+    "away": 2.62,
+    "over": 1.67,
+    "under": 2.07,
+    "totals": {
+      "2.5": {
+        "over": 1.67,
+        "under": 2.07
+      },
+      "3.5": {
+        "over": 2.67,
+        "under": 1.4
+      },
+      "4.5": {
+        "over": 4.83,
+        "under": 1.14
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

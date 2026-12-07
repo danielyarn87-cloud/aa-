@@ -12,23 +12,23 @@
   "away_en": "Inter Club d'Escaldes",
   "odds": {
     "line": 2.5,
-    "home": 1.18,
-    "best_home": 1.19,
-    "draw": 6.76,
-    "best_draw": 7.8,
-    "away": 14.15,
+    "home": 1.19,
+    "best_home": 1.21,
+    "draw": 6.47,
+    "best_draw": 7.38,
+    "away": 14.01,
     "best_away": 20.0,
-    "over": 1.61,
-    "best_over": 1.63,
-    "under": 2.27,
-    "best_under": 2.41,
+    "over": 1.64,
+    "best_over": 1.68,
+    "under": 2.19,
+    "best_under": 2.26,
     "totals": {
       "2.5": {
-        "over": 1.61,
-        "under": 2.27
+        "over": 1.64,
+        "under": 2.19
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 6곳 북메이커)",
     "event_id": "e318db33dadbd04eb494dc55eb3b9765",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.17,

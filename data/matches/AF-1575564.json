@@ -1,0 +1,112 @@
+{
+  "id": "AF-1575564",
+  "sport": "soccer",
+  "league": "프리메이라리가 Regular Season - 14",
+  "league_id": 94,
+  "league_name": "프리메이라리가",
+  "kickoff": "2026-12-15 05:15 KST",
+  "kickoff_iso": "2026-12-15T05:15:00+09:00",
+  "home": "벤피카",
+  "away": "브라가",
+  "home_en": "Benfica",
+  "away_en": "SC Braga",
+  "odds": {
+    "line": 2.5,
+    "home": 1.39,
+    "best_home": 1.48,
+    "draw": 4.48,
+    "best_draw": 4.7,
+    "away": 6.29,
+    "best_away": 6.9,
+    "over": 1.58,
+    "best_over": 1.58,
+    "under": 2.28,
+    "best_under": 2.28,
+    "totals": {
+      "2.5": {
+        "over": 1.58,
+        "under": 2.28
+      },
+      "3.5": {
+        "over": 2.45,
+        "under": 1.51
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 10곳, 언더/오버 2곳 북메이커)",
+    "event_id": "7f1ccd681d614d7a917e569c494ef297",
+    "sport": "soccer_portugal_primeira_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.322,
+    "away_goals": 1.357
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.996,
+      "xg_against": 0.897,
+      "raw_goals_for": 2.333,
+      "raw_goals_against": 0.667,
+      "played": 6,
+      "record": "5승 1무 0패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.107,
+      "xg_against": 1.097,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.0,
+      "played": 7,
+      "record": "2승 3무 2패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1575564,
+    "home_team": 211,
+    "away_team": 217,
+    "league": 94,
+    "season": 2026
+  },
+  "table": "벤피카 2위 34점 (11승1무1패, 득실 +28) / 브라가 7위 21점 (6승3무4패, 득실 +3)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.39,
+    "draw": 4.48,
+    "away": 6.29,
+    "over": 1.58,
+    "under": 2.28,
+    "totals": {
+      "2.5": {
+        "over": 1.58,
+        "under": 2.28
+      },
+      "3.5": {
+        "over": 2.45,
+        "under": 1.51
+      }
+    },
+    "event_id": "7f1ccd681d614d7a917e569c494ef297",
+    "sport": "soccer_portugal_primeira_liga",
+    "at": "2026-12-08 02:30 KST"
+  }
+}

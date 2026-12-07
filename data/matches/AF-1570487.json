@@ -4,8 +4,8 @@
   "league": "라리가 Regular Season - 16",
   "league_id": 140,
   "league_name": "라리가",
-  "kickoff": "2026-12-14 01:00 KST",
-  "kickoff_iso": "2026-12-14T01:00:00+09:00",
+  "kickoff": "2026-12-15 05:00 KST",
+  "kickoff_iso": "2026-12-15T05:00:00+09:00",
   "home": "에스파뇰",
   "away": "셀타 비고",
   "home_en": "Espanyol",
@@ -16,7 +16,7 @@
     "best_home": 2.74,
     "draw": 3.18,
     "best_draw": 3.38,
-    "away": 2.74,
+    "away": 2.73,
     "best_away": 2.85,
     "over": 2.05,
     "best_over": 2.14,
@@ -28,7 +28,7 @@
         "under": 1.73
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "1d1a2c119065ac2e071edcbb245bed65",
     "sport": "soccer_spain_la_liga"
   },

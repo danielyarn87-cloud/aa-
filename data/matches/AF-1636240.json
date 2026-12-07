@@ -4,31 +4,31 @@
   "league": "유로파리그 League Stage - 6",
   "league_id": 3,
   "league_name": "유로파리그",
-  "kickoff": "2026-12-11 05:00 KST",
-  "kickoff_iso": "2026-12-11T05:00:00+09:00",
+  "kickoff": "2026-12-11 02:45 KST",
+  "kickoff_iso": "2026-12-11T02:45:00+09:00",
   "home": "첼레",
   "away": "올림피아코스",
   "home_en": "Celje",
   "away_en": "Olympiakos Piraeus",
   "odds": {
     "line": 2.5,
-    "home": 5.42,
-    "best_home": 6.4,
-    "draw": 4.19,
-    "best_draw": 4.6,
-    "away": 1.56,
+    "home": 5.38,
+    "best_home": 6.0,
+    "draw": 4.18,
+    "best_draw": 4.7,
+    "away": 1.57,
     "best_away": 1.61,
     "over": 1.66,
     "best_over": 1.72,
     "under": 2.17,
-    "best_under": 2.28,
+    "best_under": 2.24,
     "totals": {
       "2.5": {
         "over": 1.66,
         "under": 2.17
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
     "event_id": "d53edd76832cb10e01dc73412241d3f4",
     "sport": "soccer_uefa_europa_league"
   },
@@ -86,13 +86,13 @@
     "home_prev": "2026-12-07 1. SNL",
     "home_days_rest": 4,
     "away_prev": "2026-12-06 Super League 1",
-    "away_days_rest": 5
+    "away_days_rest": 4
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 2.5,
     "home": 5.3,

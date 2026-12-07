@@ -11,32 +11,32 @@
   "home_en": "Bayern München",
   "away_en": "Slavia Praha",
   "odds": {
-    "line": 3.5,
-    "home": 1.14,
-    "best_home": 1.2,
-    "draw": 8.97,
-    "best_draw": 10.5,
-    "away": 15.86,
-    "best_away": 19.5,
-    "over": 1.6,
-    "best_over": 1.68,
-    "under": 2.27,
-    "best_under": 2.38,
+    "line": 4.5,
+    "home": 1.13,
+    "best_home": 1.16,
+    "draw": 9.15,
+    "best_draw": 11.0,
+    "away": 16.67,
+    "best_away": 21.0,
+    "over": 2.26,
+    "best_over": 2.38,
+    "under": 1.6,
+    "best_under": 1.64,
     "totals": {
       "3.5": {
-        "over": 1.6,
-        "under": 2.27
+        "over": 1.65,
+        "under": 2.33
       },
       "2.5": {
-        "over": 1.23,
-        "under": 4.28
+        "over": 1.21,
+        "under": 4.47
       },
       "4.5": {
-        "over": 2.38,
+        "over": 2.26,
         "under": 1.6
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 7곳 북메이커)",
     "event_id": "87632464088d5ba058a6778feb2dc1a7",
     "sport": "soccer_uefa_champs_league"
   },
@@ -122,7 +122,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.19,

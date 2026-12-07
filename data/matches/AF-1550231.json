@@ -1,0 +1,104 @@
+{
+  "id": "AF-1550231",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 15",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2026-12-15 04:45 KST",
+  "kickoff_iso": "2026-12-15T04:45:00+09:00",
+  "home": "유벤투스",
+  "away": "몬차",
+  "home_en": "Juventus",
+  "away_en": "Monza",
+  "odds": {
+    "line": 2.5,
+    "home": 1.41,
+    "best_home": 1.48,
+    "draw": 4.64,
+    "best_draw": 5.0,
+    "away": 6.95,
+    "best_away": 8.5,
+    "over": 1.67,
+    "best_over": 1.76,
+    "under": 2.15,
+    "best_under": 2.24,
+    "totals": {
+      "2.5": {
+        "over": 1.67,
+        "under": 2.15
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "event_id": "69e8360e54f526b39c6a48eb5082592d",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.688,
+    "away_goals": 1.399
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.006,
+      "xg_against": 0.819,
+      "raw_goals_for": 2.143,
+      "raw_goals_against": 0.571,
+      "played": 7,
+      "record": "5승 1무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.22,
+      "xg_against": 2.506,
+      "raw_goals_for": 1.143,
+      "raw_goals_against": 2.857,
+      "played": 7,
+      "record": "0승 1무 6패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Allianz Stadium",
+  "source_ids": {
+    "api_football_fixture": 1550231,
+    "home_team": 496,
+    "away_team": 1579,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "유벤투스 7위 24점 (7승3무4패, 득실 +8) / 몬차 14위 13점 (4승1무9패, 득실 -7)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-08 02:29 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.41,
+    "draw": 4.64,
+    "away": 6.95,
+    "over": 1.67,
+    "under": 2.15,
+    "totals": {
+      "2.5": {
+        "over": 1.67,
+        "under": 2.15
+      }
+    },
+    "event_id": "69e8360e54f526b39c6a48eb5082592d",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-08 02:29 KST"
+  }
+}

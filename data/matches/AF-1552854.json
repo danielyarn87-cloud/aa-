@@ -12,10 +12,10 @@
   "away_en": "Marseille",
   "odds": {
     "line": 2.5,
-    "home": 2.08,
+    "home": 2.07,
     "best_home": 2.18,
-    "draw": 3.61,
-    "best_draw": 3.85,
+    "draw": 3.62,
+    "best_draw": 3.9,
     "away": 3.27,
     "best_away": 3.41,
     "over": 1.65,
@@ -28,14 +28,14 @@
         "under": 2.2
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 11곳 북메이커)",
     "event_id": "db66ca98c55cc867b1bec7b9522dd070",
     "sport": "soccer_france_ligue_one"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.595,
-    "away_goals": 1.379
+    "home_goals": 1.59,
+    "away_goals": 1.368
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.998,
-      "xg_against": 1.126,
+      "xg_for": 1.997,
+      "xg_against": 1.123,
       "raw_goals_for": 2.2,
       "raw_goals_against": 1.0,
       "played": 6,
@@ -53,13 +53,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.66,
-      "xg_against": 1.198,
+      "xg_for": 1.656,
+      "xg_against": 1.197,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.0,
       "played": 6,
       "record": "4승 0무 2패",
-      "form": "WWWLW"
+      "form": "WWLWW"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 61,
     "season": 2026
   },
-  "table": "리옹 3위 23점 (7승2무4패, 득실 +6) / 마르세유 6위 21점 (7승0무5패, 득실 +9)",
+  "table": "리옹 4위 23점 (7승2무4패, 득실 +6) / 마르세유 2위 24점 (8승0무5패, 득실 +10)",
   "head_to_head": [
     "2026-03-01 마르세유 3-2 리옹",
     "2025-08-31 리옹 1-0 마르세유",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.07,

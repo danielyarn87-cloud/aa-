@@ -12,11 +12,11 @@
   "away_en": "FC Tokyo",
   "odds": {
     "line": 2.5,
-    "home": 6.52,
-    "best_home": 7.04,
-    "draw": 4.07,
+    "home": 6.45,
+    "best_home": 7.2,
+    "draw": 4.06,
     "best_draw": 4.31,
-    "away": 1.43,
+    "away": 1.44,
     "best_away": 1.5,
     "over": 1.93,
     "best_over": 1.98,
@@ -28,7 +28,7 @@
         "under": 1.82
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 8곳 북메이커)",
     "event_id": "94aad591d2ad258595da052911bb88ad",
     "sport": "soccer_japan_j_league"
   },
@@ -89,8 +89,8 @@
     "2023-09-10 아비스파 후쿠오카 2-0 FC 도쿄"
   ],
   "schedule": {
-    "home_prev": "2026-11-29 J1 League",
-    "home_days_rest": 14,
+    "home_prev": "2026-12-06 J1 League",
+    "home_days_rest": 6,
     "away_prev": "2026-12-04 J1 League",
     "away_days_rest": 8
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-08 02:30 KST",
   "odds_first": {
     "line": 2.5,
     "home": 6.51,

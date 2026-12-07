@@ -11,7 +11,8 @@
   "home_en": "Al Shorta",
   "away_en": "East Bengal",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "note": "API-Football 에 이 경기 배당이 아직 없음"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -53,7 +54,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Al-Shorta Stadium",
+  "venue": "Al Zawraa Stadium",
   "source_ids": {
     "api_football_fixture": 1630428,
     "home_team": 28571,
@@ -71,7 +72,8 @@
     "away_days_rest": 14
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST"
 }

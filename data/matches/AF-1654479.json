@@ -1,0 +1,119 @@
+{
+  "id": "AF-1654479",
+  "sport": "soccer",
+  "league": "MLS Semi-finals",
+  "league_id": 253,
+  "league_name": "MLS",
+  "kickoff": "2026-12-13 08:30 KST",
+  "kickoff_iso": "2026-12-13T08:30:00+09:00",
+  "home": "뉴잉글랜드 레볼루션",
+  "away": "샬럿 FC",
+  "home_en": "New England Revolution",
+  "away_en": "Charlotte",
+  "odds": {
+    "line": 2.5,
+    "home": 2.03,
+    "best_home": 2.15,
+    "draw": 3.51,
+    "best_draw": 3.87,
+    "away": 3.3,
+    "best_away": 3.55,
+    "over": 1.68,
+    "best_over": 1.74,
+    "under": 2.1,
+    "best_under": 2.25,
+    "totals": {
+      "2.5": {
+        "over": 1.68,
+        "under": 2.1
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
+    "event_id": "d9795ac995843c6f3604b572a4522468",
+    "sport": "soccer_usa_mls"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.843,
+    "away_goals": 1.406
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (20경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.893,
+      "xg_against": 1.14,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 1.1,
+      "played": 20,
+      "record": "14승 2무 4패",
+      "form": "LWLWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (18경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.658,
+      "xg_against": 1.978,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 2.0,
+      "played": 18,
+      "record": "6승 5무 7패",
+      "form": "WDWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Gillette Stadium",
+  "source_ids": {
+    "api_football_fixture": 1654479,
+    "home_team": 1609,
+    "away_team": 18310,
+    "league": 253,
+    "season": 2026
+  },
+  "table": "뉴잉글랜드 레볼루션 동부 콘퍼런스 3위 58점 (18승4무12패, 득실 +8) / 샬럿 FC 동부 콘퍼런스 5위 54점 (15승9무10패, 득실 +15)",
+  "head_to_head": [
+    "2026-05-23 샬럿 FC 1-0 뉴잉글랜드 레볼루션",
+    "2026-05-02 뉴잉글랜드 레볼루션 1-0 샬럿 FC",
+    "2025-08-30 뉴잉글랜드 레볼루션 1-2 샬럿 FC",
+    "2025-04-26 샬럿 FC 0-1 뉴잉글랜드 레볼루션",
+    "2024-09-21 샬럿 FC 4-0 뉴잉글랜드 레볼루션"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Major League Soccer",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-07 Major League Soccer",
+    "away_days_rest": 6
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.03,
+    "draw": 3.51,
+    "away": 3.3,
+    "over": 1.68,
+    "under": 2.1,
+    "totals": {
+      "2.5": {
+        "over": 1.68,
+        "under": 2.1
+      }
+    },
+    "event_id": "d9795ac995843c6f3604b572a4522468",
+    "sport": "soccer_usa_mls",
+    "at": "2026-12-08 02:30 KST"
+  }
+}

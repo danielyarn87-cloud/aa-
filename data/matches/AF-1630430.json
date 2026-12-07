@@ -11,7 +11,33 @@
   "home_en": "Gol Gohar",
   "away_en": "Muharraq",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 2.37,
+    "best_home": 2.43,
+    "draw": 2.88,
+    "best_draw": 2.96,
+    "away": 2.98,
+    "best_away": 3.06,
+    "over": 2.1,
+    "best_over": 2.1,
+    "under": 1.67,
+    "best_under": 1.67,
+    "totals": {
+      "2.5": {
+        "over": 2.1,
+        "under": 1.67
+      },
+      "3.5": {
+        "over": 3.65,
+        "under": 1.22
+      },
+      "4.5": {
+        "over": 6.72,
+        "under": 1.04
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 2곳, 언더/오버 1곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -53,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Gol Gohar Sport Complex",
+  "venue": "Central Stadium",
   "source_ids": {
     "api_football_fixture": 1630430,
     "home_team": 2714,
@@ -72,7 +98,32 @@
     "away_days_rest": 3
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.37,
+    "draw": 2.88,
+    "away": 2.98,
+    "over": 2.1,
+    "under": 1.67,
+    "totals": {
+      "2.5": {
+        "over": 2.1,
+        "under": 1.67
+      },
+      "3.5": {
+        "over": 3.65,
+        "under": 1.22
+      },
+      "4.5": {
+        "over": 6.72,
+        "under": 1.04
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

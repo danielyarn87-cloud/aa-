@@ -12,34 +12,34 @@
   "away_en": "Newcastle Jets",
   "odds": {
     "line": 3.5,
-    "home": 1.78,
-    "best_home": 1.86,
-    "draw": 3.94,
+    "home": 1.9,
+    "best_home": 2.02,
+    "draw": 3.85,
     "best_draw": 4.22,
-    "away": 3.67,
-    "best_away": 4.0,
-    "over": 2.07,
+    "away": 3.33,
+    "best_away": 3.55,
+    "over": 2.06,
     "best_over": 2.17,
-    "under": 1.65,
-    "best_under": 1.67,
+    "under": 1.66,
+    "best_under": 1.68,
     "totals": {
       "3.5": {
-        "over": 2.07,
-        "under": 1.65
+        "over": 2.06,
+        "under": 1.66
       },
       "2.5": {
-        "over": 1.46,
-        "under": 2.62
+        "over": 1.49,
+        "under": 2.58
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 7곳 북메이커)",
     "event_id": "162df26cfb398791731fea251ede3bd1",
     "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.677,
-    "away_goals": 1.032
+    "home_goals": 1.697,
+    "away_goals": 1.061
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.406,
-      "xg_against": 1.019,
+      "xg_for": 1.418,
+      "xg_against": 1.037,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.0,
       "played": 2,
       "record": "0승 2무 0패",
-      "form": "LDDDD"
+      "form": "DDDDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.219,
-      "xg_against": 1.806,
+      "xg_for": 1.237,
+      "xg_against": 1.818,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.0,
       "played": 2,
@@ -84,7 +84,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "멜버른 빅토리 9위 4점 (0승4무1패, 득실 -1) / 뉴캐슬 제츠 11위 2점 (0승2무2패, 득실 -4)",
+  "table": "멜버른 빅토리 9위 5점 (0승5무1패, 득실 -1) / 뉴캐슬 제츠 11위 2점 (0승2무2패, 득실 -4)",
   "head_to_head": [
     "2026-04-17 멜버른 빅토리 2-2 뉴캐슬 제츠",
     "2025-10-24 뉴캐슬 제츠 5-2 멜버른 빅토리",
@@ -93,8 +93,8 @@
     "2024-02-03 뉴캐슬 제츠 1-1 멜버른 빅토리"
   ],
   "schedule": {
-    "home_prev": "2026-12-02 AFC Champions League Two",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-06 A-League",
+    "home_days_rest": 6,
     "away_prev": "2026-12-01 AFC Champions League Elite",
     "away_days_rest": 10
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST",
+  "collected_at": "2026-12-08 02:31 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.64,

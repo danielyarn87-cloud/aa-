@@ -12,27 +12,27 @@
   "away_en": "FK Jablonec",
   "odds": {
     "line": 2.5,
-    "home": 1.53,
+    "home": 1.48,
     "best_home": 1.56,
-    "draw": 4.41,
-    "best_draw": 4.67,
-    "away": 5.25,
-    "best_away": 5.75,
-    "over": 1.57,
-    "best_over": 1.6,
-    "under": 2.39,
-    "best_under": 2.43,
+    "draw": 4.5,
+    "best_draw": 4.82,
+    "away": 5.68,
+    "best_away": 6.4,
+    "over": 1.56,
+    "best_over": 1.56,
+    "under": 2.37,
+    "best_under": 2.38,
     "totals": {
-      "2.5": {
-        "over": 1.57,
-        "under": 2.39
-      },
       "3.5": {
-        "over": 2.36,
-        "under": 1.53
+        "over": 2.39,
+        "under": 1.54
+      },
+      "2.5": {
+        "over": 1.56,
+        "under": 2.37
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 2곳 북메이커)",
     "event_id": "161d35ff6d6df7a6b38137769b10291a",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.51,

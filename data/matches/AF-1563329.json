@@ -12,27 +12,27 @@
   "away_en": "Middlesbrough",
   "odds": {
     "line": 3.5,
-    "home": 5.57,
+    "home": 5.46,
     "best_home": 7.5,
-    "draw": 4.32,
+    "draw": 4.25,
     "best_draw": 5.1,
-    "away": 1.42,
+    "away": 1.43,
     "best_away": 1.53,
-    "over": 2.15,
+    "over": 2.16,
     "best_over": 2.26,
-    "under": 1.63,
+    "under": 1.62,
     "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.15,
-        "under": 1.63
+        "over": 2.16,
+        "under": 1.62
       },
       "2.5": {
         "over": 1.52,
         "under": 2.49
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 8곳 북메이커)",
     "event_id": "4a78f8f8558fc3875cacace824040b2d",
     "sport": "soccer_efl_champ"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 3.5,
     "home": 5.44,

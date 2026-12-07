@@ -11,12 +11,38 @@
   "home_en": "Al-Gharafa",
   "away_en": "Al-Nassr",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 8.77,
+    "best_home": 10.09,
+    "draw": 6.24,
+    "best_draw": 6.72,
+    "away": 1.25,
+    "best_away": 1.29,
+    "over": 1.7,
+    "best_over": 1.75,
+    "under": 2.09,
+    "best_under": 2.15,
+    "totals": {
+      "2.5": {
+        "over": 1.26,
+        "under": 3.53
+      },
+      "3.5": {
+        "over": 1.7,
+        "under": 2.09
+      },
+      "4.5": {
+        "over": 2.53,
+        "under": 1.47
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 7곳, 언더/오버 6곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.839,
-    "away_goals": 1.345
+    "home_goals": 1.852,
+    "away_goals": 1.352
   },
   "stats": {
     "basis": "venue",
@@ -24,8 +50,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.303,
-      "xg_against": 2.207,
+      "xg_for": 1.311,
+      "xg_against": 2.211,
       "raw_goals_for": 0.5,
       "raw_goals_against": 3.5,
       "played": 2,
@@ -34,8 +60,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.007,
-      "xg_against": 2.303,
+      "xg_for": 2.011,
+      "xg_against": 2.311,
       "raw_goals_for": 3.0,
       "raw_goals_against": 3.0,
       "played": 2,
@@ -72,7 +98,32 @@
     "away_days_rest": 3
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 8.77,
+    "draw": 6.24,
+    "away": 1.25,
+    "over": 1.7,
+    "under": 2.09,
+    "totals": {
+      "2.5": {
+        "over": 1.26,
+        "under": 3.53
+      },
+      "3.5": {
+        "over": 1.7,
+        "under": 2.09
+      },
+      "4.5": {
+        "over": 2.53,
+        "under": 1.47
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

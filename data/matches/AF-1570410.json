@@ -1,0 +1,96 @@
+{
+  "id": "AF-1570410",
+  "sport": "soccer",
+  "league": "라리가 Regular Season - 8",
+  "league_id": 140,
+  "league_name": "라리가",
+  "kickoff": "2026-12-10 04:00 KST",
+  "kickoff_iso": "2026-12-10T04:00:00+09:00",
+  "home": "라요 바예카노",
+  "away": "아틀레틱 빌바오",
+  "home_en": "Rayo Vallecano",
+  "away_en": "Athletic Club",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.6,
+    "away_goals": 1.413
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.6,
+      "xg_against": 1.334,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.3,
+      "played": 7,
+      "record": "4승 1무 2패",
+      "form": "WLLWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.338,
+      "xg_against": 1.533,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 1.5,
+      "played": 6,
+      "record": "2승 2무 2패",
+      "form": "WDLWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "A. Batalla (Broken calfbone)",
+      "A. Batalla (Broken calfbone)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [
+      "A. Djalo (Illness)",
+      "U. Egiluz (Knee Injury)",
+      "O. Sancet (Muscle Injury)",
+      "N. Williams (Thigh Injury)",
+      "A. Djalo (Illness)",
+      "U. Egiluz (Knee Injury)",
+      "O. Sancet (Muscle Injury)",
+      "N. Williams (Thigh Injury)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Estadio de Vallecas",
+  "source_ids": {
+    "api_football_fixture": 1570410,
+    "home_team": 728,
+    "away_team": 531,
+    "league": 140,
+    "season": 2026
+  },
+  "table": "라요 바예카노 13위 18점 (5승3무6패, 득실 -5) / 아틀레틱 빌바오 8위 20점 (5승5무4패, 득실 +4)",
+  "head_to_head": [
+    "2026-02-28 라요 바예카노 1-1 아틀레틱 빌바오",
+    "2025-08-25 아틀레틱 빌바오 1-0 라요 바예카노",
+    "2025-04-13 아틀레틱 빌바오 3-1 라요 바예카노",
+    "2024-12-01 라요 바예카노 1-2 아틀레틱 빌바오",
+    "2024-05-25 라요 바예카노 0-1 아틀레틱 빌바오"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 La Liga",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-07 La Liga",
+    "away_days_rest": 3
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-08 02:28 KST"
+}

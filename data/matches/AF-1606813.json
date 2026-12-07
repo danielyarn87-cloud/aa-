@@ -11,7 +11,33 @@
   "home_en": "Montedio Yamagata",
   "away_en": "Vanraure Hachinohe",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 2.31,
+    "best_home": 2.4,
+    "draw": 3.14,
+    "best_draw": 3.35,
+    "away": 2.85,
+    "best_away": 2.95,
+    "over": 2.03,
+    "best_over": 2.07,
+    "under": 1.7,
+    "best_under": 1.79,
+    "totals": {
+      "2.5": {
+        "over": 2.03,
+        "under": 1.7
+      },
+      "3.5": {
+        "over": 3.57,
+        "under": 1.24
+      },
+      "4.5": {
+        "over": 6.9,
+        "under": 1.06
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 8곳, 언더/오버 5곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -23,14 +49,14 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.015,
-      "xg_against": 0.962,
-      "raw_goals_for": 0.9,
-      "raw_goals_against": 0.9,
-      "played": 10,
-      "record": "5승 0무 5패",
-      "form": "LLLWL"
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.164,
+      "xg_against": 1.115,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 1.1,
+      "played": 11,
+      "record": "5승 1무 5패",
+      "form": "LLWLD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
@@ -74,7 +100,32 @@
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-07 09:55 KST"
+  "collected_at": "2026-12-08 02:30 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.31,
+    "draw": 3.14,
+    "away": 2.85,
+    "over": 2.03,
+    "under": 1.7,
+    "totals": {
+      "2.5": {
+        "over": 2.03,
+        "under": 1.7
+      },
+      "3.5": {
+        "over": 3.57,
+        "under": 1.24
+      },
+      "4.5": {
+        "over": 6.9,
+        "under": 1.06
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 02:30 KST"
+  }
 }

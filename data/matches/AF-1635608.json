@@ -12,27 +12,27 @@
   "away_en": "Galatasaray",
   "odds": {
     "line": 3.5,
-    "home": 2.57,
+    "home": 2.6,
     "best_home": 2.74,
-    "draw": 3.66,
-    "best_draw": 3.9,
+    "draw": 3.59,
+    "best_draw": 3.75,
     "away": 2.55,
-    "best_away": 2.66,
-    "over": 2.24,
-    "best_over": 2.34,
-    "under": 1.63,
-    "best_under": 1.7,
+    "best_away": 2.68,
+    "over": 2.33,
+    "best_over": 2.45,
+    "under": 1.59,
+    "best_under": 1.65,
     "totals": {
-      "3.5": {
-        "over": 2.24,
-        "under": 1.63
-      },
       "2.5": {
-        "over": 1.54,
-        "under": 2.5
+        "over": 1.57,
+        "under": 2.33
+      },
+      "3.5": {
+        "over": 2.33,
+        "under": 1.59
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 7곳 북메이커)",
     "event_id": "9aeb221243f84003c1857479e76c7c09",
     "sport": "soccer_uefa_champs_league"
   },
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 02:29 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.49,
