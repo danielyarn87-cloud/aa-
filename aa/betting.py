@@ -78,6 +78,24 @@ def season_of(slip: dict) -> str:
     return slip.get("season") or str(slip.get("placed_at", ""))[:7]
 
 
+REPAY_OVER = 2_000_000   # 12/8: 보유금이 200만 원을 넘고 갚을 해골이 있으면
+REPAY_AMOUNT = 1_000_000  # 100만 원을 갚고 해골 하나를 지운다 (넘는 동안 계속, 손익은 그대로: 충전액도 같이 줄임)
+
+
+def repay(book: dict, now: datetime, log=print) -> int:
+    n = 0
+    for a in book.get("accounts", {}).values():
+        for b in a.get("busts", []):
+            if b.get("repaid") or a["bankroll"] <= REPAY_OVER:
+                continue
+            a["bankroll"] -= REPAY_AMOUNT
+            a["deposited"] = max(0, a.get("deposited", 0) - REPAY_AMOUNT)
+            b["repaid"] = now.strftime("%Y-%m-%d %H:%M")
+            n += 1
+            log(f"배팅: {a.get('name')} 💀 갚음 −{REPAY_AMOUNT:,}원 (남은 돈 {a['bankroll']:,}원)")
+    return n
+
+
 def rollover(book: dict, now: datetime, log=print) -> bool:
     """달이 바뀌었으면 지금 계좌를 지난 시즌으로 보관하고 모두 시작 금액으로 되돌린다."""
     cur = now.astimezone(KST).strftime("%Y-%m")
@@ -93,7 +111,7 @@ def rollover(book: dict, now: datetime, log=print) -> bool:
                            "busts": [x for x in a.get("busts", []) if str(x.get("at", "")).startswith(book["season"])]}
                      for mid, a in book["accounts"].items()}})
     for a in book["accounts"].values():
-        a["bankroll"], a["deposited"] = start, 0   # 파산(💀)은 시즌이 지나도 누적 (12/3), 시즌 기록에는 그 달 것만
+        a["bankroll"], a["deposited"], a["busts"] = start, 0, []   # 12/8: 해골(💀)도 매달 1일에 0으로, 시즌 기록에는 그 달 것만
     log(f"배팅: {book['season']} 시즌 마감 → {cur} 시즌 시작 (모두 {start:,}원)")
     book["season"] = cur
     return True
@@ -235,6 +253,7 @@ def settle(book: dict, results: dict, now: datetime, log=print) -> int:
         s["settled_at"] = now.strftime("%Y-%m-%d %H:%M KST")
         n += 1
         log(f"배팅 정산: {s['member_name']} {s['size']}폴더 {'적중 +' + format(s['payout'], ',') + '원' if s['status'] == 'won' else '실패'}")
+    repay(book, now, log)
     _close_seasons(book, log)
     return n
 
@@ -383,7 +402,7 @@ def summary(company: Company) -> dict:
                      "won": sum(1 for s in done if s["status"] == "won"), "settled": len(done),
                      "legs_hit": sum(1 for l in legs if l["hit"]), "legs_settled": len(legs), "by_size": by_size,
                      "staked": sum(s["stake"] for s in done), "returned": sum(s["payout"] or 0 for s in done),
-                     "wins": wins.get(m.id, []), "busts": a.get("busts", [])})
+                     "wins": wins.get(m.id, []), "busts": [x for x in a.get("busts", []) if str(x.get("at", "")).startswith(cur)]})
     slips = sorted((dict(s, season=season_of(s)) for s in book["slips"] if season_of(s) == cur
                     or s["status"] == "open"), key=lambda s: s["placed_at"], reverse=True)   # 지난 시즌 표는 결과 날 때까지만
     # 예전 배팅에는 이유가 저장돼 있지 않아 분석 글에서 채운다
