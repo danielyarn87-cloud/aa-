@@ -1,0 +1,633 @@
+{
+ "AFC챔피언스리그 엘리트": {
+  "results": 10,
+  "paging": {
+   "current": 1,
+   "total": 2
+  },
+  "errors": [],
+  "fixtures": [
+   {
+    "fixture": 1629991,
+    "date": "2026-12-01T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.20"
+     },
+     {
+      "value": "Draw",
+      "odd": "6.50"
+     },
+     {
+      "value": "Away",
+      "odd": "11.00"
+     }
+    ]
+   },
+   {
+    "fixture": 1629993,
+    "date": "2026-12-01T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.11"
+     },
+     {
+      "value": "Draw",
+      "odd": "9.00"
+     },
+     {
+      "value": "Away",
+      "odd": "19.00"
+     }
+    ]
+   },
+   {
+    "fixture": 1629992,
+    "date": "2026-12-01T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.90"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.75"
+     },
+     {
+      "value": "Away",
+      "odd": "2.05"
+     }
+    ]
+   },
+   {
+    "fixture": 1629994,
+    "date": "2026-12-01T12:15:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.44"
+     },
+     {
+      "value": "Draw",
+      "odd": "4.40"
+     },
+     {
+      "value": "Away",
+      "odd": "5.00"
+     }
+    ]
+   },
+   {
+    "fixture": 1629995,
+    "date": "2026-12-01T12:15:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.25"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.30"
+     },
+     {
+      "value": "Away",
+      "odd": "2.88"
+     }
+    ]
+   },
+   {
+    "fixture": 1629996,
+    "date": "2026-12-01T12:15:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.36"
+     },
+     {
+      "value": "Draw",
+      "odd": "5.00"
+     },
+     {
+      "value": "Away",
+      "odd": "6.00"
+     }
+    ]
+   }
+  ]
+ },
+ "AFC챔피언스리그 2": {
+  "results": 8,
+  "paging": {
+   "current": 1,
+   "total": 1
+  },
+  "errors": [],
+  "fixtures": [
+   {
+    "fixture": 1637496,
+    "date": "2026-12-02T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "3.90"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.25"
+     },
+     {
+      "value": "Away",
+      "odd": "1.80"
+     }
+    ]
+   },
+   {
+    "fixture": 1630420,
+    "date": "2026-12-02T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.50"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.90"
+     },
+     {
+      "value": "Away",
+      "odd": "5.00"
+     }
+    ]
+   },
+   {
+    "fixture": 1630424,
+    "date": "2026-12-03T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.57"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.90"
+     },
+     {
+      "value": "Away",
+      "odd": "4.40"
+     }
+    ]
+   },
+   {
+    "fixture": 1630422,
+    "date": "2026-12-03T10:00:00+00:00",
+    "bookmakers": 9,
+    "match_winner": 8,
+    "over_under": 7,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.03"
+     },
+     {
+      "value": "Draw",
+      "odd": "9.00"
+     },
+     {
+      "value": "Away",
+      "odd": "51.00"
+     }
+    ]
+   },
+   {
+    "fixture": 1630423,
+    "date": "2026-12-03T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 9,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.07"
+     },
+     {
+      "value": "Draw",
+      "odd": "10.00"
+     },
+     {
+      "value": "Away",
+      "odd": "19.00"
+     }
+    ]
+   },
+   {
+    "fixture": 1630421,
+    "date": "2026-12-03T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.85"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.40"
+     },
+     {
+      "value": "Away",
+      "odd": "3.40"
+     }
+    ]
+   }
+  ]
+ },
+ "K리그2": {
+  "results": 3,
+  "paging": {
+   "current": 1,
+   "total": 1
+  },
+  "errors": [],
+  "fixtures": [
+   {
+    "fixture": 1653488,
+    "date": "2026-12-02T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.75"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.70"
+     },
+     {
+      "value": "Away",
+      "odd": "3.70"
+     }
+    ]
+   },
+   {
+    "fixture": 1653489,
+    "date": "2026-12-02T10:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.73"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.50"
+     },
+     {
+      "value": "Away",
+      "odd": "4.00"
+     }
+    ]
+   },
+   {
+    "fixture": 1654174,
+    "date": "2026-12-05T07:30:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.30"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.20"
+     },
+     {
+      "value": "Away",
+      "odd": "2.70"
+     }
+    ]
+   }
+  ]
+ },
+ "J2리그": {
+  "results": 10,
+  "paging": {
+   "current": 1,
+   "total": 2
+  },
+  "errors": [],
+  "fixtures": [
+   {
+    "fixture": 1606796,
+    "date": "2026-12-05T05:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.20"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.10"
+     },
+     {
+      "value": "Away",
+      "odd": "2.90"
+     }
+    ]
+   },
+   {
+    "fixture": 1606797,
+    "date": "2026-12-05T05:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "4.20"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.75"
+     },
+     {
+      "value": "Away",
+      "odd": "1.67"
+     }
+    ]
+   },
+   {
+    "fixture": 1606798,
+    "date": "2026-12-05T05:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "5.50"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.90"
+     },
+     {
+      "value": "Away",
+      "odd": "1.44"
+     }
+    ]
+   },
+   {
+    "fixture": 1606799,
+    "date": "2026-12-05T05:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.50"
+     },
+     {
+      "value": "Draw",
+      "odd": "2.80"
+     },
+     {
+      "value": "Away",
+      "odd": "2.75"
+     }
+    ]
+   },
+   {
+    "fixture": 1606800,
+    "date": "2026-12-05T05:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.90"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.00"
+     },
+     {
+      "value": "Away",
+      "odd": "2.25"
+     }
+    ]
+   },
+   {
+    "fixture": 1606801,
+    "date": "2026-12-05T05:00:00+00:00",
+    "bookmakers": 10,
+    "match_winner": 10,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.70"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.40"
+     },
+     {
+      "value": "Away",
+      "odd": "4.50"
+     }
+    ]
+   }
+  ]
+ },
+ "프리미어리그(비교용)": {
+  "results": 10,
+  "paging": {
+   "current": 1,
+   "total": 4
+  },
+  "errors": [],
+  "fixtures": [
+   {
+    "fixture": 1557487,
+    "date": "2026-12-02T20:15:00+00:00",
+    "bookmakers": 9,
+    "match_winner": 9,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.91"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.50"
+     },
+     {
+      "value": "Away",
+      "odd": "3.75"
+     }
+    ]
+   },
+   {
+    "fixture": 1557488,
+    "date": "2026-12-02T20:15:00+00:00",
+    "bookmakers": 9,
+    "match_winner": 9,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.10"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.40"
+     },
+     {
+      "value": "Away",
+      "odd": "3.20"
+     }
+    ]
+   },
+   {
+    "fixture": 1557489,
+    "date": "2026-12-02T20:15:00+00:00",
+    "bookmakers": 9,
+    "match_winner": 9,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "3.60"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.50"
+     },
+     {
+      "value": "Away",
+      "odd": "1.95"
+     }
+    ]
+   },
+   {
+    "fixture": 1557490,
+    "date": "2026-12-02T19:30:00+00:00",
+    "bookmakers": 9,
+    "match_winner": 9,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "1.62"
+     },
+     {
+      "value": "Draw",
+      "odd": "4.20"
+     },
+     {
+      "value": "Away",
+      "odd": "4.80"
+     }
+    ]
+   },
+   {
+    "fixture": 1557491,
+    "date": "2026-12-01T20:00:00+00:00",
+    "bookmakers": 9,
+    "match_winner": 9,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "2.40"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.30"
+     },
+     {
+      "value": "Away",
+      "odd": "2.80"
+     }
+    ]
+   },
+   {
+    "fixture": 1557492,
+    "date": "2026-12-02T19:30:00+00:00",
+    "bookmakers": 9,
+    "match_winner": 9,
+    "over_under": 8,
+    "example": [
+     {
+      "value": "Home",
+      "odd": "3.90"
+     },
+     {
+      "value": "Draw",
+      "odd": "3.30"
+     },
+     {
+      "value": "Away",
+      "odd": "1.95"
+     }
+    ]
+   }
+  ]
+ },
+ "알와슬-알이티하드(1630001)": {
+  "results": 1,
+  "bookmakers": [
+   "William Hill",
+   "Bet365",
+   "Marathonbet",
+   "Betfair",
+   "BetVictor",
+   "Pinnacle",
+   "SBO",
+   "1xBet",
+   "Betano"
+  ]
+ }
+}
