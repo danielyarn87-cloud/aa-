@@ -7,7 +7,7 @@
     "home": "알와슬",
     "away": "알이티하드",
     "odds": {
-      "line": 4.5
+      "line": 3.5
     },
     "data": {
       "league_id": 17,
@@ -105,8 +105,8 @@
       "share": 1.0,
       "tally": "0:3",
       "probs": {
-        "over": 0.29200835980320305,
-        "under": 0.707991640196797
+        "over": 0.4306643251060246,
+        "under": 0.5693356748939754
       },
       "market_probs": {},
       "edges": {},
@@ -114,7 +114,7 @@
       "value_alerts": [],
       "dissent": []
     },
-    "line": 4.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9975578453540525,
       "park_field": 1.0004424461291948,
@@ -134,7 +134,7 @@
         "away": 0.43
       },
       "pick_1x2": "away",
-      "over_prob": 0.24,
+      "over_prob": 0.42,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -170,8 +170,8 @@
         "away": 0.39
       },
       "pick_1x2": "away",
-      "over_prob": 0.17,
-      "pick_ou": "over",
+      "over_prob": 0.34,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "결장자와 라인업은 자료 없음입니다. 결장자가 없다는 뜻이 아니라 API가 이 리그의 결장자 자료를 제공하지 않는다는 뜻이어서, 어느 쪽도 확신하기 어렵습니다.",
@@ -206,7 +206,7 @@
         "away": 0.49
       },
       "pick_1x2": "away",
-      "over_prob": 0.26,
+      "over_prob": 0.41,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -243,7 +243,7 @@
       },
       "pick_1x2": "home",
       "over_prob": 0.5,
-      "pick_ou": "under",
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "알와슬은 홈 2경기에서 1승 1패로 경기당 2.5골을 넣고 3골을 내줬는데, 홈 경기 성적만 보면 아직 표본이 너무 적습니다.",
@@ -279,7 +279,7 @@
         "away": 0.43
       },
       "pick_1x2": "away",
-      "over_prob": 0.24,
+      "over_prob": 0.42,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -315,7 +315,7 @@
         "away": 0.39
       },
       "pick_1x2": "away",
-      "over_prob": 0.22,
+      "over_prob": 0.4,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -350,7 +350,7 @@
         "away": 0.44
       },
       "pick_1x2": "away",
-      "over_prob": 0.26,
+      "over_prob": 0.42,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -384,7 +384,7 @@
         "away": 0.43
       },
       "pick_1x2": "away",
-      "over_prob": 0.3,
+      "over_prob": 0.4,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -416,7 +416,7 @@
       "draw": 0.17511322389546302,
       "away": 0.60876499696146
     },
-    "over_prob": 0.43756445444365283,
+    "over_prob": 0.630255535254532,
     "lambdas": [
       1.6227063621533444,
       2.718776208178439
@@ -430,5 +430,11 @@
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-06 07:51 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 4.5,
+      "to": 3.5
+    }
+  ]
 }
