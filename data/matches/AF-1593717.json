@@ -15,7 +15,7 @@
     "home": 3.27,
     "best_home": 3.45,
     "draw": 3.57,
-    "best_draw": 3.7,
+    "best_draw": 3.75,
     "away": 1.99,
     "best_away": 2.08,
     "over": 1.65,
@@ -102,7 +102,10 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:31 KST",
+  "collected_at": "2026-12-08 06:05 KST",
+  "빠진 자료": [
+    "이번 대회 기록 3경기 미만: 브리즈번 로어"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 3.25,

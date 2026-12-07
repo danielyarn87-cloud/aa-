@@ -12,23 +12,23 @@
   "away_en": "Universitatea Craiova",
   "odds": {
     "line": 2.5,
-    "home": 2.87,
-    "best_home": 3.0,
+    "home": 2.99,
+    "best_home": 3.17,
     "draw": 3.16,
-    "best_draw": 3.3,
-    "away": 2.45,
-    "best_away": 2.55,
-    "over": 2.07,
+    "best_draw": 3.4,
+    "away": 2.38,
+    "best_away": 2.48,
+    "over": 2.08,
     "best_over": 2.12,
     "under": 1.72,
     "best_under": 1.77,
     "totals": {
       "2.5": {
-        "over": 2.07,
+        "over": 2.08,
         "under": 1.72
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
     "event_id": "3c293caf5f59afaaa0c7c75137297798",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -88,11 +88,40 @@
     "away_prev": "2026-12-07 Liga I",
     "away_days_rest": 3
   },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+    "카이라트": {
+      "리그": "Kazakhstan Premier League",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 65,
+      "경기": 30,
+      "승무패": "19승 8무 3패",
+      "경기당 득점": 2.0,
+      "경기당 실점": 0.77,
+      "최근 흐름": "DDWWL"
+    },
+    "우니베르시타테아 크라이오바": {
+      "리그": "Romania Liga I",
+      "시즌": 2026,
+      "순위": 1,
+      "승점": 42,
+      "경기": 18,
+      "승무패": "13승 3무 2패",
+      "경기당 득점": 2.44,
+      "경기당 실점": 0.72,
+      "최근 흐름": "WWWDW"
+    }
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "이번 대회 기록 3경기 미만: 카이라트, 우니베르시타테아 크라이오바"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 2.84,

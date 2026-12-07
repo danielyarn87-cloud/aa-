@@ -12,7 +12,32 @@
   "away_en": "Watford",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 1.54,
+    "best_home": 1.57,
+    "draw": 4.16,
+    "best_draw": 4.33,
+    "away": 5.39,
+    "best_away": 5.6,
+    "over": 1.66,
+    "best_over": 1.7,
+    "under": 2.16,
+    "best_under": 2.22,
+    "totals": {
+      "2.5": {
+        "over": 1.66,
+        "under": 2.16
+      },
+      "3.5": {
+        "over": 2.59,
+        "under": 1.45
+      },
+      "4.5": {
+        "over": 4.54,
+        "under": 1.16
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 7곳, 언더/오버 5곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -80,5 +105,30 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST"
+  "collected_at": "2026-12-08 06:05 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.54,
+    "draw": 4.16,
+    "away": 5.39,
+    "over": 1.66,
+    "under": 2.16,
+    "totals": {
+      "2.5": {
+        "over": 1.66,
+        "under": 2.16
+      },
+      "3.5": {
+        "over": 2.59,
+        "under": 1.45
+      },
+      "4.5": {
+        "over": 4.54,
+        "under": 1.16
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 06:05 KST"
+  }
 }

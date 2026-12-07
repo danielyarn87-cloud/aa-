@@ -12,30 +12,30 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 2.5,
-    "home": 2.57,
+    "home": 2.59,
     "best_home": 2.74,
     "draw": 3.18,
     "best_draw": 3.38,
-    "away": 2.73,
+    "away": 2.74,
     "best_away": 2.85,
-    "over": 2.05,
-    "best_over": 2.14,
-    "under": 1.73,
+    "over": 2.06,
+    "best_over": 2.16,
+    "under": 1.74,
     "best_under": 1.83,
     "totals": {
       "2.5": {
-        "over": 2.05,
-        "under": 1.73
+        "over": 2.06,
+        "under": 1.74
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "1d1a2c119065ac2e071edcbb245bed65",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.577,
-    "away_goals": 1.383
+    "home_goals": 1.6,
+    "away_goals": 1.413
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.103,
-      "xg_against": 1.115,
+      "xg_for": 1.11,
+      "xg_against": 1.124,
       "raw_goals_for": 0.9,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.695,
-      "xg_against": 1.453,
+      "xg_for": 0.704,
+      "xg_against": 1.46,
       "raw_goals_for": 0.4,
       "raw_goals_against": 1.4,
       "played": 7,
@@ -90,15 +90,16 @@
   ],
   "schedule": {
     "home_prev": "2026-12-05 La Liga",
-    "home_days_rest": 8,
+    "home_days_rest": 10,
     "away_prev": "2026-12-06 La Liga",
-    "away_days_rest": 7
+    "away_days_rest": 9
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 14:04 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 2.56,

@@ -12,23 +12,23 @@
   "away_en": "Inter Club d'Escaldes",
   "odds": {
     "line": 2.5,
-    "home": 1.19,
-    "best_home": 1.21,
-    "draw": 6.47,
-    "best_draw": 7.38,
-    "away": 14.01,
+    "home": 1.18,
+    "best_home": 1.19,
+    "draw": 6.89,
+    "best_draw": 8.0,
+    "away": 14.84,
     "best_away": 20.0,
-    "over": 1.64,
-    "best_over": 1.68,
-    "under": 2.19,
-    "best_under": 2.26,
+    "over": 1.63,
+    "best_over": 1.69,
+    "under": 2.24,
+    "best_under": 2.3,
     "totals": {
       "2.5": {
-        "over": 1.64,
-        "under": 2.19
+        "over": 1.63,
+        "under": 2.24
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
     "event_id": "e318db33dadbd04eb494dc55eb3b9765",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -88,11 +88,39 @@
     "away_prev": "2026-12-07 1a Divisió",
     "away_days_rest": 4
   },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+    "헤타페": {
+      "리그": "Spain La Liga",
+      "시즌": 2026,
+      "순위": 17,
+      "승점": 13,
+      "경기": 15,
+      "승무패": "3승 4무 8패",
+      "경기당 득점": 0.53,
+      "경기당 실점": 1.6,
+      "최근 흐름": "LDLLW"
+    },
+    "인테르 클루브 데스칼데스": {
+      "리그": "Andorra 1a Divisió",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 22,
+      "경기": 11,
+      "승무패": "6승 4무 1패",
+      "경기당 득점": 2.18,
+      "경기당 실점": 0.91,
+      "최근 흐름": "LDWDD"
+    }
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 1.17,

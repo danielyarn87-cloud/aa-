@@ -12,23 +12,23 @@
   "away_en": "Panathinaikos",
   "odds": {
     "line": 2.5,
-    "home": 1.77,
-    "best_home": 1.82,
-    "draw": 3.63,
-    "best_draw": 3.82,
+    "home": 1.78,
+    "best_home": 1.85,
+    "draw": 3.67,
+    "best_draw": 3.95,
     "away": 4.22,
     "best_away": 4.46,
-    "over": 1.79,
+    "over": 1.8,
     "best_over": 1.84,
     "under": 1.98,
     "best_under": 2.03,
     "totals": {
       "2.5": {
-        "over": 1.79,
+        "over": 1.8,
         "under": 1.98
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 10곳 북메이커)",
     "event_id": "ff290d105ac20027e8c132d11dda88b3",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -88,11 +88,39 @@
     "away_prev": "2026-12-07 Super League 1",
     "away_days_rest": 4
   },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+    "프라이부르크": {
+      "리그": "Germany Bundesliga",
+      "시즌": 2026,
+      "순위": 4,
+      "승점": 24,
+      "경기": 12,
+      "승무패": "7승 3무 2패",
+      "경기당 득점": 2.0,
+      "경기당 실점": 1.08,
+      "최근 흐름": "DDWWW"
+    },
+    "파나티나이코스": {
+      "리그": "Greece Super League 1",
+      "시즌": 2026,
+      "순위": 1,
+      "승점": 36,
+      "경기": 13,
+      "승무패": "12승 0무 1패",
+      "경기당 득점": 2.31,
+      "경기당 실점": 0.38,
+      "최근 흐름": "WWWWW"
+    }
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 1.76,

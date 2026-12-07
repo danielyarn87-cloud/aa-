@@ -12,12 +12,12 @@
   "away_en": "Nacional",
   "odds": {
     "line": 2.5,
-    "home": 2.24,
+    "home": 2.22,
     "best_home": 2.38,
-    "draw": 3.15,
+    "draw": 3.16,
     "best_draw": 3.3,
-    "away": 2.83,
-    "best_away": 3.2,
+    "away": 2.97,
+    "best_away": 3.3,
     "over": 2.06,
     "best_over": 2.08,
     "under": 1.67,
@@ -28,7 +28,7 @@
         "under": 1.67
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
     "event_id": "659645942c8b7fcd1db92e052dc6beb9",
     "sport": "soccer_portugal_primeira_liga"
   },
@@ -98,7 +98,10 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:30 KST",
+  "collected_at": "2026-12-08 06:05 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 2.3,

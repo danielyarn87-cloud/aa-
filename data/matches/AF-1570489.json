@@ -11,32 +11,32 @@
   "home_en": "Malaga",
   "away_en": "Barcelona",
   "odds": {
-    "line": 4.5,
-    "home": 13.67,
-    "best_home": 17.0,
-    "draw": 8.7,
-    "best_draw": 10.5,
+    "line": 3.5,
+    "home": 13.51,
+    "best_home": 16.0,
+    "draw": 8.71,
+    "best_draw": 11.0,
     "away": 1.15,
     "best_away": 1.2,
-    "over": 2.24,
-    "best_over": 2.36,
-    "under": 1.63,
-    "best_under": 1.69,
+    "over": 1.65,
+    "best_over": 1.72,
+    "under": 2.21,
+    "best_under": 2.31,
     "totals": {
       "3.5": {
-        "over": 1.6,
-        "under": 2.17
+        "over": 1.65,
+        "under": 2.21
       },
       "4.5": {
-        "over": 2.24,
-        "under": 1.63
+        "over": 2.34,
+        "under": 1.55
       },
       "2.5": {
-        "over": 1.24,
-        "under": 4.12
+        "over": 1.23,
+        "under": 4.19
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 4곳 북메이커)",
     "event_id": "a0779dbc294bff027431b9ab20c1ef45",
     "sport": "soccer_spain_la_liga"
   },
@@ -106,7 +106,8 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:28 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 4.5,
     "home": 13.46,

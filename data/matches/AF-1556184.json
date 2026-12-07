@@ -12,7 +12,32 @@
   "away_en": "JEF United Chiba",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.06,
+    "best_home": 2.09,
+    "draw": 3.4,
+    "best_draw": 3.51,
+    "away": 3.46,
+    "best_away": 3.56,
+    "over": 1.9,
+    "best_over": 1.93,
+    "under": 1.87,
+    "best_under": 1.92,
+    "totals": {
+      "2.5": {
+        "over": 1.9,
+        "under": 1.87
+      },
+      "3.5": {
+        "over": 3.15,
+        "under": 1.32
+      },
+      "4.5": {
+        "over": 6.17,
+        "under": 1.09
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 7곳, 언더/오버 5곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -80,5 +105,32 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:30 KST"
+  "collected_at": "2026-12-08 06:05 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ],
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.06,
+    "draw": 3.4,
+    "away": 3.46,
+    "over": 1.9,
+    "under": 1.87,
+    "totals": {
+      "2.5": {
+        "over": 1.9,
+        "under": 1.87
+      },
+      "3.5": {
+        "over": 3.15,
+        "under": 1.32
+      },
+      "4.5": {
+        "over": 6.17,
+        "under": 1.09
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 06:05 KST"
+  }
 }

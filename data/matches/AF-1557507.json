@@ -19,7 +19,7 @@
     "away": 5.47,
     "best_away": 6.2,
     "over": 1.75,
-    "best_over": 1.81,
+    "best_over": 1.82,
     "under": 2.06,
     "best_under": 2.15,
     "totals": {
@@ -100,7 +100,8 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:28 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 1.55,

@@ -11,28 +11,28 @@
   "home_en": "Crystal Palace",
   "away_en": "Manchester United",
   "odds": {
-    "line": 2.5,
+    "line": 3.5,
     "home": 3.27,
     "best_home": 3.45,
     "draw": 3.73,
     "best_draw": 3.95,
-    "away": 2.06,
+    "away": 2.05,
     "best_away": 2.17,
-    "over": 1.57,
-    "best_over": 1.65,
-    "under": 2.41,
-    "best_under": 2.62,
+    "over": 2.35,
+    "best_over": 2.46,
+    "under": 1.55,
+    "best_under": 1.56,
     "totals": {
       "2.5": {
         "over": 1.57,
-        "under": 2.41
+        "under": 2.38
       },
       "3.5": {
-        "over": 2.33,
+        "over": 2.35,
         "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 5곳 북메이커)",
     "event_id": "547d4be26857a5298eebdcb3e90b2ffa",
     "sport": "soccer_epl"
   },
@@ -105,7 +105,8 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:28 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 3.25,

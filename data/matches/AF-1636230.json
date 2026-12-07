@@ -14,17 +14,17 @@
     "line": 3.5,
     "home": 1.12,
     "best_home": 1.15,
-    "draw": 9.21,
+    "draw": 9.24,
     "best_draw": 11.0,
     "away": 16.8,
     "best_away": 23.0,
-    "over": 1.66,
+    "over": 1.65,
     "best_over": 1.71,
     "under": 2.16,
     "best_under": 2.24,
     "totals": {
       "3.5": {
-        "over": 1.66,
+        "over": 1.65,
         "under": 2.16
       },
       "2.5": {
@@ -32,7 +32,7 @@
         "under": 3.97
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 7곳 북메이커)",
     "event_id": "1d860010d70f018a5ea87b50f00d44de",
     "sport": "soccer_uefa_europa_league"
   },
@@ -92,11 +92,37 @@
     "away_prev": "2026-12-07 Super League 1",
     "away_days_rest": 4
   },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+    "벤피카": {
+      "리그": "Portugal Primeira Liga",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 34,
+      "경기": 13,
+      "승무패": "11승 1무 1패",
+      "경기당 득점": 2.92,
+      "경기당 실점": 0.77,
+      "최근 흐름": "WWWWW"
+    },
+    "OFI 크레타": {
+      "리그": "Greece Super League 1",
+      "시즌": 2026,
+      "순위": 5,
+      "승점": 23,
+      "경기": 13,
+      "승무패": "7승 2무 4패",
+      "경기당 득점": 1.31,
+      "경기당 실점": 1.08,
+      "최근 흐름": "WWLDW"
+    }
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.12,

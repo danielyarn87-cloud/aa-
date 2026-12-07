@@ -11,28 +11,28 @@
   "home_en": "Trabzonspor",
   "away_en": "FK Jablonec",
   "odds": {
-    "line": 2.5,
-    "home": 1.48,
-    "best_home": 1.56,
-    "draw": 4.5,
-    "best_draw": 4.82,
-    "away": 5.68,
-    "best_away": 6.4,
-    "over": 1.56,
-    "best_over": 1.56,
-    "under": 2.37,
-    "best_under": 2.38,
+    "line": 3.5,
+    "home": 1.44,
+    "best_home": 1.5,
+    "draw": 4.67,
+    "best_draw": 5.06,
+    "away": 6.12,
+    "best_away": 6.9,
+    "over": 2.31,
+    "best_over": 2.36,
+    "under": 1.57,
+    "best_under": 1.63,
     "totals": {
       "3.5": {
-        "over": 2.39,
-        "under": 1.54
+        "over": 2.31,
+        "under": 1.57
       },
       "2.5": {
-        "over": 1.56,
-        "under": 2.37
+        "over": 1.5,
+        "under": 2.51
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 2곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 5곳 북메이커)",
     "event_id": "161d35ff6d6df7a6b38137769b10291a",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -92,11 +92,40 @@
     "away_prev": "2026-12-05 Czech Liga",
     "away_days_rest": 5
   },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+    "트라브존스포르": {
+      "리그": "Turkey Süper Lig",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 34,
+      "경기": 14,
+      "승무패": "11승 1무 2패",
+      "경기당 득점": 2.21,
+      "경기당 실점": 0.57,
+      "최근 흐름": "WWWWW"
+    },
+    "야블로네츠": {
+      "리그": "Czech-Republic Czech Liga",
+      "시즌": 2026,
+      "순위": 7,
+      "승점": 27,
+      "경기": 17,
+      "승무패": "8승 3무 6패",
+      "경기당 득점": 1.18,
+      "경기당 실점": 1.29,
+      "최근 흐름": "WWLDL"
+    }
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "이번 대회 기록 3경기 미만: 트라브존스포르"
+  ],
   "odds_first": {
     "line": 3.5,
     "home": 1.51,

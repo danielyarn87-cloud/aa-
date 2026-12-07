@@ -13,11 +13,11 @@
   "odds": {
     "line": 3.5,
     "home": 1.87,
-    "best_home": 1.93,
+    "best_home": 1.95,
     "draw": 3.72,
     "best_draw": 4.0,
-    "away": 3.53,
-    "best_away": 3.9,
+    "away": 3.52,
+    "best_away": 3.69,
     "over": 2.28,
     "best_over": 2.29,
     "under": 1.57,
@@ -102,7 +102,10 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:31 KST",
+  "collected_at": "2026-12-08 06:05 KST",
+  "빠진 자료": [
+    "이번 대회 기록 3경기 미만: 웰링턴 피닉스"
+  ],
   "odds_first": {
     "line": 3.5,
     "home": 1.79,

@@ -12,10 +12,10 @@
   "away_en": "Nasaf",
   "odds": {
     "line": 2.5,
-    "home": 1.84,
-    "best_home": 1.89,
-    "draw": 3.17,
-    "best_draw": 3.25,
+    "home": 1.79,
+    "best_home": 1.84,
+    "draw": 3.33,
+    "best_draw": 3.41,
     "away": 4.1,
     "best_away": 4.2,
     "over": 1.73,
@@ -127,7 +127,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-08 03:05 KST",
+  "collected_at": "2026-12-08 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "이번 대회 기록 3경기 미만: 알와흐다, 나사프"

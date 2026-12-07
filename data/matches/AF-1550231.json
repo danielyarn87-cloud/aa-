@@ -12,23 +12,23 @@
   "away_en": "Monza",
   "odds": {
     "line": 2.5,
-    "home": 1.41,
+    "home": 1.42,
     "best_home": 1.48,
     "draw": 4.64,
     "best_draw": 5.0,
-    "away": 6.95,
+    "away": 6.93,
     "best_away": 8.5,
-    "over": 1.67,
-    "best_over": 1.76,
+    "over": 1.68,
+    "best_over": 1.78,
     "under": 2.15,
     "best_under": 2.24,
     "totals": {
       "2.5": {
-        "over": 1.67,
+        "over": 1.68,
         "under": 2.15
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
     "event_id": "69e8360e54f526b39c6a48eb5082592d",
     "sport": "soccer_italy_serie_a"
   },
@@ -42,22 +42,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.006,
-      "xg_against": 0.819,
-      "raw_goals_for": 2.143,
-      "raw_goals_against": 0.571,
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.976,
+      "xg_against": 0.84,
+      "raw_goals_for": 2.1,
+      "raw_goals_against": 0.6,
       "played": 7,
-      "record": "5승 1무 1패"
+      "record": "5승 1무 1패",
+      "form": "WDWLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.22,
-      "xg_against": 2.506,
-      "raw_goals_for": 1.143,
-      "raw_goals_against": 2.857,
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.19,
+      "xg_against": 2.536,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 2.9,
       "played": 7,
-      "record": "0승 1무 6패"
+      "record": "0승 1무 6패",
+      "form": "LLWLW"
     }
   },
   "lineup": {
@@ -66,10 +68,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Allianz Stadium",
   "source_ids": {
     "api_football_fixture": 1550231,
@@ -79,11 +81,25 @@
     "season": 2026
   },
   "table": "유벤투스 7위 24점 (7승3무4패, 득실 +8) / 몬차 14위 13점 (4승1무9패, 득실 -7)",
+  "head_to_head": [
+    "2025-04-27 유벤투스 2-0 몬차",
+    "2024-12-22 몬차 1-2 유벤투스",
+    "2024-05-25 유벤투스 2-0 몬차",
+    "2023-12-01 몬차 1-2 유벤투스",
+    "2023-01-29 유벤투스 0-2 몬차"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-07 Serie A",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-05 Serie A",
+    "away_days_rest": 9
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 1.41,

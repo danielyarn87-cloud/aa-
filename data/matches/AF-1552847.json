@@ -12,11 +12,11 @@
   "away_en": "Toulouse",
   "odds": {
     "line": 2.5,
-    "home": 4.04,
+    "home": 4.03,
     "best_home": 4.36,
     "draw": 3.69,
     "best_draw": 3.9,
-    "away": 1.83,
+    "away": 1.84,
     "best_away": 1.93,
     "over": 1.76,
     "best_over": 1.84,
@@ -100,7 +100,8 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 3.5,

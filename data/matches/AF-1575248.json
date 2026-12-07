@@ -11,8 +11,33 @@
   "home_en": "1899 Hoffenheim",
   "away_en": "Bayern München",
   "odds": {
-    "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "line": 3.5,
+    "home": 5.17,
+    "best_home": 5.5,
+    "draw": 4.95,
+    "best_draw": 5.29,
+    "away": 1.49,
+    "best_away": 1.55,
+    "over": 1.69,
+    "best_over": 1.77,
+    "under": 2.19,
+    "best_under": 2.28,
+    "totals": {
+      "2.5": {
+        "over": 1.26,
+        "under": 3.65
+      },
+      "3.5": {
+        "over": 1.69,
+        "under": 2.19
+      },
+      "4.5": {
+        "over": 2.5,
+        "under": 1.51
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 6곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -80,5 +105,30 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST"
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 5.17,
+    "draw": 4.95,
+    "away": 1.49,
+    "over": 1.69,
+    "under": 2.19,
+    "totals": {
+      "2.5": {
+        "over": 1.26,
+        "under": 3.65
+      },
+      "3.5": {
+        "over": 1.69,
+        "under": 2.19
+      },
+      "4.5": {
+        "over": 2.5,
+        "under": 1.51
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-08 06:04 KST"
+  }
 }

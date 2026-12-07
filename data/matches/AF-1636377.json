@@ -12,14 +12,14 @@
   "away_en": "Twente",
   "odds": {
     "line": 2.5,
-    "home": 3.88,
-    "best_home": 4.08,
-    "draw": 3.66,
-    "best_draw": 3.95,
-    "away": 1.85,
-    "best_away": 1.96,
+    "home": 4.05,
+    "best_home": 4.4,
+    "draw": 3.7,
+    "best_draw": 4.0,
+    "away": 1.81,
+    "best_away": 1.9,
     "over": 1.62,
-    "best_over": 1.71,
+    "best_over": 1.68,
     "under": 2.23,
     "best_under": 2.32,
     "totals": {
@@ -28,11 +28,11 @@
         "under": 2.23
       },
       "3.5": {
-        "over": 2.62,
-        "under": 1.45
+        "over": 2.56,
+        "under": 1.47
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
     "event_id": "53c0f3973337086defe6726f48f1cd98",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -92,11 +92,40 @@
     "away_prev": "2026-12-06 Eredivisie",
     "away_days_rest": 4
   },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+    "오르후스": {
+      "리그": "Denmark Superliga",
+      "시즌": 2026,
+      "순위": 7,
+      "승점": 22,
+      "경기": 17,
+      "승무패": "5승 7무 5패",
+      "경기당 득점": 1.53,
+      "경기당 실점": 1.41,
+      "최근 흐름": "DWWWL"
+    },
+    "트벤테": {
+      "리그": "Netherlands Eredivisie",
+      "시즌": 2026,
+      "순위": 3,
+      "승점": 30,
+      "경기": 15,
+      "승무패": "9승 3무 3패",
+      "경기당 득점": 2.33,
+      "경기당 실점": 1.07,
+      "최근 흐름": "LWWDW"
+    }
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "이번 대회 기록 3경기 미만: 오르후스"
+  ],
   "odds_first": {
     "line": 3.5,
     "home": 4.29,

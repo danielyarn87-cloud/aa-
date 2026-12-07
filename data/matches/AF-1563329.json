@@ -12,19 +12,19 @@
   "away_en": "Middlesbrough",
   "odds": {
     "line": 3.5,
-    "home": 5.46,
-    "best_home": 7.5,
-    "draw": 4.25,
-    "best_draw": 5.1,
-    "away": 1.43,
+    "home": 5.38,
+    "best_home": 7.0,
+    "draw": 4.24,
+    "best_draw": 5.0,
+    "away": 1.44,
     "best_away": 1.53,
-    "over": 2.16,
+    "over": 2.17,
     "best_over": 2.26,
     "under": 1.62,
-    "best_under": 1.66,
+    "best_under": 1.65,
     "totals": {
       "3.5": {
-        "over": 2.16,
+        "over": 2.17,
         "under": 1.62
       },
       "2.5": {
@@ -102,7 +102,8 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 02:29 KST",
+  "collected_at": "2026-12-08 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 5.44,
