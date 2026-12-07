@@ -12,11 +12,11 @@
   "away_en": "Sevilla",
   "odds": {
     "line": 2.5,
-    "home": 3.25,
+    "home": 3.24,
     "best_home": 3.45,
-    "draw": 3.35,
+    "draw": 3.34,
     "best_draw": 3.57,
-    "away": 2.2,
+    "away": 2.21,
     "best_away": 2.3,
     "over": 1.98,
     "best_over": 2.06,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:04 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.25,

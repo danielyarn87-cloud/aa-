@@ -12,16 +12,16 @@
   "away_en": "Como",
   "odds": {
     "line": 3.5,
-    "home": 2.68,
-    "best_home": 2.88,
-    "draw": 3.77,
+    "home": 2.67,
+    "best_home": 2.8,
+    "draw": 3.78,
     "best_draw": 4.0,
-    "away": 2.39,
+    "away": 2.4,
     "best_away": 2.54,
     "over": 2.31,
-    "best_over": 2.46,
+    "best_over": 2.44,
     "under": 1.6,
-    "best_under": 1.66,
+    "best_under": 1.67,
     "totals": {
       "3.5": {
         "over": 2.31,
@@ -32,7 +32,7 @@
         "under": 2.5
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
     "event_id": "8742d72bd33f03a724809542a766f7d4",
     "sport": "soccer_uefa_champs_league"
   },
@@ -67,13 +67,23 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "G. Lo Celso (Knee Injury)",
+      "I. Losada (Coach's Decision)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "E. Goldaniga (Off the Roster)",
+      "W. Kambwala (Off the Roster)",
+      "M. Kean (Leg Injury)",
+      "A. Lahdo (Off the Roster)",
+      "L. Milla (Thigh Injury)",
+      "J. Rodriguez (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Estadio de La Cartuja",
@@ -98,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.63,

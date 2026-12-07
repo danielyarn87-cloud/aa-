@@ -12,12 +12,12 @@
   "away_en": "Rio Ave",
   "odds": {
     "line": 2.5,
-    "home": 2.07,
-    "best_home": 2.17,
-    "draw": 3.22,
-    "best_draw": 3.4,
-    "away": 3.32,
-    "best_away": 3.5,
+    "home": 2.09,
+    "best_home": 2.21,
+    "draw": 3.21,
+    "best_draw": 3.38,
+    "away": 3.27,
+    "best_away": 3.44,
     "over": 2.0,
     "best_over": 2.06,
     "under": 1.73,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.04,

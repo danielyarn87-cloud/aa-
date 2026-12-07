@@ -12,20 +12,20 @@
   "away_en": "Telstar",
   "odds": {
     "line": 4.5,
-    "home": 1.11,
-    "best_home": 1.15,
-    "draw": 8.99,
+    "home": 1.1,
+    "best_home": 1.13,
+    "draw": 9.26,
     "best_draw": 11.0,
-    "away": 14.48,
+    "away": 15.16,
     "best_away": 21.0,
-    "over": 1.97,
+    "over": 1.98,
     "best_over": 2.09,
-    "under": 1.75,
+    "under": 1.74,
     "best_under": 1.8,
     "totals": {
       "4.5": {
-        "over": 1.97,
-        "under": 1.75
+        "over": 1.98,
+        "under": 1.74
       },
       "2.5": {
         "over": 1.17,
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 4.5,
     "home": 1.09,

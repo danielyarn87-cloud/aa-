@@ -12,23 +12,23 @@
   "away_en": "Marseille",
   "odds": {
     "line": 2.5,
-    "home": 2.07,
+    "home": 2.08,
     "best_home": 2.18,
-    "draw": 3.6,
-    "best_draw": 3.8,
-    "away": 3.28,
+    "draw": 3.61,
+    "best_draw": 3.85,
+    "away": 3.27,
     "best_away": 3.41,
-    "over": 1.63,
+    "over": 1.65,
     "best_over": 1.7,
-    "under": 2.23,
+    "under": 2.2,
     "best_under": 2.34,
     "totals": {
       "2.5": {
-        "over": 1.63,
-        "under": 2.23
+        "over": 1.65,
+        "under": 2.2
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "db66ca98c55cc867b1bec7b9522dd070",
     "sport": "soccer_france_ligue_one"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:04 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.07,

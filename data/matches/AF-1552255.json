@@ -12,11 +12,11 @@
   "away_en": "GO Ahead Eagles",
   "odds": {
     "line": 3.5,
-    "home": 1.64,
+    "home": 1.66,
     "best_home": 1.78,
-    "draw": 4.16,
-    "best_draw": 4.45,
-    "away": 3.88,
+    "draw": 4.17,
+    "best_draw": 4.6,
+    "away": 4.05,
     "best_away": 4.33,
     "over": 1.89,
     "best_over": 1.93,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.7,

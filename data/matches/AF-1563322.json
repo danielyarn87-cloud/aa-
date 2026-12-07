@@ -14,14 +14,14 @@
     "line": 3.5,
     "home": 1.64,
     "best_home": 1.73,
-    "draw": 4.1,
+    "draw": 4.09,
     "best_draw": 4.4,
-    "away": 4.43,
+    "away": 4.44,
     "best_away": 4.7,
     "over": 2.22,
     "best_over": 2.24,
-    "under": 1.6,
-    "best_under": 1.64,
+    "under": 1.61,
+    "best_under": 1.65,
     "totals": {
       "2.5": {
         "over": 1.51,
@@ -29,7 +29,7 @@
       },
       "3.5": {
         "over": 2.22,
-        "under": 1.6
+        "under": 1.61
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 6곳 북메이커)",
@@ -67,13 +67,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "R. Manning (Yellow Cards)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "B. Amos (Inactive)",
+      "A. Barnes (Muscle Injury)",
+      "J. Beyer (Lacking Match Fitness)",
+      "A. Broja (Muscle Injury)",
+      "J. Bruun Larsen (Leg Injury)",
+      "H. Mejbri (Hamstring Injury)",
+      "M. Obafemi (Inactive)",
+      "S. Sambo (Hand Injury)",
+      "D. Satpaev (Muscle Injury)",
+      "M. Tresor Ndayishimiye (Lacking Match Fitness)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "St. Mary's Stadium",
@@ -102,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.67,

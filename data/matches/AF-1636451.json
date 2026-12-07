@@ -12,12 +12,12 @@
   "away_en": "Pafos",
   "odds": {
     "line": 2.5,
-    "home": 2.51,
+    "home": 2.54,
     "best_home": 2.63,
-    "draw": 3.3,
+    "draw": 3.32,
     "best_draw": 3.45,
-    "away": 2.69,
-    "best_away": 2.82,
+    "away": 2.64,
+    "best_away": 2.79,
     "over": 1.87,
     "best_over": 1.94,
     "under": 1.89,
@@ -92,7 +92,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.53,

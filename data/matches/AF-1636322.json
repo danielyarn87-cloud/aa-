@@ -12,11 +12,11 @@
   "away_en": "Torreense",
   "odds": {
     "line": 3.5,
-    "home": 1.19,
+    "home": 1.18,
     "best_home": 1.24,
-    "draw": 6.93,
+    "draw": 6.98,
     "best_draw": 8.0,
-    "away": 13.77,
+    "away": 13.96,
     "best_away": 19.5,
     "over": 1.77,
     "best_over": 1.83,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 3.5,
     "home": 1.21,

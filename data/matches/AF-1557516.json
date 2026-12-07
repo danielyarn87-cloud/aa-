@@ -12,23 +12,23 @@
   "away_en": "Nottingham Forest",
   "odds": {
     "line": 2.5,
-    "home": 3.08,
-    "best_home": 3.22,
+    "home": 3.09,
+    "best_home": 3.25,
     "draw": 3.21,
     "best_draw": 3.35,
     "away": 2.35,
     "best_away": 2.47,
-    "over": 2.12,
+    "over": 2.13,
     "best_over": 2.23,
     "under": 1.7,
     "best_under": 1.76,
     "totals": {
       "2.5": {
-        "over": 2.12,
+        "over": 2.13,
         "under": 1.7
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
     "event_id": "34d1c7380c6c304f12e434c3c87e430f",
     "sport": "soccer_epl"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:04 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.05,

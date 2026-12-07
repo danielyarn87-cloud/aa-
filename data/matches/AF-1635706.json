@@ -12,12 +12,12 @@
   "away_en": "Atletico Madrid",
   "odds": {
     "line": 3.5,
-    "home": 3.4,
+    "home": 3.38,
     "best_home": 3.6,
-    "draw": 4.05,
-    "best_draw": 4.4,
-    "away": 1.94,
-    "best_away": 2.01,
+    "draw": 4.04,
+    "best_draw": 4.3,
+    "away": 1.95,
+    "best_away": 2.05,
     "over": 2.01,
     "best_over": 2.1,
     "under": 1.8,
@@ -28,11 +28,11 @@
         "under": 1.8
       },
       "2.5": {
-        "over": 1.41,
-        "under": 2.93
+        "over": 1.42,
+        "under": 2.91
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 14곳 북메이커)",
     "event_id": "30e99708798a975dc6d3c7ae8f72062f",
     "sport": "soccer_uefa_champs_league"
   },
@@ -67,13 +67,21 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
+    "home_absent": [
+      "Mauro Junior (Groin Injury)",
+      "A. Nagalo (Injury)",
+      "S. Ouaissa (Muscle Injury)",
+      "A. Plea (Surgery)",
+      "J. Schouten (Knee Injury - ACL)"
+    ],
+    "home_doubtful": [
+      "S. Mijnans (Injury)"
+    ],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Philips Stadion",
@@ -102,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 3.5,
     "home": 3.34,

@@ -12,8 +12,8 @@
   "away_en": "Shakhtar Donetsk",
   "odds": {
     "line": 2.5,
-    "home": 4.94,
-    "best_home": 5.4,
+    "home": 4.97,
+    "best_home": 5.6,
     "draw": 4.15,
     "best_draw": 4.4,
     "away": 1.63,
@@ -32,7 +32,7 @@
         "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 7곳 북메이커)",
     "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
     "sport": "soccer_uefa_champs_league"
   },
@@ -67,13 +67,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Kianga (Off the Roster)",
+      "M. Kukharevych (Off the Roster)",
+      "J. Medvedev (Off the Roster)",
+      "A. Mustafic (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "Eguinaldo (Shoulder Injury)",
+      "Kaua Elias (Foot Injury)",
+      "V. Korniyenko (Off the Roster)",
+      "Pedrinho (Muscle Injury)",
+      "T. Puzankov (Off the Roster)",
+      "M. Shved (Off the Roster)",
+      "D. Tvardovskyi (Off the Roster)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": null,
@@ -96,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 4.66,

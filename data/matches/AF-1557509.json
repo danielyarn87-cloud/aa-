@@ -12,11 +12,11 @@
   "away_en": "Aston Villa",
   "odds": {
     "line": 2.5,
-    "home": 3.61,
+    "home": 3.65,
     "best_home": 3.85,
-    "draw": 3.74,
+    "draw": 3.75,
     "best_draw": 3.96,
-    "away": 1.93,
+    "away": 1.92,
     "best_away": 2.02,
     "over": 1.6,
     "best_over": 1.64,
@@ -32,7 +32,7 @@
         "under": 1.56
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "df7807df6be2c01cc46b590122c1cd7c",
     "sport": "soccer_epl"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:04 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 3.61,

@@ -12,20 +12,20 @@
   "away_en": "Excelsior",
   "odds": {
     "line": 2.5,
-    "home": 2.29,
+    "home": 2.3,
     "best_home": 2.6,
-    "draw": 3.29,
+    "draw": 3.39,
     "best_draw": 3.7,
-    "away": 2.6,
-    "best_away": 2.92,
+    "away": 2.66,
+    "best_away": 2.95,
     "over": 1.64,
     "best_over": 1.72,
-    "under": 2.16,
+    "under": 2.15,
     "best_under": 2.25,
     "totals": {
       "2.5": {
         "over": 1.64,
-        "under": 2.16
+        "under": 2.15
       }
     },
     "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:43 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.38,

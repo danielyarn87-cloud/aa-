@@ -12,20 +12,20 @@
   "away_en": "Macarthur",
   "odds": {
     "line": 3.5,
-    "home": 2.18,
+    "home": 2.19,
     "best_home": 2.35,
     "draw": 3.72,
     "best_draw": 3.92,
-    "away": 2.76,
-    "best_away": 2.88,
-    "over": 2.05,
+    "away": 2.75,
+    "best_away": 2.85,
+    "over": 2.07,
     "best_over": 2.17,
-    "under": 1.67,
-    "best_under": 1.75,
+    "under": 1.65,
+    "best_under": 1.68,
     "totals": {
       "3.5": {
-        "over": 2.05,
-        "under": 1.67
+        "over": 2.07,
+        "under": 1.65
       },
       "2.5": {
         "over": 1.52,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-07 06:05 KST",
+  "collected_at": "2026-12-07 09:44 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.09,
