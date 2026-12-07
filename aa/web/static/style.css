@@ -1366,3 +1366,5 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .ext-go{display:block;width:100%;padding:13px;border:0;border-radius:12px;background:#0d5c35;color:#fff;font:inherit;font-size:16px;font-weight:800;margin-bottom:8px;cursor:pointer}
 .ext-no{display:block;width:100%;padding:11px;border:1.5px solid #ddd;border-radius:12px;background:#fff;color:#555;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 .ext-md small{display:block;margin-top:10px;color:#999;font-size:12px}
+/* 판단 보류 빨간 배경 (12/7) */
+.row .tag.hold,.tag.hold{background:#e03131!important;color:#fff!important;border-color:#e03131!important}

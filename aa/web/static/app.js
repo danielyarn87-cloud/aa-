@@ -1077,8 +1077,8 @@ function rowHtml(m) {
   const va = m.value_alerts || [];
   const both = k => k && va.includes(k);   // 가장 유력하면서 배당도 후한 선택 → 한 번만, 눈에 띄게
   const star = `<span class="star">${STAR_T}</span> `;
-  tags.push(`<span class="tag ${both(m.pick_1x2) ? 'pick both' : 'pick'}">${m.pick_1x2 ? (both(m.pick_1x2) ? star : '예측 ') + esc(N[m.pick_1x2]) + at(m.pick_1x2) : '승패 판단 보류'}</span>`);
-  tags.push(`<span class="tag ${both(m.pick_ou) ? 'both' : ''}">${m.pick_ou ? (both(m.pick_ou) ? star : '') + lab(m.pick_ou) + at(m.pick_ou) : '골 수 판단 보류'}</span>`);
+  tags.push(`<span class="tag ${both(m.pick_1x2) ? 'pick both' : 'pick'}${m.pick_1x2 ? '' : ' hold'}">${m.pick_1x2 ? (both(m.pick_1x2) ? star : '예측 ') + esc(N[m.pick_1x2]) + at(m.pick_1x2) : '승패 판단 보류'}</span>`);
+  tags.push(`<span class="tag ${both(m.pick_ou) ? 'both' : ''}${m.pick_ou ? '' : ' hold'}">${m.pick_ou ? (both(m.pick_ou) ? star : '') + lab(m.pick_ou) + at(m.pick_ou) : '골 수 판단 보류'}</span>`);
   const rest = va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou);
   if (rest.length) tags.push(`<span class="tag value">${GAIN} ${rest.map(k => lab(k) + at(k)).join(' · ')}</span>`);
   // 12/6: 이득이 예측의 반대팀이면 '엇갈림(박빙)' 표시 — 이런 경기는 무승부가 잦은지 12/13 점검에서 따로 셈
