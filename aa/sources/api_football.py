@@ -140,3 +140,27 @@ class ApiFootball:
         if not books:
             return None
         return {"id": None, "home_team": home, "away_team": away, "bookmakers": books, "af_fixture": fixture["fixture"]["id"]}
+
+    def domestic(self, team: int) -> dict | None:
+        """12/8: 대륙 대회(챔스·AFC 등)는 대회 기록이 몇 경기뿐이라 팀 수준을 알기 어렵다.
+        그 팀의 자국 리그(지금 시즌) 순위·경기당 득실을 같이 준다. 3일·20시간 저장."""
+        res = self.get("/leagues", cache_hours=72, team=team, current="true", type="league")
+        for x in res or []:
+            lg, country = x.get("league") or {}, (x.get("country") or {}).get("name")
+            if lg.get("type") != "League" or country in (None, "World"):
+                continue
+            season = next((s.get("year") for s in x.get("seasons") or [] if s.get("current")), None)
+            if not season:
+                continue
+            row = next((r for r in self.standings(lg["id"], season) if r["team"]["id"] == team), None)
+            if not row:
+                continue
+            a = row.get("all") or {}
+            gl = a.get("goals") or {}
+            n = a.get("played") or 0
+            return {"리그": f"{country} {lg.get('name')}", "시즌": season, "순위": row.get("rank"), "승점": row.get("points"),
+                    "경기": n, "승무패": f"{a.get('win')}승 {a.get('draw')}무 {a.get('lose')}패",
+                    "경기당 득점": round((gl.get("for") or 0) / n, 2) if n else None,
+                    "경기당 실점": round((gl.get("against") or 0) / n, 2) if n else None,
+                    "최근 흐름": row.get("form")}
+        return None

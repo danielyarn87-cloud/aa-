@@ -103,6 +103,9 @@ def _summary(run: dict, result: dict | None, policy=None) -> dict:
         "reline": can_reline(run),   # 운영자가 기준점(2.5·3.5·4.5)을 바꿀 수 있는 분석인지 (aa/lines.py)
         "kickoff_iso": (run["match"].get("data") or {}).get("kickoff_iso"),
     }
+    miss = (run["match"].get("data") or {}).get("빠진 자료")   # 12/8: 분석할 때 빠졌던 자료 (운영자 화면 '자료 부족')
+    if isinstance(miss, list) and miss:
+        out["missing"] = miss
     # 운영자 '오늘의 후보'(11/30): 토론 뒤 최종 선택이 팀 결론과 같은 분석가 수, 기준점별 오버 확률(분석가 평균)
     fin = [x for x in (run.get("final") or []) if isinstance(x, dict)]
     out["agree"] = {"n": len(fin),

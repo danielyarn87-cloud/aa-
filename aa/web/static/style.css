@@ -1372,3 +1372,4 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 /* 12/8 배당 출처 표시 · 교차 확인 경고 (운영자만) */
 .osrc{font-style:normal;font-size:10px;font-weight:700;color:#475569;background:#e2e8f0;border-radius:4px;padding:0 4px;margin-left:3px;vertical-align:1px}
 .oddchk{display:inline-block;margin:2px 0;font-size:12px;font-weight:700;color:#9a3412;background:#ffedd5;border:1px solid #fdba74;border-radius:6px;padding:1px 6px}
+.tag.miss{background:#f1f5f9;color:#475569;border:1px dashed #94a3b8}.tag.miss.hard{background:#fff7ed;color:#9a3412;border-color:#fb923c}

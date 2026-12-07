@@ -112,6 +112,28 @@ def load_picked(company: Company) -> dict:
         return {}
 
 
+WAIT_ODDS = timedelta(hours=20)
+
+
+def _wait_path(company: Company) -> Path:
+    return company.base_dir / "data" / "odds_wait.json"
+
+
+def _load_wait(company: Company) -> dict:
+    try:
+        return json.loads(_wait_path(company).read_text(encoding="utf-8")) or {}
+    except Exception:
+        return {}
+
+
+def _save_wait(company: Company, w: dict) -> None:
+    p = _wait_path(company)
+    if not w and not p.exists():
+        return
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def _save_picked(company: Company, ids: list[str], now: datetime) -> None:
     cur = load_picked(company)
     at = now.astimezone(KST).strftime("%Y-%m-%d %H:%M KST")
@@ -217,6 +239,35 @@ def run_daily(company: Company, client_factory=None, now: datetime | None = None
     else:
         due = []
         log("자동 분석 꺼짐: 경기 목록만 모았습니다. 분석은 사이트의 '분석 요청'에서 경기를 골라 하세요.")
+    # 12/8: 배당이 아직 없는 경기는 킥오프 20시간 전까지 미뤘다가 배당이 나오면 분석 (다음 실행이 최대 16시간 뒤라 놓치지 않게)
+    waiting = _load_wait(company)
+    if not auto.get("reanalyze"):
+        later = []
+        for p in list(due):
+            d = json.loads(p.read_text(encoding="utf-8"))
+            ko = _kickoff(d)
+            if not (d.get("odds") or {}).get("home") and ko and ko - now > WAIT_ODDS:
+                later.append(p); waiting[p.stem] = now.astimezone(KST).strftime("%Y-%m-%d %H:%M KST")
+        if later:
+            due = [p for p in due if p not in later]
+            log(f"배당이 아직 없어 {len(later)}경기는 미룸 (배당이 나오거나 킥오프 20시간 전이 되면 분석): " + ", ".join(p.stem for p in later))
+        reports = company.base_dir / "reports"
+        for mid in list(waiting):
+            p = company.base_dir / "data" / "matches" / f"{mid}.json"
+            if (reports / p.name).exists() or not p.exists():
+                waiting.pop(mid, None); continue
+            d = json.loads(p.read_text(encoding="utf-8"))
+            ko = _kickoff(d)
+            if not ko or ko <= now:
+                waiting.pop(mid, None); continue
+            if p in due:
+                continue
+            if (d.get("odds") or {}).get("home") or ko - now <= WAIT_ODDS:
+                due.append(p); waiting.pop(mid, None)
+                log(f"미뤘던 경기 분석: {mid} ({'배당 들어옴' if (d.get('odds') or {}).get('home') else '킥오프 가까움, 배당 없이'})")
+        if only or not auto.get("auto_analyze", True):   # 사이트에서 고른 경기는 하루 한도와 상관없이 (자동 분석 한도는 그대로)
+            room = max(room, len(due))
+    _save_wait(company, waiting)
     if due and room <= 0:
         log(f"오늘 분석 한도({auto.get('max_analyses_per_day', 10)}경기)에 닿아 {len(due)}경기는 다음 실행으로 넘깁니다.")
     client = None

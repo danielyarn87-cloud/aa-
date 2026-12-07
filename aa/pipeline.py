@@ -173,6 +173,13 @@ def analyze(company: Company, match: Match, client, ledger: Ledger, dept_id: str
             match.data["관련 뉴스 (자동 수집 · 제목 기준 요약, 사실 확인 필요)"] = brief_lines(nws)
     except Exception:  # 뉴스가 없거나 깨져도 분석은 그대로
         pass
+    # 12/8: 분석하는 시점에 빠진 자료를 다시 적는다 (수집 뒤에 배당이 들어왔을 수 있음). 분석가가 그대로 읽는다.
+    try:
+        from .collect import missing_data
+
+        match.data["빠진 자료"] = missing_data({**match.data, "odds": match.odds, "home": match.home, "away": match.away}) or "없음"
+    except Exception:
+        pass
     base = sport.base_model(match, line)
     m1, margin = implied_probs(match.odds, OUTCOMES)
     mou, _ = implied_probs(match.odds, OU)

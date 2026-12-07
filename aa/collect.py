@@ -206,8 +206,29 @@ def build_match(af: ApiFootball, league_cfg: dict, fixture: dict, odds_events: l
                     sched[f"{side}_days_rest"] = d
         data["schedule"] = sched or "자료 없음"
 
+    if not light and league_cfg.get("api_football_id") in CONTINENTAL:
+        dom = {}
+        for side, team in (("home", home), ("away", away)):
+            try:
+                d = af.domestic(team["id"])
+            except BudgetExceeded:
+                raise
+            except Exception:
+                d = None
+            dom[data[side]] = d or "자료 없음"
+        data["자국 리그 기록 (대륙 대회 참고)"] = {
+            "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+            **dom}
+
     if odds_events is not None:
         ev = OddsApi.find_event(odds_events, home["name"], away["name"], aliases)
+        if not ev and league_cfg.get("odds_key") and not light:   # 12/8: The Odds API 에서 못 찾으면 API-Football 에서 한 번 더
+            try:
+                ev = af.odds_event(fixture)
+            except BudgetExceeded:
+                raise
+            except Exception:
+                ev = None
         if ev:
             data["odds"] = OddsApi.consensus(ev, fallback_line=line)  # 기준점은 경기마다 시장의 주 기준점
             if ev.get("af_fixture"):   # 12/8: API-Football 배당 (1시간마다 다시 받기는 The Odds API 경기만)
@@ -223,7 +244,31 @@ def build_match(af: ApiFootball, league_cfg: dict, fixture: dict, odds_events: l
     src = "The Odds API (배당)" if league_cfg.get("odds_key") else "API-Football (배당)"
     data["sources"] = ["API-Football (일정·순위·팀 통계·부상자·상대 전적)"] + ([src] if odds_events else [])
     data["collected_at"] = datetime.now(ZoneInfo(tz)).strftime("%Y-%m-%d %H:%M KST")
+    if not light:
+        data["빠진 자료"] = missing_data(data) or "없음"
     return data
+
+
+CONTINENTAL = {2, 3, 848, 17, 18}   # 챔스·유로파·컨퍼런스·AFC 엘리트·AFC 2
+
+
+def missing_data(data: dict) -> list[str]:
+    """12/8: 분석 전에 빠진 자료를 적는다 (분석가에게 그대로 보이고, 운영자 화면에 '자료 부족'으로 표시)."""
+    out = []
+    if not (data.get("odds") or {}).get("home"):
+        out.append("배당 (시장 예상과 비교 못 함)")
+    if (data.get("lineup") or {}).get("status") == "unsupported":
+        out.append("결장자 (이 리그는 자료 제공 안 됨)")
+    st = data.get("stats") or {}
+    small = [data.get(k) for k in ("home", "away") if isinstance(st.get(k), dict) and (st[k].get("played") or 0) < 3]
+    if small:
+        out.append("이번 대회 기록 3경기 미만: " + ", ".join(small))
+    dom = data.get("자국 리그 기록 (대륙 대회 참고)")
+    if isinstance(dom, dict) and any(v == "자료 없음" for v in dom.values()):
+        out.append("자국 리그 기록 일부")
+    if not data.get("table"):
+        out.append("순위표")
+    return out
 
 
 def _clients(company: Company, cache: ApiCache, af_transport=None, odds_transport=None):

@@ -107,3 +107,26 @@ def test_auto_off_collects_only_then_picked_ids_are_analyzed(company):
                   af_transport=FakeAF(), odds_transport=fake_odds)
     assert s["analyzed"] == ["AF-9001"] and not s["errors"]
     assert set(load_picked(company)) == {"AF-9001", "AF-없는경기"}
+
+
+def no_odds(url, params, headers):   # The Odds API 에 경기가 없음
+    return [], {"x-requests-last": "2"}
+
+
+def test_waits_for_odds_then_analyzes(company):
+    """12/8: 배당이 없으면 킥오프 20시간 전까지 미루고, 배당이 들어오면 다음 실행에서 분석."""
+    company.automation["leagues"] = [39]
+    company.automation["auto_analyze"] = True
+    now = datetime(2026, 11, 28, 12, 0, tzinfo=KST)   # 킥오프 37.5시간 전
+    s = run_daily(company, client_factory=MockClient, now=now, log=lambda *_: None, af_transport=FakeAF(), odds_transport=no_odds)
+    assert s["analyzed"] == []
+    wait = json.loads((company.base_dir / "data" / "odds_wait.json").read_text(encoding="utf-8"))
+    assert "AF-9001" in wait
+    d = json.loads((company.base_dir / "data" / "matches" / "AF-9001.json").read_text(encoding="utf-8"))
+    assert any(x.startswith("배당") for x in d["빠진 자료"])
+    (company.base_dir / "data" / "api_cache.sqlite").unlink()   # 배당 캐시가 지난 뒤 (캐시는 실제 시각 기준)
+    later = datetime(2026, 11, 28, 18, 0, tzinfo=KST)
+    s = run_daily(company, client_factory=MockClient, now=later, log=lambda *_: None, af_transport=FakeAF(), odds_transport=fake_odds)
+    assert s["analyzed"] == ["AF-9001"]
+    run = json.loads((company.base_dir / "reports" / "AF-9001.json").read_text(encoding="utf-8"))
+    assert not any(x.startswith("배당") for x in run["match"]["data"]["빠진 자료"] if isinstance(run["match"]["data"]["빠진 자료"], list))

@@ -1090,6 +1090,8 @@ function rowHtml(m) {
     tags.push(`<span class="tag split" title="우리 예측과 시장이 반대팀을 봄 — 전력이 비슷한 경기일 수 있어요">⚠️ ${MEMBER ? '박빙 · 예측·숨은 기회 엇갈림' : '예측·이득 엇갈림 · 박빙'}</span>`);
   const chg = pickChange(m);
   if (chg) tags.push(`<span class="tag chg" title="다시 분석하면서 예측이 바뀜">${chg}</span>`);
+  /* 12/8: 분석할 때 빠졌던 자료 (운영자만). 배당이 빠졌으면 진하게 */
+  if (!MEMBER && m.missing && m.missing.length) tags.push(`<span class="tag miss${m.missing.some(x => x.startsWith('배당')) ? ' hard' : ''}" title="${esc(m.missing.join(' / '))}">자료 부족 · ${esc(m.missing.map(x => x.split(/[ (:]/)[0]).join('·'))}</span>`);
   if (m.result) {
     tags.push(`<span class="tag ${m.result.hit_1x2 ? 'hit' : m.result.hit_1x2 === false ? 'miss' : ''}">${esc(m.result.score)} 승무패 ${m.result.hit_1x2 ? '적중' : m.result.hit_1x2 === false ? '빗나감' : '보류'}</span>`);
     if (m.result.hit_ou != null) tags.push(`<span class="tag ${m.result.hit_ou ? 'hit' : 'miss'}">언오버 ${m.result.hit_ou ? '적중' : '빗나감'}</span>`);
