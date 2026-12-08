@@ -1387,3 +1387,7 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 @media(max-width:600px){.hero-r{flex-direction:column;align-items:center;gap:6px;padding:16px 14px 14px;text-align:center;height:auto}
  .hero-r .hi{padding:0}.hero-r .hi h2{font-size:22px}.hero-r .hi h2 small{display:block;margin:2px 0 0;font-size:13px}
  .hero-r .hi p{font-size:14px}.hero-r .hi ul{justify-content:center}.hero-r .hi li{font-size:12px;padding:2px 8px}}
+/* 12/8: 배너 제목은 본문 글꼴로 (제목용 글꼴을 굵게 하면 폰에서 글자가 뭉개짐) */
+.hero-r .hi h2,.hero-r .hi h2 small{font-family:inherit;line-height:1.25}
+.hero-r .hi h2{font-weight:800}.hero-r .hi h2 small{font-weight:700}
+.hero-r .hi .hn{opacity:1;color:#e3efe7}
