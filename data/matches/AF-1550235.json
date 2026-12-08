@@ -11,31 +11,12 @@
   "home_en": "Parma",
   "away_en": "Fiorentina",
   "odds": {
-    "line": 2.5,
-    "home": 4.85,
-    "best_home": 5.4,
-    "draw": 3.96,
-    "best_draw": 4.2,
-    "away": 1.65,
-    "best_away": 1.76,
-    "over": 1.71,
-    "best_over": 1.83,
-    "under": 2.09,
-    "best_under": 2.17,
-    "totals": {
-      "2.5": {
-        "over": 1.71,
-        "under": 2.09
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 15곳 북메이커)",
-    "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
-    "sport": "soccer_italy_serie_a"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.688,
-    "away_goals": 1.399
+    "home_goals": 1.7,
+    "away_goals": 1.393
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.996,
-      "xg_against": 1.75,
+      "xg_for": 1.0,
+      "xg_against": 1.748,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.9,
       "played": 7,
@@ -53,13 +34,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.4,
-      "xg_against": 2.116,
+      "xg_for": 1.398,
+      "xg_against": 2.12,
       "raw_goals_for": 1.4,
       "raw_goals_against": 2.3,
       "played": 7,
       "record": "2승 0무 5패",
-      "form": "DWDLL"
+      "form": "WDLLW"
     }
   },
   "lineup": {
@@ -82,7 +63,7 @@
     "league": 135,
     "season": 2026
   },
-  "table": "파르마 19위 8점 (2승2무10패, 득실 -16) / 피오렌티나 16위 9점 (2승3무8패, 득실 -12)",
+  "table": "파르마 20위 8점 (2승2무10패, 득실 -16) / 피오렌티나 16위 12점 (3승3무8패, 득실 -10)",
   "head_to_head": [
     "2026-03-08 피오렌티나 0-0 파르마",
     "2025-12-27 파르마 1-0 피오렌티나",
@@ -93,15 +74,16 @@
   "schedule": {
     "home_prev": "2026-12-07 Serie A",
     "home_days_rest": 6,
-    "away_prev": "2026-11-29 Serie A",
-    "away_days_rest": 14
+    "away_prev": "2026-12-08 Serie A",
+    "away_days_rest": 5
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
-  "빠진 자료": "없음",
+  "collected_at": "2026-12-09 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 4.75,

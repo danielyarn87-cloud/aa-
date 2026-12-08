@@ -11,26 +11,7 @@
   "home_en": "Derby",
   "away_en": "Bristol City",
   "odds": {
-    "line": 2.5,
-    "home": 2.57,
-    "best_home": 2.75,
-    "draw": 3.27,
-    "best_draw": 3.5,
-    "away": 2.63,
-    "best_away": 2.86,
-    "over": 1.92,
-    "best_over": 2.04,
-    "under": 1.82,
-    "best_under": 1.9,
-    "totals": {
-      "2.5": {
-        "over": 1.92,
-        "under": 1.82
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 15곳 북메이커)",
-    "event_id": "bdd5511f130bf459ee4a74d191392b99",
-    "sport": "soccer_efl_champ"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -106,11 +87,12 @@
     "away_days_rest": 4
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
-  "빠진 자료": "없음",
+  "collected_at": "2026-12-09 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 2.78,

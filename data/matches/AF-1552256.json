@@ -11,30 +11,7 @@
   "home_en": "PSV Eindhoven",
   "away_en": "Telstar",
   "odds": {
-    "line": 4.5,
-    "home": 1.1,
-    "best_home": 1.13,
-    "draw": 9.9,
-    "best_draw": 11.73,
-    "away": 15.9,
-    "best_away": 21.0,
-    "over": 1.98,
-    "best_over": 2.09,
-    "under": 1.74,
-    "best_under": 1.8,
-    "totals": {
-      "4.5": {
-        "over": 1.98,
-        "under": 1.74
-      },
-      "2.5": {
-        "over": 1.15,
-        "under": 4.83
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
-    "event_id": "1f18c4cf2536a1408b75cb4b177fdd8b",
-    "sport": "soccer_netherlands_eredivisie"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -97,11 +74,12 @@
     "away_days_rest": 8
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
-  "빠진 자료": "없음",
+  "collected_at": "2026-12-09 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ],
   "odds_first": {
     "line": 4.5,
     "home": 1.09,

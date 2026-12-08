@@ -11,35 +11,12 @@
   "home_en": "Liverpool",
   "away_en": "FC Porto",
   "odds": {
-    "line": 3.5,
-    "home": 1.48,
-    "best_home": 1.54,
-    "draw": 4.72,
-    "best_draw": 5.0,
-    "away": 5.88,
-    "best_away": 6.6,
-    "over": 2.21,
-    "best_over": 2.36,
-    "under": 1.66,
-    "best_under": 1.72,
-    "totals": {
-      "2.5": {
-        "over": 1.48,
-        "under": 2.66
-      },
-      "3.5": {
-        "over": 2.21,
-        "under": 1.66
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
-    "event_id": "d4ac366d8f949adc772695474ea5487e",
-    "sport": "soccer_uefa_champs_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.133,
-    "away_goals": 1.622
+    "home_goals": 2.163,
+    "away_goals": 1.63
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.48,
-      "xg_against": 1.773,
+      "xg_for": 2.498,
+      "xg_against": 1.778,
       "raw_goals_for": 3.0,
       "raw_goals_against": 2.0,
       "played": 2,
@@ -57,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.573,
-      "xg_against": 1.88,
+      "xg_for": 1.578,
+      "xg_against": 1.898,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.5,
       "played": 2,
@@ -73,13 +50,16 @@
       "H. Ekitike (Achilles Tendon Injury)",
       "W. Endo (Off the Roster)",
       "J. Frimpong (Illness)",
-      "C. Gakpo (Calf Injury)",
       "R. Gravenberch (Heel Injury)",
       "G. Leoni (Knee Injury)",
       "A. Nallo (Leg Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "C. Gakpo (Calf Injury)"
+    ],
     "away_absent": [
+      "G. De Carvalho (Off the Roster)",
+      "S. Gimenez (Ankle Injury)",
       "D. Prpic (Off the Roster)",
       "C. Smalling (Knee Injury)",
       "V. Sousa (Leg Injury)"
@@ -98,7 +78,7 @@
     "league": 2,
     "season": 2026
   },
-  "table": "리버풀 5위 12점 (4승0무1패, 득실 +7) / 포르투 22위 6점 (2승0무3패, 득실 +0)",
+  "table": "리버풀 5위 12점 (4승0무1패, 득실 +7) / 포르투 24위 6점 (2승0무3패, 득실 +0)",
   "head_to_head": [
     "2021-11-24 리버풀 2-0 포르투",
     "2021-09-28 포르투 1-5 리버풀",
@@ -138,11 +118,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: 리버풀 홈 2경기, 포르투 원정 2경기"
   ],
   "odds_first": {

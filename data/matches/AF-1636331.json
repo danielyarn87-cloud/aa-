@@ -11,33 +11,7 @@
   "home_en": "Red Bull Salzburg",
   "away_en": "Sparta Praha",
   "odds": {
-    "line": 3.5,
-    "home": 1.96,
-    "best_home": 2.0,
-    "draw": 3.81,
-    "best_draw": 4.0,
-    "away": 3.39,
-    "best_away": 3.6,
-    "over": 2.32,
-    "best_over": 2.4,
-    "under": 1.61,
-    "best_under": 1.64,
-    "totals": {
-      "2.5": {
-        "over": 1.53,
-        "under": 2.44
-      },
-      "3.5": {
-        "over": 2.32,
-        "under": 1.61
-      },
-      "4.5": {
-        "over": 3.91,
-        "under": 1.24
-      }
-    },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 6곳 북메이커)",
-    "provider": "api_football"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -144,11 +118,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: 스파르타 프라하 원정 2경기"
   ],
   "odds_first": {

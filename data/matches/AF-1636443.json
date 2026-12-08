@@ -11,30 +11,7 @@
   "home_en": "Lincoln Red Imps FC",
   "away_en": "FC Midtjylland",
   "odds": {
-    "line": 3.5,
-    "home": 8.09,
-    "best_home": 9.75,
-    "draw": 5.23,
-    "best_draw": 5.6,
-    "away": 1.33,
-    "best_away": 1.37,
-    "over": 2.13,
-    "best_over": 2.17,
-    "under": 1.68,
-    "best_under": 1.75,
-    "totals": {
-      "3.5": {
-        "over": 2.13,
-        "under": 1.68
-      },
-      "2.5": {
-        "over": 1.44,
-        "under": 2.72
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
-    "event_id": "d7f2662c36686eba478012abd04ebb5d",
-    "sport": "soccer_uefa_europa_conference_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,11 +98,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
   "odds_first": {

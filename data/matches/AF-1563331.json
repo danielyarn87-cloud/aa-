@@ -11,33 +11,7 @@
   "home_en": "Sheffield Utd",
   "away_en": "Burnley",
   "odds": {
-    "line": 2.5,
-    "home": 1.92,
-    "best_home": 1.97,
-    "draw": 3.66,
-    "best_draw": 3.75,
-    "away": 3.55,
-    "best_away": 3.9,
-    "over": 1.66,
-    "best_over": 1.7,
-    "under": 2.16,
-    "best_under": 2.22,
-    "totals": {
-      "2.5": {
-        "over": 1.66,
-        "under": 2.16
-      },
-      "3.5": {
-        "over": 2.63,
-        "under": 1.43
-      },
-      "4.5": {
-        "over": 4.7,
-        "under": 1.16
-      }
-    },
-    "source": "API-Football 평균 배당 (승무패 7곳, 언더/오버 6곳 북메이커)",
-    "provider": "api_football"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -102,11 +76,12 @@
     "away_days_rest": 6
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
-  "빠진 자료": "없음",
+  "collected_at": "2026-12-09 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 1.92,

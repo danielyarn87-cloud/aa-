@@ -11,35 +11,12 @@
   "home_en": "VfB Stuttgart",
   "away_en": "Lille",
   "odds": {
-    "line": 3.5,
-    "home": 1.79,
-    "best_home": 1.9,
-    "draw": 4.09,
-    "best_draw": 4.35,
-    "away": 3.97,
-    "best_away": 4.21,
-    "over": 2.2,
-    "best_over": 2.36,
-    "under": 1.66,
-    "best_under": 1.75,
-    "totals": {
-      "3.5": {
-        "over": 2.2,
-        "under": 1.66
-      },
-      "2.5": {
-        "over": 1.5,
-        "under": 2.61
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
-    "event_id": "2de9daab886f1298c62e23c7439b5a81",
-    "sport": "soccer_uefa_champs_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.133,
-    "away_goals": 1.622
+    "home_goals": 2.163,
+    "away_goals": 1.63
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.08,
-      "xg_against": 1.373,
+      "xg_for": 2.098,
+      "xg_against": 1.378,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
       "played": 2,
@@ -57,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.973,
-      "xg_against": 1.88,
+      "xg_for": 0.978,
+      "xg_against": 1.898,
       "raw_goals_for": 0.0,
       "raw_goals_against": 1.5,
       "played": 2,
@@ -77,7 +54,9 @@
       "L. Stergiou (Off the Roster)",
       "D. Zagadou (Off the Roster)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "R. Hendriks (Foot Injury)"
+    ],
     "away_absent": [
       "H. Igamane (Knee Injury - ACL)",
       "T. Nianzou (Leg Injury)",
@@ -97,7 +76,7 @@
     "league": 2,
     "season": 2026
   },
-  "table": "슈투트가르트 17위 7점 (2승1무2패, 득실 +1) / 릴 29위 4점 (1승1무3패, 득실 -5)",
+  "table": "슈투트가르트 18위 7점 (2승1무2패, 득실 +1) / 릴 29위 4점 (1승1무3패, 득실 -5)",
   "head_to_head": "자료 없음",
   "schedule": {
     "home_prev": "2026-12-07 Bundesliga",
@@ -131,11 +110,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: 슈투트가르트 홈 2경기, 릴 원정 2경기"
   ],
   "odds_first": {

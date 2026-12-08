@@ -11,35 +11,12 @@
   "home_en": "Lask Linz",
   "away_en": "Fenerbahçe",
   "odds": {
-    "line": 3.5,
-    "home": 2.84,
-    "best_home": 2.98,
-    "draw": 3.7,
-    "best_draw": 4.0,
-    "away": 2.3,
-    "best_away": 2.44,
-    "over": 2.17,
-    "best_over": 2.27,
-    "under": 1.66,
-    "best_under": 1.74,
-    "totals": {
-      "3.5": {
-        "over": 2.17,
-        "under": 1.66
-      },
-      "2.5": {
-        "over": 1.48,
-        "under": 2.66
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 9곳 북메이커)",
-    "event_id": "1acb765b628f5ee04071df556d5fe842",
-    "sport": "soccer_uefa_champs_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.133,
-    "away_goals": 1.622
+    "home_goals": 2.163,
+    "away_goals": 1.63
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 3.067,
-      "xg_against": 1.961,
+      "xg_for": 3.081,
+      "xg_against": 1.965,
       "raw_goals_for": 4.0,
       "raw_goals_against": 2.3,
       "played": 3,
@@ -57,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.233,
-      "xg_against": 1.8,
+      "xg_for": 1.236,
+      "xg_against": 1.811,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.6,
       "played": 5,
@@ -73,7 +50,9 @@
       "R. Harakate (Knee Injury - ACL)",
       "A. Smakaj (Off the Roster)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "L. Jungwirth (Rib Injury)"
+    ],
     "away_absent": [
       "M. Asensio (Knee Injury)",
       "A. Diouf (Off the Roster)",
@@ -95,7 +74,7 @@
     "league": 2,
     "season": 2026
   },
-  "table": "LASK 린츠 21위 6점 (2승0무3패, 득실 +0) / 페네르바흐체 16위 8점 (2승2무1패, 득실 -4)",
+  "table": "LASK 린츠 23위 6점 (2승0무3패, 득실 +0) / 페네르바흐체 17위 8점 (2승2무1패, 득실 -4)",
   "head_to_head": [
     "2026-07-14 LASK 린츠 1-2 페네르바흐체"
   ],
@@ -131,11 +110,12 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
-  "빠진 자료": "없음",
+  "collected_at": "2026-12-09 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ],
   "odds_first": {
     "line": 3.5,
     "home": 2.73,

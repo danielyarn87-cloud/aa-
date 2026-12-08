@@ -11,26 +11,7 @@
   "home_en": "FC Thun",
   "away_en": "Gent",
   "odds": {
-    "line": 2.5,
-    "home": 3.48,
-    "best_home": 3.7,
-    "draw": 3.68,
-    "best_draw": 3.9,
-    "away": 1.95,
-    "best_away": 2.06,
-    "over": 1.7,
-    "best_over": 1.73,
-    "under": 2.1,
-    "best_under": 2.18,
-    "totals": {
-      "2.5": {
-        "over": 1.7,
-        "under": 2.1
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
-    "event_id": "e0d66b08ece6e41c8f1ee2690db3947f",
-    "sport": "soccer_uefa_europa_conference_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -114,11 +95,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 툰 홈 2경기"
   ],

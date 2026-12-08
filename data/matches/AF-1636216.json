@@ -11,30 +11,7 @@
   "home_en": "Ararat-Armenia",
   "away_en": "NEC Nijmegen",
   "odds": {
-    "line": 3.5,
-    "home": 6.57,
-    "best_home": 7.5,
-    "draw": 5.3,
-    "best_draw": 5.75,
-    "away": 1.38,
-    "best_away": 1.43,
-    "over": 1.94,
-    "best_over": 2.04,
-    "under": 1.84,
-    "best_under": 1.89,
-    "totals": {
-      "3.5": {
-        "over": 1.94,
-        "under": 1.84
-      },
-      "2.5": {
-        "over": 1.39,
-        "under": 2.96
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
-    "event_id": "edbdd61fe8779811320eb3fccbaa7c04",
-    "sport": "soccer_uefa_europa_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -128,11 +105,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: NEC 네이메헌 원정 2경기"
   ],
   "odds_first": {

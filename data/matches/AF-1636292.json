@@ -11,33 +11,7 @@
   "home_en": "Lyon",
   "away_en": "Union St. Gilloise",
   "odds": {
-    "line": 2.5,
-    "home": 2.16,
-    "best_home": 2.21,
-    "draw": 3.43,
-    "best_draw": 3.63,
-    "away": 3.17,
-    "best_away": 3.3,
-    "over": 1.8,
-    "best_over": 1.85,
-    "under": 2.01,
-    "best_under": 2.06,
-    "totals": {
-      "2.5": {
-        "over": 1.8,
-        "under": 2.01
-      },
-      "3.5": {
-        "over": 2.93,
-        "under": 1.39
-      },
-      "4.5": {
-        "over": 5.5,
-        "under": 1.13
-      }
-    },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -137,11 +111,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: 리옹 홈 2경기, 위니옹 생질루아즈 원정 2경기"
   ],
   "odds_first": {

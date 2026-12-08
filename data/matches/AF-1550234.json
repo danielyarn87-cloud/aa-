@@ -11,31 +11,12 @@
   "home_en": "Napoli",
   "away_en": "AC Milan",
   "odds": {
-    "line": 2.5,
-    "home": 2.27,
-    "best_home": 2.45,
-    "draw": 3.38,
-    "best_draw": 3.55,
-    "away": 3.05,
-    "best_away": 3.35,
-    "over": 1.81,
-    "best_over": 1.92,
-    "under": 1.97,
-    "best_under": 2.06,
-    "totals": {
-      "2.5": {
-        "over": 1.81,
-        "under": 1.97
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 16곳 북메이커)",
-    "event_id": "39dfae8b536841370e74bd5579c9808b",
-    "sport": "soccer_italy_serie_a"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.688,
-    "away_goals": 1.399
+    "home_goals": 1.7,
+    "away_goals": 1.393
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.486,
-      "xg_against": 1.12,
+      "xg_for": 1.49,
+      "xg_against": 1.118,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -53,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.54,
-      "xg_against": 1.136,
+      "xg_for": 1.538,
+      "xg_against": 1.14,
       "raw_goals_for": 1.6,
       "raw_goals_against": 0.9,
       "played": 7,
@@ -89,17 +70,18 @@
     "2024-10-29 AC 밀란 0-2 나폴리"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Serie A",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-09 UEFA Champions League",
+    "home_days_rest": 4,
     "away_prev": "2026-12-07 Serie A",
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
-  "빠진 자료": "없음",
+  "collected_at": "2026-12-09 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 2.26,

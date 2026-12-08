@@ -11,35 +11,12 @@
   "home_en": "Slovan Bratislava",
   "away_en": "Shakhtar Donetsk",
   "odds": {
-    "line": 2.5,
-    "home": 4.98,
-    "best_home": 5.6,
-    "draw": 4.14,
-    "best_draw": 4.4,
-    "away": 1.63,
-    "best_away": 1.7,
-    "over": 1.6,
-    "best_over": 1.68,
-    "under": 2.32,
-    "best_under": 2.44,
-    "totals": {
-      "2.5": {
-        "over": 1.6,
-        "under": 2.32
-      },
-      "3.5": {
-        "over": 2.49,
-        "under": 1.55
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 11곳 북메이커)",
-    "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-    "sport": "soccer_uefa_champs_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.133,
-    "away_goals": 1.622
+    "home_goals": 2.163,
+    "away_goals": 1.63
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.3,
-      "xg_against": 1.483,
+      "xg_for": 1.311,
+      "xg_against": 1.486,
       "raw_goals_for": 0.8,
       "raw_goals_against": 1.4,
       "played": 5,
@@ -57,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.173,
-      "xg_against": 1.68,
+      "xg_for": 1.178,
+      "xg_against": 1.698,
       "raw_goals_for": 0.5,
       "raw_goals_against": 1.0,
       "played": 2,
@@ -71,13 +48,17 @@
       "M. Kianga (Off the Roster)",
       "M. Kukharevych (Off the Roster)",
       "J. Medvedev (Off the Roster)",
-      "A. Mustafic (Knee Injury)"
+      "A. Mustafic (Knee Injury)",
+      "A. Yirajang (Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "K. Wimmer (Injury)"
+    ],
     "away_absent": [
       "Eguinaldo (Shoulder Injury)",
       "Kaua Elias (Foot Injury)",
       "V. Korniyenko (Off the Roster)",
+      "G. Mendoza (Ankle Injury)",
       "Pedrinho (Muscle Injury)",
       "T. Puzankov (Off the Roster)",
       "M. Shved (Off the Roster)",
@@ -97,7 +78,7 @@
     "league": 2,
     "season": 2026
   },
-  "table": "슬로반 브라티슬라바 36위 0점 (0승0무5패, 득실 -18) / 샤흐타르 도네츠크 26위 4점 (1승1무3패, 득실 -1)",
+  "table": "슬로반 브라티슬라바 36위 0점 (0승0무5패, 득실 -18) / 샤흐타르 도네츠크 27위 4점 (1승1무3패, 득실 -1)",
   "head_to_head": "자료 없음",
   "schedule": {
     "home_prev": "2026-12-05 Super Liga",
@@ -131,11 +112,11 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 06:04 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: 샤흐타르 도네츠크 원정 2경기"
   ],
   "odds_first": {

@@ -11,31 +11,12 @@
   "home_en": "Elche",
   "away_en": "Sevilla",
   "odds": {
-    "line": 2.5,
-    "home": 3.46,
-    "best_home": 3.8,
-    "draw": 3.38,
-    "best_draw": 3.6,
-    "away": 2.1,
-    "best_away": 2.24,
-    "over": 1.97,
-    "best_over": 2.07,
-    "under": 1.82,
-    "best_under": 1.89,
-    "totals": {
-      "2.5": {
-        "over": 1.97,
-        "under": 1.82
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
-    "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
-    "sport": "soccer_spain_la_liga"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.6,
-    "away_goals": 1.413
+    "home_goals": 1.629,
+    "away_goals": 1.411
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.11,
-      "xg_against": 2.104,
+      "xg_for": 1.119,
+      "xg_against": 2.103,
       "raw_goals_for": 0.9,
       "raw_goals_against": 2.4,
       "played": 7,
@@ -53,13 +34,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.824,
-      "xg_against": 1.88,
+      "xg_for": 1.823,
+      "xg_against": 1.889,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.0,
       "played": 7,
       "record": "3승 2무 2패",
-      "form": "WLDDW"
+      "form": "LDDWW"
     }
   },
   "lineup": {
@@ -80,7 +61,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "엘체 19위 11점 (2승5무8패, 득실 -9) / 세비야 5위 22점 (6승4무4패, 득실 +0)",
+  "table": "엘체 19위 11점 (2승5무8패, 득실 -9) / 세비야 5위 25점 (7승4무4패, 득실 +5)",
   "head_to_head": [
     "2026-01-19 엘체 2-2 세비야",
     "2025-09-12 세비야 2-2 엘체",
@@ -91,15 +72,16 @@
   "schedule": {
     "home_prev": "2026-12-06 La Liga",
     "home_days_rest": 5,
-    "away_prev": "2026-12-04 Copa del Rey",
-    "away_days_rest": 8
+    "away_prev": "2026-12-08 La Liga",
+    "away_days_rest": 4
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
-  "빠진 자료": "없음",
+  "collected_at": "2026-12-09 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ],
   "odds_first": {
     "line": 2.5,
     "home": 3.25,
