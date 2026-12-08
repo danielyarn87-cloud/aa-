@@ -1435,7 +1435,7 @@ async function renderMatch(id) {
   if (MEMBER && s.slug) {   // 회원 주소: #m- 로 들어와도 주소창은 진짜 경기 주소로
     const want = '/match/' + encodeURIComponent(s.slug);
     if (!SRC_PATH.test(location.pathname) && location.pathname !== want && decodeURIComponent(location.pathname) !== '/match/' + s.slug) history.replaceState(null, '', want);
-    document.title = `${m.home} vs ${m.away} 분석 · RAISE`;
+    document.title = `${m.home} vs ${m.away} 분석 · RAISE 레이즈풀타임`;
     const c = document.querySelector('link[rel=canonical]'); if (c) c.href = location.origin + want;
   }
   const N = names(m.home, m.away, d.line);
@@ -2754,7 +2754,7 @@ async function loadNotices(force) {
 const kdate = ms => new Date(ms).toLocaleDateString('ko-KR', {year: 'numeric', month: 'long', day: 'numeric'});
 const isNew = ms => Date.now() - ms < 3 * 864e5;
 function setPageMeta(title, path) {
-  document.title = `${title} · RAISE`;
+  document.title = `${title} · RAISE 레이즈풀타임`;
   const c = document.querySelector('link[rel=canonical]'); if (c) c.href = location.origin + path;
 }
 async function renderNotices() {

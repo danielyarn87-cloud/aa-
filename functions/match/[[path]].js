@@ -81,7 +81,7 @@ ${h2h.length ? `<h2>최근 맞대결</h2><ul>${h2h.map((x) => `<li>${esc(x)}</li
     organizer: { "@type": "Organization", name: String(league) } };
 
   const setMeta = (re, val) => { html = html.replace(re, (all, a, _old, b) => a + esc(val) + b); };
-  setMeta(/(<title>)([^<]*)(<\/title>)/, `${title} · RAISE`);
+  setMeta(/(<title>)([^<]*)(<\/title>)/, `${title} · RAISE 레이즈풀타임`);   // 12/8: 한글 이름으로도 찾히게
   setMeta(/(<meta name="description" content=")([^"]*)(">)/, desc);
   setMeta(/(<link rel="canonical" href=")([^"]*)(">)/, canon);
   setMeta(/(<meta property="og:type" content=")([^"]*)(">)/, "article");
