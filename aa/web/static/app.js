@@ -2267,11 +2267,11 @@ const instaCap = it => {
     : k === 'big' ? pickC(v1(['⚡ 이번 라운드 빅매치', '🔥 놓치면 안 될 경기', '⚽ 모두가 기다린 맞대결', '⚡ 이번 주 최고의 맞대결', '🔥 빅매치 승자는?', '⚽ 주목할 경기'], 3), it, 'ih') : pickC(v1(['⚽ 경기 전 미리 보기', '⚽ 이 경기 누가 이길까?', '⚽ 분석가 4명의 선택은?', '⚽ 오늘의 경기 예측', '⚽ 승무패·언더오버 한눈에', '⚽ 토론 끝에 고른 결과는?'], 3), it, 'ih');
   return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}${pickC(IG_END, it, 'ie')}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
 };
-/* 네이버 클립 글 (12/7): 프로필 링크가 없어서 '레이즈풀타임' 검색 안내, 해시태그는 8개까지 */
+/* 네이버 클립 글 (12/7): 프로필 링크가 없어서 '레이즈풀타임' 검색 안내, 해시태그는 5개까지 (12/8 클립 제한) */
 const naverCap = it => {
   const head = instaCap(it).split('\n')[0];
   const k = copyKind(it);
-  const tags = [...new Set([hTag(it.home), hTag(it.away), ...shortTags(it).split(' ')])].filter(t => t !== '#레이즈풀타임' && t !== '#').slice(0, 7).concat('#레이즈풀타임').join(' ');
+  const tags = [...new Set([hTag(it.home), hTag(it.away), ...shortTags(it).split(' ')])].filter(t => t !== '#레이즈풀타임' && t !== '#').slice(0, 4).concat('#레이즈풀타임').join(' ');   // 12/8: 네이버 클립은 해시태그 5개까지
   return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}🔎 전체 분석은 네이버에서 '레이즈풀타임' 검색\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${tags}`;
 };
 /* 쇼츠 추천 순위 (11/28): 유튜브 리서치에서 본 검색 수요 기준. 국가대표 > 한국 선수 팀 > 빅클럽 맞대결·챔스 > K리그 인기 팀.
