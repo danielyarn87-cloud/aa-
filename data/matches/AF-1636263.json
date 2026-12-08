@@ -12,11 +12,11 @@
   "away_en": "Juventus",
   "odds": {
     "line": 3.5,
-    "home": 8.56,
+    "home": 8.7,
     "best_home": 10.0,
-    "draw": 5.89,
+    "draw": 5.98,
     "best_draw": 6.6,
-    "away": 1.29,
+    "away": 1.28,
     "best_away": 1.33,
     "over": 2.04,
     "best_over": 2.14,
@@ -67,16 +67,30 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "D. Biton (Heart Problems)",
+      "Lucas Ventura (Muscle Injury)",
+      "O. Marciano (Injury)",
+      "Y. Stoyanov (Off the Roster)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "J. Cabal (Thigh Injury)",
+      "K. Grabara (Knee Injury - ACL)",
+      "M. Locatelli (Knee Injury)",
+      "A. Milik (Inactive)",
+      "D. Rugani (Off the Roster)",
+      "K. Thuram (Knee Injury)",
+      "K. Yildiz (Foot Injury)",
+      "E. Zhegrova (Off the Roster)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Superbet Arena - Giulesti",
+  "venue": "Giulești",
   "source_ids": {
     "api_football_fixture": 1636263,
     "home_team": 563,
@@ -121,7 +135,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 하포엘 베에르셰바, 유벤투스"
   ],

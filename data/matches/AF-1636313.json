@@ -12,27 +12,27 @@
   "away_en": "Celtic",
   "odds": {
     "line": 2.5,
-    "home": 3.05,
+    "home": 3.0,
     "best_home": 3.18,
-    "draw": 3.59,
-    "best_draw": 3.73,
-    "away": 2.15,
+    "draw": 3.6,
+    "best_draw": 3.75,
+    "away": 2.18,
     "best_away": 2.23,
-    "over": 1.57,
+    "over": 1.58,
     "best_over": 1.62,
-    "under": 2.32,
-    "best_under": 2.4,
+    "under": 2.34,
+    "best_under": 2.38,
     "totals": {
       "2.5": {
-        "over": 1.57,
-        "under": 2.32
+        "over": 1.58,
+        "under": 2.34
       },
       "3.5": {
-        "over": 2.41,
-        "under": 1.57
+        "over": 2.44,
+        "under": 1.56
       },
       "4.5": {
-        "over": 4.11,
+        "over": 4.18,
         "under": 1.21
       }
     },
@@ -70,13 +70,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "L. Brouwers (Inactive)",
+      "A. Christou (Inactive)",
+      "F. Kitsos (Inactive)",
+      "L. Satka (Inactive)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "M. Baur (Ankle Injury)",
+      "L. Emenalo (Off the Roster)",
+      "A. Johnston (Leg Injury)",
+      "S. Mheuka (Off the Roster)",
+      "C. Osmand (Hamstring Injury)",
+      "J. van den Berg (Off the Roster)"
+    ],
+    "away_doubtful": [
+      "K. Hogh (Head Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "GSP Stadium",
@@ -124,7 +138,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 셀틱"
   ],

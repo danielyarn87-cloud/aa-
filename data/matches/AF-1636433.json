@@ -12,12 +12,12 @@
   "away_en": "Universitatea Craiova",
   "odds": {
     "line": 2.5,
-    "home": 2.99,
+    "home": 3.03,
     "best_home": 3.17,
-    "draw": 3.16,
-    "best_draw": 3.4,
-    "away": 2.38,
-    "best_away": 2.48,
+    "draw": 3.17,
+    "best_draw": 3.3,
+    "away": 2.36,
+    "best_away": 2.45,
     "over": 2.08,
     "best_over": 2.12,
     "under": 1.72,
@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Almaty Central Stadium",
+  "venue": "Almaty Ortalyk Stadion",
   "source_ids": {
     "api_football_fixture": 1636433,
     "home_team": 664,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "이번 대회 기록 3경기 미만: 카이라트, 우니베르시타테아 크라이오바"

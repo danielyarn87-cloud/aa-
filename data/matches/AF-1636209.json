@@ -14,18 +14,18 @@
     "line": 2.5,
     "home": 1.76,
     "best_home": 1.83,
-    "draw": 3.72,
+    "draw": 3.73,
     "best_draw": 3.95,
-    "away": 4.42,
-    "best_away": 4.9,
+    "away": 4.43,
+    "best_away": 4.8,
     "over": 1.85,
-    "best_over": 2.0,
-    "under": 1.93,
+    "best_over": 1.97,
+    "under": 1.92,
     "best_under": 1.99,
     "totals": {
       "2.5": {
         "over": 1.85,
-        "under": 1.93
+        "under": 1.92
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
@@ -63,16 +63,37 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "W. Bondo (Off the Roster)",
+      "S. Chukwueze (Hip Injury)",
+      "M. Gabbia (Thigh Injury)",
+      "M. Gila (Knee Injury)",
+      "R. Loftus-Cheek (Thigh Injury)",
+      "N. Perera (Suspended)",
+      "A. Rabiot (Thigh Injury)",
+      "A. Saelemaekers (Ankle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "O. Alderete (Illness)",
+      "J. Angulo (Off the Roster)",
+      "D. Ballard (Muscle Injury)",
+      "B. Brobbey (Muscle Injury)",
+      "A. Browne (Off the Roster)",
+      "H. Diarra (Muscle Injury)",
+      "M. Ellborg (Off the Roster)",
+      "E. Le Fee (Muscle Injury)",
+      "R. Mundle (Knee Injury)",
+      "J. Ta Bi (Off the Roster)",
+      "G. Xhaka (Calf Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "San Siro/Giuseppe Meazza",
   "source_ids": {
     "api_football_fixture": 1636209,
     "home_team": 489,
@@ -117,7 +138,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: AC 밀란, 선덜랜드"
   ],

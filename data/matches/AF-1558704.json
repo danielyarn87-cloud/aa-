@@ -12,9 +12,9 @@
   "away_en": "Union St. Gilloise",
   "odds": {
     "line": 2.5,
-    "home": 6.76,
+    "home": 6.81,
     "best_home": 7.39,
-    "draw": 4.58,
+    "draw": 4.59,
     "best_draw": 4.82,
     "away": 1.39,
     "best_away": 1.44,
@@ -32,11 +32,11 @@
         "under": 1.51
       },
       "4.5": {
-        "over": 4.49,
+        "over": 4.5,
         "under": 1.18
       }
     },
-    "source": "API-Football 평균 배당 (승무패 8곳, 언더/오버 5곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 6곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:05 KST",
+  "collected_at": "2026-12-08 13:32 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

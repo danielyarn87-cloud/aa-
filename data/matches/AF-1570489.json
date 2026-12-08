@@ -12,20 +12,20 @@
   "away_en": "Barcelona",
   "odds": {
     "line": 3.5,
-    "home": 13.51,
-    "best_home": 16.0,
-    "draw": 8.71,
-    "best_draw": 11.0,
-    "away": 1.15,
+    "home": 14.15,
+    "best_home": 17.5,
+    "draw": 8.87,
+    "best_draw": 12.0,
+    "away": 1.14,
     "best_away": 1.2,
-    "over": 1.65,
+    "over": 1.63,
     "best_over": 1.72,
-    "under": 2.21,
+    "under": 2.26,
     "best_under": 2.31,
     "totals": {
       "3.5": {
-        "over": 1.65,
-        "under": 2.21
+        "over": 1.63,
+        "under": 2.26
       },
       "4.5": {
         "over": 2.34,
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 4.5,

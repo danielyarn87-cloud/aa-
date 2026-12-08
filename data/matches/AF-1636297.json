@@ -12,16 +12,16 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 2.5,
-    "home": 2.38,
+    "home": 2.36,
     "best_home": 2.48,
-    "draw": 3.35,
-    "best_draw": 3.55,
-    "away": 2.91,
-    "best_away": 3.1,
+    "draw": 3.37,
+    "best_draw": 3.5,
+    "away": 2.96,
+    "best_away": 3.15,
     "over": 1.93,
-    "best_over": 2.04,
+    "best_over": 2.02,
     "under": 1.85,
-    "best_under": 1.92,
+    "best_under": 1.91,
     "totals": {
       "2.5": {
         "over": 1.93,
@@ -63,16 +63,24 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "D. Cornelius (Hip Injury)",
+      "Emerson (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "A. Nunez (Surgery)",
+      "M. Roman (Knee Injury)"
+    ],
+    "away_doubtful": [
+      "I. Aspas (Muscle Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Orange Vélodrome",
   "source_ids": {
     "api_football_fixture": 1636297,
     "home_team": 81,
@@ -117,7 +125,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 마르세유, 셀타 비고"
   ],

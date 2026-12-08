@@ -13,13 +13,13 @@
   "odds": {
     "line": 3.5,
     "home": 1.19,
-    "best_home": 1.24,
+    "best_home": 1.23,
     "draw": 7.26,
-    "best_draw": 8.2,
-    "away": 11.93,
+    "best_draw": 8.0,
+    "away": 11.98,
     "best_away": 14.0,
     "over": 1.88,
-    "best_over": 1.99,
+    "best_over": 2.0,
     "under": 1.89,
     "best_under": 1.94,
     "totals": {
@@ -67,13 +67,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Aarons (Off the Roster)",
+      "J. Araujo (Thigh Injury)",
+      "B. Diakite (Red Card)",
+      "F. Forster (Off the Roster)",
+      "B. Gannon-Doak (Off the Roster)",
+      "D. Jebbison (Off the Roster)",
+      "V. Milosavljevic (Off the Roster)",
+      "J. Sanchez (Ankle Injury)",
+      "A. Toth (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "V. Jemelka (Knee Injury)",
+      "M. Tvrdon (Off the Roster)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Vitality Stadium",
@@ -121,7 +134,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 본머스"
   ],

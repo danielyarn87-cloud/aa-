@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 1.19,
     "best_home": 1.24,
-    "draw": 6.95,
+    "draw": 7.02,
     "best_draw": 8.0,
-    "away": 13.97,
-    "best_away": 20.0,
+    "away": 14.07,
+    "best_away": 19.0,
     "over": 1.77,
     "best_over": 1.84,
     "under": 2.0,
@@ -28,8 +28,8 @@
         "under": 2.0
       },
       "2.5": {
-        "over": 1.31,
-        "under": 3.38
+        "over": 1.29,
+        "under": 3.48
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
@@ -67,16 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Barrenetxea (Hamstring Injury)",
+      "Y. Herrera (Foot Injury)",
+      "J. Martin (Red Card)",
+      "A. Odriozola (Knee Injury - ACL)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "N. Jatta (Inactive)"
+    ],
+    "away_doubtful": [
+      "A. Baradji (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Anoeta",
+  "venue": "Anoeta Stadium",
   "source_ids": {
     "api_football_fixture": 1636322,
     "home_team": 548,
@@ -121,7 +130,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 레알 소시에다드, 토렌스"
   ],

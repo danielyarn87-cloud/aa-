@@ -12,12 +12,12 @@
   "away_en": "Inter",
   "odds": {
     "line": 3.5,
-    "home": 2.5,
+    "home": 2.49,
     "best_home": 2.65,
-    "draw": 3.74,
-    "best_draw": 4.0,
-    "away": 2.56,
-    "best_away": 2.72,
+    "draw": 3.77,
+    "best_draw": 4.1,
+    "away": 2.57,
+    "best_away": 2.68,
     "over": 2.03,
     "best_over": 2.08,
     "under": 1.77,
@@ -28,11 +28,11 @@
         "under": 1.77
       },
       "2.5": {
-        "over": 1.42,
-        "under": 2.91
+        "over": 1.44,
+        "under": 2.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
     "event_id": "035ff956c73ea2a9700fef5aaa880268",
     "sport": "soccer_uefa_champs_league"
   },
@@ -68,7 +68,6 @@
   },
   "lineup": {
     "home_absent": [
-      "W. Anton (Injury)",
       "E. Can (Knee Injury)",
       "S. Inacio (Knee Injury)",
       "K. Karetsas (Ankle Injury)",
@@ -78,9 +77,11 @@
       "D. Svensson (Hip Injury)"
     ],
     "home_doubtful": [
+      "W. Anton (Illness)",
       "J. Ryerson (Illness)"
     ],
     "away_absent": [
+      "C. Augusto (Calf Injury)",
       "A. Bastoni (Muscle Injury)",
       "H. Calhanoglu (Muscle Injury)"
     ],
@@ -139,7 +140,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 도르트문트, 인터 밀란"
   ],

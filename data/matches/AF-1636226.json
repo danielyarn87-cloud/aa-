@@ -12,20 +12,20 @@
   "away_en": "Beşiktaş",
   "odds": {
     "line": 3.5,
-    "home": 1.55,
-    "best_home": 1.61,
-    "draw": 4.53,
-    "best_draw": 4.8,
-    "away": 5.01,
+    "home": 1.54,
+    "best_home": 1.58,
+    "draw": 4.58,
+    "best_draw": 4.9,
+    "away": 5.12,
     "best_away": 5.5,
-    "over": 2.01,
+    "over": 2.0,
     "best_over": 2.12,
-    "under": 1.76,
-    "best_under": 1.8,
+    "under": 1.77,
+    "best_under": 1.82,
     "totals": {
       "3.5": {
-        "over": 2.01,
-        "under": 1.76
+        "over": 2.0,
+        "under": 1.77
       },
       "2.5": {
         "over": 1.42,
@@ -67,13 +67,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "R. Andrich (Calf Injury)",
+      "V. Boniface (Off the Roster)",
+      "K. Eichhorn (Illness)",
+      "T. Oermann (Off the Roster)",
+      "M. Terrier (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "C. Keles (Off the Roster)",
+      "M. Rashica (Off the Roster)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "BayArena",
@@ -123,7 +132,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 레버쿠젠"
   ],

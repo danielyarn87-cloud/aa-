@@ -12,28 +12,28 @@
   "away_en": "Ferencvarosi TC",
   "odds": {
     "line": 2.5,
-    "home": 2.66,
-    "best_home": 2.73,
-    "draw": 3.41,
-    "best_draw": 3.56,
-    "away": 2.5,
-    "best_away": 2.63,
-    "over": 1.73,
-    "best_over": 1.81,
-    "under": 2.09,
-    "best_under": 2.14,
+    "home": 2.72,
+    "best_home": 2.83,
+    "draw": 3.43,
+    "best_draw": 3.57,
+    "away": 2.44,
+    "best_away": 2.52,
+    "over": 1.72,
+    "best_over": 1.76,
+    "under": 2.12,
+    "best_under": 2.16,
     "totals": {
       "2.5": {
-        "over": 1.73,
-        "under": 2.09
+        "over": 1.72,
+        "under": 2.12
       },
       "3.5": {
-        "over": 2.78,
-        "under": 1.42
+        "over": 2.73,
+        "under": 1.43
       },
       "4.5": {
-        "over": 4.98,
-        "under": 1.15
+        "over": 4.85,
+        "under": 1.16
       }
     },
     "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
@@ -70,16 +70,32 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "A. Douglas (Ankle Injury)",
+      "A. Gholizadeh (Knee Injury - ACL)",
+      "F. Jagiello (Inactive)",
+      "W. Monka (Knee Injury - ACL)",
+      "J. Moutinho (Broken Leg)",
+      "P. Rodriguez (Inactive)"
+    ],
+    "home_doubtful": [
+      "M. Ishak (Muscle Injury)"
+    ],
+    "away_absent": [
+      "E. Botka (Inactive)",
+      "B. Nagy (Off the Roster)",
+      "B. Otvos (Knee Injury)",
+      "I. Pappoe (Off the Roster)",
+      "G. Szecsi (Off the Roster)",
+      "B. Yusuf (Red Card)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadion Poznan",
+  "venue": "Stadion Miejski",
   "source_ids": {
     "api_football_fixture": 1636281,
     "home_team": 347,
@@ -124,7 +140,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

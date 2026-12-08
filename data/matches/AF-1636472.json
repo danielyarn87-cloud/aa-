@@ -12,10 +12,10 @@
   "away_en": "Gent",
   "odds": {
     "line": 2.5,
-    "home": 3.54,
-    "best_home": 3.8,
-    "draw": 3.66,
-    "best_draw": 3.86,
+    "home": 3.48,
+    "best_home": 3.7,
+    "draw": 3.68,
+    "best_draw": 3.9,
     "away": 1.95,
     "best_away": 2.06,
     "over": 1.7,
@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stockhorn Arena",
+  "venue": "Visana Stadion",
   "source_ids": {
     "api_football_fixture": 1636472,
     "home_team": 1012,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "이번 대회 기록 3경기 미만: 툰"

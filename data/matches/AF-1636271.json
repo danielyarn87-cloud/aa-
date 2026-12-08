@@ -12,20 +12,20 @@
   "away_en": "Crystal Palace",
   "odds": {
     "line": 3.5,
-    "home": 4.44,
+    "home": 4.61,
     "best_home": 5.1,
-    "draw": 4.14,
+    "draw": 4.18,
     "best_draw": 4.4,
-    "away": 1.67,
-    "best_away": 1.75,
+    "away": 1.65,
+    "best_away": 1.71,
     "over": 2.3,
-    "best_over": 2.44,
+    "best_over": 2.42,
     "under": 1.58,
-    "best_under": 1.61,
+    "best_under": 1.62,
     "totals": {
       "2.5": {
-        "over": 1.54,
-        "under": 2.44
+        "over": 1.56,
+        "under": 2.46
       },
       "3.5": {
         "over": 2.3,
@@ -67,16 +67,34 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "D. Drachal (Off the Roster)",
+      "C. Polak (Off the Roster)",
+      "D. Rallis (Off the Roster)",
+      "Z. Zalewski (Off the Roster)"
+    ],
+    "home_doubtful": [
+      "Y. Sylla (Inactive)"
+    ],
+    "away_absent": [
+      "C. Doucoure (Off the Roster)",
+      "Z. Gozo (Off the Roster)",
+      "E. Guessand (Off the Roster)",
+      "J. Lerma (Off the Roster)",
+      "Y. Pino (Yellow Cards)",
+      "C. Riad (Knee Injury - ACL)",
+      "I. Sarr (Groin Injury)",
+      "T. Tomiyasu (Calf Injury)"
+    ],
+    "away_doubtful": [
+      "T. Mitchell (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Chorten Arena",
+  "venue": "Stadion Miejski w Białymstoku",
   "source_ids": {
     "api_football_fixture": 1636271,
     "home_team": 336,
@@ -121,7 +139,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 크리스털 팰리스"
   ],

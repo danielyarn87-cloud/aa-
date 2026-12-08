@@ -12,9 +12,9 @@
   "away_en": "Standard Liege",
   "odds": {
     "line": 2.5,
-    "home": 2.45,
+    "home": 2.37,
     "best_home": 2.6,
-    "draw": 3.37,
+    "draw": 3.23,
     "best_draw": 3.61,
     "away": 2.57,
     "best_away": 2.8,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:05 KST",
+  "collected_at": "2026-12-08 13:32 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

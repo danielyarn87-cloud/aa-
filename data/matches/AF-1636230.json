@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.12,
     "best_home": 1.15,
-    "draw": 9.24,
+    "draw": 9.31,
     "best_draw": 11.0,
-    "away": 16.8,
+    "away": 17.07,
     "best_away": 23.0,
     "over": 1.65,
     "best_over": 1.71,
@@ -67,16 +67,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "L. Barreiro (Thigh Injury)",
+      "E. Barrenechea (Knee Injury)",
+      "J. Duran (Leg Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "I. Apostolakis (Inactive)",
+      "A. Chatzigiovanis (Off the Roster)",
+      "L. Dickmann (Injury)",
+      "B. Gonzalez (Inactive)",
+      "K. Kodro (Injury)",
+      "N. Marinakis (Off the Roster)",
+      "A. Poungouras (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estádio da Luz",
   "source_ids": {
     "api_football_fixture": 1636230,
     "home_team": 211,
@@ -121,7 +133,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

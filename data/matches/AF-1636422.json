@@ -12,31 +12,31 @@
   "away_en": "Borac Banja Luka",
   "odds": {
     "line": 3.5,
-    "home": 1.61,
-    "best_home": 1.67,
-    "draw": 4.06,
-    "best_draw": 4.31,
-    "away": 4.84,
-    "best_away": 5.16,
-    "over": 2.31,
-    "best_over": 2.38,
-    "under": 1.59,
-    "best_under": 1.62,
+    "home": 1.46,
+    "best_home": 1.54,
+    "draw": 4.51,
+    "best_draw": 4.78,
+    "away": 6.05,
+    "best_away": 7.0,
+    "over": 2.2,
+    "best_over": 2.3,
+    "under": 1.65,
+    "best_under": 1.69,
     "totals": {
       "2.5": {
-        "over": 1.54,
-        "under": 2.4
+        "over": 1.48,
+        "under": 2.54
       },
       "3.5": {
-        "over": 2.31,
-        "under": 1.59
+        "over": 2.2,
+        "under": 1.65
       },
       "4.5": {
-        "over": 3.88,
-        "under": 1.23
+        "over": 3.63,
+        "under": 1.26
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 6곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

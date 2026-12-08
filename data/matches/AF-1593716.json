@@ -13,8 +13,8 @@
   "odds": {
     "line": 2.5,
     "home": 2.36,
-    "best_home": 2.55,
-    "draw": 3.33,
+    "best_home": 2.52,
+    "draw": 3.32,
     "best_draw": 3.52,
     "away": 2.77,
     "best_away": 2.95,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:05 KST",
+  "collected_at": "2026-12-08 13:32 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 시드니 FC"
   ],

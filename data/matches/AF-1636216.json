@@ -12,14 +12,14 @@
   "away_en": "NEC Nijmegen",
   "odds": {
     "line": 3.5,
-    "home": 6.52,
+    "home": 6.57,
     "best_home": 7.5,
-    "draw": 5.34,
+    "draw": 5.3,
     "best_draw": 5.75,
     "away": 1.38,
-    "best_away": 1.44,
+    "best_away": 1.43,
     "over": 1.94,
-    "best_over": 2.06,
+    "best_over": 2.04,
     "under": 1.84,
     "best_under": 1.89,
     "totals": {
@@ -67,13 +67,23 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "P. Ayongo (Off the Roster)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "M. Bakker (Off the Roster)",
+      "I. Hansen-Aaroen (Off the Roster)",
+      "B. Nuytinck (Ankle Injury)",
+      "P. Sandler (Injury)",
+      "P. Schuurs (Hamstring Injury)",
+      "T. Storm (Injury)",
+      "A. Tahaui (Off the Roster)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Vazgen Sargsyan Republican Stadium",
@@ -121,7 +131,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: NEC 네이메헌"
   ],

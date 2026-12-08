@@ -12,27 +12,27 @@
   "away_en": "Ajax",
   "odds": {
     "line": 3.5,
-    "home": 3.28,
-    "best_home": 3.46,
-    "draw": 3.69,
-    "best_draw": 3.85,
-    "away": 2.01,
-    "best_away": 2.1,
+    "home": 3.36,
+    "best_home": 3.58,
+    "draw": 3.67,
+    "best_draw": 3.84,
+    "away": 1.98,
+    "best_away": 2.05,
     "over": 2.34,
     "best_over": 2.42,
     "under": 1.58,
     "best_under": 1.64,
     "totals": {
       "2.5": {
-        "over": 1.54,
-        "under": 2.39
+        "over": 1.53,
+        "under": 2.41
       },
       "3.5": {
         "over": 2.34,
         "under": 1.58
       },
       "4.5": {
-        "over": 3.96,
+        "over": 3.95,
         "under": 1.22
       }
     },
@@ -79,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Daio Wasabi Stayen",
+  "venue": "Stayen",
   "source_ids": {
     "api_football_fixture": 1636470,
     "home_team": 735,
@@ -126,7 +126,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "이번 대회 기록 3경기 미만: 신트트라위던"

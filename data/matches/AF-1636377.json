@@ -12,12 +12,12 @@
   "away_en": "Twente",
   "odds": {
     "line": 2.5,
-    "home": 4.05,
-    "best_home": 4.4,
-    "draw": 3.7,
-    "best_draw": 4.0,
-    "away": 1.81,
-    "best_away": 1.9,
+    "home": 4.11,
+    "best_home": 4.5,
+    "draw": 3.75,
+    "best_draw": 4.1,
+    "away": 1.8,
+    "best_away": 1.85,
     "over": 1.62,
     "best_over": 1.68,
     "under": 2.23,
@@ -76,7 +76,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Cepheus Park",
+  "venue": "Vejlby Stadion",
   "source_ids": {
     "api_football_fixture": 1636377,
     "home_team": 406,
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "이번 대회 기록 3경기 미만: 오르후스"

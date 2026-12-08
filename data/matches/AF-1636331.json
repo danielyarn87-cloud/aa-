@@ -14,25 +14,25 @@
     "line": 3.5,
     "home": 1.96,
     "best_home": 2.0,
-    "draw": 3.76,
-    "best_draw": 3.99,
-    "away": 3.42,
-    "best_away": 3.7,
+    "draw": 3.81,
+    "best_draw": 4.0,
+    "away": 3.39,
+    "best_away": 3.6,
     "over": 2.32,
-    "best_over": 2.37,
+    "best_over": 2.4,
     "under": 1.61,
     "best_under": 1.64,
     "totals": {
       "2.5": {
         "over": 1.53,
-        "under": 2.42
+        "under": 2.44
       },
       "3.5": {
         "over": 2.32,
         "under": 1.61
       },
       "4.5": {
-        "over": 3.9,
+        "over": 3.91,
         "under": 1.24
       }
     },
@@ -70,13 +70,31 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "K. Boma (Calf Injury)",
+      "A. Chase (Off the Roster)",
+      "S. Kitano (Ankle Injury)",
+      "J. Lindstrom (Thigh Injury)",
+      "F. Matijasevic (Off the Roster)",
+      "J. Mellberg (Muscle Injury)",
+      "J. Moser (Off the Roster)",
+      "J. Omoregie (Achilles Tendon Injury)",
+      "D. Schmid (Knee Injury)",
+      "H. Tabakovic (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "E. Cobbaut (Off the Roster)",
+      "O. Penxa (Knee Injury)",
+      "H. Sochurek (Surgery)",
+      "E. Uchenna (Groin Injury)"
+    ],
+    "away_doubtful": [
+      "V. Vitalyos (Concussion)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Red Bull Arena",
@@ -129,7 +147,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 스파르타 프라하"
   ],

@@ -12,20 +12,20 @@
   "away_en": "Inter Club d'Escaldes",
   "odds": {
     "line": 2.5,
-    "home": 1.18,
+    "home": 1.17,
     "best_home": 1.19,
-    "draw": 6.89,
+    "draw": 6.98,
     "best_draw": 8.0,
-    "away": 14.84,
+    "away": 15.38,
     "best_away": 20.0,
     "over": 1.63,
     "best_over": 1.69,
-    "under": 2.24,
+    "under": 2.23,
     "best_under": 2.3,
     "totals": {
       "2.5": {
         "over": 1.63,
-        "under": 2.24
+        "under": 2.23
       }
     },
     "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Coliseum",
+  "venue": "Coliseum Alfonso Pérez",
   "source_ids": {
     "api_football_fixture": 1636417,
     "home_team": 546,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

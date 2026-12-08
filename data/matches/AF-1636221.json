@@ -14,12 +14,12 @@
     "line": 3.5,
     "home": 1.39,
     "best_home": 1.43,
-    "draw": 4.96,
+    "draw": 4.98,
     "best_draw": 5.6,
-    "away": 6.95,
-    "best_away": 8.2,
+    "away": 6.97,
+    "best_away": 8.0,
     "over": 2.15,
-    "best_over": 2.28,
+    "best_over": 2.26,
     "under": 1.68,
     "best_under": 1.71,
     "totals": {
@@ -67,16 +67,31 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "J. Hornkamp (Injury)",
+      "S. Resink (Knee Injury - ACL)",
+      "L. Schouten (Injury)",
+      "K. Smit (Groin Injury)",
+      "Weslley Patati (Injury)"
+    ],
+    "home_doubtful": [
+      "A. Oufkir (Injury)"
+    ],
+    "away_absent": [
+      "N. Geyrhofer (Off the Roster)",
+      "L. Grgic (Knee Injury - ACL)",
+      "D. Khudyakov (Leg Injury)",
+      "S. Wlodarczyk (Off the Roster)"
+    ],
+    "away_doubtful": [
+      "A. Malic (Inactive)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "AFAS Stadion",
+  "venue": "AFAS Stadion（Alkmaar）",
   "source_ids": {
     "api_football_fixture": 1636221,
     "home_team": 201,
@@ -121,7 +136,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: AZ 알크마르, 슈투름 그라츠"
   ],

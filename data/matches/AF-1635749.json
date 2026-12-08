@@ -11,28 +11,28 @@
   "home_en": "Villarreal",
   "away_en": "Sabah FA",
   "odds": {
-    "line": 4.5,
+    "line": 3.5,
     "home": 1.17,
     "best_home": 1.2,
-    "draw": 8.11,
-    "best_draw": 9.0,
-    "away": 13.64,
+    "draw": 8.07,
+    "best_draw": 8.75,
+    "away": 13.46,
     "best_away": 15.0,
-    "over": 2.3,
-    "best_over": 2.38,
-    "under": 1.59,
-    "best_under": 1.62,
+    "over": 1.61,
+    "best_over": 1.67,
+    "under": 2.32,
+    "best_under": 2.4,
     "totals": {
       "2.5": {
         "over": 1.23,
-        "under": 3.97
+        "under": 3.94
       },
       "3.5": {
         "over": 1.61,
-        "under": 2.33
+        "under": 2.32
       },
       "4.5": {
-        "over": 2.3,
+        "over": 2.31,
         "under": 1.59
       }
     },
@@ -71,9 +71,7 @@
   },
   "lineup": {
     "home_absent": [
-      "I. Akhomach (Muscle Injury)",
       "A. Diatta (Muscle Injury)",
-      "J. Foyth (Muscle Injury)",
       "N. Saliba (Ankle Injury)",
       "R. Veiga (Knee Injury)"
     ],
@@ -132,7 +130,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 비야레알"
   ],

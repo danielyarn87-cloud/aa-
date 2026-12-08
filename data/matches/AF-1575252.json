@@ -12,12 +12,12 @@
   "away_en": "SC Freiburg",
   "odds": {
     "line": 2.5,
-    "home": 2.41,
-    "best_home": 2.58,
+    "home": 2.4,
+    "best_home": 2.55,
     "draw": 3.54,
     "best_draw": 3.77,
     "away": 2.74,
-    "best_away": 2.98,
+    "best_away": 2.96,
     "over": 1.68,
     "best_over": 1.78,
     "under": 2.16,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

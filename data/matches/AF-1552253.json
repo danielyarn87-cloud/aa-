@@ -12,11 +12,11 @@
   "away_en": "NEC Nijmegen",
   "odds": {
     "line": 3.5,
-    "home": 1.56,
+    "home": 1.54,
     "best_home": 1.64,
-    "draw": 4.42,
+    "draw": 4.22,
     "best_draw": 4.9,
-    "away": 4.63,
+    "away": 4.45,
     "best_away": 5.6,
     "over": 1.87,
     "best_over": 1.95,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:05 KST",
+  "collected_at": "2026-12-08 13:32 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

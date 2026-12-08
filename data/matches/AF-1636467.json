@@ -12,12 +12,12 @@
   "away_en": "Atalanta",
   "odds": {
     "line": 3.5,
-    "home": 4.93,
-    "best_home": 5.2,
-    "draw": 4.23,
+    "home": 4.96,
+    "best_home": 5.25,
+    "draw": 4.26,
     "best_draw": 4.5,
     "away": 1.59,
-    "best_away": 1.65,
+    "best_away": 1.64,
     "over": 2.28,
     "best_over": 2.36,
     "under": 1.59,
@@ -76,7 +76,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Skonto stadions",
+  "venue": "Skonto",
   "source_ids": {
     "api_football_fixture": 1636467,
     "home_team": 10124,
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

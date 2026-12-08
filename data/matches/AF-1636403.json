@@ -14,17 +14,17 @@
     "line": 2.5,
     "home": 1.8,
     "best_home": 1.87,
-    "draw": 3.56,
+    "draw": 3.57,
     "best_draw": 3.75,
-    "away": 4.16,
-    "best_away": 4.56,
-    "over": 1.76,
-    "best_over": 1.82,
+    "away": 4.2,
+    "best_away": 4.58,
+    "over": 1.77,
+    "best_over": 1.8,
     "under": 2.02,
     "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.76,
+        "over": 1.77,
         "under": 2.02
       },
       "3.5": {
@@ -32,11 +32,11 @@
         "under": 1.4
       },
       "4.5": {
-        "over": 5.06,
+        "over": 5.05,
         "under": 1.14
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -79,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Demrozi Stadium",
+  "venue": "Egnatia Stadium",
   "source_ids": {
     "api_football_fixture": 1636403,
     "home_team": 3327,
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:04 KST",
+  "collected_at": "2026-12-08 13:31 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "이번 대회 기록 3경기 미만: 에그나티아, 카우노 잘기리스"

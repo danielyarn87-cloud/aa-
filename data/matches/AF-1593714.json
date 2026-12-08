@@ -12,11 +12,11 @@
   "away_en": "Macarthur",
   "odds": {
     "line": 3.5,
-    "home": 2.31,
-    "best_home": 2.5,
-    "draw": 3.68,
+    "home": 2.3,
+    "best_home": 2.45,
+    "draw": 3.66,
     "best_draw": 3.92,
-    "away": 2.61,
+    "away": 2.62,
     "best_away": 2.8,
     "over": 2.13,
     "best_over": 2.27,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:05 KST",
+  "collected_at": "2026-12-08 13:32 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 애들레이드 유나이티드, 맥아서 FC"
   ],

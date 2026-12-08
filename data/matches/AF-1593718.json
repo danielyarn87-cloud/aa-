@@ -12,11 +12,11 @@
   "away_en": "Newcastle Jets",
   "odds": {
     "line": 3.5,
-    "home": 1.9,
-    "best_home": 2.02,
-    "draw": 3.85,
-    "best_draw": 4.22,
-    "away": 3.33,
+    "home": 1.91,
+    "best_home": 2.01,
+    "draw": 3.82,
+    "best_draw": 4.06,
+    "away": 3.27,
     "best_away": 3.55,
     "over": 2.06,
     "best_over": 2.17,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-08 06:05 KST",
+  "collected_at": "2026-12-08 13:32 KST",
   "빠진 자료": [
     "이번 대회 기록 3경기 미만: 멜버른 빅토리, 뉴캐슬 제츠"
   ],
