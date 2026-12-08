@@ -2241,7 +2241,16 @@ const D_LEAD = {
   ],
 };
 v1(D_LEAD.kr, 3); v1(D_LEAD.big, 3); v1(D_LEAD.normal, 4);
-const shortTitle = it => newCopy(it) ? pickC(T_POOL[copyKind(it)], it, 't')(it) : shortTitleOld(it);
+/* 12/9: 유튜브 유입 검색어(축구분석, K리그 분석, 국내축구분석, 미국축구분석)에 맞춘 리그별 검색어. '승무패'는 토토 상품명이라 넣지 않음 */
+const SEARCH_KW = it => { const lg = String(it.league || '');
+  return /^K리그/.test(lg) ? ['K리그 분석', '국내축구분석'] : /^MLS/.test(lg) ? ['미국축구분석', 'MLS 분석'] : []; };
+const shortTitleBase = it => newCopy(it) ? pickC(T_POOL[copyKind(it)], it, 't')(it) : shortTitleOld(it);
+const shortTitle = it => {
+  const t = shortTitleBase(it), kw = SEARCH_KW(it)[0];
+  if (!kw || t.includes(kw)) return t;
+  const add = t.replace(/\s*#shorts\s*$/, '') + ` | ${kw} #shorts`;
+  return add.length <= 100 ? add : t;   // 유튜브 제목 100자 제한
+};
 /* 경기 분석 페이지 주소 (tools/export_static.py match_slug 와 같은 규칙, 한글은 %인코딩 → 설명란에서 끊기지 않게) */
 const shortUrl = it => 'https://raise-fulltime.com/yt/' + encodeURIComponent(`${it.home}-vs-${it.away}-${(it.kickoff || '').slice(0, 10)}`.replace(/[^0-9A-Za-z가-힣]+/g, '-').replace(/^-+|-+$/g, ''));
 const DOMESTIC = /K리그|J1|J2|A리그|AFC/;
@@ -2251,6 +2260,7 @@ const shortTags = it => {
   const lg = String(it.league || '');
   const base = [...k.map(x => hTag(x.name)), ...k.map(x => hTag(KR_TEAM_TAG[x.team])), hTag(lg), DOMESTIC.test(lg) ? '#국내축구' : '#해외축구', '#축구', '#승부예측', '#축구분석'];
   if (k.length) base.push('#코리안리거');
+  base.push(...SEARCH_KW(it).map(hTag));   // 12/9: #K리그분석 #국내축구분석 / #미국축구분석 #MLS분석
   base.push('#레이즈풀타임');   /* 유튜브에서 한글 '레이즈풀타임'으로도 찾히게 (11/29) */
   return [...new Set(base)].join(' ');
 };
@@ -2265,7 +2275,7 @@ const tags5 = it => {
 const ytTagList = it => {
   const k = krOf(it);
   const lg = String(it.league || '');
-  return [...new Set([...k.map(x => x.name), ...k.map(x => x.name + ' 경기'), ...k.map(x => x.team), it.home, it.away, `${it.home} ${it.away}`, lg, DOMESTIC.test(lg) ? '국내축구' : '해외축구', '축구 예측', '승부 예측', 'RAISE', '레이즈풀타임', '레이즈 풀타임'].filter(Boolean))].join(', ');
+  return [...new Set([...k.map(x => x.name), ...k.map(x => x.name + ' 경기'), ...k.map(x => x.team), it.home, it.away, `${it.home} ${it.away}`, lg, DOMESTIC.test(lg) ? '국내축구' : '해외축구', '축구분석', '축구 분석', ...SEARCH_KW(it), '축구 예측', '승부 예측', 'RAISE', '레이즈풀타임', '레이즈 풀타임'].filter(Boolean))].join(', ');
 };
 const shortDescOld = it => `${krNames(it).length ? '🇰🇷 ' + krOf(it).map(k => `${k.name}(${k.team})`).join(' · ') + '\n' : ''}${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`;
 const instaCapOld = it => `${krNames(it).length ? '🇰🇷 ' + krNames(it).join('·') + ' 소속팀 경기\n' : ''}${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n🔗 분석 전체는 프로필 링크에서\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${tags5(it)}`;
