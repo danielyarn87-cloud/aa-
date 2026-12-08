@@ -1060,6 +1060,9 @@ const KR_TEAM_TAG = {'아틀레티코 마드리드': '아틀레티코', '바이�
 const krOf = m => [m.home, m.away].filter(t => KR_STARS[t]).map(t => ({team: t, name: KR_STARS[t]}));
 const TAEGUK = '<svg class="tg" viewBox="0 0 36 24" aria-hidden="true"><rect x=".5" y=".5" width="35" height="23" rx="2" fill="#fff" stroke="#c9c9c9"/><g transform="translate(18 12) rotate(-33.7)"><path d="M-6 0a6 6 0 0 1 12 0a3 3 0 0 1-6 0a3 3 0 0 0-6 0z" fill="#cd2e3a"/><path d="M-6 0a6 6 0 0 0 12 0a3 3 0 0 0-6 0a3 3 0 0 1-6 0z" fill="#0047a0"/></g><g fill="#000"><g transform="translate(6.2 5.2) rotate(56.3)"><rect x="-3" y="-2.4" width="6" height="1.1"/><rect x="-3" y="-.55" width="6" height="1.1"/><rect x="-3" y="1.3" width="6" height="1.1"/></g><g transform="translate(29.8 18.8) rotate(56.3)"><rect x="-3" y="-2.4" width="2.6" height="1.1"/><rect x=".4" y="-2.4" width="2.6" height="1.1"/><rect x="-3" y="-.55" width="2.6" height="1.1"/><rect x=".4" y="-.55" width="2.6" height="1.1"/><rect x="-3" y="1.3" width="2.6" height="1.1"/><rect x=".4" y="1.3" width="2.6" height="1.1"/></g><g transform="translate(29.8 5.2) rotate(-56.3)"><rect x="-3" y="-2.4" width="6" height="1.1"/><rect x="-3" y="-.55" width="2.6" height="1.1"/><rect x=".4" y="-.55" width="2.6" height="1.1"/><rect x="-3" y="1.3" width="6" height="1.1"/></g><g transform="translate(6.2 18.8) rotate(-56.3)"><rect x="-3" y="-2.4" width="2.6" height="1.1"/><rect x=".4" y="-2.4" width="2.6" height="1.1"/><rect x="-3" y="-.55" width="6" height="1.1"/><rect x="-3" y="1.3" width="2.6" height="1.1"/><rect x=".4" y="1.3" width="2.6" height="1.1"/></g></g></svg>';
 const krBadge = m => krOf(m).map(k => `<span class="krb" title="${esc(k.team)} · 한국 선수 ${esc(k.name)}">${TAEGUK}<b>${esc(k.name)}</b></span>`).join('');
+/* 12/8: '자료 부족' 태그에 쓰는 짧은 이름 (옛 문구 '이번 대회 기록…'도 같은 이름으로) */
+const missLabel = x => x.startsWith('배당') ? '배당' : x.startsWith('결장자') ? '결장자'
+  : /^(이번 대회 기록|홈·원정 기록)/.test(x) ? '홈·원정 기록 적음' : x.startsWith('자국 리그') ? '자국 리그 기록' : x.startsWith('순위표') ? '순위표' : x.split(/[ (:]/)[0];
 function rowHtml(m) {
   const N = names(m.home, m.away, m.line);
   const head = `<span class="time">${favStar(m.id)}${esc(timeOf(m.kickoff))}${krBadge(m)}</span><span class="teams">${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}${newsBadge(m)}${oddsLine(m)}<span class="lg">${esc(m.league)}</span></span>`;
@@ -1091,7 +1094,7 @@ function rowHtml(m) {
   const chg = pickChange(m);
   if (chg) tags.push(`<span class="tag chg" title="다시 분석하면서 예측이 바뀜">${chg}</span>`);
   /* 12/8: 분석할 때 빠졌던 자료 (운영자만). 배당이 빠졌으면 진하게 */
-  if (!MEMBER && m.missing && m.missing.length) tags.push(`<span class="tag miss${m.missing.some(x => x.startsWith('배당')) ? ' hard' : ''}" title="${esc(m.missing.join(' / '))}">자료 부족 · ${esc(m.missing.map(x => x.split(/[ (:]/)[0]).join('·'))}</span>`);
+  if (!MEMBER && m.missing && m.missing.length) tags.push(`<span class="tag miss${m.missing.some(x => x.startsWith('배당')) ? ' hard' : ''}" title="${esc(m.missing.join(' / '))}">자료 부족 · ${esc([...new Set(m.missing.map(missLabel))].join(' · '))}</span>`);
   if (m.result) {
     tags.push(`<span class="tag ${m.result.hit_1x2 ? 'hit' : m.result.hit_1x2 === false ? 'miss' : ''}">${esc(m.result.score)} 승무패 ${m.result.hit_1x2 ? '적중' : m.result.hit_1x2 === false ? '빗나감' : '보류'}</span>`);
     if (m.result.hit_ou != null) tags.push(`<span class="tag ${m.result.hit_ou ? 'hit' : 'miss'}">언오버 ${m.result.hit_ou ? '적중' : '빗나감'}</span>`);

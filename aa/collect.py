@@ -260,9 +260,11 @@ def missing_data(data: dict) -> list[str]:
     if (data.get("lineup") or {}).get("status") == "unsupported":
         out.append("결장자 (이 리그는 자료 제공 안 됨)")
     st = data.get("stats") or {}
-    small = [data.get(k) for k in ("home", "away") if isinstance(st.get(k), dict) and (st[k].get("played") or 0) < 3]
+    # stats.home 은 홈팀의 홈 경기, stats.away 는 원정팀의 원정 경기 기록 (12/8: 문구를 실제 뜻에 맞춤)
+    small = [f"{data.get(k)} {w} {st[k].get('played') or 0}경기" for k, w in (("home", "홈"), ("away", "원정"))
+             if isinstance(st.get(k), dict) and (st[k].get("played") or 0) < 3]
     if small:
-        out.append("이번 대회 기록 3경기 미만: " + ", ".join(small))
+        out.append("홈·원정 기록 3경기 미만: " + ", ".join(small))
     dom = data.get("자국 리그 기록 (대륙 대회 참고)")
     if isinstance(dom, dict) and any(v == "자료 없음" for v in dom.values()):
         out.append("자국 리그 기록 일부")
