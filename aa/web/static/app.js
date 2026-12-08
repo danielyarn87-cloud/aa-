@@ -2248,6 +2248,13 @@ const shortTags = it => {
   base.push('#레이즈풀타임');   /* 유튜브에서 한글 '레이즈풀타임'으로도 찾히게 (11/29) */
   return [...new Set(base)].join(' ');
 };
+/* 12/8: 인스타·네이버 클립은 해시태그 5개까지 → 한국 선수, 홈팀, 원정팀, 리그, 국내/해외축구 중 앞 4개 + #레이즈풀타임 */
+const tags5 = it => {
+  const lg = String(it.league || '');
+  const pool = [...krOf(it).map(x => hTag(x.name)), hTag(it.home), hTag(it.away), hTag(lg), DOMESTIC.test(lg) ? '#국내축구' : '#해외축구', '#축구']
+    .filter(t => t && t !== '#' && t !== '#레이즈풀타임');
+  return [...new Set(pool)].slice(0, 4).concat('#레이즈풀타임').join(' ');
+};
 /* 유튜브 '태그' 칸용 (쉼표로 구분, # 없이) */
 const ytTagList = it => {
   const k = krOf(it);
@@ -2255,7 +2262,7 @@ const ytTagList = it => {
   return [...new Set([...k.map(x => x.name), ...k.map(x => x.name + ' 경기'), ...k.map(x => x.team), it.home, it.away, `${it.home} ${it.away}`, lg, DOMESTIC.test(lg) ? '국내축구' : '해외축구', '축구 예측', '승부 예측', 'RAISE', '레이즈풀타임', '레이즈 풀타임'].filter(Boolean))].join(', ');
 };
 const shortDescOld = it => `${krNames(it).length ? '🇰🇷 ' + krOf(it).map(k => `${k.name}(${k.team})`).join(' · ') + '\n' : ''}${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`;
-const instaCapOld = it => `${krNames(it).length ? '🇰🇷 ' + krNames(it).join('·') + ' 소속팀 경기\n' : ''}${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n🔗 분석 전체는 프로필 링크에서\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
+const instaCapOld = it => `${krNames(it).length ? '🇰🇷 ' + krNames(it).join('·') + ' 소속팀 경기\n' : ''}${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n🔗 분석 전체는 프로필 링크에서\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${tags5(it)}`;
 const shortDesc = it => newCopy(it)
   ? `${pickC(D_LEAD[copyKind(it)], it, 'd')(it)}\n\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n👉 경기 분석 전체 보기 ${shortUrl(it)}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #shorts`
   : shortDescOld(it);
@@ -2265,13 +2272,13 @@ const instaCap = it => {
   const k = copyKind(it);
   const head = k === 'kr' ? pickC(v1([`🇰🇷 ${krWho(it)} 소속팀 경기!`, `🇰🇷 코리안리거 ${krWho(it)} 응원하는 날`, `🇰🇷 ${krWho(it)} 팬 모여라`, `🇰🇷 ${krWho(it)} 뛰는 경기 체크`, `🇰🇷 오늘의 코리안리거 ${krWho(it)}`, `🇰🇷 ${krWho(it)} 팀 승리할까?`], 3), it, 'ih')
     : k === 'big' ? pickC(v1(['⚡ 이번 라운드 빅매치', '🔥 놓치면 안 될 경기', '⚽ 모두가 기다린 맞대결', '⚡ 이번 주 최고의 맞대결', '🔥 빅매치 승자는?', '⚽ 주목할 경기'], 3), it, 'ih') : pickC(v1(['⚽ 경기 전 미리 보기', '⚽ 이 경기 누가 이길까?', '⚽ 분석가 4명의 선택은?', '⚽ 오늘의 경기 예측', '⚽ 승무패·언더오버 한눈에', '⚽ 토론 끝에 고른 결과는?'], 3), it, 'ih');
-  return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}${pickC(IG_END, it, 'ie')}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${shortTags(it)} #릴스`;
+  return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}${pickC(IG_END, it, 'ie')}\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${tags5(it)}`;
 };
 /* 네이버 클립 글 (12/7): 프로필 링크가 없어서 '레이즈풀타임' 검색 안내, 해시태그는 5개까지 (12/8 클립 제한) */
 const naverCap = it => {
   const head = instaCap(it).split('\n')[0];
   const k = copyKind(it);
-  const tags = [...new Set([hTag(it.home), hTag(it.away), ...shortTags(it).split(' ')])].filter(t => t !== '#레이즈풀타임' && t !== '#').slice(0, 4).concat('#레이즈풀타임').join(' ');   // 12/8: 네이버 클립은 해시태그 5개까지
+  const tags = tags5(it);   // 12/8: 네이버 클립은 해시태그 5개까지
   return `${head}\n${it.home} vs ${it.away} 승부 예측\n${it.league} · ${(it.kickoff || '').slice(5, 16).replace('-', '/')} KST\n${k === 'kr' ? krTeams(it) + '\n' : ''}🔎 전체 분석은 네이버에서 '레이즈풀타임' 검색\n\n※ 예측은 참고용이에요. 도박 문제 상담 1336\n\n${tags}`;
 };
 /* 쇼츠 추천 순위 (11/28): 유튜브 리서치에서 본 검색 수요 기준. 국가대표 > 한국 선수 팀 > 빅클럽 맞대결·챔스 > K리그 인기 팀.
@@ -2423,7 +2430,7 @@ async function renderShorts() {
   });
   const wcp = async (txt, msg) => { try { await navigator.clipboard.writeText(txt); toast(msg); } catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); } };
   view.querySelectorAll('[data-wcopy]').forEach(b => b.onclick = () => { const w = WK[+b.dataset.wcopy]; wcp(w.title + '\n\n' + w.desc, '유튜브 제목과 설명을 복사했어요. 첫 줄이 제목이에요.'); });
-  view.querySelectorAll('[data-winsta]').forEach(b => b.onclick = () => wcp(WK[+b.dataset.winsta].insta, '인스타 글을 복사했어요.'));
+  view.querySelectorAll('[data-winsta]').forEach(b => b.onclick = () => wcp(String(WK[+b.dataset.winsta].insta || '').replace(/ #릴스\b/g, ''), '인스타 글을 복사했어요.'));   // 12/8: 이미 만든 주간 글도 해시태그 5개로
   /* 인스타 스토리 링크 스티커용 (12/2): /ig/<경기주소> → 그 경기 화면, 인스타 유입으로 셈 */
   const storyUrl = it => /^AF-\d+$/.test(it.id || '') ? 'https://raise-fulltime.com/ig/' + it.id.slice(3) : shortUrl(it).replace('raise-fulltime.com/yt/', 'raise-fulltime.com/ig/');   /* 짧은 주소: 경기 번호 (12/2) */
   view.querySelectorAll('[data-story]').forEach(b => b.onclick = () => wcp(storyUrl(items[+b.dataset.story]), '스토리 링크를 복사했어요. 인스타 스토리 → 스티커 → 링크에 붙여 넣으세요.'));
