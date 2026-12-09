@@ -217,7 +217,7 @@ def build_match(af: ApiFootball, league_cfg: dict, fixture: dict, odds_events: l
                 d = None
             dom[data[side]] = d or "자료 없음"
         data["자국 리그 기록 (대륙 대회 참고)"] = {
-            "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+            "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
             **dom}
 
     if odds_events is not None:
@@ -249,7 +249,7 @@ def build_match(af: ApiFootball, league_cfg: dict, fixture: dict, odds_events: l
     return data
 
 
-CONTINENTAL = {2, 3, 848, 17, 18}   # 챔스·유로파·컨퍼런스·AFC 엘리트·AFC 2
+CONTINENTAL = {2, 3, 848, 17, 18, 102}   # 챔스·유로파·컨퍼런스·AFC 엘리트·AFC 2 + 컵 대회(일왕배): 자국 리그 기록을 같이 준다
 
 
 def missing_data(data: dict) -> list[str]:
