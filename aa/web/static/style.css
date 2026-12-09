@@ -1404,3 +1404,6 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .sh-rk-w span.w-sr{background:#cffafe;color:#0e7490}
 .sh-rk-w span.w-day{background:#fef9c3;color:#854d0e}
 .sh-rk-w span.w-close{background:#fce7f3;color:#be185d;font-weight:700}
+/* 12/9 추천 TOP 10 에서 눌러 이동한 경기 잠깐 강조 */
+@keyframes shFlash{0%,60%{box-shadow:0 0 0 4px #facc15;background:#fefce8}100%{box-shadow:none}}
+.sh-row.sh-flash{animation:shFlash 2.2s ease-out;scroll-margin-top:80px}

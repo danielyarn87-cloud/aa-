@@ -2452,6 +2452,14 @@ async function renderShorts() {
     try { await navigator.clipboard.writeText(instaCap(items[+b.dataset.insta])); toast('인스타 릴스 글을 복사했어요.'); }
     catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); }
   });
+  /* 12/9: 추천 TOP 10 을 누르면 그 경기로 스크롤 (#shrow 로 주소를 바꾸면 다른 화면으로 넘어가 버려서) */
+  view.querySelectorAll('.sh-rank a[href^="#shrow"]').forEach(a => a.onclick = e => {
+    e.preventDefault();
+    const el = document.getElementById(a.getAttribute('href').slice(1));
+    if (!el) return;
+    el.scrollIntoView({behavior: 'smooth', block: 'start'});
+    el.classList.remove('sh-flash'); void el.offsetWidth; el.classList.add('sh-flash');
+  });
   view.querySelectorAll('[data-naver]').forEach(b => b.onclick = async () => {
     try { await navigator.clipboard.writeText(naverCap(items[+b.dataset.naver])); toast('네이버 클립 글을 복사했어요.'); }
     catch { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); }
