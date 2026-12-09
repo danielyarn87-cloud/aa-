@@ -57,6 +57,7 @@ data_sources:
     - {name: K리그2, api_football_id: 293, season: 2026, group: 아시아}            # The Odds API 에 없음 → 12/8부터 API-Football 배당
     - {name: J1리그, api_football_id: 98, season: 2026, odds_key: soccer_japan_j_league, group: 아시아}
     - {name: J2리그, api_football_id: 99, season: 2026, group: 아시아}             # The Odds API 에 없음 → 12/8부터 API-Football 배당
+    - {name: 일왕배, api_football_id: 102, season: 2026, group: 아시아}             # 일본 FA컵 (12/9 추가, 결승 1/1). The Odds API 에 없음 → API-Football 배당
     - {name: AFC챔피언스리그 엘리트, api_football_id: 17, season: 2026, group: 아시아}  # The Odds API 에 없음 → 12/8부터 API-Football 배당
     - {name: AFC챔피언스리그 2, api_football_id: 18, season: 2026, group: 아시아}       # The Odds API 에 없음 → 12/8부터 API-Football 배당
     - {name: MLS, api_football_id: 253, season: 2026, odds_key: soccer_usa_mls, group: 아메리카}

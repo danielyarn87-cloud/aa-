@@ -2253,7 +2253,7 @@ const shortTitle = it => {
 };
 /* 경기 분석 페이지 주소 (tools/export_static.py match_slug 와 같은 규칙, 한글은 %인코딩 → 설명란에서 끊기지 않게) */
 const shortUrl = it => 'https://raise-fulltime.com/yt/' + encodeURIComponent(`${it.home}-vs-${it.away}-${(it.kickoff || '').slice(0, 10)}`.replace(/[^0-9A-Za-z가-힣]+/g, '-').replace(/^-+|-+$/g, ''));
-const DOMESTIC = /K리그|J1|J2|A리그|AFC/;
+const DOMESTIC = /K리그|J1|J2|일왕배|A리그|AFC/;
 const hTag = t => '#' + String(t || '').replace(/[^0-9A-Za-z가-힣]/g, '');
 const shortTags = it => {
   const k = krOf(it);
