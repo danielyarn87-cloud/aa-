@@ -7,15 +7,15 @@
     "home": "슬로반 브라티슬라바",
     "away": "샤흐타르 도네츠크",
     "odds": {
-      "line": 2.5,
+      "line": 3.5,
       "home": 4.97,
       "best_home": 5.6,
       "draw": 4.15,
       "best_draw": 4.4,
       "away": 1.63,
       "best_away": 1.7,
-      "over": 1.61,
-      "under": 2.32,
+      "over": 2.38,
+      "under": 1.55,
       "totals": {
         "2.5": {
           "over": 1.61,
@@ -164,28 +164,26 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "over",
+      "pick": "under",
       "share": 1.0,
-      "tally": "3:0",
+      "tally": "0:3",
       "probs": {
-        "over": 0.5186705846916732,
-        "under": 0.48132941530832685
+        "over": 0.3373229149832837,
+        "under": 0.6626770850167163
       },
       "market_probs": {
-        "over": 0.5903307888040712,
-        "under": 0.4096692111959288
+        "over": 0.3944020356234097,
+        "under": 0.6055979643765903
       },
       "edges": {
-        "over": -0.16494035864640622,
-        "under": 0.11668424351531814
+        "over": -0.19717146233978478,
+        "under": 0.027149481775910367
       },
       "value_pick": false,
-      "value_alerts": [
-        "under"
-      ],
+      "value_alerts": [],
       "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.998657114200066,
       "park_field": 1.000063763088448,
@@ -205,8 +203,8 @@
         "away": 0.44
       },
       "pick_1x2": "away",
-      "over_prob": 0.51,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "기초 득점 모델의 예상 득점은 슬로반 1.02 대 샤흐타르 1.07로 거의 같고, 승·무·패는 33.8%·30.0%·36.3%입니다. 그러나 이 수치는 표본 5경기와 2경기를 리그 평균 쪽으로 크게 끌어당긴 값이라 실제 전력 차를 줄여 보여 줍니다.",
@@ -240,8 +238,8 @@
         "away": 0.56
       },
       "pick_1x2": "away",
-      "over_prob": 0.56,
-      "pick_ou": "over",
+      "over_prob": 0.33,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "슬로바니 브라티슬라바는 리그 스테이지 5경기에서 승점 0점, 득실 -18로 36위입니다. 최근 5경기 연속 패배(LLLLL)라 수비가 무너진 상태이고, 이번 경기도 버티기 어려워 보입니다.",
@@ -275,8 +273,8 @@
         "away": 0.43
       },
       "pick_1x2": "draw",
-      "over_prob": 0.5,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "박빙 경기라 무승부부터 따졌습니다. 우리 모델은 슬로반 33.8%, 무 30.0%, 샤흐타르 36.3%로 1·2위 차이가 작고, 이런 경기의 무승부 기록(32~38%)과도 맞습니다. 시장은 샤흐타르를 58.1%로 보지만 모델과 시장의 간격이 큽니다. 샤흐타르가 이길 가능성은 43%로 보고, 비기는 가능성은 30%로 봅니다.",
@@ -311,8 +309,8 @@
         "away": 0.42
       },
       "pick_1x2": "away",
-      "over_prob": 0.6,
-      "pick_ou": "over",
+      "over_prob": 0.36,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "슬로반 브라티슬라바는 현재 36위로 0승 0무 5패, 득실 -18이라 최근 흐름이 매우 나쁩니다. 홈 최근 5경기도 전패(LLLLL)입니다.",
@@ -350,8 +348,8 @@
         "away": 0.44
       },
       "pick_1x2": "away",
-      "over_prob": 0.51,
-      "pick_ou": "over",
+      "over_prob": 0.31,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "기초 득점 모델은 슬로반 33.8%, 무 30.0%, 샤흐타르 36.3%로 박빙입니다. 그러나 표본 5경기와 2경기를 리그 평균 쪽으로 크게 끌어당긴 값이라 실제 전력 차가 줄어 보입니다.",
@@ -383,8 +381,8 @@
         "away": 0.54
       },
       "pick_1x2": "away",
-      "over_prob": 0.54,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "슬로반은 순위표에서 36위, 승점 0점, 득실 -18이고 최근 5경기를 모두 졌습니다. 샤흐타르는 26위에 득실 -1이라 전력 차가 큽니다.",
@@ -418,8 +416,8 @@
         "away": 0.43
       },
       "pick_1x2": "draw",
-      "over_prob": 0.52,
-      "pick_ou": "over",
+      "over_prob": 0.28,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "우리 모델은 슬로반 33.8%, 무승부 30.0%, 샤흐타르 36.3%로 1·2위 차이가 작은 박빙 경기입니다. 이런 경기에서는 무승부가 32~38% 나왔습니다. 시장 환산 무승부 22.8%보다 배당이 후합니다.",
@@ -453,8 +451,8 @@
         "away": 0.55
       },
       "pick_1x2": "away",
-      "over_prob": 0.6,
-      "pick_ou": "over",
+      "over_prob": 0.36,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "슬로반은 5경기 무승점에 득실 -18로 흐름이 매우 나쁩니다",
@@ -485,7 +483,7 @@
       "draw": 0.2997532636429231,
       "away": 0.3625960874118565
     },
-    "over_prob": 0.34939320931225365,
+    "over_prob": 0.16067493112087847,
     "lambdas": [
       1.0239099859353025,
       1.0724778051787915
@@ -499,12 +497,18 @@
       "away": 0.5811456956814526
     },
     "ou": {
-      "over": 0.5903307888040712,
-      "under": 0.4096692111959288
+      "over": 0.3944020356234097,
+      "under": 0.6055979643765903
     },
     "margin_1x2": 0.05566803139778864
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-07 09:47 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
+    }
+  ]
 }
