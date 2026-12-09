@@ -9,7 +9,7 @@
 // Cloudflare Pages → 설정 → 변수 및 비밀에 넣을 값 (코드에 쓰지 않음):
 //   API_FOOTBALL_KEY  GitHub 비밀에 넣은 것과 같은 API-Football 키
 
-const TTL = 60;                                   // 초: 이 시간 안에는 API-Football 에 다시 묻지 않는다
+const TTL = 30;                                   // 초: 이 시간 안에는 API-Football 에 다시 묻지 않는다 (12/10: 60→30, 하루 최대 2,880회)
 const CACHE_KEY = "https://aa-live.cache/v1/live";
 const GOOD_KEY = "https://aa-live.cache/v1/good";   // 마지막으로 제대로 받은 점수 (10분 보관: 배포 직후·한도 초과 때 대신 준다)
 const GOOD_TTL = 600;

@@ -1113,8 +1113,8 @@ function rowHtml(m) {
 }
 
 /* ---------- 실시간 스코어 ----------
-   진행 중일 수 있는 경기(시작 15분 전 ~ 시작 4시간 뒤: 킥오프가 늦어지는 경기 대비)가 화면에 있을 때만 1분마다 /api/live 를 묻는다.
-   서버는 1분에 한 번만 API-Football 에 묻고 모두에게 같은 값을 준다. */
+   진행 중일 수 있는 경기(시작 15분 전 ~ 시작 4시간 뒤: 킥오프가 늦어지는 경기 대비)가 화면에 있을 때만 30초마다 /api/live 를 묻는다.
+   서버는 30초에 한 번만 API-Football 에 묻고 모두에게 같은 값을 준다. */
 const kickMs = m => { const d = dayOf(m.kickoff), t = timeOf(m.kickoff); return d && t ? Date.parse(`${d}T${t}:00+09:00`) : NaN; };
 const mayBeLive = m => { const k = kickMs(m), n = Date.now(); return !m.result && k - 15 * 60e3 <= n && n <= k + 4 * 3600e3; };
 /* 시작 후 2시간이 지났는데 결과(매시 17분 수집)가 아직 없으면 '경기 종료 · 결과 반영 대기'. 실시간 목록에 아직 진행 중으로 있으면 점수를 먼저 보여 준다 */
@@ -1228,6 +1228,7 @@ function goalFlash(el, side) {
   (row.querySelector('.teams') || el).appendChild(tg);
   clearTimeout(row._gt); row._gt = setTimeout(() => { row.classList.remove('goal-on'); tg.remove(); }, 30e3);
 }
+const LIVE_MS = 30e3;   /* 12/10: 1분 → 30초마다 */
 async function liveTick() {
   clearTimeout(liveTimer);
   const els = [...document.querySelectorAll('[data-live]')];
@@ -1242,11 +1243,11 @@ async function liveTick() {
     let c = null;
     try { c = JSON.parse(localStorage.getItem('aa_live') || 'null'); } catch (e) {}
     if (c && Date.now() - Date.parse(c.at) < 15 * 60e3) d = c;
-    else { liveTimer = setTimeout(liveTick, 60e3); return; }   /* 기억도 없으면 화면의 점수를 그대로 두고 1분 뒤 다시 */
+    else { liveTimer = setTimeout(liveTick, LIVE_MS); return; }   /* 기억도 없으면 화면의 점수를 그대로 두고 1분 뒤 다시 */
   }
   /* 받은 점수가 이미 보여 준 것보다 옛날 것이면(서버 대체값·다른 서버 캐시) 화면을 되돌리지 않는다: 2:0 → 1:0 → 2:0 깜빡임 방지 */
   const at = Date.parse(d && d.at) || 0;
-  if (at && at < liveAt) { liveTimer = setTimeout(liveTick, 60e3); return; }
+  if (at && at < liveAt) { liveTimer = setTimeout(liveTick, LIVE_MS); return; }
   if (at) liveAt = at;
   const live = (d && d.live) || {};
   document.querySelectorAll('[data-live]').forEach(el => {
@@ -1267,7 +1268,7 @@ async function liveTick() {
     if (!x) hideEnded(el);
   });
   finalTick();   /* 방금 '결과 반영 대기'로 바뀐 경기의 최종 점수도 바로 묻는다 */
-  liveTimer = setTimeout(liveTick, 60e3);
+  liveTimer = setTimeout(liveTick, LIVE_MS);
 }
 
 /* ---------- 경기 상세 ---------- */
