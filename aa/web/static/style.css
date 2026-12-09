@@ -1391,3 +1391,6 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .hero-r .hi h2,.hero-r .hi h2 small{font-family:inherit;line-height:1.25}
 .hero-r .hi h2{font-weight:800}.hero-r .hi h2 small{font-weight:700}
 .hero-r .hi .hn{opacity:1;color:#e3efe7}
+/* 12/9 배팅 게임: 충전 금액 항상 표시 */
+.acc-dep{display:block;margin:-4px 0 8px;font-size:13px;color:#475569}
+.acc-dep b{color:#111}.acc-dep.on{color:#991b1b}.acc-dep.on b{color:#b91c1c}.acc-dep small{font-size:11px;color:#6b7280}

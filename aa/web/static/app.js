@@ -1888,7 +1888,8 @@ async function renderBets() {
     <div class="grid4">${b.accounts.map(a => { const bs = a.by_size || {}; return `<div class="panel acc-card" aria-pressed="${pick === a.member_id}" style="--mc:${esc(col(a.member_id))}">
       <span class="who-badge">${esc(a.name)}</span>${suitChip(a.wins)}${skullChip(a.busts)} <span class="small mute">${esc(a.title)}</span>
       <span class="num acc-value">${W(a.bankroll)}</span>
-      <span class="small" style="display:block;margin:2px 0 8px">손익 <b class="num">${a.profit >= 0 ? '+' : ''}${W(a.profit)}</b> (${((a.profit / (b.start_bankroll + (a.deposited || 0))) * 100).toFixed(1)}%)${a.deposited ? ` · <span class="mute">추가로 넣은 돈 ${W(a.deposited)}</span>` : ''}</span>
+      <span class="small" style="display:block;margin:2px 0 8px">손익 <b class="num">${a.profit >= 0 ? '+' : ''}${W(a.profit)}</b> (${((a.profit / (b.start_bankroll + (a.deposited || 0))) * 100).toFixed(1)}%)</span>
+      <span class="acc-dep${a.deposited ? ' on' : ''}">충전 <b class="num">${W(a.deposited || 0)}</b></span>
       <div class="acc-rates">
         <div><span>배팅 적중</span><b class="num">${rate(a.won, a.settled)}</b></div>
         <div><span>경기별 적중</span><b class="num">${rate(a.legs_hit || 0, a.legs_settled || 0)}</b></div>
