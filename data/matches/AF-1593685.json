@@ -11,30 +11,7 @@
   "home_en": "Adelaide United",
   "away_en": "Brisbane Roar",
   "odds": {
-    "line": 3.5,
-    "home": 1.83,
-    "best_home": 1.91,
-    "draw": 3.74,
-    "best_draw": 3.85,
-    "away": 3.48,
-    "best_away": 3.7,
-    "over": 2.25,
-    "best_over": 2.25,
-    "under": 1.6,
-    "best_under": 1.6,
-    "totals": {
-      "3.5": {
-        "over": 2.25,
-        "under": 1.6
-      },
-      "2.5": {
-        "over": 1.52,
-        "under": 2.42
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 6곳, 언더/오버 1곳 북메이커)",
-    "event_id": "51dd148d76f54144195e8163ef45c1ee",
-    "sport": "soccer_australia_aleague"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -46,22 +23,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (1경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "홈 경기 경기당 득실 (1경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.773,
       "xg_against": 1.296,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.0,
       "played": 1,
-      "record": "0승 1무 0패"
+      "record": "0승 1무 0패",
+      "form": "LLDLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (1경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (1경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.296,
       "xg_against": 1.523,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
       "played": 1,
-      "record": "1승 0무 0패"
+      "record": "1승 0무 0패",
+      "form": "WDWD"
     }
   },
   "lineup": {
@@ -70,10 +49,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Coopers Stadium",
   "source_ids": {
     "api_football_fixture": 1593685,
@@ -83,11 +62,27 @@
     "season": 2026
   },
   "table": "애들레이드 유나이티드 12위 1점 (0승1무4패, 득실 -8) / 브리즈번 로어 6위 8점 (2승2무0패, 득실 +2)",
-  "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+  "head_to_head": [
+    "2026-01-24 브리즈번 로어 2-3 애들레이드 유나이티드",
+    "2025-12-07 애들레이드 유나이티드 0-1 브리즈번 로어",
+    "2025-04-22 브리즈번 로어 1-1 애들레이드 유나이티드",
+    "2025-03-08 애들레이드 유나이티드 1-1 브리즈번 로어",
+    "2024-11-23 브리즈번 로어 2-3 애들레이드 유나이티드"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "schedule": {
+    "home_prev": "2026-12-06 A-League",
+    "home_days_rest": 9,
+    "away_prev": "2026-11-21 A-League",
+    "away_days_rest": 23
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-09 14:00 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "홈·원정 기록 3경기 미만: 애들레이드 유나이티드 홈 1경기, 브리즈번 로어 원정 1경기"
+  ],
   "odds_first": {
     "line": 3.5,
     "home": 1.83,

@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.605,
-    "away_goals": 1.241
+    "home_goals": 1.597,
+    "away_goals": 1.254
   },
   "stats": {
     "basis": "venue",
@@ -24,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.37,
-      "xg_against": 0.902,
+      "xg_for": 1.369,
+      "xg_against": 0.905,
       "raw_goals_for": 1.3,
       "raw_goals_against": 0.8,
       "played": 10,
@@ -34,13 +34,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.517,
-      "xg_against": 1.832,
+      "xg_for": 1.52,
+      "xg_against": 1.83,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.9,
       "played": 10,
       "record": "5승 0무 5패",
-      "form": "LDLWW"
+      "form": "DLWWL"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "찰턴 16위 23점 (6승5무8패, 득실 -7) / 스완지 5위 33점 (10승3무6패, 득실 +8)",
+  "table": "찰턴 16위 23점 (6승5무9패, 득실 -9) / 스완지 6위 33점 (10승3무7패, 득실 +7)",
   "head_to_head": [
     "2026-05-02 스완지 3-1 찰턴",
     "2025-11-01 찰턴 1-1 스완지",
@@ -70,15 +70,15 @@
     "2019-10-02 찰턴 1-2 스완지"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Championship",
-    "home_days_rest": 7,
-    "away_prev": "2026-12-05 Championship",
-    "away_days_rest": 7
+    "home_prev": "2026-12-09 Championship",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-09 Championship",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-09 06:04 KST",
+  "collected_at": "2026-12-09 13:59 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],

@@ -11,30 +11,7 @@
   "home_en": "Urawa",
   "away_en": "Kawasaki Frontale",
   "odds": {
-    "line": 2.5,
-    "home": 2.29,
-    "best_home": 2.41,
-    "draw": 3.5,
-    "best_draw": 3.75,
-    "away": 2.68,
-    "best_away": 2.8,
-    "over": 1.54,
-    "best_over": 1.55,
-    "under": 2.33,
-    "best_under": 2.35,
-    "totals": {
-      "2.5": {
-        "over": 1.54,
-        "under": 2.33
-      },
-      "3.5": {
-        "over": 2.34,
-        "under": 1.56
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 4곳 북메이커)",
-    "event_id": "60ff02dcb9daad99db30a493eadac083",
-    "sport": "soccer_japan_j_league"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -99,11 +76,11 @@
     "away_days_rest": 8
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 13:59 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
   "odds_first": {

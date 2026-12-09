@@ -12,28 +12,28 @@
   "away_en": "Kataller Toyama",
   "odds": {
     "line": 2.5,
-    "home": 2.7,
-    "best_home": 2.77,
-    "draw": 3.34,
-    "best_draw": 3.51,
-    "away": 2.3,
-    "best_away": 2.41,
-    "over": 1.69,
-    "best_over": 1.72,
-    "under": 2.05,
-    "best_under": 2.09,
+    "home": 2.67,
+    "best_home": 2.81,
+    "draw": 3.4,
+    "best_draw": 3.6,
+    "away": 2.29,
+    "best_away": 2.35,
+    "over": 1.64,
+    "best_over": 1.7,
+    "under": 2.13,
+    "best_under": 2.22,
     "totals": {
       "2.5": {
-        "over": 1.69,
-        "under": 2.05
+        "over": 1.64,
+        "under": 2.13
       },
       "3.5": {
-        "over": 2.69,
-        "under": 1.4
+        "over": 2.56,
+        "under": 1.44
       },
       "4.5": {
-        "over": 4.9,
-        "under": 1.14
+        "over": 4.58,
+        "under": 1.15
       }
     },
     "source": "API-Football 평균 배당 (승무패 8곳, 언더/오버 5곳 북메이커)",
@@ -41,8 +41,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.398,
-    "away_goals": 1.17
+    "home_goals": 1.421,
+    "away_goals": 1.187
   },
   "stats": {
     "basis": "venue",
@@ -50,8 +50,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.246,
-      "xg_against": 1.347,
+      "xg_for": 1.251,
+      "xg_against": 1.351,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.4,
       "played": 10,
@@ -60,8 +60,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.732,
-      "xg_against": 0.784,
+      "xg_for": 1.735,
+      "xg_against": 0.789,
       "raw_goals_for": 1.9,
       "raw_goals_against": 0.6,
       "played": 10,
@@ -87,7 +87,7 @@
     "league": 99,
     "season": 2026
   },
-  "table": "콘사도레 삿포로 10위 32점 (10승2무9패, 득실 +2) / 가탈레 도야마 2위 38점 (11승5무4패, 득실 +15)",
+  "table": "콘사도레 삿포로 9위 32점 (10승2무9패, 득실 +2) / 가탈레 도야마 3위 39점 (11승6무4패, 득실 +15)",
   "head_to_head": [
     "2026-10-25 가탈레 도야마 0-1 콘사도레 삿포로",
     "2025-10-19 가탈레 도야마 0-2 콘사도레 삿포로",
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 13:59 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

@@ -15,27 +15,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.605,
-    "away_goals": 1.241
+    "home_goals": 1.597,
+    "away_goals": 1.254
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.676,
-      "xg_against": 1.135,
+      "xg_against": 1.212,
       "raw_goals_for": 1.7,
-      "raw_goals_against": 1.1,
-      "played": 9,
-      "record": "6승 0무 3패",
-      "form": "WDWWL"
+      "raw_goals_against": 1.2,
+      "played": 10,
+      "record": "6승 1무 3패",
+      "form": "DWWLD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.902,
-      "xg_against": 1.986,
+      "xg_for": 0.905,
+      "xg_against": 1.984,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.1,
       "played": 10,
@@ -61,7 +61,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "블랙번 11위 28점 (8승4무7패, 득실 -1) / 더비 24위 12점 (2승6무11패, 득실 -21)",
+  "table": "블랙번 11위 29점 (8승5무7패, 득실 -1) / 더비 24위 12점 (2승6무11패, 득실 -21)",
   "head_to_head": [
     "2026-02-28 더비 3-1 블랙번",
     "2025-11-08 블랙번 1-2 더비",
@@ -70,15 +70,15 @@
     "2022-03-15 블랙번 3-1 더비"
   ],
   "schedule": {
-    "home_prev": "2026-12-05 Championship",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-09 Championship",
+    "home_days_rest": 3,
     "away_prev": "2026-12-05 Championship",
     "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-09 06:04 KST",
+  "collected_at": "2026-12-09 13:58 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],

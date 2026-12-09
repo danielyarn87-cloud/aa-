@@ -44,13 +44,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "M. Muheim (Calf Injury)",
+      "B. Nadir (Muscle Injury)",
+      "Y. Poulsen (Thigh Injury)",
+      "N. Remberg (Knee Injury - ACL)"
+    ],
+    "home_doubtful": [
+      "W. Omari (Injury)",
+      "F. Vieira (Injury)"
+    ],
+    "away_absent": [
+      "J. Dina Ebimbe (Thigh Injury)",
+      "B. Lasme (Thigh Injury)",
+      "R. Schallenberg (Leg Injury)",
+      "S. Tanaka (Illness)",
+      "L. Vozar (Thigh Injury)",
+      "M. Wober (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Volksparkstadion",
@@ -78,7 +93,7 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-09 06:04 KST",
+  "collected_at": "2026-12-09 13:58 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],

@@ -11,34 +11,7 @@
   "home_en": "Club Brugge KV",
   "away_en": "KVC Westerlo",
   "odds": {
-    "line": 3.5,
-    "home": 1.18,
-    "best_home": 1.23,
-    "draw": 7.09,
-    "best_draw": 8.5,
-    "away": 9.94,
-    "best_away": 12.5,
-    "over": 1.56,
-    "best_over": 1.6,
-    "under": 2.26,
-    "best_under": 2.38,
-    "totals": {
-      "4.5": {
-        "over": 2.21,
-        "under": 1.64
-      },
-      "3.5": {
-        "over": 1.56,
-        "under": 2.26
-      },
-      "2.5": {
-        "over": 1.19,
-        "under": 4.45
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 5곳 북메이커)",
-    "event_id": "71e8d55ba1d608a285e814bdff609a12",
-    "sport": "soccer_belgium_first_div"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -97,17 +70,17 @@
     "2024-01-20 클뤼프 브뤼허 3-0 베스테를로"
   ],
   "schedule": {
-    "home_prev": "2026-12-05 Cup",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-09 UEFA Champions League",
+    "home_days_rest": 4,
     "away_prev": "2026-12-05 Cup",
     "away_days_rest": 8
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 13:59 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
   "odds_first": {

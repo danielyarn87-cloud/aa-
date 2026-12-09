@@ -12,37 +12,37 @@
   "away_en": "Al Faisaly",
   "odds": {
     "line": 2.5,
-    "home": 2.06,
-    "best_home": 2.12,
-    "draw": 3.11,
-    "best_draw": 3.22,
-    "away": 3.36,
-    "best_away": 3.42,
-    "over": 1.86,
-    "best_over": 1.86,
-    "under": 1.86,
-    "best_under": 1.86,
+    "home": 2.02,
+    "best_home": 2.1,
+    "draw": 3.07,
+    "best_draw": 3.25,
+    "away": 3.43,
+    "best_away": 3.64,
+    "over": 2.0,
+    "best_over": 2.05,
+    "under": 1.74,
+    "best_under": 1.8,
     "totals": {
       "2.5": {
-        "over": 1.86,
-        "under": 1.86
+        "over": 2.0,
+        "under": 1.74
       },
       "3.5": {
-        "over": 2.96,
-        "under": 1.3
+        "over": 3.35,
+        "under": 1.26
       },
       "4.5": {
-        "over": 5.96,
+        "over": 6.8,
         "under": 1.06
       }
     },
-    "source": "API-Football 평균 배당 (승무패 2곳, 언더/오버 1곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.352,
-    "away_goals": 1.284
+    "home_goals": 1.378,
+    "away_goals": 1.256
   },
   "stats": {
     "basis": "venue",
@@ -50,8 +50,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.211,
-      "xg_against": 1.77,
+      "xg_for": 1.227,
+      "xg_against": 1.754,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.5,
       "played": 2,
@@ -60,8 +60,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.57,
-      "xg_against": 2.211,
+      "xg_for": 1.554,
+      "xg_against": 2.227,
       "raw_goals_for": 2.0,
       "raw_goals_against": 3.5,
       "played": 2,
@@ -98,7 +98,7 @@
     "away_days_rest": 5
   },
   "자국 리그 기록 (대륙 대회 참고)": {
-    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그마다 수준이 다르니 그대로 비교하지 말 것)",
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
     "알나흐다": {
       "리그": "Oman Professional League",
       "시즌": 2026,
@@ -126,7 +126,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 14:00 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 알나흐다 홈 2경기, 알파이살리 원정 2경기"

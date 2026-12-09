@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.605,
-    "away_goals": 1.241
+    "home_goals": 1.597,
+    "away_goals": 1.254
   },
   "stats": {
     "basis": "venue",
@@ -24,23 +24,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.063,
-      "xg_against": 0.979,
+      "xg_for": 2.061,
+      "xg_against": 0.982,
       "raw_goals_for": 2.2,
       "raw_goals_against": 0.9,
       "played": 10,
       "record": "7승 2무 1패",
-      "form": "DWWDW"
+      "form": "WWDWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.133,
-      "xg_against": 1.986,
+      "xg_for": 1.136,
+      "xg_against": 1.984,
       "raw_goals_for": 1.1,
       "raw_goals_against": 2.1,
       "played": 10,
       "record": "3승 1무 6패",
-      "form": "LLLLW"
+      "form": "LLLWD"
     }
   },
   "lineup": {
@@ -61,7 +61,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "울버햄프턴 1위 38점 (11승5무3패, 득실 +15) / 밀월 17위 21점 (6승3무10패, 득실 -6)",
+  "table": "울버햄프턴 1위 41점 (12승5무3패, 득실 +16) / 밀월 17위 22점 (6승4무10패, 득실 -6)",
   "head_to_head": [
     "2017-12-26 밀월 2-2 울버햄프턴",
     "2017-09-09 울버햄프턴 1-0 밀월",
@@ -70,15 +70,15 @@
     "2013-03-05 밀월 0-2 울버햄프턴"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Championship",
-    "home_days_rest": 7,
-    "away_prev": "2026-12-05 Championship",
-    "away_days_rest": 7
+    "home_prev": "2026-12-09 Championship",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-09 Championship",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-09 06:04 KST",
+  "collected_at": "2026-12-09 13:59 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],

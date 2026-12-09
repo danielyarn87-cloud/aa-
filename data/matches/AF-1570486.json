@@ -44,16 +44,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Boayar (Injury)",
+      "F. Buonanotte (Suspended)",
+      "R. Sanchez (Groin Injury)",
+      "Y. Santiago (Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "J. Carmona (Broken Leg)",
+      "A. Gonzalez (Knee Injury - ACL)",
+      "Marcao (Muscle Injury)",
+      "M. Sierra (Shoulder Injury)"
+    ],
+    "away_doubtful": [
+      "J. Guridi (Calf Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estadio Manuel Martínez Valero",
   "source_ids": {
     "api_football_fixture": 1570486,
     "home_team": 797,
@@ -78,7 +90,7 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-09 06:04 KST",
+  "collected_at": "2026-12-09 13:58 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],

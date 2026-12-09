@@ -11,30 +11,7 @@
   "home_en": "Western Sydney Wanderers",
   "away_en": "Wellington Phoenix",
   "odds": {
-    "line": 3.5,
-    "home": 1.87,
-    "best_home": 1.93,
-    "draw": 3.56,
-    "best_draw": 3.92,
-    "away": 3.38,
-    "best_away": 3.69,
-    "over": 2.28,
-    "best_over": 2.29,
-    "under": 1.57,
-    "best_under": 1.6,
-    "totals": {
-      "2.5": {
-        "over": 1.49,
-        "under": 2.39
-      },
-      "3.5": {
-        "over": 2.28,
-        "under": 1.57
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 3곳 북메이커)",
-    "event_id": "7913ef691a7527e4272843f724b16066",
-    "sport": "soccer_australia_aleague"
+    "line": 2.5
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -99,11 +76,11 @@
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-08 14:04 KST",
+  "collected_at": "2026-12-09 14:00 KST",
   "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: 웰링턴 피닉스 원정 2경기"
   ],
   "odds_first": {

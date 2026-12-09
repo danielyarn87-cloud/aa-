@@ -15,8 +15,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.605,
-    "away_goals": 1.241
+    "home_goals": 1.597,
+    "away_goals": 1.254
   },
   "stats": {
     "basis": "venue",
@@ -24,8 +24,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.076,
-      "xg_against": 1.735,
+      "xg_for": 1.074,
+      "xg_against": 1.738,
       "raw_goals_for": 0.9,
       "raw_goals_against": 1.9,
       "played": 9,
@@ -34,8 +34,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.285,
-      "xg_against": 1.451,
+      "xg_for": 1.289,
+      "xg_against": 1.449,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.4,
       "played": 9,
@@ -68,7 +68,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "링컨 시티 21위 16점 (4승4무11패, 득실 -17) / 스토크 3위 38점 (12승2무5패, 득실 +8)",
+  "table": "링컨 시티 21위 16점 (4승4무11패, 득실 -17) / 스토크 4위 38점 (12승2무5패, 득실 +8)",
   "head_to_head": "자료 없음",
   "schedule": {
     "home_prev": "2026-12-06 Championship",
@@ -79,7 +79,7 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-09 06:04 KST",
+  "collected_at": "2026-12-09 13:58 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],
