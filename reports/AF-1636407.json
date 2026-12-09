@@ -7,15 +7,15 @@
     "home": "코펜하겐",
     "away": "루가노",
     "odds": {
-      "line": 4.5,
+      "line": 2.5,
       "home": 1.84,
       "best_home": 1.93,
       "draw": 3.68,
       "best_draw": 3.88,
       "away": 3.86,
       "best_away": 4.11,
-      "over": 4.63,
-      "under": 1.17,
+      "over": 1.67,
+      "under": 2.17,
       "totals": {
         "2.5": {
           "over": 1.67,
@@ -178,26 +178,26 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "under",
+      "pick": "over",
       "share": 1.0,
-      "tally": "0:3",
+      "tally": "3:0",
       "probs": {
-        "over": 0.24127402882249066,
-        "under": 0.7587259711775094
+        "over": 0.563983751488833,
+        "under": 0.43601624851116705
       },
       "market_probs": {
-        "over": 0.20172413793103447,
-        "under": 0.7982758620689656
+        "over": 0.5651041666666667,
+        "under": 0.4348958333333333
       },
       "edges": {
-        "over": 0.11709875344813181,
-        "under": -0.11229061372231408
+        "over": -0.05814713501364899,
+        "under": -0.053844740730767504
       },
       "value_pick": false,
       "value_alerts": [],
       "dissent": []
     },
-    "line": 4.5,
+    "line": 2.5,
     "weights": {
       "kim_data": 0.9955622520609898,
       "park_field": 1.002812648798267,
@@ -217,8 +217,8 @@
         "away": 0.25
       },
       "pick_1x2": "home",
-      "over_prob": 0.21,
-      "pick_ou": "under",
+      "over_prob": 0.59,
+      "pick_ou": "over",
       "confidence": "medium",
       "key_reasons": [
         "기초 득점 모델은 코펜하겐 2.57골 대 루가노 1.65골로 총 4.2골을 예상합니다. 근거가 된 표본은 홈 5경기와 원정 5경기뿐입니다. 코펜하겐의 자국 리그 기록은 경기당 1.82득점 1.12실점이고, 루가노는 2.56득점 1.19실점입니다. 이를 감안해 예상 득점을 코펜하겐 약 1.9골, 루가노 약 1.3골로 낮췄습니다.",
@@ -252,7 +252,7 @@
         "away": 0.27
       },
       "pick_1x2": "home",
-      "over_prob": 0.14,
+      "over_prob": 0.57,
       "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
@@ -288,8 +288,8 @@
         "away": 0.25
       },
       "pick_1x2": "home",
-      "over_prob": 0.15,
-      "pick_ou": "under",
+      "over_prob": 0.57,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "코펜하겐이 이기는 쪽이 가장 유력하지만 과반을 간신히 못 넘는 수준입니다. 코펜하겐이 이기지 못할 가능성을 약 53%(무승부 28%, 루가노 승 25%)로 봤습니다. 득점 모델의 코펜하겐 승 57.6%는 5경기 표본에서 나온 높은 득점(홈 경기당 3.2골)에 기대고 있어 과대평가 가능성이 있습니다.",
@@ -325,7 +325,7 @@
         "away": 0.25
       },
       "pick_1x2": "home",
-      "over_prob": 0.5,
+      "over_prob": 0.6,
       "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
@@ -362,8 +362,8 @@
         "away": 0.25
       },
       "pick_1x2": "home",
-      "over_prob": 0.21,
-      "pick_ou": "under",
+      "over_prob": 0.59,
+      "pick_ou": "over",
       "confidence": "medium",
       "key_reasons": [
         "예상 득점은 코펜하겐 약 1.9골, 루가노 약 1.3골로 총 3.2골입니다. 이 평균이면 5골 이상은 20% 안팎이고 4.5골 기준은 언더가 맞습니다.",
@@ -396,8 +396,8 @@
         "away": 0.26
       },
       "pick_1x2": "home",
-      "over_prob": 0.16,
-      "pick_ou": "under",
+      "over_prob": 0.58,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "코펜하겐은 파르켄 홈 5경기에서 5승, 경기당 3.2골 0.8실점으로 안방에서 흐름이 좋습니다. 다만 5경기 표본이라 할인해서 봅니다.",
@@ -430,8 +430,8 @@
         "away": 0.25
       },
       "pick_1x2": "home",
-      "over_prob": 0.16,
-      "pick_ou": "under",
+      "over_prob": 0.57,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "코펜하겐의 승리 가능성이 가장 높지만 47%로 과반에 못 미칩니다. 이기지 못할 가능성이 53%입니다. 모델이 5경기 표본(홈 경기당 3.2골)에 크게 기대고 있어 과대평가 위험이 있습니다.",
@@ -463,8 +463,8 @@
         "away": 0.24
       },
       "pick_1x2": "home",
-      "over_prob": 0.3,
-      "pick_ou": "under",
+      "over_prob": 0.6,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "코펜하겐은 홈 5경기 5승, 경기당 3.2득점으로 홈에서 강합니다.",
@@ -495,7 +495,7 @@
       "draw": 0.18421855158155906,
       "away": 0.23982979420933498
     },
-    "over_prob": 0.41385240047579497,
+    "over_prob": 0.7922543887102658,
     "lambdas": [
       2.567695099818512,
       1.6512480948348855
@@ -509,12 +509,18 @@
       "away": 0.24115334207077332
     },
     "ou": {
-      "over": 0.20172413793103447,
-      "under": 0.7982758620689656
+      "over": 0.5651041666666667,
+      "under": 0.4348958333333333
     },
     "margin_1x2": 0.07428474881730107
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-09 14:16 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 4.5,
+      "to": 2.5
+    }
+  ]
 }
