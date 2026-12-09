@@ -3097,6 +3097,15 @@ const Chat = {
     const fab = document.createElement('button');
     fab.type = 'button'; fab.id = 'chatFab'; fab.className = 'chat-fab'; fab.innerHTML = '💬 채팅<i hidden></i>';
     document.body.appendChild(fab);
+    /* 12/10: 맨 위로 버튼 (채팅 버튼 바로 위, 600px 넘게 내려가면 보임) */
+    if (!document.getElementById('toTop')) {
+      const tt = document.createElement('button');
+      tt.type = 'button'; tt.id = 'toTop'; tt.className = 'to-top'; tt.hidden = true; tt.setAttribute('aria-label', '맨 위로'); tt.innerHTML = '▲<span>맨 위로</span>';
+      tt.onclick = () => window.scrollTo({top: 0, behavior: 'smooth'});
+      document.body.appendChild(tt);
+      const upd = () => { tt.hidden = window.scrollY < 600; };
+      window.addEventListener('scroll', upd, {passive: true}); upd();
+    }
     const tab = document.createElement('button');
     tab.type = 'button'; tab.id = 'chatTab'; tab.className = 'chat-tab'; tab.innerHTML = '💬<span>채팅</span><i hidden></i>'; tab.setAttribute('aria-label', '채팅 펼치기');
     document.body.appendChild(tab);
