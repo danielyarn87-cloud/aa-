@@ -355,7 +355,8 @@ def _collect_league(af, od, lc, ds, dept, out_dir, now, start, end, tz, light, w
         try:
             events = od.odds(lc["odds_key"])
         except Exception as e:  # 배당이 없어도 경기 자료는 만든다
-            log(f"  배당 수집 실패 ({lc['name']}): {e}")
+            log(f"  배당 수집 실패 ({lc['name']}): {e}" + ("" if light else " → 경기마다 API-Football 배당으로 대신"))
+            events = None if light else []   # 12/9: 빈 목록이면 build_match 가 경기마다 API-Football 배당을 찾는다 (한도 초과 등)
     elif with_odds and not light:   # 12/8: The Odds API 에 없는 리그 → API-Football 배당 (경기마다 1회)
         events = []
         for f in fixtures:
