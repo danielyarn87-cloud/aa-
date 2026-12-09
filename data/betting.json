@@ -8,7 +8,7 @@
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 572999,
+      "bankroll": 522999,
       "deposited": 1000000,
       "busts": [
         {
@@ -30,7 +30,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 718500,
+      "bankroll": 668500,
       "deposited": 1000000,
       "busts": [
         {
@@ -23820,7 +23820,7 @@
           "prob": 0.51,
           "ev": 0.0047,
           "reason": "시미즈는 득점이 약하지만 수비가 헐겁습니다. 고베가 2골 가까이 넣을 가능성이 커서 총 득점은 2.5골 안팎, 오버 쪽으로 근소하게 기웁니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1646411",
@@ -23837,8 +23837,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-09 22:17 KST"
     },
     {
       "id": "202612091326-park_field-g6",
@@ -24232,7 +24233,7 @@
           "prob": 0.5,
           "ev": -0.015,
           "reason": "최근 맞대결 평균이 약 2.8골이고 회사 기록상 골이 많이 나오는 편이라 2.5골 기준 오버를 근소하게 봅니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1646412",
@@ -24249,8 +24250,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-09 22:17 KST"
     },
     {
       "id": "202612091326-hogu-g10",
@@ -24902,6 +24904,124 @@
           "ev": 0.161,
           "reason": "순위와 홈 경기 이점을 보면 헤타페가 조금 앞선다고 보지만, 시장만큼 확신하지는 않습니다. 헤타페의 득점력이 약해서 골은 많이 나지 않을 것 같아 3.5 기준은 언더로 봤습니다. 자료가 부족해서 신뢰도는 낮게 두었습니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612092217-park_field-g4",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 4,
+      "size": 3,
+      "days": [
+        "2026-12-11"
+      ],
+      "placed_at": "2026-12-09 22:17 KST",
+      "stake": 50000,
+      "combined_odds": 9.17,
+      "prob": 0.1166,
+      "expected": 3479,
+      "legs": [
+        {
+          "match_id": "AF-1636425",
+          "title": "이베리아 1999 vs 츠르베나 즈베즈다",
+          "kickoff": "2026-12-11 02:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.3,
+          "prob": 0.45,
+          "ev": 0.035,
+          "reason": "츠르베나 즈베즈다는 이번 대회 원정 2경기에서 평균 2.0실점을 해서 이베리아 1999가 한 골은 만들 수 있고, 총 득점 2.5골 초과가 조금 더 유력합니다."
+        },
+        {
+          "match_id": "AF-1636281",
+          "title": "레흐 포즈난 vs 페렌츠바로시",
+          "kickoff": "2026-12-11 05:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.12,
+          "prob": 0.48,
+          "ev": 0.0176,
+          "reason": "양 팀 예상 득점 합계는 2.8골 안팎입니다. 레흐 포즈난은 수비 공백과 홈 공격력이 있고, 회사 기록상 골이 많이 나오는 편이라 2.5골 오버를 근소하게 앞세웁니다."
+        },
+        {
+          "match_id": "AF-1636209",
+          "title": "AC 밀란 vs 선덜랜드",
+          "kickoff": "2026-12-11 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.88,
+          "prob": 0.54,
+          "ev": 0.0152,
+          "reason": "AC 밀란은 자국 리그 14경기 10승 3무 1패, 경기당 2.14골, 최근 5연승으로 이번 대회 홈 2경기 기록보다 경기력이 훨씬 안정돼 보입니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612092217-hogu-g9",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 9,
+      "size": 3,
+      "days": [
+        "2026-12-11"
+      ],
+      "placed_at": "2026-12-09 22:17 KST",
+      "stake": 50000,
+      "combined_odds": 11.4,
+      "prob": 0.1188,
+      "expected": 17716,
+      "legs": [
+        {
+          "match_id": "AF-1636214",
+          "title": "안데를레흐트 vs 호펜하임",
+          "kickoff": "2026-12-11 02:45 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "안데를레흐트 승",
+          "line": null,
+          "odds": 2.57,
+          "prob": 0.45,
+          "ev": 0.1565,
+          "reason": "안데를레흐트는 자국 리그에서 순위와 승점이 호펜하임보다 높고, 이번 대회 홈 5경기에서 4승을 거두며 최근 흐름이 좋습니다"
+        },
+        {
+          "match_id": "AF-1636216",
+          "title": "아라라트 아르메니아 vs NEC 네이메헌",
+          "kickoff": "2026-12-11 02:45 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 3.5",
+          "line": 3.5,
+          "odds": 1.99,
+          "prob": 0.55,
+          "ev": 0.0945,
+          "reason": "순위와 대회 흐름을 보면 NEC 네이메헌이 이길 가능성이 높다고 봅니다. 다만 원정 표본이 작아 무승부 가능성도 열어 두었습니다. 골은 양팀 실점이 많아 3.5 기준으로 오버를 약하게 골랐는데, 확신은 낮습니다."
+        },
+        {
+          "match_id": "AF-1636323",
+          "title": "렌 vs 디나모 자그레브",
+          "kickoff": "2026-12-11 02:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.23,
+          "prob": 0.48,
+          "ev": 0.0704,
+          "reason": "회사 기록상 골이 예상보다 많이 나오는 편(평균 약 2.9골)이라 오버 쪽입니다"
         }
       ],
       "status": "open",
