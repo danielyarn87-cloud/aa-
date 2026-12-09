@@ -1394,3 +1394,13 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 /* 12/9 배팅 게임: 충전 금액 항상 표시 */
 .acc-dep{display:block;margin:-4px 0 8px;font-size:13px;color:#475569}
 .acc-dep b{color:#111}.acc-dep.on{color:#991b1b}.acc-dep.on b{color:#b91c1c}.acc-dep small{font-size:11px;color:#6b7280}
+/* 12/9 쇼츠 추천 이유 칩 색 */
+.sh-rk-w span.w-lg{background:#e0e7ff;color:#3730a3}
+.sh-rk-w span.w-kr{background:#fee2e2;color:#b91c1c;font-weight:700}
+.sh-rk-w span.w-big{background:#f3e8ff;color:#7e22ce;font-weight:700}
+.sh-rk-w span.w-pop{background:#ffedd5;color:#c2410c}
+.sh-rk-w span.w-yt{background:#dcfce7;color:#15803d;font-weight:700}
+.sh-rk-w span.w-ytl{background:#f1f5f9;color:#64748b}
+.sh-rk-w span.w-sr{background:#cffafe;color:#0e7490}
+.sh-rk-w span.w-day{background:#fef9c3;color:#854d0e}
+.sh-rk-w span.w-close{background:#fce7f3;color:#be185d;font-weight:700}

@@ -2326,13 +2326,21 @@ function popScore(it) {
   if (it.search != null) { s += Math.min(40, Math.round(it.search * 25)); if (it.search >= 0.3) why.push(`🔎 검색 ${it.search >= 1 ? '아주 많음' : '많음'}`); }
   const h = (Date.parse(String(it.kickoff || '').slice(0, 16).replace(' ', 'T') + ':00+09:00') - Date.now()) / 3600e3;   /* '2026-11-28 16:30 KST' */
   if (h > 2 && h <= 30) { s += 10; why.push('오늘·내일 경기'); } else if (h <= 2) s -= 30;   /* 너무 임박하면 올려도 볼 시간이 없음 */
+  /* 12/9: 박빙 (우리 분석 1·2위 차 10%p 미만) — 점수는 그대로, 표시만 */
+  const pr = POP_PROBS[it.id];
+  if (pr) { const v = ['home', 'draw', 'away'].map(k => pr[k] || 0).sort((x, y) => y - x); if (v[0] - v[1] < 0.10) why.push('⚖️ 박빙'); }
   return {s, why};
 }
+let POP_PROBS = {};
+/* 12/9: 추천 이유 칩 색 (리그·한국 선수·빅매치·인기 팀·채널 반응·검색·오늘내일·박빙) */
+const whyCls = (w, i) => i === 0 ? 'lg' : w.startsWith('🇰🇷') ? 'kr' : w === '빅매치' ? 'big' : w === '인기 팀' ? 'pop'
+  : w.includes('채널 반응 좋음') ? 'yt' : w.includes('채널 반응 낮음') ? 'ytl' : w.startsWith('🔎') ? 'sr' : w.startsWith('오늘') ? 'day' : w.includes('박빙') ? 'close' : '';
 async function renderShorts() {
   const [L, S, MM] = await Promise.all([api('/api/leagues'), fetch('/api/shorts', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(new Error('쇼츠 목록을 불러오지 못했어요 (' + r.status + ')'))),
     api('/api/matches').catch(() => ({matches: []}))]);
   const items = (S.index && S.index.items) || [];
   POP_YT = (S.index && S.index.yt_stats) || {};
+  POP_PROBS = Object.fromEntries((MM.matches || []).filter(m => m.probs).map(m => [m.id, m.probs]));
   /* 쇼츠 상태: 사이트 기준점과 영상 기준점이 다르면 '새로 만드는 중', 최근 다시 만들었으면 '다시 만듦' */
   const nowLine = Object.fromEntries((MM.matches || []).map(m => [m.id, m.line]));
   let lw = {}; try { lw = JSON.parse(store.get('aa_line_wait') || '{}') || {}; } catch (e) {}
@@ -2372,7 +2380,7 @@ async function renderShorts() {
   ranked.forEach((x, k) => { recRank[x.i] = k + 1; });
   const topHtml = ranked.length ? `<div class="panel sh-top"><h2>📈 올릴 경기 추천 TOP 10 <span class="small mute">검색 수요 기준${POP_YT.videos ? ` + 우리 채널 조회수(영상 ${POP_YT.videos}개, 평균 ${Math.round(POP_YT.overall)}회)` : ''} · 이미 올린 경기는 빠져요</span></h2>
       <ol class="sh-rank">${ranked.map(x => `<li><a href="#shrow${x.i}"><span class="sh-rk-t"><span class="num">${esc((x.it.kickoff || '').slice(5, 16).replace('-', '/'))}</span> <b><span class="nw">${esc(x.it.home)}</span> vs <span class="nw">${esc(x.it.away)}</span></b></span>
-        <span class="sh-rk-w">${[esc(x.it.league), ...x.why.filter(w => w !== x.it.league).map(esc)].map(w => `<span>${w}</span>`).join('')}</span></a></li>`).join('')}</ol>
+        <span class="sh-rk-w">${[esc(x.it.league), ...x.why.filter(w => w !== x.it.league).map(esc)].map((w, j) => `<span class="w-${whyCls(w, j)}">${w}</span>`).join('')}</span></a></li>`).join('')}</ol>
       <p class="small mute">누르면 아래 그 경기로 이동해요. 하루 3~4개 고르는 걸 추천해요.</p></div>` : '';
   /* 주간 성적표 (12/1): 매주 월요일 10시 자동. 최신 1개를 맨 위에, 지난 주는 접어서 */
   const WK = S.weekly || [];
