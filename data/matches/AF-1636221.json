@@ -11,7 +11,33 @@
   "home_en": "AZ Alkmaar",
   "away_en": "Sturm Graz",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 1.39,
+    "best_home": 1.43,
+    "draw": 4.93,
+    "best_draw": 5.25,
+    "away": 6.86,
+    "best_away": 7.4,
+    "over": 2.21,
+    "best_over": 2.27,
+    "under": 1.66,
+    "best_under": 1.7,
+    "totals": {
+      "2.5": {
+        "over": 1.48,
+        "under": 2.58
+      },
+      "3.5": {
+        "over": 2.21,
+        "under": 1.66
+      },
+      "4.5": {
+        "over": 3.61,
+        "under": 1.27
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -112,9 +138,8 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
+  "collected_at": "2026-12-09 14:07 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: AZ 알크마르 홈 2경기, 슈투름 그라츠 원정 2경기"
   ],
   "odds_first": {
