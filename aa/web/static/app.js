@@ -792,7 +792,8 @@ function kpiDetail() {
   } else if (kpiOpen === 'ou') {
     const p = byNew.filter(m => m.result.hit_ou != null);
     const L = m => (+(m.line ?? 2.5)).toFixed(1), byL = (a, b) => (a[0] > b[0] ? 1 : -1);
-    body = `${nineChart('ou')}<h3>기준점별</h3>${bars(group(p, L, m => m.result.hit_ou).sort(byL), k => `기준 ${k}`)}
+    body = `${nineChart('ou')}${lgHead('리그별')}${bars(lgSort(group(p, lgName, m => m.result.hit_ou)))}
+      <h3>기준점별</h3>${bars(group(p, L, m => m.result.hit_ou).sort(byL), k => `기준 ${k}`)}
       <h3>기준점 · 예측별</h3>${bars(group(p, m => `${L(m)} ${PK[m.pick_ou] || '-'}`, m => m.result.hit_ou).sort(byL))}
       <h3>예측별</h3>${bars(group(p, m => m.pick_ou || '-', m => m.result.hit_ou), k => PK[k] || k)}
       <h3>경기 (최근 순)</h3>${rows(p, m => { const g = goalsOf(m); return `<div class="kd-row">${head(m)} · ${esc(PK[m.pick_ou] || '-')} ${esc(m.line ?? 2.5)} · 실제 ${g ? g[0] + g[1] : '-'}골</small></a><span class="kd-r">${ok(m.result.hit_ou)}</span></div>`; })}`;
