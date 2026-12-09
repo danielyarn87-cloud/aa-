@@ -11,7 +11,30 @@
   "home_en": "Adelaide United",
   "away_en": "Macarthur",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 2.31,
+    "best_home": 2.44,
+    "draw": 3.68,
+    "best_draw": 3.95,
+    "away": 2.63,
+    "best_away": 2.8,
+    "over": 2.13,
+    "best_over": 2.27,
+    "under": 1.61,
+    "best_under": 1.65,
+    "totals": {
+      "3.5": {
+        "over": 2.13,
+        "under": 1.61
+      },
+      "2.5": {
+        "over": 1.52,
+        "under": 2.42
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 7곳 북메이커)",
+    "event_id": "b679cfcc96d8272d4eb39b36a1fd7afe",
+    "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -85,11 +108,11 @@
     "away_days_rest": 14
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
+  "collected_at": "2026-12-09 21:47 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "홈·원정 기록 3경기 미만: 애들레이드 유나이티드 홈 1경기, 맥아서 FC 원정 2경기"
   ],
   "odds_first": {
