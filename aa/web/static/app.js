@@ -470,6 +470,8 @@ function candWatch() {
   CW_TIMER = setInterval(cwTick, 5 * 60e3);   // 5분마다
   document.addEventListener('visibilitychange', () => { if (!document.hidden) cwTick(); });
 }
+/* 12/9: 추천 조합 칸 숨김 (지난 기록: 2경기 조합 1/9일, 3·4경기는 하루 큰 배당으로만 플러스). 다시 보려면 true */
+const SHOW_COMBOS = false;
 async function renderCand() {
   const data = await api('/api/matches');
   const all = data.matches;
@@ -540,7 +542,7 @@ async function renderCand() {
         <span class="cd-cnt">후보 <b class="num">${legs.length}</b>개 (전체 ${allLegs.length}개)</span></div>
       <div class="cd-acc"><b class="cd-acc-h">등급별 적중률 <small>지금까지 후보로 뜬 선택 · 한 경기씩</small></b>
         ${[1, 2, 3].map(g => { const [w, n, pl] = pg(g); return `<div class="cd-acc-i">${gradeTag(g)}<b class="num cd-acc-p">${n ? (w / n * 100).toFixed(1) + '%' : '–'}</b><small class="num">${w}/${n} · <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></small></div>`; }).join('')}</div>
-      ${t1n < 4 && legs.some(l => l.tier === 2) ? `<p class="cd-short">1·2등급 후보가 ${t1n}경기뿐인 날이에요. 아래 <b>3등급(차선)</b>(4명 일치 + 배당 2.0 이하, 이득 거의 없음)으로 조합을 채웠어요. 안 거는 것도 좋은 선택이에요.</p>` : ''}
+      ${SHOW_COMBOS && t1n < 4 && legs.some(l => l.tier === 2) ? `<p class="cd-short">1·2등급 후보가 ${t1n}경기뿐인 날이에요. 아래 <b>3등급(차선)</b>(4명 일치 + 배당 2.0 이하, 이득 거의 없음)으로 조합을 채웠어요. 안 거는 것도 좋은 선택이에요.</p>` : ''}
       ${legs.length ? legs.sort((x, y) => (x.grade || 4) - (y.grade || 4) || String(x.m.kickoff_iso || '').localeCompare(String(y.m.kickoff_iso || '')) || y.edge - x.edge).map(l => { const sv = saved[l.key] || {}, ops = l.kind === 'ou' ? Object.keys(l.m.over_probs || {[l.line]: 1}) : [];
         const isNew = newKeys.has(l.key), cg = chg[l.key];
         return `<div class="cd-card${l.ok ? '' : ' out'}${isNew ? ' cw-card' : ''}" data-ck="${esc(l.key)}"><div class="cd-top"><a href="#m-${encodeURIComponent(l.m.id)}">${isNew ? '<span class="cw-badge">NEW</span>' : ''}<b>${esc(l.m.home)} vs ${esc(l.m.away)}</b></a><span class="cd-k">${esc(dayLabel(dayOf(l.m.kickoff)))} ${esc(timeOf(l.m.kickoff))} · ${esc(lgName(l.m))}</span>
@@ -554,12 +556,12 @@ async function renderCand() {
           <div class="cd-how">✍️ ${candHow(l)}</div>
           <div class="cd-note ${l.ok ? (l.tier === 2 ? 'mid' : 'good') : 'bad'}">${l.proto ? '프로토' : '해외'} 배당 ${l.odds.toFixed(2)} 기준 이득 <b>${(l.edge >= 0 ? '+' : '') + pc1(l.edge)}</b> · ${off.has(l.key) ? '직접 뺌' : l.ok ? (l.grade === 3 ? '3등급 · 차선 (1·2등급이 모자랄 때만 조합에)' : l.grade + '등급 후보') : l.odds > CAND.maxOdds ? '배당 3.5 초과 → 조합에서 빠짐' : l.edge > CAND.maxEdge ? '이득 40% 초과(값 확인 필요) → 조합에서 빠짐' : '이득 부족 → 조합에서 빠짐'}</div></div>`; }).join('')
         : `<p class="empty">${allLegs.length ? '이 기간에는 조건에 맞는 후보가 없어요. 기간을 넓혀 보세요.' : '지금은 조건에 맞는 후보가 없어요. 분석된 경기가 늘면 생겨요.'}</p>`}
-      <h2 class="cd-h2">추천 조합 <small>이득 큰 순 · 1만 원 기준</small></h2>
+      ${SHOW_COMBOS ? `      <h2 class="cd-h2">추천 조합 <small>이득 큰 순 · 1만 원 기준</small></h2>
       <div class="cd-combos">${combos.map(c => { if (!c.legs) return `<div class="cd-cb off"><h3>${c.n}경기 조합</h3><p>조건에 맞는 후보가 ${c.have}개라 ${c.n}경기 조합을 만들 수 없어요.${protoOnly ? ' (프로토 배당 넣은 것만)' : ''}</p></div>`;
         const P = c.legs.reduce((a, l) => a * l.p, 1), O = c.legs.reduce((a, l) => a * l.odds, 1);
         const mix = c.legs.some(l => l.tier === 2);
         return `<div class="cd-cb${mix ? ' mix' : ''}"><h3>${c.n}경기 조합${mix ? ' <span class="cd-t2">차선 포함 · 이득 거의 없음</span>' : ''}</h3><ul>${c.legs.map(l => `<li>${esc(l.m.home)} vs ${esc(l.m.away)} · <b>${esc(candPick(l))}</b> · ${l.odds.toFixed(2)}${l.grade ? ' ' + gradeTag(l.grade) : ''}</li>`).join('')}</ul>
-          <div class="cd-nums"><div><small>모두 맞을 확률</small><b class="num">${pc1(P)}</b></div><div><small>합친 배당</small><b class="num">${O.toFixed(2)}</b></div><div><small>기대 손익</small><b class="num">${won((P * O - 1) * 10000)}</b></div></div></div>`; }).join('')}</div>
+          <div class="cd-nums"><div><small>모두 맞을 확률</small><b class="num">${pc1(P)}</b></div><div><small>합친 배당</small><b class="num">${O.toFixed(2)}</b></div><div><small>기대 손익</small><b class="num">${won((P * O - 1) * 10000)}</b></div></div></div>`; }).join('')}</div>` : ''}
       <h2 class="cd-h2">지난 후보 성적 <small>끝난 경기에 같은 규칙 · 분석 때 해외 배당 · 1만 원씩</small></h2>
       <div class="cd-past">${[1, 2].map(g => { const [w, n, pl] = pg(g); return `<div><small>${g}등급 한 경기씩</small><b class="num">${w} / ${n}</b> <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></div>`; }).join('')}
         <div><small>3등급(차선) 한 경기씩</small><b class="num">${p2w} / ${past2.length}</b> <span class="${p2pl >= 0 ? 'plus' : 'minus'}">${won(p2pl)}</span></div>
