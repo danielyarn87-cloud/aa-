@@ -12,32 +12,25 @@
   "away_en": "Panathinaikos",
   "odds": {
     "line": 2.5,
-    "home": 1.8,
+    "home": 1.79,
     "best_home": 1.87,
-    "draw": 3.63,
-    "best_draw": 3.84,
-    "away": 4.13,
-    "best_away": 4.46,
-    "over": 1.81,
+    "draw": 3.74,
+    "best_draw": 3.95,
+    "away": 4.3,
+    "best_away": 4.7,
+    "over": 1.79,
     "best_over": 1.87,
-    "under": 1.99,
-    "best_under": 2.05,
+    "under": 2.02,
+    "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.81,
-        "under": 1.99
-      },
-      "3.5": {
-        "over": 2.92,
-        "under": 1.38
-      },
-      "4.5": {
-        "over": 5.64,
-        "under": 1.12
+        "over": 1.79,
+        "under": 2.02
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
+    "event_id": "ff290d105ac20027e8c132d11dda88b3",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,9 +114,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

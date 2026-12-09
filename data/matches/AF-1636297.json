@@ -12,32 +12,25 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 2.5,
-    "home": 2.24,
-    "best_home": 2.33,
-    "draw": 3.46,
-    "best_draw": 3.7,
-    "away": 3.03,
-    "best_away": 3.14,
-    "over": 1.81,
-    "best_over": 1.9,
-    "under": 2.0,
-    "best_under": 2.05,
+    "home": 2.38,
+    "best_home": 2.52,
+    "draw": 3.49,
+    "best_draw": 3.65,
+    "away": 2.87,
+    "best_away": 3.1,
+    "over": 1.83,
+    "best_over": 1.91,
+    "under": 1.97,
+    "best_under": 2.08,
     "totals": {
       "2.5": {
-        "over": 1.81,
-        "under": 2.0
-      },
-      "3.5": {
-        "over": 2.95,
-        "under": 1.38
-      },
-      "4.5": {
-        "over": 5.66,
-        "under": 1.13
+        "over": 1.83,
+        "under": 1.97
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
+    "event_id": "2e5ea90c709ce99730ba75eede871274",
+    "sport": "soccer_uefa_europa_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -77,8 +70,7 @@
     "home_doubtful": [],
     "away_absent": [
       "I. Aspas (Muscle Injury)",
-      "A. Nunez (Surgery)",
-      "M. Roman (Knee Injury)"
+      "A. Nunez (Surgery)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -128,9 +120,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 마르세유 홈 2경기, 셀타 비고 원정 2경기"
   ],

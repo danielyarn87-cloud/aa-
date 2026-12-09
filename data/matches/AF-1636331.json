@@ -12,11 +12,11 @@
   "away_en": "Sparta Praha",
   "odds": {
     "line": 3.5,
-    "home": 1.97,
+    "home": 1.98,
     "best_home": 2.02,
     "draw": 3.82,
     "best_draw": 4.0,
-    "away": 3.38,
+    "away": 3.39,
     "best_away": 3.6,
     "over": 2.32,
     "best_over": 2.37,
@@ -24,15 +24,15 @@
     "best_under": 1.64,
     "totals": {
       "2.5": {
-        "over": 1.53,
-        "under": 2.44
+        "over": 1.52,
+        "under": 2.46
       },
       "3.5": {
         "over": 2.32,
         "under": 1.61
       },
       "4.5": {
-        "over": 3.93,
+        "over": 3.94,
         "under": 1.23
       }
     },
@@ -85,13 +85,14 @@
     "home_doubtful": [],
     "away_absent": [
       "E. Cobbaut (Off the Roster)",
+      "J. Grimaldo (Inactive)",
       "O. Penxa (Knee Injury)",
       "H. Sochurek (Surgery)",
-      "E. Uchenna (Groin Injury)"
-    ],
-    "away_doubtful": [
+      "J. Surovcik (Shoulder Injury)",
+      "E. Uchenna (Groin Injury)",
       "V. Vitalyos (Concussion)"
     ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -144,9 +145,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 스파르타 프라하 원정 2경기"
   ],

@@ -11,7 +11,26 @@
   "home_en": "Zulte Waregem",
   "away_en": "Standard Liege",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 2.47,
+    "best_home": 2.61,
+    "draw": 3.34,
+    "best_draw": 3.5,
+    "away": 2.58,
+    "best_away": 2.8,
+    "over": 1.72,
+    "best_over": 1.79,
+    "under": 2.02,
+    "best_under": 2.15,
+    "totals": {
+      "2.5": {
+        "over": 1.72,
+        "under": 2.02
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "event_id": "23af5162e573cc8ef3b0329d416d542c",
+    "sport": "soccer_belgium_first_div"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -76,11 +95,11 @@
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
+  "collected_at": "2026-12-10 06:06 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
   "odds_first": {

@@ -12,20 +12,20 @@
   "away_en": "Athletic Club",
   "odds": {
     "line": 2.5,
-    "home": 3.21,
-    "best_home": 3.5,
+    "home": 3.16,
+    "best_home": 3.4,
     "draw": 3.37,
-    "best_draw": 3.52,
-    "away": 2.21,
+    "best_draw": 3.55,
+    "away": 2.23,
     "best_away": 2.37,
-    "over": 1.94,
+    "over": 1.93,
     "best_over": 2.0,
-    "under": 1.84,
+    "under": 1.86,
     "best_under": 1.94,
     "totals": {
       "2.5": {
-        "over": 1.94,
-        "under": 1.84
+        "over": 1.93,
+        "under": 1.86
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-12-05 La Liga",
     "home_days_rest": 8,
-    "away_prev": "2026-12-07 La Liga",
-    "away_days_rest": 7
+    "away_prev": "2026-12-10 La Liga",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:36 KST",
+  "collected_at": "2026-12-10 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

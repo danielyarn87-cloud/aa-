@@ -12,32 +12,25 @@
   "away_en": "Pafos",
   "odds": {
     "line": 2.5,
-    "home": 2.49,
+    "home": 2.5,
     "best_home": 2.63,
-    "draw": 3.27,
-    "best_draw": 3.4,
-    "away": 2.71,
-    "best_away": 2.82,
-    "over": 1.91,
+    "draw": 3.32,
+    "best_draw": 3.55,
+    "away": 2.77,
+    "best_away": 2.88,
+    "over": 1.88,
     "best_over": 1.95,
-    "under": 1.88,
-    "best_under": 1.92,
+    "under": 1.91,
+    "best_under": 1.96,
     "totals": {
       "2.5": {
-        "over": 1.91,
-        "under": 1.88
-      },
-      "3.5": {
-        "over": 3.19,
-        "under": 1.32
-      },
-      "4.5": {
-        "over": 6.23,
-        "under": 1.1
+        "over": 1.88,
+        "under": 1.91
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 10곳 북메이커)",
+    "event_id": "487f146cdc481d4c4c0c0673d4d419a1",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,9 +114,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 옐뷔 홈 2경기"

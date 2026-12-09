@@ -12,27 +12,27 @@
   "away_en": "Union St. Gilloise",
   "odds": {
     "line": 2.5,
-    "home": 2.19,
-    "best_home": 2.27,
-    "draw": 3.43,
-    "best_draw": 3.63,
-    "away": 3.11,
-    "best_away": 3.3,
-    "over": 1.82,
-    "best_over": 1.87,
-    "under": 1.99,
-    "best_under": 2.06,
+    "home": 2.3,
+    "best_home": 2.38,
+    "draw": 3.35,
+    "best_draw": 3.5,
+    "away": 2.99,
+    "best_away": 3.17,
+    "over": 1.84,
+    "best_over": 1.88,
+    "under": 1.97,
+    "best_under": 2.0,
     "totals": {
       "2.5": {
-        "over": 1.82,
-        "under": 1.99
+        "over": 1.84,
+        "under": 1.97
       },
       "3.5": {
-        "over": 2.96,
-        "under": 1.38
+        "over": 3.02,
+        "under": 1.37
       },
       "4.5": {
-        "over": 5.65,
+        "over": 5.84,
         "under": 1.12
       }
     },
@@ -137,9 +137,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 리옹 홈 2경기, 위니옹 생질루아즈 원정 2경기"
   ],

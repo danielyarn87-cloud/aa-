@@ -12,32 +12,25 @@
   "away_en": "CSKA Sofia",
   "odds": {
     "line": 2.5,
-    "home": 4.0,
-    "best_home": 4.33,
-    "draw": 3.63,
-    "best_draw": 3.82,
+    "home": 4.11,
+    "best_home": 4.4,
+    "draw": 3.71,
+    "best_draw": 3.95,
     "away": 1.83,
     "best_away": 1.91,
     "over": 1.72,
-    "best_over": 1.75,
-    "under": 2.09,
-    "best_under": 2.15,
+    "best_over": 1.79,
+    "under": 2.1,
+    "best_under": 2.2,
     "totals": {
       "2.5": {
         "over": 1.72,
-        "under": 2.09
-      },
-      "3.5": {
-        "over": 2.74,
-        "under": 1.42
-      },
-      "4.5": {
-        "over": 5.01,
-        "under": 1.15
+        "under": 2.1
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
+    "event_id": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,9 +114,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: CSKA 소피아 원정 2경기"

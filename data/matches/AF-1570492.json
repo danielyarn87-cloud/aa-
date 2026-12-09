@@ -11,28 +11,28 @@
   "home_en": "Villarreal",
   "away_en": "Rayo Vallecano",
   "odds": {
-    "line": 2.5,
+    "line": 3.5,
     "home": 1.64,
-    "best_home": 1.72,
-    "draw": 4.17,
+    "best_home": 1.73,
+    "draw": 4.19,
     "best_draw": 4.42,
-    "away": 4.71,
-    "best_away": 5.0,
-    "over": 1.54,
-    "best_over": 1.56,
-    "under": 2.38,
-    "best_under": 2.48,
+    "away": 4.76,
+    "best_away": 5.3,
+    "over": 2.37,
+    "best_over": 2.48,
+    "under": 1.6,
+    "best_under": 1.68,
     "totals": {
+      "3.5": {
+        "over": 2.37,
+        "under": 1.6
+      },
       "2.5": {
         "over": 1.54,
-        "under": 2.38
-      },
-      "3.5": {
-        "over": 2.35,
-        "under": 1.64
+        "under": 2.41
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 5곳 북메이커)",
     "event_id": "b98705db1a69c7166527803c3fb333fb",
     "sport": "soccer_spain_la_liga"
   },
@@ -67,13 +67,24 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "A. Diatta (Muscle Injury)",
+      "N. Saliba (Ankle Injury)",
+      "R. Veiga (Knee Injury)"
+    ],
+    "home_doubtful": [
+      "T. Buchanan (Hamstring Injury)"
+    ],
+    "away_absent": [
+      "A. Batalla (Broken Fibula)",
+      "Luiz Felipe (Knee Injury)"
+    ],
+    "away_doubtful": [
+      "M. Sadick (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Estadio de la Ceramica",
@@ -95,14 +106,14 @@
   "schedule": {
     "home_prev": "2026-12-09 UEFA Champions League",
     "home_days_rest": 3,
-    "away_prev": "2026-12-06 La Liga",
-    "away_days_rest": 7
+    "away_prev": "2026-12-10 La Liga",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:36 KST",
+  "collected_at": "2026-12-10 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

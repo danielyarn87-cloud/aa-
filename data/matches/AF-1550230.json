@@ -11,7 +11,30 @@
   "home_en": "Inter",
   "away_en": "Torino",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 1.22,
+    "best_home": 1.26,
+    "draw": 6.66,
+    "best_draw": 7.6,
+    "away": 10.83,
+    "best_away": 12.2,
+    "over": 1.97,
+    "best_over": 2.05,
+    "under": 1.8,
+    "best_under": 1.9,
+    "totals": {
+      "3.5": {
+        "over": 1.97,
+        "under": 1.8
+      },
+      "2.5": {
+        "over": 1.38,
+        "under": 3.04
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
+    "event_id": "a58eaac8980a07528ed33f8cca1c581b",
+    "sport": "soccer_italy_serie_a"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -72,18 +95,17 @@
     "2024-10-05 인터 밀란 3-2 토리노"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Serie A",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-10 UEFA Champions League",
+    "home_days_rest": 3,
     "away_prev": "2026-12-06 Serie A",
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
-  "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)"
-  ],
+  "collected_at": "2026-12-10 06:05 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.21,

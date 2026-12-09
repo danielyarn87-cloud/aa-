@@ -11,7 +11,30 @@
   "home_en": "Utrecht",
   "away_en": "Fortuna Sittard",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 1.66,
+    "best_home": 1.75,
+    "draw": 4.0,
+    "best_draw": 4.3,
+    "away": 4.35,
+    "best_away": 4.7,
+    "over": 2.26,
+    "best_over": 2.35,
+    "under": 1.58,
+    "best_under": 1.62,
+    "totals": {
+      "3.5": {
+        "over": 2.26,
+        "under": 1.58
+      },
+      "2.5": {
+        "over": 1.53,
+        "under": 2.41
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 8곳 북메이커)",
+    "event_id": "934a2ba8a412b331d1802edeeda65293",
+    "sport": "soccer_netherlands_eredivisie"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -44,13 +67,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Engwanda (Hamstring Injury)",
+      "V. Jensen (Knee Injury)",
+      "M. Jonathans (Knee Injury - ACL)",
+      "N. Ohio (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "R. Bayram (Knee Injury)",
+      "M. Branderhorst (Inactive)",
+      "E. Michut (Inactive)",
+      "O. Romeny (Inactive)",
+      "D. Sinkgraven (Inactive)",
+      "L. Zeefuik (Injury)"
+    ],
+    "away_doubtful": [
+      "P. Brittijn (Inactive)",
+      "Y. Oukili (Inactive)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Stadion Galgenwaard",
@@ -76,12 +114,11 @@
     "away_days_rest": 6
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
-  "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)"
-  ],
+  "collected_at": "2026-12-10 06:05 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.79,

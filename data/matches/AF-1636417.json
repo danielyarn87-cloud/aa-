@@ -14,30 +14,23 @@
     "line": 2.5,
     "home": 1.18,
     "best_home": 1.22,
-    "draw": 6.73,
-    "best_draw": 7.75,
-    "away": 14.03,
-    "best_away": 16.5,
-    "over": 1.65,
-    "best_over": 1.67,
-    "under": 2.21,
+    "draw": 6.98,
+    "best_draw": 7.8,
+    "away": 15.62,
+    "best_away": 20.0,
+    "over": 1.66,
+    "best_over": 1.79,
+    "under": 2.22,
     "best_under": 2.3,
     "totals": {
       "2.5": {
-        "over": 1.65,
-        "under": 2.21
-      },
-      "3.5": {
-        "over": 2.58,
-        "under": 1.46
-      },
-      "4.5": {
-        "over": 4.5,
-        "under": 1.18
+        "over": 1.66,
+        "under": 2.22
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
+    "event_id": "e318db33dadbd04eb494dc55eb3b9765",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,9 +114,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

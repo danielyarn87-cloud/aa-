@@ -12,32 +12,25 @@
   "away_en": "FC Nordsjaelland",
   "odds": {
     "line": 2.5,
-    "home": 2.25,
-    "best_home": 2.32,
-    "draw": 3.39,
-    "best_draw": 3.54,
-    "away": 2.98,
-    "best_away": 3.1,
-    "over": 1.72,
-    "best_over": 1.75,
-    "under": 2.1,
-    "best_under": 2.19,
+    "home": 2.28,
+    "best_home": 2.38,
+    "draw": 3.44,
+    "best_draw": 3.65,
+    "away": 3.03,
+    "best_away": 3.15,
+    "over": 1.76,
+    "best_over": 1.83,
+    "under": 2.04,
+    "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.72,
-        "under": 2.1
-      },
-      "3.5": {
-        "over": 2.7,
-        "under": 1.43
-      },
-      "4.5": {
-        "over": 4.93,
-        "under": 1.15
+        "over": 1.76,
+        "under": 2.04
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
+    "event_id": "916533f9980236a56456f6d2c6fe7b83",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,9 +114,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

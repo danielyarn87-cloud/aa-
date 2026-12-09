@@ -11,7 +11,26 @@
   "home_en": "Como",
   "away_en": "Bologna",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 1.56,
+    "best_home": 1.63,
+    "draw": 4.03,
+    "best_draw": 4.4,
+    "away": 5.76,
+    "best_away": 6.4,
+    "over": 1.74,
+    "best_over": 1.89,
+    "under": 2.06,
+    "best_under": 2.15,
+    "totals": {
+      "2.5": {
+        "over": 1.74,
+        "under": 2.06
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
+    "event_id": "2b8890e5bd604e0c0a81a306d2e26db5",
+    "sport": "soccer_italy_serie_a"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -69,18 +88,17 @@
     "2024-09-14 코모 2-2 볼로냐"
   ],
   "schedule": {
-    "home_prev": "2026-12-05 Serie A",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-10 UEFA Champions League",
+    "home_days_rest": 3,
     "away_prev": "2026-12-05 Serie A",
     "away_days_rest": 8
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
-  "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)"
-  ],
+  "collected_at": "2026-12-10 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 1.53,

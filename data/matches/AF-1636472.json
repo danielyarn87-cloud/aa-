@@ -12,32 +12,25 @@
   "away_en": "Gent",
   "odds": {
     "line": 2.5,
-    "home": 3.52,
-    "best_home": 3.7,
-    "draw": 3.66,
-    "best_draw": 3.86,
+    "home": 3.63,
+    "best_home": 4.0,
+    "draw": 3.72,
+    "best_draw": 3.95,
     "away": 1.94,
-    "best_away": 1.99,
+    "best_away": 2.04,
     "over": 1.69,
-    "best_over": 1.73,
-    "under": 2.13,
-    "best_under": 2.18,
+    "best_over": 1.74,
+    "under": 2.14,
+    "best_under": 2.28,
     "totals": {
       "2.5": {
         "over": 1.69,
-        "under": 2.13
-      },
-      "3.5": {
-        "over": 2.68,
-        "under": 1.43
-      },
-      "4.5": {
-        "over": 4.91,
-        "under": 1.16
+        "under": 2.14
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
+    "event_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,9 +114,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 툰 홈 2경기"

@@ -11,7 +11,8 @@
   "home_en": "Gamba Osaka",
   "away_en": "Kashiwa Reysol",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -23,22 +24,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.8,
-      "xg_against": 1.258,
-      "raw_goals_for": 1.889,
-      "raw_goals_against": 1.222,
-      "played": 9,
-      "record": "5승 0무 4패"
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.738,
+      "xg_against": 1.239,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 1.2,
+      "played": 10,
+      "record": "5승 1무 4패",
+      "form": "LLWDW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.092,
-      "xg_against": 1.55,
-      "raw_goals_for": 1.0,
-      "raw_goals_against": 1.556,
-      "played": 9,
-      "record": "3승 0무 6패"
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.469,
+      "xg_against": 1.585,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.6,
+      "played": 10,
+      "record": "4승 0무 6패",
+      "form": "WWWWL"
     }
   },
   "lineup": {
@@ -47,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Panasonic Stadium Suita",
   "source_ids": {
     "api_football_fixture": 1556158,
@@ -60,8 +63,26 @@
     "season": 2026
   },
   "table": "감바 오사카 서부 5위 28점 (10승0무8패, 득실 +6) / 가시와 레이솔 동부 8위 20점 (7승0무11패, 득실 -2)",
-  "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  "head_to_head": [
+    "2026-10-03 가시와 레이솔 5-4 감바 오사카",
+    "2025-10-18 감바 오사카 0-5 가시와 레이솔",
+    "2025-04-06 가시와 레이솔 1-0 감바 오사카",
+    "2024-08-11 가시와 레이솔 0-0 감바 오사카",
+    "2024-06-16 감바 오사카 2-1 가시와 레이솔"
   ],
-  "collected_at": "2026-12-09 14:06 KST"
+  "schedule": {
+    "home_prev": "2026-12-06 J1 League",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-06 J1 League",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-10 06:06 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ]
 }

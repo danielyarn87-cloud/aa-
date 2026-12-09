@@ -11,7 +11,26 @@
   "home_en": "RAAL La Louvière",
   "away_en": "Antwerp",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 2.31,
+    "best_home": 2.48,
+    "draw": 3.3,
+    "best_draw": 3.51,
+    "away": 2.82,
+    "best_away": 3.0,
+    "over": 1.85,
+    "best_over": 1.91,
+    "under": 1.88,
+    "best_under": 1.95,
+    "totals": {
+      "2.5": {
+        "over": 1.85,
+        "under": 1.88
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 13곳 북메이커)",
+    "event_id": "073009a259dd97c1800dafabf4533cde",
+    "sport": "soccer_belgium_first_div"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -75,11 +94,11 @@
     "away_days_rest": 5
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
+  "collected_at": "2026-12-10 06:06 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
   "odds_first": {

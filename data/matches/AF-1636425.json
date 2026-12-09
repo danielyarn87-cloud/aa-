@@ -12,11 +12,11 @@
   "away_en": "FK Crvena Zvezda",
   "odds": {
     "line": 2.5,
-    "home": 5.9,
+    "home": 5.88,
     "best_home": 6.17,
     "draw": 4.34,
     "best_draw": 4.57,
-    "away": 1.48,
+    "away": 1.49,
     "best_away": 1.53,
     "over": 1.6,
     "best_over": 1.63,
@@ -33,7 +33,7 @@
       },
       "4.5": {
         "over": 4.28,
-        "under": 1.19
+        "under": 1.2
       }
     },
     "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
@@ -121,9 +121,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 이베리아 1999 홈 2경기, 츠르베나 즈베즈다 원정 2경기"

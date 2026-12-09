@@ -11,7 +11,26 @@
   "home_en": "Liverpool",
   "away_en": "Leeds",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 1.79,
+    "best_home": 1.86,
+    "draw": 3.8,
+    "best_draw": 4.0,
+    "away": 4.25,
+    "best_away": 4.52,
+    "over": 1.71,
+    "best_over": 1.81,
+    "under": 2.13,
+    "best_under": 2.22,
+    "totals": {
+      "2.5": {
+        "over": 1.71,
+        "under": 2.13
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
+    "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -45,12 +64,24 @@
   },
   "lineup": {
     "home_absent": [
-      "G. Leoni (Jumpers Knee)",
-      "C. Bradley (Jumpers Knee)"
+      "B. Barcola (Red Card)",
+      "C. Bradley (Knee Injury)",
+      "H. Ekitike (Achilles Tendon Injury)",
+      "R. Gravenberch (Heel Injury)",
+      "G. Leoni (Knee Injury)",
+      "A. Mac Allister (Yellow Cards)",
+      "A. Nallo (Leg Injury)"
     ],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_doubtful": [
+      "C. Gakpo (Calf Injury)"
+    ],
+    "away_absent": [
+      "D. James (Muscle Injury)",
+      "M. Joseph (Knee Injury - ACL)"
+    ],
+    "away_doubtful": [
+      "N. Okafor (Calf Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -73,18 +104,17 @@
     "2022-10-29 리버풀 1-2 리즈"
   ],
   "schedule": {
-    "home_prev": "2026-12-05 Premier League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-10 UEFA Champions League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-06 Premier League",
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
-  "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)"
-  ],
+  "collected_at": "2026-12-10 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 1.77,

@@ -12,32 +12,25 @@
   "away_en": "Universitatea Craiova",
   "odds": {
     "line": 2.5,
-    "home": 3.01,
-    "best_home": 3.17,
-    "draw": 3.14,
-    "best_draw": 3.25,
-    "away": 2.35,
-    "best_away": 2.45,
-    "over": 2.08,
-    "best_over": 2.12,
+    "home": 3.07,
+    "best_home": 3.25,
+    "draw": 3.19,
+    "best_draw": 3.4,
+    "away": 2.37,
+    "best_away": 2.48,
+    "over": 2.09,
+    "best_over": 2.2,
     "under": 1.73,
-    "best_under": 1.78,
+    "best_under": 1.79,
     "totals": {
       "2.5": {
-        "over": 2.08,
+        "over": 2.09,
         "under": 1.73
-      },
-      "3.5": {
-        "over": 3.58,
-        "under": 1.26
-      },
-      "4.5": {
-        "over": 7.33,
-        "under": 1.07
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
+    "event_id": "3c293caf5f59afaaa0c7c75137297798",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -121,9 +114,10 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:07 KST",
+  "collected_at": "2026-12-10 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 카이라트 홈 2경기, 우니베르시타테아 크라이오바 원정 2경기"

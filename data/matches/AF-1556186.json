@@ -11,7 +11,26 @@
   "home_en": "Fagiano Okayama",
   "away_en": "Kashiwa Reysol",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 3.89,
+    "best_home": 4.25,
+    "draw": 3.5,
+    "best_draw": 3.75,
+    "away": 1.8,
+    "best_away": 1.91,
+    "over": 1.81,
+    "best_over": 1.85,
+    "under": 1.9,
+    "best_under": 1.99,
+    "totals": {
+      "2.5": {
+        "over": 1.81,
+        "under": 1.9
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 12곳 북메이커)",
+    "event_id": "82bb8a111eb1d7a4f4b977168197721c",
+    "sport": "soccer_japan_j_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -76,11 +95,11 @@
     "away_days_rest": 6
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
+  "collected_at": "2026-12-10 06:06 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
   "odds_first": {

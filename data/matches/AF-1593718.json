@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 1.91,
     "best_home": 2.02,
-    "draw": 3.83,
+    "draw": 3.85,
     "best_draw": 4.1,
-    "away": 3.31,
-    "best_away": 3.53,
+    "away": 3.3,
+    "best_away": 3.5,
     "over": 2.06,
     "best_over": 2.17,
     "under": 1.66,
@@ -32,7 +32,7 @@
         "under": 2.58
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 7곳 북메이커)",
     "event_id": "162df26cfb398791731fea251ede3bd1",
     "sport": "soccer_australia_aleague"
   },
@@ -67,13 +67,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Inserra (Back Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "A. Brideson (Inactive)",
+      "O. Cockle (Inactive)",
+      "M. Cooper (Foot Injury)",
+      "W. Kennedy (Foot Injury)",
+      "A. Nassiep (Inactive)",
+      "K. Walshe (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "AAMI Park",
@@ -102,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 21:47 KST",
+  "collected_at": "2026-12-10 06:06 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 멜버른 빅토리 홈 2경기, 뉴캐슬 제츠 원정 2경기"
   ],

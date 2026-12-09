@@ -16,16 +16,16 @@
     "best_home": 2.82,
     "draw": 3.34,
     "best_draw": 3.57,
-    "away": 2.59,
+    "away": 2.6,
     "best_away": 2.76,
     "over": 1.9,
-    "best_over": 1.97,
-    "under": 1.88,
-    "best_under": 1.97,
+    "best_over": 1.98,
+    "under": 1.89,
+    "best_under": 1.98,
     "totals": {
       "2.5": {
         "over": 1.9,
-        "under": 1.88
+        "under": 1.89
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
@@ -63,13 +63,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "O. Rey (Groin Injury)",
+      "M. Sanchez (Knee Injury)",
+      "J. Toljan (Hamstring Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "L. Boye (Groin Injury)",
+      "F. Garces (Knee Injury - ACL)",
+      "H. Novoa (Hamstring Injury)",
+      "M. Rodriguez (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": null,
@@ -98,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:36 KST",
+  "collected_at": "2026-12-10 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

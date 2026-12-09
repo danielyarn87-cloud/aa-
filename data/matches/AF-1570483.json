@@ -14,18 +14,18 @@
     "line": 2.5,
     "home": 1.31,
     "best_home": 1.35,
-    "draw": 5.37,
+    "draw": 5.39,
     "best_draw": 5.8,
-    "away": 9.25,
+    "away": 9.28,
     "best_away": 10.6,
-    "over": 1.65,
+    "over": 1.64,
     "best_over": 1.77,
-    "under": 2.2,
-    "best_under": 2.25,
+    "under": 2.23,
+    "best_under": 2.3,
     "totals": {
       "2.5": {
-        "over": 1.65,
-        "under": 2.2
+        "over": 1.64,
+        "under": 2.23
       },
       "3.5": {
         "over": 2.76,
@@ -93,8 +93,8 @@
     "2024-01-28 아틀레티코 마드리드 2-0 발렌시아"
   ],
   "schedule": {
-    "home_prev": "2026-12-07 La Liga",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-10 UEFA Champions League",
+    "home_days_rest": 3,
     "away_prev": "2026-12-07 La Liga",
     "away_days_rest": 6
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:36 KST",
+  "collected_at": "2026-12-10 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

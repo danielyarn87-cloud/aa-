@@ -11,7 +11,30 @@
   "home_en": "Borussia Dortmund",
   "away_en": "FC Augsburg",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 1.47,
+    "best_home": 1.56,
+    "draw": 4.9,
+    "best_draw": 5.2,
+    "away": 5.53,
+    "best_away": 6.5,
+    "over": 1.91,
+    "best_over": 2.04,
+    "under": 1.88,
+    "best_under": 1.95,
+    "totals": {
+      "3.5": {
+        "over": 1.91,
+        "under": 1.88
+      },
+      "2.5": {
+        "over": 1.38,
+        "under": 3.02
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
+    "event_id": "d8cb57580af2597eaa8fff65dce6c22f",
+    "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -44,13 +67,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "W. Anton (Illness)",
+      "E. Can (Knee Injury)",
+      "S. Inacio (Knee Injury)",
+      "K. Karetsas (Ankle Injury)",
+      "G. Konstantelias (Knee Injury - ACL)",
+      "J. Lerma (Muscle Injury)",
+      "L. Reggiani (Foot Injury)",
+      "D. Svensson (Hip Injury)"
+    ],
+    "home_doubtful": [
+      "M. Beier (Illness)"
+    ],
+    "away_absent": [
+      "N. Banks (Knee Injury)",
+      "C. Matsima (Groin Injury)",
+      "S. Mounie (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Signal Iduna Park",
@@ -70,18 +108,17 @@
     "2024-05-04 도르트문트 5-1 아우크스부르크"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Bundesliga",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-10 UEFA Champions League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-05 Bundesliga",
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
-  "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)"
-  ],
+  "collected_at": "2026-12-10 06:05 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.41,

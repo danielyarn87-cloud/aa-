@@ -11,7 +11,26 @@
   "home_en": "Gwangju FC",
   "away_en": "Seoul E-Land FC",
   "odds": {
-    "line": 2.5
+    "line": 2.5,
+    "home": 1.9,
+    "best_home": 2.02,
+    "draw": 3.36,
+    "best_draw": 3.56,
+    "away": 3.56,
+    "best_away": 3.75,
+    "over": 1.89,
+    "best_over": 1.92,
+    "under": 1.88,
+    "best_under": 1.9,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.88
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 10곳, 언더/오버 3곳 북메이커)",
+    "event_id": "2661b4e79227db0b8dc757ab7f156ec9",
+    "sport": "soccer_korea_kleague1"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -62,11 +81,11 @@
     "season": 2026
   },
   "head_to_head": [
+    "2026-12-09 서울 이랜드 1-1 광주 FC",
     "2023-05-24 서울 이랜드 0-1 광주 FC",
     "2022-08-20 서울 이랜드 0-4 광주 FC",
     "2022-07-11 서울 이랜드 2-2 광주 FC",
-    "2022-05-07 광주 FC 1-0 서울 이랜드",
-    "2022-03-16 광주 FC 2-1 서울 이랜드"
+    "2022-05-07 광주 FC 1-0 서울 이랜드"
   ],
   "schedule": {
     "home_prev": "2026-12-05 K League 1",
@@ -75,13 +94,30 @@
     "away_days_rest": 6
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
+  "collected_at": "2026-12-10 06:06 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 서울 이랜드 원정 0경기",
     "순위표"
-  ]
+  ],
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.9,
+    "draw": 3.36,
+    "away": 3.56,
+    "over": 1.89,
+    "under": 1.88,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.88
+      }
+    },
+    "event_id": "2661b4e79227db0b8dc757ab7f156ec9",
+    "sport": "soccer_korea_kleague1",
+    "at": "2026-12-10 06:06 KST"
+  }
 }

@@ -12,27 +12,27 @@
   "away_en": "Racing Santander",
   "odds": {
     "line": 3.5,
-    "home": 1.38,
+    "home": 1.37,
     "best_home": 1.44,
-    "draw": 5.43,
-    "best_draw": 5.9,
-    "away": 6.57,
+    "draw": 5.53,
+    "best_draw": 6.0,
+    "away": 6.71,
     "best_away": 7.4,
-    "over": 1.72,
+    "over": 1.7,
     "best_over": 1.81,
-    "under": 2.09,
+    "under": 2.1,
     "best_under": 2.22,
     "totals": {
       "3.5": {
-        "over": 1.72,
-        "under": 2.09
+        "over": 1.7,
+        "under": 2.1
       },
       "2.5": {
         "over": 1.27,
         "under": 3.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
     "event_id": "52a005e23716872fc40b6471bdfcc80f",
     "sport": "soccer_spain_la_liga"
   },
@@ -92,8 +92,8 @@
     "2011-10-30 라싱 산탄데르 1-0 레알 베티스"
   ],
   "schedule": {
-    "home_prev": "2026-12-07 La Liga",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-10 UEFA Champions League",
+    "home_days_rest": 3,
     "away_prev": "2026-12-05 La Liga",
     "away_days_rest": 7
   },
@@ -101,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:36 KST",
+  "collected_at": "2026-12-10 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
