@@ -34,7 +34,7 @@ data_sources:
     daily_limit: auto         # auto: 계정 요금제의 실제 하루 한도를 읽어 씀 (못 읽으면 100). 숫자로 적으면 그 숫자로 고정
     cache_hours: 6            # 같은 요청은 이 시간 동안 다시 부르지 않음
   odds_api:
-    monthly_credits: 500      # 무료 플랜 월 500 크레딧 (요청 1회 = 시장 수 x 지역 수)
+    monthly_credits: 20000    # 12/9: 20K 플랜(월 30달러, 11/20부터). 매달 1일 0시 UTC 초기화 (요청 1회 = 시장 수 x 지역 수)
     regions: eu
     markets: h2h,totals
     cache_hours: 3
