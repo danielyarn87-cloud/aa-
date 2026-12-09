@@ -11,7 +11,30 @@
   "home_en": "Real Madrid",
   "away_en": "Osasuna",
   "odds": {
-    "line": 2.5
+    "line": 3.5,
+    "home": 1.14,
+    "best_home": 1.19,
+    "draw": 8.56,
+    "best_draw": 9.8,
+    "away": 14.96,
+    "best_away": 18.5,
+    "over": 1.76,
+    "best_over": 1.84,
+    "under": 2.02,
+    "best_under": 2.12,
+    "totals": {
+      "3.5": {
+        "over": 1.76,
+        "under": 2.02
+      },
+      "2.5": {
+        "over": 1.29,
+        "under": 3.59
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "event_id": "b0e098cb07f4916a905fbc0863b15492",
+    "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -76,12 +99,11 @@
     "away_days_rest": 7
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-09 14:06 KST",
-  "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)"
-  ],
+  "collected_at": "2026-12-09 14:36 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.13,
