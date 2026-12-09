@@ -342,12 +342,18 @@ def collect(company: Company, days: int = 3, leagues: list[int] | None = None, l
     return written
 
 
+# 12/9: 다루지 않을 경기 (사장님 결정). 90분 경기가 아니어서 분석·언더오버 기준이 맞지 않는 경기 등
+SKIP_FIXTURES = {
+    1570410: "라요 바예카노 vs 아틀레틱 빌바오: 10/10 중단 경기를 12/9 재개 (0:0, 남은 약 65분)",
+}
+
+
 def _collect_league(af, od, lc, ds, dept, out_dir, now, start, end, tz, light, with_odds, full_within_hours,
                     room, log, fixtures: list | None = None) -> list[Path]:
     written: list[Path] = []
     if fixtures is None:
         fixtures = af.fixtures(lc["api_football_id"], lc["season"], start.isoformat(), end.isoformat(), tz)
-    fixtures = [f for f in fixtures if f["fixture"]["status"]["short"] in ("NS", "TBD")]
+    fixtures = [f for f in fixtures if f["fixture"]["status"]["short"] in ("NS", "TBD") and f["fixture"]["id"] not in SKIP_FIXTURES]
     if not fixtures:
         return written
     events = None
