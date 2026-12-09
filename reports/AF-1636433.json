@@ -7,15 +7,15 @@
     "home": "카이라트",
     "away": "우니베르시타테아 크라이오바",
     "odds": {
-      "line": 3.5,
+      "line": 2.5,
       "home": 3.01,
       "best_home": 3.17,
       "draw": 3.14,
       "best_draw": 3.25,
       "away": 2.35,
       "best_away": 2.45,
-      "over": 3.58,
-      "under": 1.26,
+      "over": 2.08,
+      "under": 1.73,
       "totals": {
         "2.5": {
           "over": 2.08,
@@ -178,26 +178,28 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "under",
+      "pick": "over",
       "share": 1.0,
-      "tally": "0:3",
+      "tally": "3:0",
       "probs": {
-        "over": 0.37998992285717587,
-        "under": 0.6200100771428241
+        "over": 0.5426578914486697,
+        "under": 0.4573421085513303
       },
       "market_probs": {
-        "over": 0.2603305785123967,
-        "under": 0.7396694214876034
+        "over": 0.4540682414698162,
+        "under": 0.5459317585301837
       },
       "edges": {
-        "over": 0.36036392382868954,
-        "under": -0.21878730280004166
+        "over": 0.128728414213233,
+        "under": -0.20879815220619857
       },
-      "value_pick": false,
-      "value_alerts": [],
+      "value_pick": true,
+      "value_alerts": [
+        "over"
+      ],
       "dissent": []
     },
-    "line": 3.5,
+    "line": 2.5,
     "weights": {
       "kim_data": 0.9955622520609898,
       "park_field": 1.002812648798267,
@@ -217,8 +219,8 @@
         "away": 0.39
       },
       "pick_1x2": "away",
-      "over_prob": 0.38,
-      "pick_ou": "under",
+      "over_prob": 0.58,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "기초 득점 모델의 예상 득점은 카이라트 1.68 : 크라이오바 1.89이고, 승/무/패는 34.6/21.9/43.4%입니다. 이 모델은 무승부를 낮게 잡는 경향이 있어 무승부를 4%p 정도 올렸습니다. 두 팀 득점 기대치가 비슷해 승부 차이는 크지 않고, 크라이오바 쪽이 근소하게 높습니다.",
@@ -252,8 +254,8 @@
         "away": 0.39
       },
       "pick_1x2": "away",
-      "over_prob": 0.36,
-      "pick_ou": "under",
+      "over_prob": 0.54,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "우니베르시타테아 크라이오바는 루마니아 1부 1위(13승 3무 2패, 경기당 2.44득점 0.72실점)이고 최근 흐름이 WWWDW입니다. 팀의 기본 수준과 경기력은 카이라트보다 한 단계 위로 봅니다.",
@@ -289,8 +291,8 @@
         "away": 0.38
       },
       "pick_1x2": "draw",
-      "over_prob": 0.32,
-      "pick_ou": "under",
+      "over_prob": 0.52,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "박빙 경기입니다. 우리 모델은 우니베르시타테아 크라이오바 승리 43.4%, 카이라트 승리 34.6%로 두 결과의 차이가 8.8%p뿐입니다. 이런 경기는 우리 기록에서 무승부가 32~38%까지 나왔고 전체 평균은 24%입니다. 그래서 이변보다 무승부를 먼저 따졌고, 무승부를 31%로 봤습니다. 우니베르시타테아 크라이오바 승리는 가장 높은 38%로 두었지만, 무승부와 카이라트 승리 가능성을 모두 합친 쪽이 더 큽니다. 이 점을 근거로 무승부를 골랐습니다.",
@@ -327,8 +329,8 @@
         "away": 0.37
       },
       "pick_1x2": "away",
-      "over_prob": 0.52,
-      "pick_ou": "under",
+      "over_prob": 0.64,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "순위는 크라이오바 15위(7점), 카이라트 23위(5점)로 크라이오바가 위에 있습니다.",
@@ -368,8 +370,8 @@
         "away": 0.38
       },
       "pick_1x2": "away",
-      "over_prob": 0.36,
-      "pick_ou": "under",
+      "over_prob": 0.56,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "기초 득점 모델의 예상 득점은 카이라트 1.68 : 크라이오바 1.89로 크라이오바가 근소하게 앞섭니다. 승/무/패는 34.6/21.9/43.4%이고, 무승부 과소평가를 보정했습니다.",
@@ -402,8 +404,8 @@
         "away": 0.39
       },
       "pick_1x2": "away",
-      "over_prob": 0.37,
-      "pick_ou": "under",
+      "over_prob": 0.56,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "우니베르시타테아 크라이오바는 루마니아 1부 1위(13승 3무 2패, 경기당 2.44득점 0.72실점)에 최근 흐름도 WWWDW라 팀 수준과 경기력이 카이라트보다 한 단계 위입니다.",
@@ -437,8 +439,8 @@
         "away": 0.38
       },
       "pick_1x2": "draw",
-      "over_prob": 0.32,
-      "pick_ou": "under",
+      "over_prob": 0.54,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "우리 모델의 두 팀 승리 가능성 차이가 8.8%p뿐인 접전입니다. 이런 경기는 무승부가 평균(24%)보다 훨씬 자주 나왔고, 시장도 무승부를 29.6%로 봅니다.",
@@ -472,8 +474,8 @@
         "away": 0.4
       },
       "pick_1x2": "away",
-      "over_prob": 0.48,
-      "pick_ou": "under",
+      "over_prob": 0.66,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "순위와 자국 리그 성적에서 크라이오바가 조금 앞서 보입니다.",
@@ -504,7 +506,7 @@
       "draw": 0.21908613782006556,
       "away": 0.43443091747347545
     },
-    "over_prob": 0.4787568698252905,
+    "over_prob": 0.6922107961124111,
     "lambdas": [
       1.6774736842105262,
       1.8942260795935646
@@ -518,12 +520,18 @@
       "away": 0.39539154698605666
     },
     "ou": {
-      "over": 0.2603305785123967,
-      "under": 0.7396694214876034
+      "over": 0.4540682414698162,
+      "under": 0.5459317585301837
     },
     "margin_1x2": 0.07622916609449737
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-09 14:08 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 3.5,
+      "to": 2.5
+    }
+  ]
 }
