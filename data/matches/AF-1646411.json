@@ -1,0 +1,137 @@
+{
+  "id": "AF-1646411",
+  "sport": "soccer",
+  "league": "일왕배 Round of 16",
+  "league_id": 102,
+  "league_name": "일왕배",
+  "kickoff": "2026-12-09 19:00 KST",
+  "kickoff_iso": "2026-12-09T19:00:00+09:00",
+  "home": "가와사키 프론탈레",
+  "away": "요코하마 F. 마리노스",
+  "home_en": "Kawasaki Frontale",
+  "away_en": "Yokohama F. Marinos",
+  "odds": {
+    "line": 3.5,
+    "home": 2.08,
+    "best_home": 2.17,
+    "draw": 3.66,
+    "best_draw": 4.17,
+    "away": 2.95,
+    "best_away": 3.11,
+    "over": 2.21,
+    "best_over": 2.25,
+    "under": 1.63,
+    "best_under": 1.67,
+    "totals": {
+      "2.5": {
+        "over": 1.47,
+        "under": 2.51
+      },
+      "3.5": {
+        "over": 2.21,
+        "under": 1.63
+      },
+      "4.5": {
+        "over": 3.76,
+        "under": 1.23
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 7곳 북메이커)",
+    "provider": "api_football"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.5,
+    "away_goals": 1.2
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.9,
+      "xg_against": 0.92,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "2승 0무 0패",
+      "form": "WW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (0경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.2,
+      "xg_against": 1.5,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 0.0,
+      "played": 0,
+      "record": "0승 0무 0패",
+      "form": "WW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Uvance Todoroki Stadium by Fujitsu",
+  "source_ids": {
+    "api_football_fixture": 1646411,
+    "home_team": 294,
+    "away_team": 296,
+    "league": 102,
+    "season": 2026
+  },
+  "head_to_head": [
+    "2026-11-01 요코하마 F. 마리노스 4-2 가와사키 프론탈레",
+    "2026-04-18 요코하마 F. 마리노스 1-2 가와사키 프론탈레",
+    "2026-03-22 가와사키 프론탈레 0-5 요코하마 F. 마리노스",
+    "2025-09-13 요코하마 F. 마리노스 0-3 가와사키 프론탈레",
+    "2025-04-09 가와사키 프론탈레 3-3 요코하마 F. 마리노스"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-04 J1 League",
+    "home_days_rest": 5,
+    "away_prev": "2026-12-06 J1 League",
+    "away_days_rest": 3
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
+  ],
+  "collected_at": "2026-12-09 13:25 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "홈·원정 기록 3경기 미만: 가와사키 프론탈레 홈 2경기, 요코하마 F. 마리노스 원정 0경기",
+    "순위표"
+  ],
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.08,
+    "draw": 3.66,
+    "away": 2.95,
+    "over": 2.21,
+    "under": 1.63,
+    "totals": {
+      "2.5": {
+        "over": 1.47,
+        "under": 2.51
+      },
+      "3.5": {
+        "over": 2.21,
+        "under": 1.63
+      },
+      "4.5": {
+        "over": 3.76,
+        "under": 1.23
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-09 13:25 KST"
+  }
+}

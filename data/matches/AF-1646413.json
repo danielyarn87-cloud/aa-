@@ -1,0 +1,137 @@
+{
+  "id": "AF-1646413",
+  "sport": "soccer",
+  "league": "일왕배 Round of 16",
+  "league_id": 102,
+  "league_name": "일왕배",
+  "kickoff": "2026-12-09 18:30 KST",
+  "kickoff_iso": "2026-12-09T18:30:00+09:00",
+  "home": "마치다 젤비아",
+  "away": "도쿄 베르디",
+  "home_en": "Machida Zelvia",
+  "away_en": "Tokyo Verdy",
+  "odds": {
+    "line": 2.5,
+    "home": 1.63,
+    "best_home": 1.68,
+    "draw": 3.59,
+    "best_draw": 3.85,
+    "away": 5.03,
+    "best_away": 5.61,
+    "over": 2.04,
+    "best_over": 2.15,
+    "under": 1.73,
+    "best_under": 1.75,
+    "totals": {
+      "2.5": {
+        "over": 2.04,
+        "under": 1.73
+      },
+      "3.5": {
+        "over": 3.65,
+        "under": 1.25
+      },
+      "4.5": {
+        "over": 7.35,
+        "under": 1.06
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
+    "provider": "api_football"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.5,
+    "away_goals": 1.2
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.9,
+      "xg_against": 0.92,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "2승 0무 0패",
+      "form": "WW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (1경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.9,
+      "xg_against": 1.125,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 0.0,
+      "played": 1,
+      "record": "0승 1무 0패",
+      "form": "WD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Machida GION Stadium",
+  "source_ids": {
+    "api_football_fixture": 1646413,
+    "home_team": 303,
+    "away_team": 306,
+    "league": 102,
+    "season": 2026
+  },
+  "head_to_head": [
+    "2026-11-29 마치다 젤비아 4-1 도쿄 베르디",
+    "2026-05-13 마치다 젤비아 0-0 도쿄 베르디",
+    "2026-02-21 도쿄 베르디 2-2 마치다 젤비아",
+    "2025-07-20 도쿄 베르디 0-1 마치다 젤비아",
+    "2025-02-26 마치다 젤비아 0-1 도쿄 베르디"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 J1 League",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-05 J1 League",
+    "away_days_rest": 4
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
+  ],
+  "collected_at": "2026-12-09 13:25 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "홈·원정 기록 3경기 미만: 마치다 젤비아 홈 2경기, 도쿄 베르디 원정 1경기",
+    "순위표"
+  ],
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.63,
+    "draw": 3.59,
+    "away": 5.03,
+    "over": 2.04,
+    "under": 1.73,
+    "totals": {
+      "2.5": {
+        "over": 2.04,
+        "under": 1.73
+      },
+      "3.5": {
+        "over": 3.65,
+        "under": 1.25
+      },
+      "4.5": {
+        "over": 7.35,
+        "under": 1.06
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-09 13:25 KST"
+  }
+}

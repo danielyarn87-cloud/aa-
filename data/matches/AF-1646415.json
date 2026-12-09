@@ -1,0 +1,137 @@
+{
+  "id": "AF-1646415",
+  "sport": "soccer",
+  "league": "일왕배 Round of 16",
+  "league_id": 102,
+  "league_name": "일왕배",
+  "kickoff": "2026-12-09 19:00 KST",
+  "kickoff_iso": "2026-12-09T19:00:00+09:00",
+  "home": "요코하마 FC",
+  "away": "FC 도쿄",
+  "home_en": "Yokohama FC",
+  "away_en": "FC Tokyo",
+  "odds": {
+    "line": 2.5,
+    "home": 5.14,
+    "best_home": 5.55,
+    "draw": 4.03,
+    "best_draw": 4.33,
+    "away": 1.53,
+    "best_away": 1.59,
+    "over": 1.7,
+    "best_over": 1.77,
+    "under": 2.08,
+    "best_under": 2.13,
+    "totals": {
+      "2.5": {
+        "over": 1.7,
+        "under": 2.08
+      },
+      "3.5": {
+        "over": 2.75,
+        "under": 1.4
+      },
+      "4.5": {
+        "over": 5.13,
+        "under": 1.14
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
+    "provider": "api_football"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.5,
+    "away_goals": 1.2
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (1경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.875,
+      "xg_against": 1.15,
+      "raw_goals_for": 3.0,
+      "raw_goals_against": 1.0,
+      "played": 1,
+      "record": "1승 0무 0패",
+      "form": "WW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (0경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.2,
+      "xg_against": 1.5,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 0.0,
+      "played": 0,
+      "record": "0승 0무 0패",
+      "form": "WW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "NHK Spring Mitsuzawa Football Stadium",
+  "source_ids": {
+    "api_football_fixture": 1646415,
+    "home_team": 307,
+    "away_team": 292,
+    "league": 102,
+    "season": 2026
+  },
+  "head_to_head": [
+    "2025-06-28 FC 도쿄 2-1 요코하마 FC",
+    "2025-02-15 요코하마 FC 0-1 FC 도쿄",
+    "2024-03-10 FC 도쿄 3-1 요코하마 FC",
+    "2023-10-21 요코하마 FC 1-0 FC 도쿄",
+    "2023-03-12 FC 도쿄 3-1 요코하마 FC"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 J2 League",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-04 J1 League",
+    "away_days_rest": 5
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
+  ],
+  "collected_at": "2026-12-09 13:25 KST",
+  "빠진 자료": [
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "홈·원정 기록 3경기 미만: 요코하마 FC 홈 1경기, FC 도쿄 원정 0경기",
+    "순위표"
+  ],
+  "odds_first": {
+    "line": 2.5,
+    "home": 5.14,
+    "draw": 4.03,
+    "away": 1.53,
+    "over": 1.7,
+    "under": 2.08,
+    "totals": {
+      "2.5": {
+        "over": 1.7,
+        "under": 2.08
+      },
+      "3.5": {
+        "over": 2.75,
+        "under": 1.4
+      },
+      "4.5": {
+        "over": 5.13,
+        "under": 1.14
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-09 13:25 KST"
+  }
+}
