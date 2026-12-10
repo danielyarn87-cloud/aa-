@@ -13,22 +13,22 @@
   "odds": {
     "line": 2.5,
     "home": 1.72,
-    "best_home": 1.79,
+    "best_home": 1.8,
     "draw": 3.79,
     "best_draw": 4.0,
-    "away": 4.71,
-    "best_away": 5.0,
-    "over": 1.86,
-    "best_over": 1.98,
+    "away": 4.73,
+    "best_away": 5.1,
+    "over": 1.87,
+    "best_over": 2.0,
     "under": 1.93,
     "best_under": 2.0,
     "totals": {
       "2.5": {
-        "over": 1.86,
+        "over": 1.87,
         "under": 1.93
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
     "event_id": "6e75fd0183488ce2a880e4f6d750f38a",
     "sport": "soccer_uefa_europa_league"
   },
@@ -128,7 +128,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:19 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 레프스키 소피아 홈 2경기"
   ],

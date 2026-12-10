@@ -12,27 +12,27 @@
   "away_en": "Torreense",
   "odds": {
     "line": 3.5,
-    "home": 1.13,
+    "home": 1.14,
     "best_home": 1.17,
-    "draw": 8.77,
+    "draw": 8.68,
     "best_draw": 10.0,
-    "away": 17.24,
-    "best_away": 24.0,
-    "over": 1.76,
-    "best_over": 1.79,
-    "under": 2.03,
-    "best_under": 2.12,
+    "away": 17.45,
+    "best_away": 22.0,
+    "over": 1.79,
+    "best_over": 1.9,
+    "under": 2.01,
+    "best_under": 2.14,
     "totals": {
       "3.5": {
-        "over": 1.76,
-        "under": 2.03
+        "over": 1.79,
+        "under": 2.01
       },
       "2.5": {
         "over": 1.29,
-        "under": 3.55
+        "under": 3.56
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
     "event_id": "e0e928315b7daa85f25d40219a120598",
     "sport": "soccer_uefa_europa_league"
   },
@@ -130,7 +130,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:19 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 레알 소시에다드 홈 2경기, 토렌스 원정 2경기"
   ],

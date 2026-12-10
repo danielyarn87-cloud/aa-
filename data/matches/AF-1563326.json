@@ -14,7 +14,7 @@
     "line": 2.5,
     "home": 3.2,
     "best_home": 3.4,
-    "draw": 3.38,
+    "draw": 3.39,
     "best_draw": 3.65,
     "away": 2.12,
     "best_away": 2.23,
@@ -28,7 +28,7 @@
         "under": 1.86
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 15곳 북메이커)",
     "event_id": "d9f62b82a8fc709d3ee2614151fd480e",
     "sport": "soccer_efl_champ"
   },
@@ -63,13 +63,19 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "H. Knibbs (Inactive)",
+      "C. Sichenje (Jumpers Knee)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "B. Manuel (Rest)",
+      "Gonçalo Franco (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "The Valley",
@@ -98,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:20 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

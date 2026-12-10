@@ -13,13 +13,13 @@
   "odds": {
     "line": 3.5,
     "home": 1.56,
-    "best_home": 1.65,
+    "best_home": 1.66,
     "draw": 4.55,
     "best_draw": 4.8,
-    "away": 5.03,
+    "away": 5.04,
     "best_away": 5.55,
     "over": 2.04,
-    "best_over": 2.16,
+    "best_over": 2.18,
     "under": 1.76,
     "best_under": 1.83,
     "totals": {
@@ -32,7 +32,7 @@
         "under": 1.76
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 13곳 북메이커)",
     "event_id": "6f104e29ae14ebba34d3b1059afbb51b",
     "sport": "soccer_epl"
   },
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:19 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

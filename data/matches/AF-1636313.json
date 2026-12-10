@@ -12,20 +12,20 @@
   "away_en": "Celtic",
   "odds": {
     "line": 2.5,
-    "home": 3.08,
-    "best_home": 3.2,
-    "draw": 3.64,
-    "best_draw": 3.8,
-    "away": 2.16,
+    "home": 3.05,
+    "best_home": 3.18,
+    "draw": 3.63,
+    "best_draw": 3.78,
+    "away": 2.18,
     "best_away": 2.23,
-    "over": 1.57,
+    "over": 1.58,
     "best_over": 1.62,
-    "under": 2.35,
+    "under": 2.34,
     "best_under": 2.4,
     "totals": {
       "2.5": {
-        "over": 1.57,
-        "under": 2.35
+        "over": 1.58,
+        "under": 2.34
       },
       "3.5": {
         "over": 2.42,
@@ -146,7 +146,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:19 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 셀틱 원정 2경기"
   ],

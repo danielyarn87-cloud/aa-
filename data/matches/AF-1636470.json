@@ -12,28 +12,28 @@
   "away_en": "Ajax",
   "odds": {
     "line": 3.5,
-    "home": 3.38,
+    "home": 3.35,
     "best_home": 3.5,
-    "draw": 3.71,
+    "draw": 3.7,
     "best_draw": 3.89,
-    "away": 1.98,
-    "best_away": 2.05,
-    "over": 2.29,
-    "best_over": 2.35,
-    "under": 1.6,
-    "best_under": 1.64,
+    "away": 1.99,
+    "best_away": 2.06,
+    "over": 2.28,
+    "best_over": 2.34,
+    "under": 1.62,
+    "best_under": 1.65,
     "totals": {
       "2.5": {
         "over": 1.51,
         "under": 2.46
       },
       "3.5": {
-        "over": 2.29,
-        "under": 1.6
+        "over": 2.28,
+        "under": 1.62
       },
       "4.5": {
-        "over": 3.87,
-        "under": 1.23
+        "over": 3.83,
+        "under": 1.24
       }
     },
     "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 7곳 북메이커)",
@@ -126,7 +126,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:19 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 신트트라위던 홈 2경기"

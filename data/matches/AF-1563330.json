@@ -70,13 +70,18 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "K. Poku (Inactive)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "K. Diatta (Inactive)",
+      "N. Chikovani (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Loftus Road",
@@ -105,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:19 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -12,11 +12,11 @@
   "away_en": "Frosinone",
   "odds": {
     "line": 3.5,
-    "home": 3.1,
-    "best_home": 3.35,
+    "home": 3.09,
+    "best_home": 3.3,
     "draw": 3.74,
     "best_draw": 3.96,
-    "away": 2.12,
+    "away": 2.13,
     "best_away": 2.24,
     "over": 2.21,
     "best_over": 2.27,
@@ -28,11 +28,11 @@
         "under": 1.62
       },
       "2.5": {
-        "over": 1.49,
-        "under": 2.58
+        "over": 1.5,
+        "under": 2.59
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 10곳 북메이커)",
     "event_id": "1b63a3566be0565c98f62582f98a34e3",
     "sport": "soccer_italy_serie_a"
   },
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:04 KST",
+  "collected_at": "2026-12-10 17:19 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

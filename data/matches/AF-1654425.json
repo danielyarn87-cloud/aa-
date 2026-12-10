@@ -12,23 +12,23 @@
   "away_en": "Seoul E-Land FC",
   "odds": {
     "line": 2.5,
-    "home": 1.92,
+    "home": 1.89,
     "best_home": 2.02,
-    "draw": 3.34,
-    "best_draw": 3.56,
-    "away": 3.5,
-    "best_away": 3.64,
-    "over": 1.88,
+    "draw": 3.33,
+    "best_draw": 3.59,
+    "away": 3.51,
+    "best_away": 3.74,
+    "over": 1.85,
     "best_over": 1.92,
-    "under": 1.87,
+    "under": 1.84,
     "best_under": 1.9,
     "totals": {
       "2.5": {
-        "over": 1.88,
-        "under": 1.87
+        "over": 1.85,
+        "under": 1.84
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 9곳 북메이커)",
     "event_id": "2661b4e79227db0b8dc757ab7f156ec9",
     "sport": "soccer_korea_kleague1"
   },
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:05 KST",
+  "collected_at": "2026-12-10 17:20 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 서울 이랜드 원정 0경기",

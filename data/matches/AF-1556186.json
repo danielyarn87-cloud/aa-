@@ -14,7 +14,7 @@
     "line": 2.5,
     "home": 3.89,
     "best_home": 4.25,
-    "draw": 3.5,
+    "draw": 3.51,
     "best_draw": 3.75,
     "away": 1.8,
     "best_away": 1.91,
@@ -28,7 +28,7 @@
         "under": 1.9
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
     "event_id": "82bb8a111eb1d7a4f4b977168197721c",
     "sport": "soccer_japan_j_league"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 14:05 KST",
+  "collected_at": "2026-12-10 17:20 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
