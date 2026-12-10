@@ -14,11 +14,13 @@ jobs:
           def get(u, h={}):
               r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0", **h}), timeout=30)
               return json.loads(r.read())
-          for u in ["https://raise-fulltime.com/api/live", "https://aa-2kp.pages.dev/api/live"]:
+          import time
+          for i in range(4):
               try:
-                  d = get(u); print(u, "at", d.get("at"), "error", d.get("error"), "n", len(d.get("live") or {}), list((d.get("live") or {}).items())[:6])
+                  d = get("https://raise-fulltime.com/api/live?t=%d" % i); print("site", i, "at", d.get("at"), "error", d.get("error"), "detail", d.get("detail"), "n", len(d.get("live") or {}))
               except Exception as e:
-                  print(u, "실패", e)
+                  print("site 실패", e)
+              time.sleep(35)
           h = {"x-apisports-key": os.environ["API_FOOTBALL_KEY"]}
           s = get("https://v3.football.api-sports.io/status", h)
           r = s.get("response"); r = r[0] if isinstance(r, list) and r else r
