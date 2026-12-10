@@ -12,12 +12,12 @@
   "away_en": "NEC Nijmegen",
   "odds": {
     "line": 3.5,
-    "home": 6.14,
+    "home": 6.15,
     "best_home": 7.0,
-    "draw": 5.14,
+    "draw": 5.13,
     "best_draw": 5.75,
     "away": 1.43,
-    "best_away": 1.5,
+    "best_away": 1.49,
     "over": 2.05,
     "best_over": 2.24,
     "under": 1.76,
@@ -133,7 +133,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:19 KST",
+  "collected_at": "2026-12-10 17:48 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: NEC 네이메헌 원정 2경기"
   ],

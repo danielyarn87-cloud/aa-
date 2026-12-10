@@ -13,26 +13,26 @@
   "odds": {
     "line": 3.5,
     "home": 1.99,
-    "best_home": 2.05,
+    "best_home": 2.03,
     "draw": 3.84,
     "best_draw": 4.05,
-    "away": 3.38,
-    "best_away": 3.6,
-    "over": 2.33,
-    "best_over": 2.38,
-    "under": 1.61,
-    "best_under": 1.64,
+    "away": 3.41,
+    "best_away": 3.64,
+    "over": 2.32,
+    "best_over": 2.4,
+    "under": 1.62,
+    "best_under": 1.66,
     "totals": {
       "2.5": {
-        "over": 1.52,
-        "under": 2.47
+        "over": 1.53,
+        "under": 2.46
       },
       "3.5": {
-        "over": 2.33,
-        "under": 1.61
+        "over": 2.32,
+        "under": 1.62
       },
       "4.5": {
-        "over": 3.93,
+        "over": 3.92,
         "under": 1.24
       }
     },
@@ -149,7 +149,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:19 KST",
+  "collected_at": "2026-12-10 17:48 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 스파르타 프라하 원정 2경기"
   ],

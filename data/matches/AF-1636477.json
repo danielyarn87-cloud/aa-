@@ -14,25 +14,25 @@
     "line": 3.5,
     "home": 1.39,
     "best_home": 1.43,
-    "draw": 5.04,
+    "draw": 5.03,
     "best_draw": 5.6,
-    "away": 7.09,
+    "away": 7.06,
     "best_away": 8.0,
-    "over": 2.27,
-    "best_over": 2.42,
-    "under": 1.64,
-    "best_under": 1.68,
+    "over": 2.23,
+    "best_over": 2.32,
+    "under": 1.63,
+    "best_under": 1.65,
     "totals": {
       "3.5": {
-        "over": 2.27,
-        "under": 1.64
+        "over": 2.23,
+        "under": 1.63
       },
       "2.5": {
-        "over": 1.48,
-        "under": 2.57
+        "over": 1.5,
+        "under": 2.51
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 4곳 북메이커)",
     "event_id": "161d35ff6d6df7a6b38137769b10291a",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:19 KST",
+  "collected_at": "2026-12-10 17:48 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 트라브존스포르 홈 2경기"

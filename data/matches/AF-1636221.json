@@ -15,13 +15,13 @@
     "home": 1.41,
     "best_home": 1.46,
     "draw": 4.97,
-    "best_draw": 5.4,
-    "away": 6.76,
-    "best_away": 7.6,
+    "best_draw": 5.5,
+    "away": 6.74,
+    "best_away": 7.48,
     "over": 2.18,
-    "best_over": 2.3,
+    "best_over": 2.29,
     "under": 1.68,
-    "best_under": 1.74,
+    "best_under": 1.75,
     "totals": {
       "2.5": {
         "over": 1.46,
@@ -136,7 +136,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:19 KST",
+  "collected_at": "2026-12-10 17:48 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: AZ 알크마르 홈 2경기, 슈투름 그라츠 원정 2경기"
   ],

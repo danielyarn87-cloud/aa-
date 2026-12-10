@@ -12,16 +12,16 @@
   "away_en": "Alverca",
   "odds": {
     "line": 2.5,
-    "home": 1.93,
-    "best_home": 2.01,
-    "draw": 3.4,
-    "best_draw": 3.56,
-    "away": 3.62,
-    "best_away": 3.9,
+    "home": 1.92,
+    "best_home": 2.0,
+    "draw": 3.41,
+    "best_draw": 3.58,
+    "away": 3.66,
+    "best_away": 3.91,
     "over": 1.89,
-    "best_over": 1.98,
+    "best_over": 1.97,
     "under": 1.83,
-    "best_under": 1.85,
+    "best_under": 1.87,
     "totals": {
       "2.5": {
         "over": 1.89,
@@ -95,7 +95,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:20 KST",
+  "collected_at": "2026-12-10 17:49 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

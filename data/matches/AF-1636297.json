@@ -12,14 +12,14 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 2.5,
-    "home": 2.31,
+    "home": 2.3,
     "best_home": 2.43,
     "draw": 3.48,
     "best_draw": 3.65,
-    "away": 3.03,
-    "best_away": 3.2,
+    "away": 3.05,
+    "best_away": 3.25,
     "over": 1.87,
-    "best_over": 1.98,
+    "best_over": 1.99,
     "under": 1.93,
     "best_under": 2.04,
     "totals": {
@@ -123,7 +123,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:19 KST",
+  "collected_at": "2026-12-10 17:48 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 마르세유 홈 2경기, 셀타 비고 원정 2경기"
   ],

@@ -12,12 +12,12 @@
   "away_en": "Crystal Palace",
   "odds": {
     "line": 2.5,
-    "home": 4.45,
+    "home": 4.52,
     "best_home": 4.9,
-    "draw": 4.05,
+    "draw": 4.04,
     "best_draw": 4.4,
-    "away": 1.71,
-    "best_away": 1.8,
+    "away": 1.7,
+    "best_away": 1.79,
     "over": 1.63,
     "best_over": 1.66,
     "under": 2.28,
@@ -138,7 +138,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:19 KST",
+  "collected_at": "2026-12-10 17:48 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 크리스털 팰리스 원정 2경기"
   ],

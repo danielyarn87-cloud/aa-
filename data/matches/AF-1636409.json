@@ -12,16 +12,16 @@
   "away_en": "Panathinaikos",
   "odds": {
     "line": 2.5,
-    "home": 1.78,
+    "home": 1.77,
     "best_home": 1.83,
     "draw": 3.73,
     "best_draw": 4.0,
-    "away": 4.4,
-    "best_away": 4.8,
+    "away": 4.41,
+    "best_away": 4.9,
     "over": 1.78,
     "best_over": 1.86,
     "under": 2.03,
-    "best_under": 2.12,
+    "best_under": 2.14,
     "totals": {
       "2.5": {
         "over": 1.78,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:19 KST",
+  "collected_at": "2026-12-10 17:48 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
