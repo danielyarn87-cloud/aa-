@@ -1,0 +1,108 @@
+{
+  "id": "AF-1636481",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 6",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-18 05:00 KST",
+  "kickoff_iso": "2026-12-18T05:00:00+09:00",
+  "home": "우니베르시타테아 크라이오바",
+  "away": "코펜하겐",
+  "home_en": "Universitatea Craiova",
+  "away_en": "FC Copenhagen",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.592,
+      "xg_against": 0.909,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 0.5,
+      "played": 2,
+      "record": "1승 1무 0패",
+      "form": "DWWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.443,
+      "xg_against": 1.495,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.4,
+      "played": 5,
+      "record": "1승 3무 1패",
+      "form": "WWDWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadionul Ion Oblemenco",
+  "source_ids": {
+    "api_football_fixture": 1636481,
+    "home_team": 632,
+    "away_team": 400,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "우니베르시타테아 크라이오바 15위 7점 (2승1무1패, 득실 +0) / 코펜하겐 12위 7점 (2승1무1패, 득실 +2)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-07 Liga I",
+    "home_days_rest": 11,
+    "away_prev": "2026-12-07 Superliga",
+    "away_days_rest": 11
+  },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
+    "우니베르시타테아 크라이오바": {
+      "리그": "Romania Liga I",
+      "시즌": 2026,
+      "순위": 1,
+      "승점": 42,
+      "경기": 18,
+      "승무패": "13승 3무 2패",
+      "경기당 득점": 2.44,
+      "경기당 실점": 0.72,
+      "최근 흐름": "WWWDW"
+    },
+    "코펜하겐": {
+      "리그": "Denmark Superliga",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 34,
+      "경기": 17,
+      "승무패": "10승 4무 3패",
+      "경기당 득점": 1.82,
+      "경기당 실점": 1.12,
+      "최근 흐름": "DDLWW"
+    }
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-11 06:05 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "홈·원정 기록 3경기 미만: 우니베르시타테아 크라이오바 홈 2경기"
+  ]
+}

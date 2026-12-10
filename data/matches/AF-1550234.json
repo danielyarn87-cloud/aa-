@@ -12,14 +12,14 @@
   "away_en": "AC Milan",
   "odds": {
     "line": 2.5,
-    "home": 2.27,
-    "best_home": 2.45,
-    "draw": 3.39,
+    "home": 2.25,
+    "best_home": 2.35,
+    "draw": 3.4,
     "best_draw": 3.6,
-    "away": 3.06,
+    "away": 3.09,
     "best_away": 3.35,
     "over": 1.81,
-    "best_over": 1.92,
+    "best_over": 1.91,
     "under": 1.98,
     "best_under": 2.08,
     "totals": {
@@ -28,7 +28,7 @@
         "under": 1.98
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 17곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 16곳 북메이커)",
     "event_id": "39dfae8b536841370e74bd5579c9808b",
     "sport": "soccer_italy_serie_a"
   },
@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-12-09 UEFA Champions League",
     "home_days_rest": 4,
-    "away_prev": "2026-12-07 Serie A",
-    "away_days_rest": 7
+    "away_prev": "2026-12-11 UEFA Europa League",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

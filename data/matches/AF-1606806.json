@@ -12,31 +12,31 @@
   "away_en": "Blaublitz Akita",
   "odds": {
     "line": 2.5,
-    "home": 3.32,
-    "best_home": 3.54,
-    "draw": 3.12,
-    "best_draw": 3.2,
+    "home": 3.31,
+    "best_home": 3.5,
+    "draw": 3.14,
+    "best_draw": 3.26,
     "away": 2.08,
     "best_away": 2.18,
-    "over": 2.14,
-    "best_over": 2.2,
-    "under": 1.65,
-    "best_under": 1.67,
+    "over": 2.1,
+    "best_over": 2.15,
+    "under": 1.67,
+    "best_under": 1.73,
     "totals": {
       "2.5": {
-        "over": 2.14,
-        "under": 1.65
+        "over": 2.1,
+        "under": 1.67
       },
       "3.5": {
-        "over": 3.8,
-        "under": 1.22
+        "over": 3.78,
+        "under": 1.23
       },
       "4.5": {
-        "over": 7.72,
-        "under": 1.05
+        "over": 7.52,
+        "under": 1.06
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:06 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

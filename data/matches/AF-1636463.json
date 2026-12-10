@@ -1,0 +1,107 @@
+{
+  "id": "AF-1636463",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 6",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-18 05:00 KST",
+  "kickoff_iso": "2026-12-18T05:00:00+09:00",
+  "home": "파나티나이코스",
+  "away": "브라이턴",
+  "home_en": "Panathinaikos",
+  "away_en": "Brighton",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.745,
+      "xg_against": 1.318,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 1.4,
+      "played": 5,
+      "record": "2승 3무 0패",
+      "form": "WWWWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.74,
+      "xg_against": 0.826,
+      "raw_goals_for": 0.3,
+      "raw_goals_against": 0.0,
+      "played": 3,
+      "record": "1승 2무 0패",
+      "form": "WWDWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Olympic Stadium of Athens",
+  "source_ids": {
+    "api_football_fixture": 1636463,
+    "home_team": 617,
+    "away_team": 51,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "파나티나이코스 5위 9점 (3승0무1패, 득실 +5) / 브라이턴 2위 10점 (3승1무0패, 득실 +9)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-07 Super League 1",
+    "home_days_rest": 11,
+    "away_prev": "2026-12-11 UEFA Europa Conference League",
+    "away_days_rest": 7
+  },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
+    "파나티나이코스": {
+      "리그": "Greece Super League 1",
+      "시즌": 2026,
+      "순위": 1,
+      "승점": 36,
+      "경기": 13,
+      "승무패": "12승 0무 1패",
+      "경기당 득점": 2.31,
+      "경기당 실점": 0.38,
+      "최근 흐름": "WWWWW"
+    },
+    "브라이턴": {
+      "리그": "England Premier League",
+      "시즌": 2026,
+      "순위": 4,
+      "승점": 24,
+      "경기": 14,
+      "승무패": "7승 3무 4패",
+      "경기당 득점": 1.86,
+      "경기당 실점": 0.71,
+      "최근 흐름": "DDLLW"
+    }
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-11 06:05 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ]
+}

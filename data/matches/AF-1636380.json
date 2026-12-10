@@ -1,0 +1,110 @@
+{
+  "id": "AF-1636380",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 6",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-18 05:00 KST",
+  "kickoff_iso": "2026-12-18T05:00:00+09:00",
+  "home": "아약스",
+  "away": "헤타페",
+  "home_en": "Ajax",
+  "away_en": "Getafe",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.87,
+      "xg_against": 1.068,
+      "raw_goals_for": 3.6,
+      "raw_goals_against": 1.0,
+      "played": 5,
+      "record": "5승 0무 0패",
+      "form": "WLWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.941,
+      "xg_against": 1.476,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 1.3,
+      "played": 3,
+      "record": "0승 1무 2패",
+      "form": "LDLLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Johan Cruijff Arena",
+  "source_ids": {
+    "api_football_fixture": 1636380,
+    "home_team": 194,
+    "away_team": 546,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "아약스 4위 9점 (3승0무1패, 득실 +10) / 헤타페 34위 1점 (0승1무3패, 득실 -5)",
+  "head_to_head": [
+    "2020-02-27 아약스 2-1 헤타페",
+    "2020-02-20 헤타페 2-0 아약스"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Eredivisie",
+    "home_days_rest": 11,
+    "away_prev": "2026-12-11 UEFA Europa Conference League",
+    "away_days_rest": 7
+  },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
+    "아약스": {
+      "리그": "Netherlands Eredivisie",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 32,
+      "경기": 15,
+      "승무패": "9승 5무 1패",
+      "경기당 득점": 2.67,
+      "경기당 실점": 1.07,
+      "최근 흐름": "WDWDW"
+    },
+    "헤타페": {
+      "리그": "Spain La Liga",
+      "시즌": 2026,
+      "순위": 17,
+      "승점": 13,
+      "경기": 15,
+      "승무패": "3승 4무 8패",
+      "경기당 득점": 0.53,
+      "경기당 실점": 1.6,
+      "최근 흐름": "LDLLW"
+    }
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-11 06:05 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ]
+}

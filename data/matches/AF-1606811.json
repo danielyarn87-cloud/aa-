@@ -12,7 +12,7 @@
   "away_en": "Tegevajaro Miyazaki",
   "odds": {
     "line": 2.5,
-    "home": 4.15,
+    "home": 4.17,
     "best_home": 4.45,
     "draw": 3.42,
     "best_draw": 3.6,
@@ -28,7 +28,7 @@
         "under": 1.81
       },
       "3.5": {
-        "over": 3.29,
+        "over": 3.31,
         "under": 1.29
       },
       "4.5": {
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:06 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

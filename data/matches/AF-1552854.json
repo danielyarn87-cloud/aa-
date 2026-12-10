@@ -13,11 +13,11 @@
   "odds": {
     "line": 2.5,
     "home": 2.15,
-    "best_home": 2.26,
-    "draw": 3.57,
-    "best_draw": 3.9,
-    "away": 3.15,
-    "best_away": 3.4,
+    "best_home": 2.32,
+    "draw": 3.54,
+    "best_draw": 3.8,
+    "away": 3.17,
+    "best_away": 3.45,
     "over": 1.68,
     "best_over": 1.76,
     "under": 2.15,
@@ -28,7 +28,7 @@
         "under": 2.15
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
     "event_id": "db66ca98c55cc867b1bec7b9522dd070",
     "sport": "soccer_france_ligue_one"
   },
@@ -89,16 +89,16 @@
     "2024-02-04 리옹 1-0 마르세유"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Ligue 1",
-    "home_days_rest": 7,
-    "away_prev": "2026-12-07 Ligue 1",
-    "away_days_rest": 7
+    "home_prev": "2026-12-11 UEFA Europa League",
+    "home_days_rest": 2,
+    "away_prev": "2026-12-11 UEFA Europa League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

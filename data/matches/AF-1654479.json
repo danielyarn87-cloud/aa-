@@ -14,7 +14,7 @@
     "line": 2.5,
     "home": 2.04,
     "best_home": 2.15,
-    "draw": 3.5,
+    "draw": 3.49,
     "best_draw": 3.75,
     "away": 3.3,
     "best_away": 3.55,
@@ -28,7 +28,7 @@
         "under": 2.08
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "d9795ac995843c6f3604b572a4522468",
     "sport": "soccer_usa_mls"
   },
@@ -75,6 +75,7 @@
       "T. Ream (Achilles Tendon Injury)"
     ],
     "away_doubtful": [
+      "A. Doucoure (Inactive)",
       "H. Kessler (Muscle Injury)",
       "A. Saint-Maximin (Muscle Injury)"
     ],
@@ -109,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:06 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

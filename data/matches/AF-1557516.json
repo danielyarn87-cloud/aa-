@@ -12,23 +12,23 @@
   "away_en": "Nottingham Forest",
   "odds": {
     "line": 2.5,
-    "home": 3.16,
-    "best_home": 3.35,
-    "draw": 3.09,
-    "best_draw": 3.25,
-    "away": 2.39,
-    "best_away": 2.51,
-    "over": 2.36,
+    "home": 3.48,
+    "best_home": 3.9,
+    "draw": 3.1,
+    "best_draw": 3.27,
+    "away": 2.23,
+    "best_away": 2.45,
+    "over": 2.35,
     "best_over": 2.54,
-    "under": 1.58,
-    "best_under": 1.64,
+    "under": 1.59,
+    "best_under": 1.65,
     "totals": {
       "2.5": {
-        "over": 2.36,
-        "under": 1.58
+        "over": 2.35,
+        "under": 1.59
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 13곳 북메이커)",
     "event_id": "34d1c7380c6c304f12e434c3c87e430f",
     "sport": "soccer_epl"
   },
@@ -64,11 +64,21 @@
   },
   "lineup": {
     "home_absent": [
-      "R. Mundle (Jumpers Knee)"
+      "D. Ballard (Muscle Injury)",
+      "B. Brobbey (Muscle Injury)",
+      "H. Diarra (Muscle Injury)",
+      "E. Le Fee (Muscle Injury)",
+      "T. Meunier (Red Card)",
+      "R. Mundle (Knee Injury)",
+      "G. Xhaka (Calf Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "O. Alderete (Illness)"
+    ],
     "away_absent": [
-      "N. Savona (Jumpers Knee)"
+      "N. Dominguez (Muscle Injury)",
+      "J. McAtee (Muscle Injury)",
+      "N. Savona (Knee Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -93,8 +103,8 @@
     "2017-09-12 선덜랜드 0-1 노팅엄 포리스트"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Premier League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-11 UEFA Europa League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-06 Premier League",
     "away_days_rest": 7
   },
@@ -102,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

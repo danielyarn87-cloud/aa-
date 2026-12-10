@@ -1,0 +1,108 @@
+{
+  "id": "AF-1636427",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 6",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-18 05:00 KST",
+  "kickoff_iso": "2026-12-18T05:00:00+09:00",
+  "home": "인테르 클루브 데스칼데스",
+  "away": "오르후스",
+  "home_en": "Inter Club d'Escaldes",
+  "away_en": "Aarhus",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.566,
+      "xg_against": 0.963,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 0.8,
+      "played": 4,
+      "record": "3승 0무 1패",
+      "form": "WLLLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.509,
+      "xg_against": 1.392,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "LDDW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Estadi de la FAF",
+  "source_ids": {
+    "api_football_fixture": 1636427,
+    "home_team": 3342,
+    "away_team": 406,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "인테르 클루브 데스칼데스 28위 3점 (1승0무3패, 득실 -3) / 오르후스 17위 5점 (1승2무1패, 득실 +2)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-12-07 1a Divisió",
+    "home_days_rest": 11,
+    "away_prev": "2026-12-06 Superliga",
+    "away_days_rest": 12
+  },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
+    "인테르 클루브 데스칼데스": {
+      "리그": "Andorra 1a Divisió",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 22,
+      "경기": 11,
+      "승무패": "6승 4무 1패",
+      "경기당 득점": 2.18,
+      "경기당 실점": 0.91,
+      "최근 흐름": "LDWDD"
+    },
+    "오르후스": {
+      "리그": "Denmark Superliga",
+      "시즌": 2026,
+      "순위": 7,
+      "승점": 22,
+      "경기": 17,
+      "승무패": "5승 7무 5패",
+      "경기당 득점": 1.53,
+      "경기당 실점": 1.41,
+      "최근 흐름": "DWWWL"
+    }
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-11 06:05 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "홈·원정 기록 3경기 미만: 오르후스 원정 2경기"
+  ]
+}

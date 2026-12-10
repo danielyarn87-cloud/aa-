@@ -12,11 +12,11 @@
   "away_en": "Telstar",
   "odds": {
     "line": 4.5,
-    "home": 1.11,
-    "best_home": 1.15,
-    "draw": 9.45,
+    "home": 1.1,
+    "best_home": 1.14,
+    "draw": 9.52,
     "best_draw": 11.65,
-    "away": 15.29,
+    "away": 15.26,
     "best_away": 20.0,
     "over": 2.06,
     "best_over": 2.19,
@@ -32,7 +32,7 @@
         "under": 4.61
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
     "event_id": "1f18c4cf2536a1408b75cb4b177fdd8b",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -67,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
+    "home_absent": [
+      "Mauro Junior (Groin Injury)",
+      "S. Mijnans (Calf Injury)",
+      "A. Nagalo (Injury)",
+      "S. Ouaissa (Muscle Injury)",
+      "A. Plea (Surgery)"
+    ],
+    "home_doubtful": [
+      "J. Schouten (Knee Injury - ACL)"
+    ],
     "away_absent": [],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "R. Oudsten (Inactive)",
+      "T. Owusu (Inactive)",
+      "J. Seedorf (Inactive)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Philips Stadion",
@@ -100,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 4.5,

@@ -1,0 +1,69 @@
+{
+  "id": "AF-1593720",
+  "sport": "soccer",
+  "league": "A리그 Regular Season - 9",
+  "league_id": 188,
+  "league_name": "A리그",
+  "kickoff": "2026-12-18 17:40 KST",
+  "kickoff_iso": "2026-12-18T17:40:00+09:00",
+  "home": "시드니 FC",
+  "away": "퍼스 글로리",
+  "home_en": "Sydney",
+  "away_en": "Perth Glory",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.697,
+    "away_goals": 1.061
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.87,
+      "xg_against": 1.026,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.0,
+      "played": 4,
+      "record": "2승 2무 0패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.74,
+      "xg_against": 1.442,
+      "raw_goals_for": 0.5,
+      "raw_goals_against": 1.25,
+      "played": 4,
+      "record": "0승 1무 3패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Sydney Football Stadium",
+  "source_ids": {
+    "api_football_fixture": 1593720,
+    "home_team": 943,
+    "away_team": 940,
+    "league": 188,
+    "season": 2026
+  },
+  "table": "시드니 FC 4위 9점 (2승3무1패, 득실 +3) / 퍼스 글로리 7위 7점 (2승1무3패, 득실 +2)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-11 06:06 KST"
+}

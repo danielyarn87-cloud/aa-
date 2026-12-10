@@ -12,30 +12,30 @@
   "away_en": "Sevilla",
   "odds": {
     "line": 2.5,
-    "home": 3.88,
-    "best_home": 4.1,
-    "draw": 3.49,
-    "best_draw": 3.7,
-    "away": 1.94,
-    "best_away": 2.07,
-    "over": 1.96,
-    "best_over": 2.05,
-    "under": 1.84,
-    "best_under": 1.98,
+    "home": 3.92,
+    "best_home": 4.25,
+    "draw": 3.55,
+    "best_draw": 3.72,
+    "away": 1.92,
+    "best_away": 2.02,
+    "over": 1.93,
+    "best_over": 2.02,
+    "under": 1.86,
+    "best_under": 1.97,
     "totals": {
       "2.5": {
-        "over": 1.96,
-        "under": 1.84
+        "over": 1.93,
+        "under": 1.86
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
     "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.629,
-    "away_goals": 1.411
+    "home_goals": 1.618,
+    "away_goals": 1.434
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.119,
-      "xg_against": 2.103,
+      "xg_for": 1.115,
+      "xg_against": 2.11,
       "raw_goals_for": 0.9,
       "raw_goals_against": 2.4,
       "played": 7,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.823,
-      "xg_against": 1.889,
+      "xg_for": 1.83,
+      "xg_against": 1.885,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -67,15 +67,12 @@
       "A. Boayar (Injury)",
       "F. Buonanotte (Suspended)",
       "R. Sanchez (Groin Injury)",
-      "Y. Santiago (Injury)"
+      "Y. Santiago (Knee Injury)"
     ],
-    "home_doubtful": [
-      "M. Dituro (Illness)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "J. Carmona (Broken Leg)",
       "A. Gonzalez (Knee Injury - ACL)",
-      "J. Guridi (Calf Injury)",
       "Marcao (Muscle Injury)",
       "M. Sierra (Shoulder Injury)"
     ],
@@ -111,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

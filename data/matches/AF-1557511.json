@@ -12,23 +12,23 @@
   "away_en": "Brentford",
   "odds": {
     "line": 2.5,
-    "home": 3.02,
-    "best_home": 3.25,
+    "home": 3.03,
+    "best_home": 3.3,
     "draw": 3.46,
     "best_draw": 3.65,
     "away": 2.29,
     "best_away": 2.4,
-    "over": 1.74,
-    "best_over": 1.85,
+    "over": 1.73,
+    "best_over": 1.84,
     "under": 2.09,
     "best_under": 2.16,
     "totals": {
       "2.5": {
-        "over": 1.74,
+        "over": 1.73,
         "under": 2.09
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 16곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 15곳 북메이커)",
     "event_id": "801891db3ea7475f18fd0a6454759397",
     "sport": "soccer_epl"
   },
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

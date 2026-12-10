@@ -14,28 +14,28 @@
     "line": 2.5,
     "home": 1.54,
     "best_home": 1.65,
-    "draw": 4.14,
-    "best_draw": 4.5,
-    "away": 5.72,
-    "best_away": 6.25,
-    "over": 1.77,
+    "draw": 4.15,
+    "best_draw": 4.4,
+    "away": 5.77,
+    "best_away": 6.4,
+    "over": 1.78,
     "best_over": 1.86,
     "under": 2.02,
     "best_under": 2.1,
     "totals": {
       "2.5": {
-        "over": 1.77,
+        "over": 1.78,
         "under": 2.02
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "b3903b03cf419718be3c7cdb35cc803d",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.629,
-    "away_goals": 1.411
+    "home_goals": 1.618,
+    "away_goals": 1.434
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.39,
-      "xg_against": 1.767,
+      "xg_for": 1.387,
+      "xg_against": 1.773,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.9,
       "played": 8,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.423,
-      "xg_against": 1.889,
+      "xg_for": 0.43,
+      "xg_against": 1.885,
       "raw_goals_for": 0.0,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -65,11 +65,19 @@
   "lineup": {
     "home_absent": [],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "A. Abqar (Muscle Injury)",
+      "S. Boselli (Red Card)",
+      "D. Carvajal (Muscle Injury)",
+      "D. Dakonam (Muscle Injury)",
+      "K. Femenia (Groin Injury)",
+      "Juanmi (Knee Injury)",
+      "C. Uche (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Anoeta",
@@ -80,7 +88,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "레알 소시에다드 6위 22점 (7승1무8패, 득실 -8) / 헤타페 17위 13점 (3승4무8패, 득실 -16)",
+  "table": "레알 소시에다드 7위 22점 (7승1무8패, 득실 -8) / 헤타페 17위 13점 (3승4무8패, 득실 -16)",
   "head_to_head": [
     "2026-04-22 레알 소시에다드 0-1 헤타페",
     "2026-01-09 헤타페 1-2 레알 소시에다드",
@@ -89,16 +97,16 @@
     "2024-04-21 헤타페 1-1 레알 소시에다드"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 La Liga",
-    "home_days_rest": 8,
-    "away_prev": "2026-12-07 La Liga",
-    "away_days_rest": 7
+    "home_prev": "2026-12-11 UEFA Europa League",
+    "home_days_rest": 2,
+    "away_prev": "2026-12-11 UEFA Europa Conference League",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

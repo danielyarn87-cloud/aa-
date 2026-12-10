@@ -14,25 +14,25 @@
     "line": 3.5,
     "home": 1.58,
     "best_home": 1.65,
-    "draw": 4.38,
+    "draw": 4.37,
     "best_draw": 4.8,
-    "away": 4.5,
+    "away": 4.48,
     "best_away": 5.25,
     "over": 1.88,
     "best_over": 1.95,
-    "under": 1.85,
+    "under": 1.84,
     "best_under": 1.9,
     "totals": {
       "3.5": {
         "over": 1.88,
-        "under": 1.85
+        "under": 1.84
       },
       "2.5": {
-        "over": 1.35,
-        "under": 3.02
+        "over": 1.33,
+        "under": 3.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
     "event_id": "3d8e4e5f6b6a90c79e1e86e54903c972",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -67,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Hornkamp (Injury)",
+      "A. Oufkir (Injury)",
+      "S. Resink (Knee Injury - ACL)",
+      "L. Schouten (Injury)",
+      "K. Smit (Groin Injury)",
+      "Weslley Patati (Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "B. Nuytinck (Ankle Injury)",
+      "P. Sandler (Injury)",
+      "P. Schuurs (Hamstring Injury)",
+      "A. Thomas (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "AFAS Stadion",
@@ -93,16 +105,16 @@
     "2024-08-17 AZ 알크마르 1-0 NEC 네이메헌"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Eredivisie",
-    "home_days_rest": 7,
-    "away_prev": "2026-12-06 Eredivisie",
-    "away_days_rest": 7
+    "home_prev": "2026-12-11 UEFA Europa League",
+    "home_days_rest": 2,
+    "away_prev": "2026-12-11 UEFA Europa League",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

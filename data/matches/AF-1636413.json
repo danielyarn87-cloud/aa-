@@ -1,0 +1,107 @@
+{
+  "id": "AF-1636413",
+  "sport": "soccer",
+  "league": "컨퍼런스리그 League Stage - 6",
+  "league_id": 848,
+  "league_name": "컨퍼런스리그",
+  "kickoff": "2026-12-18 05:00 KST",
+  "kickoff_iso": "2026-12-18T05:00:00+09:00",
+  "home": "헨트",
+  "away": "브란",
+  "home_en": "Gent",
+  "away_en": "Brann",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.653,
+    "away_goals": 1.181
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.12,
+      "xg_against": 0.693,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 0.4,
+      "played": 5,
+      "record": "2승 3무 0패",
+      "form": "WWLDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.943,
+      "xg_against": 1.495,
+      "raw_goals_for": 2.4,
+      "raw_goals_against": 1.4,
+      "played": 5,
+      "record": "2승 3무 0패",
+      "form": "WWWDL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Planet Group Arena",
+  "source_ids": {
+    "api_football_fixture": 1636413,
+    "home_team": 631,
+    "away_team": 319,
+    "league": 848,
+    "season": 2026
+  },
+  "table": "헨트 22위 5점 (1승2무1패, 득실 -1) / 브란 13위 7점 (2승1무1패, 득실 +1)",
+  "head_to_head": "자료 없음",
+  "schedule": {
+    "home_prev": "2026-11-30 Jupiler Pro League",
+    "home_days_rest": 18,
+    "away_prev": "2026-12-06 Eliteserien",
+    "away_days_rest": 11
+  },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
+    "헨트": {
+      "리그": "Belgium Jupiler Pro League",
+      "시즌": 2026,
+      "순위": 4,
+      "승점": 28,
+      "경기": 13,
+      "승무패": "9승 1무 3패",
+      "경기당 득점": 1.62,
+      "경기당 실점": 0.77,
+      "최근 흐름": "LLWLW"
+    },
+    "브란": {
+      "리그": "Norway Eliteserien",
+      "시즌": 2026,
+      "순위": 7,
+      "승점": 39,
+      "경기": 29,
+      "승무패": "12승 3무 14패",
+      "경기당 득점": 1.9,
+      "경기당 실점": 1.72,
+      "최근 흐름": "LWWDW"
+    }
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-11 06:05 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ]
+}

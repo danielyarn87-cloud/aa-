@@ -12,16 +12,16 @@
   "away_en": "Union Berlin",
   "odds": {
     "line": 3.5,
-    "home": 1.36,
-    "best_home": 1.44,
-    "draw": 5.46,
-    "best_draw": 5.85,
-    "away": 7.05,
+    "home": 1.37,
+    "best_home": 1.45,
+    "draw": 5.33,
+    "best_draw": 5.75,
+    "away": 6.88,
     "best_away": 8.0,
     "over": 1.93,
-    "best_over": 2.04,
+    "best_over": 2.06,
     "under": 1.86,
-    "best_under": 1.96,
+    "best_under": 1.91,
     "totals": {
       "3.5": {
         "over": 1.93,
@@ -32,7 +32,7 @@
         "under": 3.04
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
     "event_id": "86f732609723b7b8d7aceda97a57073f",
     "sport": "soccer_germany_bundesliga"
   },
@@ -69,10 +69,11 @@
   "lineup": {
     "home_absent": [
       "J. Chabot (Thigh Injury)",
-      "M. Mittelstadt (Muscle Injury)",
       "Y. Spalt (Hip Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "M. Mittelstadt (Muscle Injury)"
+    ],
     "away_absent": [
       "J. Juranovic (Illness)",
       "R. Khedira (Injury)",
@@ -113,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

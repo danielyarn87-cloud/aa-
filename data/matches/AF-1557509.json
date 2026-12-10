@@ -12,27 +12,27 @@
   "away_en": "Aston Villa",
   "odds": {
     "line": 2.5,
-    "home": 3.64,
-    "best_home": 3.99,
-    "draw": 3.61,
-    "best_draw": 3.9,
-    "away": 1.98,
-    "best_away": 2.08,
-    "over": 1.61,
+    "home": 3.63,
+    "best_home": 3.95,
+    "draw": 3.56,
+    "best_draw": 3.85,
+    "away": 1.99,
+    "best_away": 2.1,
+    "over": 1.62,
     "best_over": 1.69,
-    "under": 2.28,
+    "under": 2.27,
     "best_under": 2.4,
     "totals": {
       "2.5": {
-        "over": 1.61,
-        "under": 2.28
+        "over": 1.62,
+        "under": 2.27
       },
       "3.5": {
         "over": 2.51,
         "under": 1.54
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 12곳 북메이커)",
     "event_id": "df7807df6be2c01cc46b590122c1cd7c",
     "sport": "soccer_epl"
   },
@@ -68,11 +68,18 @@
   },
   "lineup": {
     "home_absent": [
-      "H. Wright (Muscle Bruise)"
+      "A. Amenda (Calf Injury)",
+      "T. Awoniyi (Ankle Injury)",
+      "J. Eccles (Ankle Injury)",
+      "L. Woolfenden (Knee Injury)",
+      "H. Wright (Muscle Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "C. Yirenkyi (Ankle Injury)"
+    ],
     "away_absent": [
-      "A. Onana (Jumpers Knee)"
+      "A. Onana (Knee Injury - ACL)",
+      "M. Ruggeri (Muscle Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -102,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -12,27 +12,27 @@
   "away_en": "ADO Den Haag",
   "odds": {
     "line": 2.5,
-    "home": 2.76,
+    "home": 2.75,
     "best_home": 3.05,
-    "draw": 3.51,
-    "best_draw": 3.75,
+    "draw": 3.5,
+    "best_draw": 3.73,
     "away": 2.3,
     "best_away": 2.42,
-    "over": 1.61,
+    "over": 1.62,
     "best_over": 1.66,
-    "under": 2.21,
+    "under": 2.18,
     "best_under": 2.3,
     "totals": {
       "2.5": {
-        "over": 1.61,
-        "under": 2.21
+        "over": 1.62,
+        "under": 2.18
       },
       "3.5": {
         "over": 2.48,
         "under": 1.5
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
     "event_id": "e3e887e9ac188830d5c0bdd0748355e7",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -67,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "M. Delanghe (Injury)",
+      "J. Hoogma (Knee Injury)",
+      "A. Lachkar (Groin Injury)"
+    ],
+    "home_doubtful": [
+      "T. Didillon Hodl (Inactive)",
+      "F. Stam (Injury)",
+      "U. van Aalst (Inactive)"
+    ],
+    "away_absent": [
+      "D. Barany (Inactive)",
+      "P. Mulder (Injury)",
+      "L. Reischl (Groin Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Koning Willem II Stadion",
@@ -102,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 18:30 KST",
+  "collected_at": "2026-12-11 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
