@@ -200,7 +200,10 @@ def load(path: str) -> dict:
     p = one["probs"]
     order = sorted(p, key=p.get, reverse=True)
     gap = p[order[0]] - p[order[1]]
-    if gap < 0.03:
+    if not one.get("pick"):   # 12/10: 판단 보류(분석가 1:1:1)도 쇼츠를 만든다
+        verdict = "판단 보류"
+        sub = "분석가 의견이 갈렸어요"
+    elif gap < 0.03:
         verdict = "초박빙"
         sub = f"{names[one['pick']]} 쪽이 아주 근소하게 앞서요"
     elif gap < 0.10:
