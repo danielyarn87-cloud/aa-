@@ -1,0 +1,28 @@
+name: 실시간 점수 점검
+# 운영 점검용: 사이트 /api/live 응답과 API-Football 실시간 목록을 비교해 요약만 출력 (키는 출력하지 않음)
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 비교
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          def get(u, h={}):
+              r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0", **h}), timeout=30)
+              return json.loads(r.read())
+          for u in ["https://raise-fulltime.com/api/live", "https://aa-2kp.pages.dev/api/live"]:
+              try:
+                  d = get(u); print(u, "at", d.get("at"), "error", d.get("error"), "n", len(d.get("live") or {}), list((d.get("live") or {}).items())[:6])
+              except Exception as e:
+                  print(u, "실패", e)
+          h = {"x-apisports-key": os.environ["API_FOOTBALL_KEY"]}
+          s = get("https://v3.football.api-sports.io/status", h)
+          r = s.get("response"); r = r[0] if isinstance(r, list) and r else r
+          print("status", (r or {}).get("subscription"), (r or {}).get("requests"), s.get("errors"))
+          l = get("https://v3.football.api-sports.io/fixtures?live=all", h)
+          print("af live", len(l.get("response") or []), l.get("errors"), [x["fixture"]["id"] for x in (l.get("response") or []) if x["league"]["id"] in (3, 2, 848)])
+          PY
