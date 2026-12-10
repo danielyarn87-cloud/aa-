@@ -12,24 +12,24 @@
   "away_en": "GO Ahead Eagles",
   "odds": {
     "line": 3.5,
-    "home": 1.66,
+    "home": 1.67,
     "best_home": 1.75,
-    "draw": 4.16,
+    "draw": 4.17,
     "best_draw": 4.5,
-    "away": 4.15,
+    "away": 4.16,
     "best_away": 4.46,
-    "over": 1.94,
-    "best_over": 2.03,
+    "over": 1.93,
+    "best_over": 2.01,
     "under": 1.8,
     "best_under": 1.84,
     "totals": {
       "3.5": {
-        "over": 1.94,
+        "over": 1.93,
         "under": 1.8
       },
       "2.5": {
         "over": 1.38,
-        "under": 2.92
+        "under": 2.94
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
@@ -68,12 +68,20 @@
   },
   "lineup": {
     "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_doubtful": [
+      "M. Willemsen (Inactive)"
+    ],
+    "away_absent": [
+      "R. Margaret (Injury)",
+      "P. Saathof (Knee Injury - ACL)"
+    ],
+    "away_doubtful": [
+      "D. James (Inactive)",
+      "M. Meulensteen (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Abe Lenstra Stadion",
@@ -102,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

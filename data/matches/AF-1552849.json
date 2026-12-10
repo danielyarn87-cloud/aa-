@@ -12,23 +12,23 @@
   "away_en": "Le Mans",
   "odds": {
     "line": 2.5,
-    "home": 2.73,
+    "home": 2.71,
     "best_home": 2.9,
-    "draw": 3.41,
+    "draw": 3.4,
     "best_draw": 3.65,
-    "away": 2.48,
+    "away": 2.5,
     "best_away": 2.63,
-    "over": 1.76,
+    "over": 1.75,
     "best_over": 1.86,
     "under": 2.03,
     "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.76,
+        "over": 1.75,
         "under": 2.03
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "3a0779ac46ba3e73bb7dda80861e555d",
     "sport": "soccer_france_ligue_one"
   },
@@ -64,12 +64,24 @@
   },
   "lineup": {
     "home_absent": [
-      "F. Mambimbi (Achilles Tendon Problems)",
-      "Stephan Zagadou (Jumpers Knee)"
+      "F. Mambimbi (Achilles Tendon Injury)",
+      "L. Mpasi-Nzau (Achilles Tendon Injury)",
+      "T. Pembele (Muscle Injury)",
+      "M. Samatta (Red Card)",
+      "S. Zagadou (Knee Injury)"
     ],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_doubtful": [
+      "H. Dongopandji (Injury)",
+      "S. Ebonog (Ankle Injury)",
+      "D. Mosengo (Ankle Injury)"
+    ],
+    "away_absent": [
+      "A. Bourabaa (Ankle Injury)",
+      "D. Sidibe (Foot Injury)"
+    ],
+    "away_doubtful": [
+      "L. Buades (Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -101,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

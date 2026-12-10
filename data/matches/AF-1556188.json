@@ -12,23 +12,23 @@
   "away_en": "Vissel Kobe",
   "odds": {
     "line": 2.5,
-    "home": 3.5,
+    "home": 3.51,
     "best_home": 3.85,
-    "draw": 3.24,
+    "draw": 3.25,
     "best_draw": 3.42,
-    "away": 2.02,
+    "away": 2.01,
     "best_away": 2.16,
     "over": 2.04,
     "best_over": 2.1,
-    "under": 1.69,
+    "under": 1.68,
     "best_under": 1.75,
     "totals": {
       "2.5": {
         "over": 2.04,
-        "under": 1.69
+        "under": 1.68
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
     "event_id": "09eefccab6488b0c99f60cfcfef7c6f9",
     "sport": "soccer_japan_j_league"
   },
@@ -89,16 +89,16 @@
     "2022-07-06 비셀 고베 2-1 시미즈 S펄스"
   ],
   "schedule": {
-    "home_prev": "2026-12-05 J1 League",
-    "home_days_rest": 6,
-    "away_prev": "2026-12-06 J1 League",
-    "away_days_rest": 6
+    "home_prev": "2026-12-09 Emperor Cup",
+    "home_days_rest": 2,
+    "away_prev": "2026-12-09 Emperor Cup",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:06 KST",
+  "collected_at": "2026-12-10 14:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

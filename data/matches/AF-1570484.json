@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 1.37,
     "best_home": 1.44,
-    "draw": 5.53,
-    "best_draw": 6.0,
-    "away": 6.71,
-    "best_away": 7.4,
+    "draw": 5.5,
+    "best_draw": 5.9,
+    "away": 6.72,
+    "best_away": 7.6,
     "over": 1.7,
     "best_over": 1.81,
     "under": 2.1,
@@ -28,11 +28,11 @@
         "under": 2.1
       },
       "2.5": {
-        "over": 1.27,
-        "under": 3.83
+        "over": 1.26,
+        "under": 3.8
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
     "event_id": "52a005e23716872fc40b6471bdfcc80f",
     "sport": "soccer_spain_la_liga"
   },
@@ -67,16 +67,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "H. Bellerin (Groin Injury)",
+      "G. Lo Celso (Knee Injury)",
+      "I. Losada (Coach's Decision)"
+    ],
+    "home_doubtful": [
+      "Antony (Injury)"
+    ],
+    "away_absent": [
+      "P. Garcia (Muscle Injury)",
+      "M. Gueye (Muscle Injury)",
+      "A. Mantilla (Knee Injury - ACL)",
+      "A. Martin (Muscle Injury)",
+      "P. Ramon (Yellow Cards)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Estadio de La Cartuja",
+  "venue": "Estadio de la Cartuja",
   "source_ids": {
     "api_football_fixture": 1570484,
     "home_team": 543,
@@ -101,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:04 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

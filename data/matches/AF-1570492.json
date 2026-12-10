@@ -12,12 +12,12 @@
   "away_en": "Rayo Vallecano",
   "odds": {
     "line": 3.5,
-    "home": 1.64,
-    "best_home": 1.73,
-    "draw": 4.19,
+    "home": 1.63,
+    "best_home": 1.71,
+    "draw": 4.21,
     "best_draw": 4.42,
-    "away": 4.76,
-    "best_away": 5.3,
+    "away": 4.77,
+    "best_away": 5.2,
     "over": 2.37,
     "best_over": 2.48,
     "under": 1.6,
@@ -28,11 +28,11 @@
         "under": 1.6
       },
       "2.5": {
-        "over": 1.54,
-        "under": 2.41
+        "over": 1.53,
+        "under": 2.4
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 5곳 북메이커)",
     "event_id": "b98705db1a69c7166527803c3fb333fb",
     "sport": "soccer_spain_la_liga"
   },
@@ -77,6 +77,7 @@
     ],
     "away_absent": [
       "A. Batalla (Broken Fibula)",
+      "U. Lopez (Yellow Cards)",
       "Luiz Felipe (Knee Injury)"
     ],
     "away_doubtful": [
@@ -87,7 +88,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Estadio de la Ceramica",
+  "venue": "Estadio de la Cerámica",
   "source_ids": {
     "api_football_fixture": 1570492,
     "home_team": 533,
@@ -113,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:04 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

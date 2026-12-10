@@ -12,20 +12,20 @@
   "away_en": "Excelsior",
   "odds": {
     "line": 2.5,
-    "home": 2.33,
-    "best_home": 2.5,
-    "draw": 3.4,
-    "best_draw": 3.75,
-    "away": 2.8,
+    "home": 2.31,
+    "best_home": 2.43,
+    "draw": 3.41,
+    "best_draw": 3.7,
+    "away": 2.82,
     "best_away": 3.0,
     "over": 1.66,
     "best_over": 1.74,
-    "under": 2.12,
+    "under": 2.13,
     "best_under": 2.2,
     "totals": {
       "2.5": {
         "over": 1.66,
-        "under": 2.12
+        "under": 2.13
       }
     },
     "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
@@ -63,16 +63,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "T. de Graaff (Inactive)",
+      "F. Krastev (Achilles Tendon Injury)",
+      "G. Rahajaan (Inactive)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "R. Meissen (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "MAC³PARK Stadion",
   "source_ids": {
     "api_football_fixture": 1552260,
     "home_team": 193,
@@ -98,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

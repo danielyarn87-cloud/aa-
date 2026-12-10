@@ -12,31 +12,31 @@
   "away_en": "Barcelona",
   "odds": {
     "line": 3.5,
-    "home": 16.04,
+    "home": 15.98,
     "best_home": 20.0,
-    "draw": 9.71,
+    "draw": 9.72,
     "best_draw": 13.0,
     "away": 1.12,
-    "best_away": 1.17,
-    "over": 1.62,
-    "best_over": 1.66,
-    "under": 2.18,
-    "best_under": 2.23,
+    "best_away": 1.16,
+    "over": 1.6,
+    "best_over": 1.64,
+    "under": 2.2,
+    "best_under": 2.25,
     "totals": {
       "4.5": {
-        "over": 2.31,
-        "under": 1.63
+        "over": 2.29,
+        "under": 1.61
       },
       "2.5": {
-        "over": 1.21,
-        "under": 4.38
+        "over": 1.2,
+        "under": 4.4
       },
       "3.5": {
-        "over": 1.62,
-        "under": 2.18
+        "over": 1.6,
+        "under": 2.2
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 4곳 북메이커)",
     "event_id": "a0779dbc294bff027431b9ab20c1ef45",
     "sport": "soccer_spain_la_liga"
   },
@@ -71,16 +71,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "C. Dotor (Muscle Injury)",
+      "R. Garrido (Hamstring Injury)",
+      "J. Lobete (Knee Injury - ACL)",
+      "A. Ochoa (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "R. Bardghji (Knee Injury - ACL)",
+      "A. Christensen (Muscle Injury)",
+      "F. de Jong (Calf Injury)",
+      "X. Espart (Ankle Injury)",
+      "Lamine Yamal (Hamstring Injury)",
+      "Pedri (Groin Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Estadio La Rosaleda",
+  "venue": "La Rosaleda",
   "source_ids": {
     "api_football_fixture": 1570489,
     "home_team": 535,
@@ -106,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:04 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 4.5,

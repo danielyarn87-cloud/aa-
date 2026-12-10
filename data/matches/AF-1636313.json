@@ -12,27 +12,27 @@
   "away_en": "Celtic",
   "odds": {
     "line": 2.5,
-    "home": 3.04,
-    "best_home": 3.18,
-    "draw": 3.63,
-    "best_draw": 3.75,
+    "home": 3.08,
+    "best_home": 3.2,
+    "draw": 3.64,
+    "best_draw": 3.8,
     "away": 2.16,
     "best_away": 2.23,
-    "over": 1.58,
+    "over": 1.57,
     "best_over": 1.62,
-    "under": 2.34,
-    "best_under": 2.38,
+    "under": 2.35,
+    "best_under": 2.4,
     "totals": {
       "2.5": {
-        "over": 1.58,
-        "under": 2.34
+        "over": 1.57,
+        "under": 2.35
       },
       "3.5": {
         "over": 2.42,
         "under": 1.56
       },
       "4.5": {
-        "over": 4.16,
+        "over": 4.17,
         "under": 1.21
       }
     },
@@ -71,12 +71,18 @@
   },
   "lineup": {
     "home_absent": [
+      "B. Akintola (Inactive)",
       "L. Brouwers (Inactive)",
       "A. Christou (Inactive)",
+      "C. Eiting (Knee Injury)",
       "F. Kitsos (Inactive)",
+      "M. Odubajo (Inactive)",
       "L. Satka (Inactive)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "M. Mayambela (Inactive)",
+      "F. Tanase (Inactive)"
+    ],
     "away_absent": [
       "M. Baur (Ankle Injury)",
       "L. Emenalo (Off the Roster)",
@@ -86,7 +92,9 @@
       "J. van den Berg (Off the Roster)"
     ],
     "away_doubtful": [
-      "K. Hogh (Head Injury)"
+      "C. Carter-Vickers (Inactive)",
+      "K. Hogh (Head Injury)",
+      "D. Murray (Inactive)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -138,7 +146,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 셀틱 원정 2경기"
   ],

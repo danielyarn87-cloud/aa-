@@ -14,29 +14,29 @@
     "line": 2.5,
     "home": 1.77,
     "best_home": 1.84,
-    "draw": 3.57,
-    "best_draw": 3.75,
-    "away": 4.36,
+    "draw": 3.62,
+    "best_draw": 3.83,
+    "away": 4.4,
     "best_away": 4.75,
     "over": 1.78,
-    "best_over": 1.83,
-    "under": 2.0,
+    "best_over": 1.82,
+    "under": 2.01,
     "best_under": 2.09,
     "totals": {
       "2.5": {
         "over": 1.78,
-        "under": 2.0
+        "under": 2.01
       },
       "3.5": {
         "over": 2.87,
         "under": 1.4
       },
       "4.5": {
-        "over": 5.25,
+        "over": 5.24,
         "under": 1.14
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 에그나티아 홈 2경기, 카우노 잘기리스 원정 2경기"

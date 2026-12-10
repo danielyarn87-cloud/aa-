@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.17,
     "best_home": 1.22,
-    "draw": 7.2,
+    "draw": 7.17,
     "best_draw": 8.3,
-    "away": 10.39,
+    "away": 10.27,
     "best_away": 12.9,
     "over": 1.56,
     "best_over": 1.6,
@@ -36,7 +36,7 @@
         "under": 4.45
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 5곳 북메이커)",
     "event_id": "71e8d55ba1d608a285e814bdff609a12",
     "sport": "soccer_belgium_first_div"
   },
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:06 KST",
+  "collected_at": "2026-12-10 14:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

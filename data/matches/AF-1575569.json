@@ -16,19 +16,19 @@
     "best_home": 2.18,
     "draw": 3.26,
     "best_draw": 3.5,
-    "away": 3.3,
+    "away": 3.29,
     "best_away": 3.65,
     "over": 2.0,
     "best_over": 2.06,
-    "under": 1.74,
+    "under": 1.73,
     "best_under": 1.84,
     "totals": {
       "2.5": {
         "over": 2.0,
-        "under": 1.74
+        "under": 1.73
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
     "event_id": "6cf42e174408365b3794529061e114f8",
     "sport": "soccer_portugal_primeira_liga"
   },
@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estádio do Marítimo",
   "source_ids": {
     "api_football_fixture": 1575569,
     "home_team": 214,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:06 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

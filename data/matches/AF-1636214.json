@@ -15,24 +15,24 @@
     "home": 2.58,
     "best_home": 2.66,
     "draw": 3.69,
-    "best_draw": 3.81,
+    "best_draw": 3.83,
     "away": 2.5,
     "best_away": 2.59,
-    "over": 2.24,
+    "over": 2.23,
     "best_over": 2.32,
-    "under": 1.65,
+    "under": 1.66,
     "best_under": 1.7,
     "totals": {
       "2.5": {
         "over": 1.5,
-        "under": 2.54
+        "under": 2.55
       },
       "3.5": {
-        "over": 2.24,
-        "under": 1.65
+        "over": 2.23,
+        "under": 1.66
       },
       "4.5": {
-        "over": 3.74,
+        "over": 3.72,
         "under": 1.26
       }
     },
@@ -71,23 +71,22 @@
   },
   "lineup": {
     "home_absent": [
+      "T. Bentayeb (Inactive)",
       "I. Camara (Foot Injury)",
       "L. Hey (Broken Leg)",
       "I. Koutsoupias (Off the Roster)"
     ],
     "home_doubtful": [],
     "away_absent": [
+      "Bernardo (Muscle Injury)",
       "N. De Cat (Knee Injury)",
       "L. Engelns (Off the Roster)",
       "V. Gendrey (Ankle Injury)",
       "K. Gjasula (Off the Roster)",
       "A. Hajdari (Foot Injury)",
-      "R. Hranac (Knee Injury)"
+      "A. Kramaric (Injury)"
     ],
-    "away_doubtful": [
-      "Bernardo (Eye Injury)",
-      "W. Burger (Rib Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -140,7 +139,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 호펜하임 원정 2경기"
   ],

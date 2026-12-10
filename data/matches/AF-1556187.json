@@ -96,16 +96,16 @@
     "2023-07-08 산프레체 히로시마 1-1 가시마 앤틀러스"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 J1 League",
-    "home_days_rest": 7,
-    "away_prev": "2026-12-05 J1 League",
-    "away_days_rest": 8
+    "home_prev": "2026-12-09 Emperor Cup",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-09 Emperor Cup",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:06 KST",
+  "collected_at": "2026-12-10 14:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

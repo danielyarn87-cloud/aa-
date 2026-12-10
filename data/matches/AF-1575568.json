@@ -12,11 +12,11 @@
   "away_en": "Sporting CP",
   "odds": {
     "line": 2.5,
-    "home": 4.58,
+    "home": 4.59,
     "best_home": 4.75,
     "draw": 3.85,
     "best_draw": 4.17,
-    "away": 1.67,
+    "away": 1.68,
     "best_away": 1.75,
     "over": 1.77,
     "best_over": 1.81,
@@ -28,7 +28,7 @@
         "under": 2.04
       },
       "3.5": {
-        "over": 2.87,
+        "over": 2.83,
         "under": 1.39
       },
       "4.5": {
@@ -36,7 +36,7 @@
         "under": 1.14
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -79,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estadio Cidade de Barcelos",
   "source_ids": {
     "api_football_fixture": 1575568,
     "home_team": 762,
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:06 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

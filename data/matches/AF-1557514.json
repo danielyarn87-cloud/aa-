@@ -13,22 +13,22 @@
   "odds": {
     "line": 2.5,
     "home": 1.79,
-    "best_home": 1.86,
+    "best_home": 1.89,
     "draw": 3.8,
     "best_draw": 4.0,
-    "away": 4.25,
+    "away": 4.22,
     "best_away": 4.52,
-    "over": 1.71,
+    "over": 1.7,
     "best_over": 1.81,
     "under": 2.13,
     "best_under": 2.22,
     "totals": {
       "2.5": {
-        "over": 1.71,
+        "over": 1.7,
         "under": 2.13
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
     "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
     "sport": "soccer_epl"
   },
@@ -70,11 +70,10 @@
       "R. Gravenberch (Heel Injury)",
       "G. Leoni (Knee Injury)",
       "A. Mac Allister (Yellow Cards)",
-      "A. Nallo (Leg Injury)"
+      "A. Nallo (Leg Injury)",
+      "V. van Dijk (Injury)"
     ],
-    "home_doubtful": [
-      "C. Gakpo (Calf Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "D. James (Muscle Injury)",
       "M. Joseph (Knee Injury - ACL)"
@@ -113,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:04 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

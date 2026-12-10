@@ -15,9 +15,9 @@
     "home": 1.42,
     "best_home": 1.48,
     "draw": 5.08,
-    "best_draw": 5.7,
-    "away": 6.28,
-    "best_away": 6.9,
+    "best_draw": 5.6,
+    "away": 6.27,
+    "best_away": 7.0,
     "over": 2.13,
     "best_over": 2.25,
     "under": 1.68,
@@ -29,10 +29,10 @@
       },
       "2.5": {
         "over": 1.48,
-        "under": 2.63
+        "under": 2.62
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
     "event_id": "8355d2b362515c39c6512b7ae68a9ee1",
     "sport": "soccer_france_ligue_one"
   },
@@ -67,10 +67,16 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "D. Doue (Knee Injury - ACL)",
+      "K. Kvaratskhelia (Knee Injury - ACL)",
+      "A. Longoni (Thigh Injury)",
+      "S. Mayulu (Red Card)",
+      "F. Ruiz (Thigh Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "N. Sangui (Muscle Bruise)"
+      "N. Sangui (Muscle Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -103,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

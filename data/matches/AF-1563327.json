@@ -12,48 +12,48 @@
   "away_en": "Norwich",
   "odds": {
     "line": 2.5,
-    "home": 3.41,
-    "best_home": 3.65,
-    "draw": 3.57,
-    "best_draw": 3.75,
-    "away": 1.96,
-    "best_away": 2.14,
-    "over": 1.71,
-    "best_over": 1.8,
-    "under": 2.03,
-    "best_under": 2.09,
+    "home": 3.32,
+    "best_home": 3.55,
+    "draw": 3.59,
+    "best_draw": 3.85,
+    "away": 1.98,
+    "best_away": 2.18,
+    "over": 1.72,
+    "best_over": 1.78,
+    "under": 2.0,
+    "best_under": 2.07,
     "totals": {
       "2.5": {
-        "over": 1.71,
-        "under": 2.03
+        "over": 1.72,
+        "under": 2.0
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "b16e0c6ab2e156fd65b3d09740a82282",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.597,
-    "away_goals": 1.254
+    "home_goals": 1.596,
+    "away_goals": 1.242
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.074,
-      "xg_against": 1.738,
-      "raw_goals_for": 0.9,
-      "raw_goals_against": 1.9,
-      "played": 9,
-      "record": "1승 3무 5패",
-      "form": "LLLDL"
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.138,
+      "xg_against": 1.594,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.7,
+      "played": 10,
+      "record": "2승 3무 5패",
+      "form": "LLDLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.982,
+      "xg_for": 1.979,
       "xg_against": 1.522,
       "raw_goals_for": 2.2,
       "raw_goals_against": 1.5,
@@ -80,13 +80,13 @@
     "league": 40,
     "season": 2026
   },
-  "table": "링컨 시티 21위 16점 (4승4무11패, 득실 -17) / 노리치 13위 28점 (8승4무8패, 득실 +9)",
+  "table": "링컨 시티 19위 19점 (5승4무11패, 득실 -15) / 노리치 14위 28점 (8승4무8패, 득실 +9)",
   "head_to_head": [
     "2021-07-20 노리치 1-0 링컨 시티"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Championship",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-10 Championship",
+    "home_days_rest": 3,
     "away_prev": "2026-12-09 Championship",
     "away_days_rest": 4
   },
@@ -94,7 +94,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 06:05 KST",
+  "collected_at": "2026-12-10 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
