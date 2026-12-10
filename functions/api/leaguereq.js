@@ -3,7 +3,7 @@
 // POST /api/leaguereq {league, on}  → 신청/취소 (로그인 회원만)
 import { currentUser, json } from "../../lib/members.js";
 
-export const LEAGUES = ["tur1", "sco1", "sau1", "bra1", "chn1", "den1"];   // app.js LEAGUE_REQ 와 같게
+export const LEAGUES = ["tur1", "sco1", "sau1", "bra1", "chn1", "den1", "por1", "bel1"];   // app.js LEAGUE_REQ 와 같게
 export const GOAL = 100;
 
 let ready = false;

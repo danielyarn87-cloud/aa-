@@ -607,6 +607,8 @@ const LEAGUE_REQ = [
   {id: 'bra1', flag: '🇧🇷', name: '브라질 세리에 A', sub: '브라질 1부'},
   {id: 'chn1', flag: '🇨🇳', name: '중국 슈퍼리그', sub: '중국 1부'},
   {id: 'den1', flag: '🇩🇰', name: '덴마크 수페르리가', sub: '덴마크 1부'},
+  {id: 'por1', flag: '🇵🇹', name: '프리메이라리가', sub: '포르투갈 1부'},   // 12/10 분석 요청에서 빼고 신청 리그로
+  {id: 'bel1', flag: '🇧🇪', name: '벨기에 프로리그', sub: '벨기에 1부'},
 ];
 async function leagueReqData() {
   const r = await fetch('/api/leaguereq', {cache: 'no-store'});
