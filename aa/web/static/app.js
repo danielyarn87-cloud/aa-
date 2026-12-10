@@ -1093,6 +1093,8 @@ function rowHtml(m) {
   const both = k => k && va.includes(k);   // 가장 유력하면서 배당도 후한 선택 → 한 번만, 눈에 띄게
   const star = `<span class="star">${STAR_T}</span> `;
   tags.push(`<span class="tag ${both(m.pick_1x2) ? 'pick both' : 'pick'}${m.pick_1x2 ? '' : ' hold'}">${m.pick_1x2 ? (both(m.pick_1x2) ? star : '예측 ') + esc(N[m.pick_1x2]) + at(m.pick_1x2) : '승패 판단 보류'}</span>`);
+  /* 12/11: 우리 확률 45% 미만인 승무패 예측은 '박빙' (지난 기록 88/190 46% — 확신 낮음) */
+  if (m.pick_1x2 && (m.probs || {})[m.pick_1x2] < .45) tags.push('<span class="tag tight" title="우리 확률 45% 미만 · 어느 쪽도 확신하기 어려운 경기">⚖️ 박빙</span>');
   tags.push(`<span class="tag ${both(m.pick_ou) ? 'both' : ''}${m.pick_ou ? '' : ' hold'}">${m.pick_ou ? (both(m.pick_ou) ? star : '') + lab(m.pick_ou) + at(m.pick_ou) : '골 수 판단 보류'}</span>`);
   const rest = va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou);
   if (rest.length) tags.push(`<span class="tag value">${GAIN} ${rest.map(k => lab(k) + at(k)).join(' · ')}</span>`);
@@ -1187,6 +1189,7 @@ function legendHtml() {
   const it = (k, t) => `<span class="lgd-i">${k}<span>${t}</span></span>`;
   return `<div class="lgd small mute" role="note">
     ${it('<span class="tag pick">예측</span>', '가장 유력한 결과')}
+    ${it('<span class="tag tight">⚖️ 박빙</span>', '예측 확률 45% 미만 · 확신 낮음')}
     ${it(`<span class="tag value">${G}</span>`, MEMBER ? '시장보다 우리가 높게 본 선택' : '우리 가능성에 비해 배당이 후한 선택')}
     ${it(`<span class="tag both"><span class="star">${S}</span></span>`, '둘 다 해당')}
     ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd hot">초록</span> ${S.slice(2)} · <span class="lgnd val">분홍</span> ${G}`)}

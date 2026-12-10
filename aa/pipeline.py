@@ -10,7 +10,7 @@ from .ledger import Ledger
 from .models import OU, OUTCOMES, Decision, Match, Opinion, extract_json
 from .odds import implied_probs
 from .sports import get_sport
-from .voting import decide
+from .voting import decide, hold_without_majority
 
 
 _PROBS = {"type": "object", "properties": {k: {"type": "number"} for k in ("home", "draw", "away")},
@@ -229,6 +229,8 @@ def analyze(company: Company, match: Match, client, ledger: Ledger, dept_id: str
     # 3) 가중 투표
     weights = ledger.weights(company, dept.id)
     one, ou = decide([o for o in final if o.member_id in voting], weights, company.policy, match.odds, m1, mou)
+    one = hold_without_majority(one, [o.pick_1x2 for o in final])   # 12/11: 4명 중 3명 이상 일치해야 확정
+    ou = hold_without_majority(ou, [o.pick_ou for o in final])
     decision = Decision(match_id=match.id, department=dept.id, one_x_two=one, over_under=ou, line=line, weights=weights)
 
     # 4) 팀장이 있으면 최종 코멘트

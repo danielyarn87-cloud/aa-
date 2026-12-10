@@ -126,7 +126,7 @@ def apply_line(run: dict, line: float, policy) -> bool:
     from .models import OU, Opinion
     from .odds import implied_probs
     from .sports.base import score_matrix, summarize_matrix
-    from .voting import decide
+    from .voting import decide, hold_without_majority
 
     line = float(line)
     d = run["decision"]
@@ -145,6 +145,7 @@ def apply_line(run: dict, line: float, policy) -> bool:
               for o in run["final"] if not weights or o["member_id"] in weights]
     m1 = (run.get("market") or {}).get("1x2") or {}
     _, ou = decide(voters, weights, policy, m["odds"], m1, mou)
+    ou = hold_without_majority(ou, [o.get("pick_ou") for o in run["final"]])   # 12/11
     prev = d.get("line")
     d["over_under"], d["line"] = asdict(ou), line
     run.setdefault("market", {})["ou"] = mou

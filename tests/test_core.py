@@ -257,3 +257,14 @@ def test_old_analysis_gets_supplement_then_reline(company_dir):
     assert got["decision"]["line"] == new and got["line_supplemented"] == len(got["final"])
     for o in got["initial"] + got["final"]:
         assert o["over_prob"] == o["over_probs"][LN.key(new)]
+
+
+def test_hold_without_majority():
+    # 12/11: 투표는 3명이 2:1 로 확정해도, 호구형까지 4명 중 2명만 같으면 판단 보류
+    from aa.voting import hold_without_majority
+    ops = [op("a", "away"), op("b", "away"), op("c", "draw")]
+    one, _ = decide(ops, {}, Policy(), ODDS, {}, {})
+    assert one.pick == "away"
+    assert hold_without_majority(one, ["away", "away", "draw", "home"]).pick is None
+    one, _ = decide(ops, {}, Policy(), ODDS, {}, {})
+    assert hold_without_majority(one, ["away", "away", "draw", "away"]).pick == "away"

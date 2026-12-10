@@ -132,7 +132,7 @@
     "department": "soccer",
     "one_x_two": {
       "market": "1x2",
-      "pick": "home",
+      "pick": null,
       "share": 0.6659142130768672,
       "tally": "2:1:0",
       "probs": {
@@ -152,9 +152,7 @@
       },
       "value_pick": false,
       "value_alerts": [],
-      "dissent": [
-        "아귀"
-      ]
+      "dissent": []
     },
     "over_under": {
       "market": "over_under",

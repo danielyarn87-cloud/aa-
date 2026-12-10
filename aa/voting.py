@@ -78,3 +78,12 @@ def decide(
         policy,
     )
     return one, ou
+
+
+def hold_without_majority(md: MarketDecision, all_picks: list) -> MarketDecision:
+    """12/11: 분석가 전원(투표 안 하는 호구형 포함) 가운데 과반이 같은 선택이 아니면 판단 보류.
+    4명이면 3명 이상 일치해야 확정 (지난 기록: 승무패 2명 일치 4/15 27%, 언오버 2명 일치 12/26 46%)."""
+    picks = [p for p in all_picks if p]
+    if md.pick is not None and picks and sum(1 for p in picks if p == md.pick) * 2 <= len(picks):
+        md.pick, md.value_pick, md.dissent = None, False, []
+    return md

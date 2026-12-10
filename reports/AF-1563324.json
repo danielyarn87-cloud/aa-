@@ -164,7 +164,7 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "under",
+      "pick": null,
       "share": 0.6658019178897011,
       "tally": "1:2",
       "probs": {
@@ -181,9 +181,7 @@
       },
       "value_pick": false,
       "value_alerts": [],
-      "dissent": [
-        "고니"
-      ]
+      "dissent": []
     },
     "line": 2.5,
     "weights": {
