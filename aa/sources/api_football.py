@@ -5,6 +5,8 @@
 """
 from __future__ import annotations
 
+import time
+
 import os
 
 from .cache import ApiCache
@@ -50,10 +52,16 @@ class ApiFootball:
             return hit
         if not self.key:
             raise RuntimeError("API_FOOTBALL_KEY 환경변수가 없습니다. api-football.com 에서 무료 키를 받을 수 있습니다.")
-        self.cache.check(PROVIDER, 1, self.daily_limit, "day")
-        body, _ = self.transport(BASE + path, params, {"x-apisports-key": self.key})
-        self.cache.spend(PROVIDER, 1, f"{path} {params}")
-        errors = body.get("errors") if isinstance(body, dict) else None
+        for tries in range(3):
+            self.cache.check(PROVIDER, 1, self.daily_limit, "day")
+            body, _ = self.transport(BASE + path, params, {"x-apisports-key": self.key})
+            self.cache.spend(PROVIDER, 1, f"{path} {params}")
+            errors = body.get("errors") if isinstance(body, dict) else None
+            # 12/10 분당 한도 초과(rateLimit)는 잠깐 쉬었다 다시 (다른 작업과 겹칠 때 생김)
+            if tries < 2 and isinstance(errors, dict) and "rateLimit" in errors:
+                time.sleep(20 * (tries + 1))
+                continue
+            break
         if errors:
             raise RuntimeError(f"API-Football 오류: {errors}")
         data = body.get("response", body) if isinstance(body, dict) else body
