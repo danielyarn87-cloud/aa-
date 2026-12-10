@@ -1416,5 +1416,4 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 @media print{.to-top{display:none!important}}
 
 /* 12/11 박빙 표시: 우리 확률 45% 미만 예측 */
-.tag.tight{background:#f1f5f9;color:#475569;border-color:#cbd5e1;font-weight:700}
-.row.hot .tag.tight,.row.val .tag.tight{background:rgba(255,255,255,.9);color:#334155;border-color:#fff}
+.tag.tight,.row.hot .tag.tight,.row.val .tag.tight{background:#f97316 !important;color:#fff !important;border-color:#ea580c !important;font-weight:800}   /* 12/11 주황 (초록·분홍 줄에서도) */
