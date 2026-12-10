@@ -11,7 +11,7 @@
   "home_en": "Western Sydney Wanderers",
   "away_en": "Wellington Phoenix",
   "odds": {
-    "line": 2.5,
+    "line": 3.5,
     "home": 1.88,
     "best_home": 1.95,
     "draw": 3.71,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-10 17:49 KST",
+  "collected_at": "2026-12-10 18:30 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 웰링턴 피닉스 원정 2경기"
   ],
