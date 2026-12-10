@@ -24,7 +24,7 @@ automation:
   analyze_within_hours: 168     # 킥오프가 일주일 안인 경기는 자세한 자료까지 모은다
   auto_analyze: false           # false: 6시·14시에는 경기 목록만 모으고(Claude 비용 없음), 분석은 사이트에서 고른 경기만
   max_analyses_per_day: 400     # 하루 분석 경기 수 상한 (Claude API 비용 관리, 경기당 호출 6회)
-  leagues: [39, 140, 135, 78, 61, 2, 3, 848, 40, 88, 94, 292, 293, 98, 99, 102, 17, 18, 253, 188]  # 자동으로 다룰 리그 (전체). 사이트의 '분석 요청'에서 기본 리그를 저장하면 그쪽(data/settings.json)이 우선
+  leagues: [39, 140, 135, 78, 61, 2, 3, 848, 40, 88, 292, 293, 98, 99, 102, 17, 18, 253, 188]  # 자동으로 다룰 리그 (전체). 사이트의 '분석 요청'에서 기본 리그를 저장하면 그쪽(data/settings.json)이 우선
   light: false                  # true 면 모든 경기를 호출 절약 방식으로 (킥오프 48시간 밖 경기는 늘 절약 방식)
 
 # 데이터 공급처. API 키는 여기 적지 말고 환경변수로 넣으세요 (API_FOOTBALL_KEY, ODDS_API_KEY).
@@ -49,7 +49,7 @@ data_sources:
     - {name: 컨퍼런스리그, api_football_id: 848, season: 2026, odds_key: soccer_uefa_europa_conference_league, group: 유럽 대회}
     - {name: 챔피언십, api_football_id: 40, season: 2026, odds_key: soccer_efl_champ, group: 유럽 기타 리그}
     - {name: 에레디비시, api_football_id: 88, season: 2026, odds_key: soccer_netherlands_eredivisie, group: 유럽 기타 리그}
-    - {name: 프리메이라리가, api_football_id: 94, season: 2026, odds_key: soccer_portugal_primeira_liga, group: 유럽 기타 리그}
+    - {name: 프리메이라리가, api_football_id: 94, season: 2026, odds_key: soccer_portugal_primeira_liga, group: 유럽 기타 리그, hidden: true}  # 12/10 분석 요청에서 뺌
     - {name: 쉬페르리그, api_football_id: 203, hidden: true, season: 2026, odds_key: soccer_turkey_super_league, group: 유럽 기타 리그}
     - {name: 벨기에 프로리그, api_football_id: 144, season: 2026, odds_key: soccer_belgium_first_div, group: 유럽 기타 리그, hidden: true}  # 12/10 분석 요청에서 뺌
     - {name: 스코틀랜드 프리미어십, api_football_id: 179, hidden: true, season: 2026, odds_key: soccer_spl, group: 유럽 기타 리그}   # hidden: 11/30 사장님 — 분석 안 하는 리그. 수집 안 하고 화면(목록·결과·기록)에서도 숨김
