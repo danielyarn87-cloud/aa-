@@ -1421,3 +1421,7 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 /* 12/11 등급별 손익 전일 대비 */
 .cd-acc .cd-dd{font-size:12px;font-weight:700;color:#666;background:#fff;border:1px solid #e5e7eb;border-radius:6px;padding:0 6px;margin-left:4px}
 .cd-acc .cd-dd.plus{color:#15803d}.cd-acc .cd-dd.minus{color:#b91c1c}
+/* 12/11 오늘의 후보 손익도 + 빨강 · − 파랑 (사장님 기본 규칙) */
+.cd-acc .plus,.cd-acc .cd-dd.plus,.cd-past .plus,.cand .plus{color:#C62828}
+.cd-acc .minus,.cd-acc .cd-dd.minus,.cd-past .minus,.cand .minus{color:#1565C0}
+.roi{background:#fde8e8;color:#C62828}.roi.minus{background:#e3eefb;color:#1565C0}
