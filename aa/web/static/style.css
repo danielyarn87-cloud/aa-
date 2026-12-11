@@ -1417,3 +1417,7 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 
 /* 12/11 박빙 표시: 우리 확률 45% 미만 예측 */
 .tag.tight,.row.hot .tag.tight,.row.val .tag.tight{background:#f97316 !important;color:#fff !important;border-color:#ea580c !important;font-weight:800}   /* 12/11 주황 (초록·분홍 줄에서도) */
+
+/* 12/11 등급별 손익 전일 대비 */
+.cd-acc .cd-dd{font-size:12px;font-weight:700;color:#666;background:#fff;border:1px solid #e5e7eb;border-radius:6px;padding:0 6px;margin-left:4px}
+.cd-acc .cd-dd.plus{color:#15803d}.cd-acc .cd-dd.minus{color:#b91c1c}

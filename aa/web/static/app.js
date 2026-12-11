@@ -497,6 +497,8 @@ async function renderCand() {
     .filter(l => l.win != null);
   const pastLegs = pastAll.filter(l => l.tier === 1), past2 = pastAll.filter(l => l.tier === 2);
   const pg = g => { const x = pastAll.filter(l => l.grade === g); return [x.filter(l => l.win).length, x.length, x.reduce((a, l) => a + (l.win ? (l.odds - 1) * 10000 : -10000), 0)]; };
+  /* 12/11 전일 대비: 최근 24시간 안에 시작한(=어제부터 결과가 들어온) 경기만의 손익 */
+  const pgDay = g => { const t = Date.now() - 864e5, x = pastAll.filter(l => l.grade === g && kickMs(l.m) >= t); return [x.length, x.reduce((a, l) => a + (l.win ? (l.odds - 1) * 10000 : -10000), 0)]; };
   const p2w = past2.filter(l => l.win).length, p2pl = past2.reduce((a, l) => a + (l.win ? (l.odds - 1) * 10000 : -10000), 0);
   const pw = pastLegs.filter(l => l.win).length, ppl = pastLegs.reduce((a, l) => a + (l.win ? (l.odds - 1) * 10000 : -10000), 0);
   const byDay = {}; pastLegs.forEach(l => (byDay[dayOf(l.m.kickoff)] ||= []).push(l));
@@ -543,7 +545,7 @@ async function renderCand() {
         <label class="cd-po"><input type="checkbox" id="cdProto" ${protoOnly ? 'checked' : ''}> 프로토 배당 넣은 것만 조합</label>
         <span class="cd-cnt">후보 <b class="num">${legs.length}</b>개 (전체 ${allLegs.length}개)</span></div>
       <div class="cd-acc"><b class="cd-acc-h">등급별 적중률 <small>지금까지 후보로 뜬 선택 · 한 경기씩</small></b>
-        ${(SHOW_T3 ? [1, 2, 3] : [1, 2]).map(g => { const [w, n, pl] = pg(g); return `<div class="cd-acc-i">${gradeTag(g)}<b class="num cd-acc-p">${n ? (w / n * 100).toFixed(1) + '%' : '–'}</b><small class="num">${w}/${n} · <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></small></div>`; }).join('')}</div>
+        ${(SHOW_T3 ? [1, 2, 3] : [1, 2]).map(g => { const [w, n, pl] = pg(g); return `<div class="cd-acc-i">${gradeTag(g)}<b class="num cd-acc-p">${n ? (w / n * 100).toFixed(1) + '%' : '–'}</b><small class="num">${w}/${n} · <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span>${(() => { const [dn, dpl] = pgDay(g); return ` <span class="cd-dd ${dn ? (dpl >= 0 ? 'plus' : 'minus') : ''}">전일 대비 ${dn ? won(dpl) : '0원'}</span>`; })()}</small></div>`; }).join('')}</div>
       ${SHOW_COMBOS && t1n < 4 && legs.some(l => l.tier === 2) ? `<p class="cd-short">1·2등급 후보가 ${t1n}경기뿐인 날이에요. 아래 <b>3등급(차선)</b>(4명 일치 + 배당 2.0 이하, 이득 거의 없음)으로 조합을 채웠어요. 안 거는 것도 좋은 선택이에요.</p>` : ''}
       ${legs.length ? legs.sort((x, y) => (x.grade || 4) - (y.grade || 4) || String(x.m.kickoff_iso || '').localeCompare(String(y.m.kickoff_iso || '')) || y.edge - x.edge).map(l => { const sv = saved[l.key] || {}, ops = l.kind === 'ou' ? Object.keys(l.m.over_probs || {[l.line]: 1}) : [];
         const isNew = newKeys.has(l.key), cg = chg[l.key];
