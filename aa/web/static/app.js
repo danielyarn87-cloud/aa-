@@ -1650,7 +1650,19 @@ const rankMove = (now, was) => (!was || was === now) ? '' : `<span class="rkmv $
 /* ---------- 인사평가 ---------- */
 /* 토론 전(1차) 적중률 순위: 누가 처음부터 잘 맞히는지 */
 /* 12/11 인사평가 카드 누르면: 날짜별 누적 적중률 그래프(1차) + 최근 날짜 기록 */
-function frHist(days, color) {
+/* 12/11 날짜별 순위: 그날까지 누적 1차 성적으로 firstRank 와 같은 규칙(승무패 → 언오버, 같으면 공동) */
+function frRanks(all) {
+  const ids = Object.keys(all || {}), days = [...new Set(ids.flatMap(id => all[id].map(r => r[0])))].sort(), acc = {}, out = {};
+  ids.forEach(id => { acc[id] = [0, 0, 0]; out[id] = {}; });
+  for (const day of days) {
+    ids.forEach(id => { const r = all[id].find(x => x[0] === day); if (r) { acc[id][0] += r[1]; acc[id][1] += r[2]; acc[id][2] += r[3]; } });
+    const key = id => Math.round(acc[id][1] / acc[id][0] * 1000) * 10000 + Math.round(acc[id][2] / acc[id][0] * 1000);
+    const live = ids.filter(id => acc[id][0]).sort((a, b) => key(b) - key(a));
+    live.forEach(id => { out[id][day] = live.findIndex(x => key(x) === key(id)) + 1; });
+  }
+  return out;
+}
+function frHist(days, color, rk = {}) {
   if (!days || !days.length) return '<p class="small mute">아직 채점된 경기가 없어요.</p>';
   let n = 0, h1 = 0, h2 = 0;
   const cum = days.map(([day, c, a, b]) => { n += c; h1 += a; h2 += b; return {day, c, a, b, n, p1: h1 / n, p2: h2 / n}; });
@@ -1666,8 +1678,11 @@ function frHist(days, color) {
     <text x="${L}" y="${H - 4}" font-size="10" fill="#888">${md(pts[0].day)}</text><text x="${W - R}" y="${H - 4}" font-size="10" fill="#888" text-anchor="end">${md(pts[pts.length - 1].day)}</text></svg>
     <div class="fr-leg small mute"><span><i style="background:${esc(color)}"></i>승무패</span><span><svg width="18" height="6" style="vertical-align:middle;margin-right:4px"><line x1="0" y1="3" x2="18" y2="3" stroke="${esc(color)}" stroke-width="2" stroke-dasharray="4 3"/></svg>언더/오버</span> · 누적 (10경기부터)</div>` : '';
   const rows = cum.slice(-7).reverse().map((x, k, arr) => { const prev = cum[cum.indexOf(x) - 1];
-    return `<tr><td>${md(x.day)}</td><td class="r num">${x.c}</td><td class="r num">${x.a}/${x.c}</td><td class="r num">${x.b}/${x.c}</td><td class="r num nw">${pct(x.p1, 1)}${prev ? dBadge(x.p1, prev.p1).replace('<wbr>', '') : ''}</td></tr>`; }).join('');
-  return `${svg}<table class="fr-tbl"><thead><tr><th>날짜</th><th class="r">경기</th><th class="r">승무패</th><th class="r">언오버</th><th class="r">누적 승무패</th></tr></thead><tbody>${rows}</tbody></table>`;
+    return `<tr><td>${md(x.day)}</td><td class="r num">${x.c}</td><td class="r num">${x.a}/${x.c}</td><td class="r num">${x.b}/${x.c}</td><td class="r num nw">${pct(x.p1, 1)}${prev ? dBadge(x.p1, prev.p1).replace('<wbr>', '') : ''}</td><td class="r num nw">${rk[x.day] ? rk[x.day] + '위' + (prev && rk[prev.day] ? rankMove(rk[x.day], rk[prev.day]) : '') : '-'}</td></tr>`; }).join('');
+  /* 순위 흐름: 순위가 바뀐 날만 이어서 (예: 3위 → 1위 → 2위) */
+  const flow = []; cum.forEach(x => { const r = rk[x.day]; if (r && (!flow.length || flow[flow.length - 1].r !== r)) flow.push({r, day: x.day}); });
+  const flowH = flow.length ? `<div class="fr-flow small"><b>순위 흐름</b> ${flow.slice(-8).map(f => `<span class="num">${f.r}위<small class="mute"> ${md(f.day)}</small></span>`).join('<span class="mute">→</span>')}</div>` : '';
+  return `${svg}${flowH}<table class="fr-tbl"><thead><tr><th>날짜</th><th class="r">경기</th><th class="r">승무패</th><th class="r">언오버</th><th class="r">누적 승무패</th><th class="r">순위</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 if (!window.__frClick) { window.__frClick = 1;
   document.addEventListener('click', e => { const c = e.target.closest('.fr-card'); if (!c) return; c.classList.toggle('open'); c.setAttribute('aria-expanded', c.classList.contains('open')); }); }
@@ -1675,6 +1690,7 @@ function firstRank(d, ini, pin = {}) {
   const rows = d.members.map(x => ({x, i: ini[x.member_id]})).filter(o => o.i && o.i.n);
   if (!rows.length) return '';
   rows.sort((a, b) => (b.i.acc_1x2 - a.i.acc_1x2) || (b.i.acc_ou - a.i.acc_ou));
+  const RKS = frRanks(d.members_daily);
   const hit = (a, n) => Math.round(a * n);
   const pp = v => { const t = Math.round(v * 100); return (t > 0 ? '+' : t < 0 ? '−' : '±') + Math.abs(t) + '%p'; };
   const few = Math.min(...rows.map(o => o.i.n)) < 50;
@@ -1695,7 +1711,7 @@ function firstRank(d, ini, pin = {}) {
         <div><span class="small mute">언더/오버</span><b class="num nw">${pct(o.i.acc_ou, 0)}${dBadge(o.i.acc_ou, (pin[o.x.member_id] || {}).acc_ou)}</b><span class="small mute num">${hit(o.i.acc_ou, o.i.n)} / ${esc(o.i.n)}</span></div>
       </div>
       <div class="small mute">토론 후 변화 · 승무패 <b class="num">${pp(o.x.acc_1x2 - o.i.acc_1x2)}</b> · 언오버 <b class="num">${pp(o.x.acc_ou - o.i.acc_ou)}</b> <span class="fr-more">▾</span></div>
-      <div class="fr-hist">${frHist((d.members_daily || {})[o.x.member_id], o.x.color || '#333')}</div>
+      <div class="fr-hist">${frHist((d.members_daily || {})[o.x.member_id], o.x.color || '#333', RKS[o.x.member_id])}</div>
     </div>`).join('')}</div>
     ${few ? '<p class="small mute" style="margin:6px 0 0">표본 적음: 아직 경기 수가 적어 1~2경기로 순위가 바뀝니다. 50경기 이상 쌓이면 실력 차이로 볼 수 있습니다.</p>' : ''}`;
 }
