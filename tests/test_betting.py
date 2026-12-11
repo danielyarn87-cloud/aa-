@@ -29,9 +29,9 @@ def test_slips_follow_rules(company):
     runs.append(_run("MOCK", 24, 23, (0.9, 0.05, 0.05), 0.5, ODDS, engine="모의"))    # 모의 → 못 씀
     runs.append(_run("NOODDS", 24, 23, (0.9, 0.05, 0.05), 0.5, {}))                  # 배당 없음 → 못 씀
     book = {"start_bankroll": 1_000_000, "accounts": {}, "slips": []}
-    assert betting.place(company, book, runs, now, log=lambda *_: None) == 9         # 3명 × 3장 (쓸 수 있는 경기가 적어 3장까지만)
+    assert betting.place(company, book, runs, now, log=lambda *_: None) == 18        # 3명 × 6장 (12/11: 모두 맞을 가능성 30% 기준 → 장마다 2경기, 12경기로 6장)
     for s in book["slips"]:
-        assert 5_000 <= s["stake"] <= 100_000 and s["stake"] % 1000 == 0
+        assert betting.MIN_STAKE <= s["stake"] <= betting.MAX_STAKE and s["stake"] % 1000 == 0
         ids = [l["match_id"] for l in s["legs"]]
         assert len(ids) == len(set(ids)) == s["size"]                                 # 경기당 하나
         assert not {"LATE", "MOCK", "NOODDS"} & set(ids)
@@ -40,7 +40,8 @@ def test_slips_follow_rules(company):
         assert betting.MIN_LEGS <= s["size"] <= betting.MAX_LEGS                       # 한 장에 2~5경기
     for m in ("kim_data", "park_field", "lee_contra"):
         mine = [s for s in book["slips"] if s["member_id"] == m]
-        assert sorted(s["game"] for s in mine) == [1, 2, 3]
+        assert sorted(s["game"] for s in mine) == [1, 2, 3, 4, 5, 6]
+        assert all(s["size"] == 2 for s in mine)
         ids = [l["match_id"] for s in mine for l in s["legs"]]
         assert len(ids) == len(set(ids))                                              # 장끼리 경기 안 겹침
     acc = book["accounts"]["kim_data"]
