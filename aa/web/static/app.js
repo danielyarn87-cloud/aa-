@@ -1705,7 +1705,7 @@ function firstRank(d, ini, pin = {}) {
   return `<h3 style="margin-top:18px">처음부터 누가 잘 맞히나 <span class="small mute">토론 전 1차 예측 기준</span></h3>
     <p class="small mute" style="margin:-4px 0 8px">카드를 누르면 날짜별로 어떻게 변해 왔는지 보여요.</p>
     <div class="fr-grid">${rows.map((o, k) => `<div class="fr-card" role="button" tabindex="0" aria-expanded="false" style="--mc:${esc(o.x.color || '#333')}">
-      <div class="fr-head"><span class="fr-rank num">${tie(rank[k]) ? '공동 ' : ''}${rank[k]}위${rankMove(rank[k], prank(o.x.member_id))}</span><span class="who-badge sm">${esc(o.x.name)}</span>${o.x.votes === false ? '<span class="small mute">비교용</span>' : ''}</div>
+      <div class="fr-head"><span class="fr-rank num">${tie(rank[k]) ? '공동 ' : ''}${rank[k]}위${rankMove(rank[k], prank(o.x.member_id))}</span><span class="who-badge sm">${esc(o.x.name)}</span></div>
       <div class="fr-nums">
         <div><span class="small mute">승무패</span><b class="num nw">${pct(o.i.acc_1x2, 0)}${dBadge(o.i.acc_1x2, (pin[o.x.member_id] || {}).acc_1x2)}</b><span class="small mute num">${hit(o.i.acc_1x2, o.i.n)} / ${esc(o.i.n)}</span></div>
         <div><span class="small mute">언더/오버</span><b class="num nw">${pct(o.i.acc_ou, 0)}${dBadge(o.i.acc_ou, (pin[o.x.member_id] || {}).acc_ou)}</b><span class="small mute num">${hit(o.i.acc_ou, o.i.n)} / ${esc(o.i.n)}</span></div>
@@ -1724,7 +1724,7 @@ async function renderRecord() {
         <div class="stat"><span class="num">${won(c.roi_1x2)}</span><span>승무패 예측에 5,000원씩 걸었다면 경기당 평균 손익</span></div>
       </div>`;
   view.innerHTML = `<section class="band"><div class="wrap"><h1>인사평가</h1>
-    <p class="lead mute">경기가 끝나면 모든 예측을 자동으로 채점합니다. <b>1차</b>는 혼자 처음 낸 분석, <b>최종</b>은 토론 뒤 고친 분석입니다. ${esc(r.min_samples)}경기 이상 채점된 분석가는 성적에 따라 투표 비중이 바뀝니다 (호구형은 투표 안 하는 비교용). 모의 실행은 빠집니다.</p>
+    <p class="lead mute">경기가 끝나면 모든 예측을 자동으로 채점합니다. <b>1차</b>는 혼자 처음 낸 분석, <b>최종</b>은 토론 뒤 고친 분석입니다. ${esc(r.min_samples)}경기 이상 채점된 분석가는 성적에 따라 투표 비중이 바뀝니다 (호구형은 투표 안 함). 모의 실행은 빠집니다.</p>
     ${r.departments.map(d => {
       const ini = Object.fromEntries((d.members_initial || []).map(x => [x.member_id, x]));
       const pin = Object.fromEntries((d.members_initial_prev || []).map(x => [x.member_id, x]));
@@ -1750,7 +1750,7 @@ const PERSONA = {
   kim_data: ['강팀 신뢰형', '시장과 통계가 가리키는 강팀을 믿는 편'],
   park_field: ['라인업 중시형', '선발·결장·전술 상성을 가장 무겁게 보는 편'],
   lee_contra: ['변수 추구형', '날씨·일정·동기 같은 변수를 먼저 찾아보는 편'],
-  hogu: ['상식형', '일반 팬의 눈으로 보는 비교용 분석가 (투표 안 함)'],
+  hogu: ['상식형', '일반 팬의 눈으로 보는 분석가 (투표 안 함)'],
 };
 async function renderPicks() {
   const [d, co] = await Promise.all([api('/api/picks'), api('/api/company').catch(() => null)]);

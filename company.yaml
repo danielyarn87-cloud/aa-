@@ -137,7 +137,7 @@ members:
 
   - id: hogu
     name: 호구형
-    title: 일반 팬 분석가 (비교용)
+    title: 일반 팬 분석가
     department: soccer
     role: analyst
     votes: false              # 팀 결론 투표에는 들어가지 않는다. 분석·토론·배팅·인사평가는 똑같이 해서 3명과 실력 비교
