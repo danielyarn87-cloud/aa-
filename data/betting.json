@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 953000,
+      "bankroll": 803000,
       "deposited": 1000000,
       "busts": [
         {
@@ -14,7 +14,7 @@
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 329499,
+      "bankroll": 179499,
       "deposited": 1000000,
       "busts": [
         {
@@ -25,7 +25,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 1240000,
+      "bankroll": 1090000,
       "deposited": 1000000,
       "busts": [
         {
@@ -36,7 +36,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 905500,
+      "bankroll": 755500,
       "deposited": 1000000,
       "busts": [
         {
@@ -29901,6 +29901,562 @@
           "ev": 0.0106,
           "reason": "회사 기록상 골이 예상보다 많이 나오는 편이라 오버 쪽을 골랐습니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-kim_data-g11",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 11,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.36,
+      "prob": 0.4278,
+      "expected": 480,
+      "legs": [
+        {
+          "match_id": "AF-1563334",
+          "title": "울버햄프턴 vs 밀월",
+          "kickoff": "2026-12-13 00:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "울버햄프턴 승",
+          "line": null,
+          "odds": 1.45,
+          "prob": 0.69,
+          "ev": 0.0005,
+          "reason": "밀월은 원정 10경기에서 3승 1무 6패이고 경기당 2.1골을 내줬습니다. 보정 후 실점은 1.98골입니다."
+        },
+        {
+          "match_id": "AF-1552846",
+          "title": "앙제 vs 스트라스부르",
+          "kickoff": "2026-12-13 04:45 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.63,
+          "prob": 0.62,
+          "ev": 0.0106,
+          "reason": "스트라스부르 승리 가능성을 50%로 보고 예측은 스트라스부르 승리를 유지합니다. 동료들의 의견에는 제 수치를 바꿀 새로운 숫자가 없었고, 고니의 맞대결 오버/언더 집계는 잘못되어 있었습니다. 두 팀 모두 실점이 많아 2.5골 초과 가능성은 62%로 유지하지만, 스트라스부르 결장자의 영향은 자료가 없어 신뢰도는 보통입니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-kim_data-g12",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 12,
+      "size": 2,
+      "days": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.66,
+      "prob": 0.3705,
+      "expected": -724,
+      "legs": [
+        {
+          "match_id": "AF-1593714",
+          "title": "애들레이드 유나이티드 vs 맥아서 FC",
+          "kickoff": "2026-12-11 17:40 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.61,
+          "prob": 0.65,
+          "ev": 0.0465,
+          "reason": "총 득점 예상은 약 3.0골이어서 2.5골 초과 58%, 3.5골 초과 35%, 4.5골 초과 18%입니다. 최근 맞대결 5경기 평균 4.2골, 회사 기록상 최근 평균 2.9골이 이를 받쳐 줍니다."
+        },
+        {
+          "match_id": "AF-1593717",
+          "title": "센트럴코스트 매리너스 vs 브리즈번 로어",
+          "kickoff": "2026-12-12 15:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.65,
+          "prob": 0.57,
+          "ev": -0.0595,
+          "reason": "예상 총득점이 약 3.0골이라 2.5골 초과 가능성이 57% 안팎입니다. 센트럴코스트 홈 경기당 1.7실점과 최근 맞대결 5경기 평균 약 3.0골이 같은 방향이고, 언더를 고를 구체적 근거는 자료에 없습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-kim_data-g13",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 13,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.61,
+      "prob": 0.372,
+      "expected": -1454,
+      "legs": [
+        {
+          "match_id": "AF-1593719",
+          "title": "웨스턴 시드니 원더러스 vs 웰링턴 피닉스",
+          "kickoff": "2026-12-13 15:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.57,
+          "prob": 0.62,
+          "ev": -0.0266,
+          "reason": "총 득점 예상은 약 2.9골입니다. 2.5골 초과는 59%로 높게 보지만, 3.5골 초과는 38%라서 4골 이상이 나와야 하는 3.5골 기준에서는 언더를 예측합니다."
+        },
+        {
+          "match_id": "AF-1552260",
+          "title": "즈볼러 vs 엑셀시오르",
+          "kickoff": "2026-12-13 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.66,
+          "prob": 0.6,
+          "ev": -0.004,
+          "reason": "총 득점은 3골 안팎입니다. 엑셀시오르 원정 경기당 2.0골 득점과 즈볼러 홈 경기당 2.1골 실점이 만나고, 회사 기록상 골이 예상보다 많이 나오는 편이어서 2.5골 초과 가능성은 60%로 봤습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-park_field-g11",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 11,
+      "size": 2,
+      "days": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.61,
+      "prob": 0.3835,
+      "expected": 47,
+      "legs": [
+        {
+          "match_id": "AF-1593714",
+          "title": "애들레이드 유나이티드 vs 맥아서 FC",
+          "kickoff": "2026-12-11 17:40 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.61,
+          "prob": 0.65,
+          "ev": 0.0465,
+          "reason": "맞대결 5경기의 평균이 4.2골이고 4경기가 3골 이상이었습니다. 애들레이드 유나이티드는 5경기 득실 -8로 수비가 불안하고, 회사 기록상 평균 득점도 2.9골이어서 2.5골 오버를 택했습니다."
+        },
+        {
+          "match_id": "AF-1550236",
+          "title": "우디네세 vs 프로시노네",
+          "kickoff": "2026-12-12 04:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.62,
+          "prob": 0.59,
+          "ev": -0.0442,
+          "reason": "우디네세는 홈에서 골이 잘 안 나오는 데다 부상자가 5명이라, 프로시노네가 근소하게 앞선다고 봅니다. 다만 라인업이 미발표이고 표본이 작아 확신은 낮고, 비길 가능성도 28%로 열어 둡니다. 총 득점은 2.5골 이상이 우세하지만 3.5골 기준으로는 언더로 조금 기웁니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-park_field-g12",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 12,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.48,
+      "prob": 0.354,
+      "expected": -6104,
+      "legs": [
+        {
+          "match_id": "AF-1563333",
+          "title": "웨스트햄 vs 브리스틀 시티",
+          "kickoff": "2026-12-13 00:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.58,
+          "prob": 0.6,
+          "ev": -0.052,
+          "reason": "웨스트햄이 London Stadium에서 2-1 정도로 이기는 그림을 가장 먼저 그립니다. 다만 보웬 등 결장 뉴스가 확인되지 않아 크게 밀지는 않습니다. 골은 나올 구조지만 4골 이상은 절반 아래로 봐서 3.5골 기준으로는 언더를 예측합니다."
+        },
+        {
+          "match_id": "AF-1593719",
+          "title": "웨스턴 시드니 원더러스 vs 웰링턴 피닉스",
+          "kickoff": "2026-12-13 15:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.57,
+          "prob": 0.59,
+          "ev": -0.0737,
+          "reason": "2.5골 오버는 60%로 높게 봅니다. 맞대결 5경기 중 4경기가 3골 이상이었습니다. 하지만 3.5골 오버는 4골 이상이 필요한 높은 기준선입니다. 한쪽이 3골을 넣거나 2-2 이상의 난타전이 나와야 해서 언더를 약하게 택했습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-park_field-g13",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 13,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 3.06,
+      "prob": 0.3364,
+      "expected": 1469,
+      "legs": [
+        {
+          "match_id": "AF-1556185",
+          "title": "나고야 그램퍼스 vs 미토 홀리호크",
+          "kickoff": "2026-12-13 15:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.81,
+          "prob": 0.58,
+          "ev": 0.0498,
+          "reason": "나고야가 이길 가능성을 가장 높게 봅니다. 미토는 원정 5연패에 경기당 2.5골을 내주는 팀입니다. 다만 결장자와 선발 명단 자료가 없어 확신은 중간으로 둡니다. 골은 나고야가 2골 이상, 미토가 1골 정도 넣는 3-1이나 2-1 같은 경기를 가장 그럴듯하게 보고, 2.5골 초과를 예측합니다."
+        },
+        {
+          "match_id": "AF-1654479",
+          "title": "뉴잉글랜드 레볼루션 vs 샬럿 FC",
+          "kickoff": "2026-12-13 08:30 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.69,
+          "prob": 0.58,
+          "ev": -0.0198,
+          "reason": "뉴잉글랜드는 질레트 스타디움에서 14승 2무 4패, 경기당 1.9골 1.1실점으로 안정적입니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-lee_contra-g11",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 11,
+      "size": 2,
+      "days": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.66,
+      "prob": 0.3712,
+      "expected": -630,
+      "legs": [
+        {
+          "match_id": "AF-1593714",
+          "title": "애들레이드 유나이티드 vs 맥아서 FC",
+          "kickoff": "2026-12-11 17:40 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.61,
+          "prob": 0.64,
+          "ev": 0.0304,
+          "reason": "총 득점은 약 3.0골 예상이고, 최근 맞대결 5경기 평균 4.2골에 4경기가 2.5골을 넘겼습니다. 회사 최근 경기 평균도 2.9골이라 오버를 택합니다."
+        },
+        {
+          "match_id": "AF-1593717",
+          "title": "센트럴코스트 매리너스 vs 브리즈번 로어",
+          "kickoff": "2026-12-12 15:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.65,
+          "prob": 0.58,
+          "ev": -0.043,
+          "reason": "최근 맞대결 5경기 중 4경기가 3골 이상이었고, 센트럴코스트 홈 경기 평균 실점은 1.7골입니다. 득점 모델의 예상 합계도 약 3.0골이라 2.5골 오버가 더 유력합니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-lee_contra-g12",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 12,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.71,
+      "prob": 0.354,
+      "expected": -2033,
+      "legs": [
+        {
+          "match_id": "AF-1552846",
+          "title": "앙제 vs 스트라스부르",
+          "kickoff": "2026-12-13 04:45 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.63,
+          "prob": 0.6,
+          "ev": -0.022,
+          "reason": "두 팀 모두 수비가 약합니다. 앙제 홈 실점은 경기당 2.3골, 스트라스부르 원정 실점은 2.4골입니다. 최근 맞대결 5경기 중 3경기가 3골 이상이어서 2.5골 초과를 60%로 봤습니다."
+        },
+        {
+          "match_id": "AF-1552260",
+          "title": "즈볼러 vs 엑셀시오르",
+          "kickoff": "2026-12-13 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.66,
+          "prob": 0.59,
+          "ev": -0.0206,
+          "reason": "엑셀시오르는 원정에서 경기당 2.0골을 넣고, 즈볼러는 홈에서 경기당 2.1골을 내줍니다. 최근 맞대결 5경기 중 4경기가 3골 이상이라 2.5골 초과 쪽이 낫습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-lee_contra-g13",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 13,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.56,
+      "prob": 0.3422,
+      "expected": -6198,
+      "legs": [
+        {
+          "match_id": "AF-1563333",
+          "title": "웨스트햄 vs 브리스틀 시티",
+          "kickoff": "2026-12-13 00:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.58,
+          "prob": 0.59,
+          "ev": -0.0678,
+          "reason": "두 팀 예상 득점을 합치면 약 3.0~3.1골입니다. 3.5골 이상은 40% 안팎이라 언더가 근소하게 앞서고, 2.5골 이상은 60%로 오버가 앞섭니다."
+        },
+        {
+          "match_id": "AF-1563334",
+          "title": "울버햄프턴 vs 밀월",
+          "kickoff": "2026-12-13 00:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.62,
+          "prob": 0.58,
+          "ev": -0.0604,
+          "reason": "울버햄프턴은 홈 10경기에서 7승 2무 1패, 경기당 2.2골 득점 0.9골 실점으로 1위다운 안정감이 있습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-hogu-g11",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 11,
+      "size": 2,
+      "days": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.58,
+      "prob": 0.384,
+      "expected": -464,
+      "legs": [
+        {
+          "match_id": "AF-1593714",
+          "title": "애들레이드 유나이티드 vs 맥아서 FC",
+          "kickoff": "2026-12-11 17:40 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.61,
+          "prob": 0.64,
+          "ev": 0.0304,
+          "reason": "순위와 최근 흐름을 보면 맥아서 FC가 이길 가능성이 조금 더 높다고 봅니다. 다만 홈 기록과 표본이 모두 작아서 확신은 낮게 잡았고, 상대 전적도 팽팽해서 무승부나 애들레이드 승리도 배제하기 어렵습니다. 두 팀 모두 골을 넣는 경기가 많아 2.5골 이상으로 보고 오버를 고릅니다."
+        },
+        {
+          "match_id": "AF-1563329",
+          "title": "프레스턴 vs 미들즈브러",
+          "kickoff": "2026-12-12 21:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.6,
+          "prob": 0.6,
+          "ev": -0.04,
+          "reason": "순위와 원정 흐름을 보면 미들즈브러가 이길 가능성이 가장 높다고 봅니다. 다만 프레스턴 홈 실점과 회사 기록상 골이 많이 나오는 편이라 3.5 기준은 언더로 보지만 확신은 낮습니다. 자료가 많지 않으니 신뢰도는 낮게 잡겠습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-hogu-g12",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 12,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.32,
+      "prob": 0.3904,
+      "expected": -4714,
+      "legs": [
+        {
+          "match_id": "AF-1563334",
+          "title": "울버햄프턴 vs 밀월",
+          "kickoff": "2026-12-13 00:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "울버햄프턴 승",
+          "line": null,
+          "odds": 1.45,
+          "prob": 0.64,
+          "ev": -0.072,
+          "reason": "홈 10경기 7승 2무 1패, 보정 후 경기당 2.06득점 0.98실점으로 홈 강세가 뚜렷합니다."
+        },
+        {
+          "match_id": "AF-1570492",
+          "title": "비야레알 vs 라요 바예카노",
+          "kickoff": "2026-12-13 00:15 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.6,
+          "prob": 0.61,
+          "ev": -0.024,
+          "reason": "회사 기록상 평균 2.9골이 나왔다는 점을 반영해 3.5 오버 가능성을 39%로 봤습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612111606-hogu-g13",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 13,
+      "size": 2,
+      "days": [
+        "2026-12-13"
+      ],
+      "placed_at": "2026-12-11 16:06 KST",
+      "stake": 50000,
+      "combined_odds": 2.99,
+      "prob": 0.36,
+      "expected": 3820,
+      "legs": [
+        {
+          "match_id": "AF-1606813",
+          "title": "몬테디오 야마가타 vs 반라우레 하치노헤",
+          "kickoff": "2026-12-13 13:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.74,
+          "prob": 0.6,
+          "ev": 0.044,
+          "reason": "순위와 맞대결 흐름을 보면 몬테디오 야마가타가 조금 앞서 보입니다. 다만 두 팀 모두 득점이 적고 무승부 가능성도 적지 않아 확신은 낮습니다. 골 수는 2.5골 이하로 보는 쪽이 조금 더 자연스럽습니다."
+        },
+        {
+          "match_id": "AF-1606815",
+          "title": "쇼난 벨마레 vs 이마바리",
+          "kickoff": "2026-12-13 14:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.72,
+          "prob": 0.6,
+          "ev": 0.032,
+          "reason": "회사 기록상 실제 경기는 평균 약 2.9골로 오버가 잦았습니다."
         }
       ],
       "status": "open",
