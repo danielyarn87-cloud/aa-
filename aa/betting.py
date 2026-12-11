@@ -9,7 +9,7 @@
 - 장끼리 같은 경기를 겹치지 않는다 (한 경기 틀려서 여러 장이 한꺼번에 날아가지 않게).
 - 한 장의 경기는 이틀 안(예: 24일·25일)이어야 한다. 24·25·26일처럼 사흘에 걸칠 수 없다.
 - 한 장에는 경기당 한 가지 선택만 (같은 경기의 승무패와 언더오버를 같이 넣지 않는다).
-- 선택은 그 분석가 자신의 최종 가능성으로 고른다: 맞을 가능성이 너무 낮은 것은 빼고, 기대 손익(5,000원 기준 화면 표시)이 큰 순서.
+- 선택은 그 분석가 자신의 최종 가능성으로 고른다: 맞을 가능성 45% 미만·배당 1.40 미만은 빼고, 경기마다 승무패(가능성 50% 이상)를 먼저, 없으면 맞을 가능성이 높은 쪽 하나 (12/12).
 - 금액은 5,000원 이상 100,000원 이하, 1,000원 단위. 켈리 기준의 1/4 만큼 (자신 있을수록 많이, 그래도 한도 안).
 - 배당은 북메이커 평균 배당. 모두 맞히면 금액 × 배당 곱을 받고, 하나라도 틀리면 0원.
 - 월간 시즌(11/29~): 매달 1일(KST) 첫 실행에 모두 100만원으로 다시 시작한다. 지난달 표는 그 달 시즌에 남고,
@@ -35,6 +35,8 @@ MIN_LEGS, MAX_LEGS = 2, 5
 MIX = {2: 4, 3: 3, 4: 2, 5: 1}   # 12/11: 경기 수별 장 수 (합 10 = GAMES)
 STOP_PROB = 0.30          # 경기를 더 담으면 모두 맞을 가능성이 이 아래로 떨어질 때 멈춤 (12/11: 10% → 30%, 2경기 +24% · 3경기 −19% · 4경기 −56% → 대부분 2경기)
 SIZES = tuple(range(MIN_LEGS, MAX_LEGS + 1))   # 기록 화면용: 경기 수별 적중
+MIN_ODDS = 1.40          # 12/12: 이보다 낮은 배당은 담지 않음 (강팀 승 1.1~1.3 같은 건 맞혀도 남는 게 없음)
+PREFER_1X2 = 0.50        # 12/12: 승무패가 이 가능성 이상이면 언오버보다 먼저 담음
 MIN_LEG_PROB = 0.45      # 조합 배팅이라 한 경기라도 가능성이 낮으면 거의 다 틀린다
 KELLY_FRACTION = 0.25
 
@@ -299,9 +301,11 @@ def place(company: Company, book: dict, runs: list[dict], now: datetime, log=pri
         for r in upcoming:
             # 이득 규칙과 같은 기준(11/27): 기대값 40% 넘게 크거나 배당 3.5 넘는 선택은 분석 착오일 때가 많아 뺀다
             legs = [l for l in _legs_for(r, m.id, now_odds.get(r["match"]["id"]))
-                    if l["prob"] >= MIN_LEG_PROB and l["ev"] <= max_edge and l["odds"] <= max_odds]
+                    if l["prob"] >= MIN_LEG_PROB and l["ev"] <= max_edge and MIN_ODDS <= l["odds"] <= max_odds]
             if legs:
-                best.append(max(legs, key=lambda l: (l["ev"], l["prob"])))
+                # 12/12: 승무패 먼저 (배당 1.40 이상 · 가능성 50% 이상이면), 아니면 맞을 가능성이 높은 쪽
+                # (예전엔 평균 손익이 큰 쪽 → 언오버가 86%로 쏠렸고 실제 적중 49.5%)
+                best.append(max(legs, key=lambda l: (l["market"] == "1x2" and l["prob"] >= PREFER_1X2, l["prob"], l["ev"])))
         best.sort(key=lambda l: (l["prob"], l["ev"]), reverse=True)   # 12/11: 확실한 경기부터 (2경기 표가 먼저 가져감)
         mine_open = [s for s in book["slips"] if s["member_id"] == m.id and s["status"] == "open"]
         used = {l["match_id"] for s in mine_open for l in s["legs"]}   # 다른 장에 이미 넣은 경기는 빼기

@@ -1978,7 +1978,7 @@ async function renderBets() {
       const empty = betView === 'open' ? '진행 중인 배팅이 없습니다. 분석이 끝난 경기가 생기면 자동으로 겁니다.' : '해당하는 배팅 결과가 없습니다.';
       return `<h2 class="who-title" style="--mc:${esc(col(a.member_id))}"><span class="dot"></span>${esc(a.name)}${suitChip(a.wins)}${skullChip(a.busts)}의 ${betView === 'open' ? '배팅' : '배팅 결과'} <span class="small mute">${mine.length}장 · 배팅 적중 ${rate(a.won, a.settled)}</span></h2>${mine.length ? mine.map(s => slip(s, betView === 'done')).join('') : `<p class="empty">${empty}</p>`}`;
     }).join('')}
-    <p class="small mute" style="margin-top:24px">고르는 법: 각 분석가가 경기마다 자기 최종 가능성으로 승무패·언더오버 중 가장 이득인 선택 하나를 고릅니다(가능성 45% 미만은 제외). 그중 맞을 가능성이 높은 경기부터 2경기 표 4장에 먼저 담고, 남은 경기로 3경기 3장 · 4경기 2장 · 5경기 1장을 채웁니다. 배팅표(최대 10장)는 서로 다른 경기로 채웁니다. 금액은 켈리 기준의 1/4(자신 있을수록 많이)을 한도 안에서 1,000원 단위로. 배당은 북메이커 평균. 배당 자료가 없는 리그·대회(K리그2·J2리그·AFC챔피언스리그)는 빠집니다. 추가로 넣은 돈은 손익에서 빼고 계산합니다.</p>
+    <p class="small mute" style="margin-top:24px">고르는 법: 각 분석가가 경기마다 자기 최종 가능성으로 승무패를 먼저 고르고(배당 1.40 이상 · 가능성 50% 이상), 그런 승무패가 없으면 언더오버 중 맞을 가능성이 높은 쪽을 고릅니다(가능성 45% 미만, 배당 1.40 미만은 제외). 그중 맞을 가능성이 높은 경기부터 2경기 표 4장에 먼저 담고, 남은 경기로 3경기 3장 · 4경기 2장 · 5경기 1장을 채웁니다. 배팅표(최대 10장)는 서로 다른 경기로 채웁니다. 금액은 켈리 기준의 1/4(자신 있을수록 많이)을 한도 안에서 1,000원 단위로. 배당은 북메이커 평균. 배당 자료가 없는 리그·대회(K리그2·J2리그·AFC챔피언스리그)는 빠집니다. 추가로 넣은 돈은 손익에서 빼고 계산합니다.</p>
   </div></section>`;
   view.querySelectorAll('[data-bview]').forEach(el => el.onclick = () => {
     store.set('aa_bet_view', el.dataset.bview);
