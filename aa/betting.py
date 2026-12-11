@@ -4,7 +4,8 @@
 - 분석가(투표하는 사람)마다 가상 자금 100만원으로 시작한다.
 - 각자 조합 배팅을 최대 10장(게임 1~10) 들고 간다(11/29부터, 11/28엔 3장). 한 장이라도 경기가 틀리면 그 자리에서 실패로
   정산되고(나머지 경기 결과를 기다리지 않음) 다음 실행(30분마다) 때 빈자리에 새로 건다. (예전엔 3·5·7폴더)
-- 한 장은 2~5경기. 자신 있는 경기부터 담고, 모두 맞을 가능성이 STOP_PROB 아래로 떨어지기 직전에 멈춘다.
+- 한 장은 2~5경기. 12/11부터 10장을 2경기 4장 · 3경기 3장 · 4경기 2장 · 5경기 1장(MIX)으로 나눠 든다.
+  맞을 가능성 높은 경기부터 2경기 표에 먼저 넣고, 남은 경기로 3·4·5경기 표를 채운다.
 - 장끼리 같은 경기를 겹치지 않는다 (한 경기 틀려서 여러 장이 한꺼번에 날아가지 않게).
 - 한 장의 경기는 이틀 안(예: 24일·25일)이어야 한다. 24·25·26일처럼 사흘에 걸칠 수 없다.
 - 한 장에는 경기당 한 가지 선택만 (같은 경기의 승무패와 언더오버를 같이 넣지 않는다).
@@ -31,6 +32,7 @@ START_BANKROLL = 1_000_000
 MIN_STAKE, MAX_STAKE = 50_000, 200_000   # 12/3: 5천~10만 → 5만~20만
 GAMES = 10                # 한 사람이 동시에 들고 있는 배팅표 최대 수 (11/29: 3 → 10)
 MIN_LEGS, MAX_LEGS = 2, 5
+MIX = {2: 4, 3: 3, 4: 2, 5: 1}   # 12/11: 경기 수별 장 수 (합 10 = GAMES)
 STOP_PROB = 0.30          # 경기를 더 담으면 모두 맞을 가능성이 이 아래로 떨어질 때 멈춤 (12/11: 10% → 30%, 2경기 +24% · 3경기 −19% · 4경기 −56% → 대부분 2경기)
 SIZES = tuple(range(MIN_LEGS, MAX_LEGS + 1))   # 기록 화면용: 경기 수별 적중
 MIN_LEG_PROB = 0.45      # 조합 배팅이라 한 경기라도 가능성이 낮으면 거의 다 틀린다
@@ -300,25 +302,29 @@ def place(company: Company, book: dict, runs: list[dict], now: datetime, log=pri
                     if l["prob"] >= MIN_LEG_PROB and l["ev"] <= max_edge and l["odds"] <= max_odds]
             if legs:
                 best.append(max(legs, key=lambda l: (l["ev"], l["prob"])))
-        best.sort(key=lambda l: (l["ev"], l["prob"]), reverse=True)
+        best.sort(key=lambda l: (l["prob"], l["ev"]), reverse=True)   # 12/11: 확실한 경기부터 (2경기 표가 먼저 가져감)
         mine_open = [s for s in book["slips"] if s["member_id"] == m.id and s["status"] == "open"]
         used = {l["match_id"] for s in mine_open for l in s["legs"]}   # 다른 장에 이미 넣은 경기는 빼기
         taken = {s.get("game") for s in mine_open}
         free = [g for g in range(1, GAMES + 1) if g not in taken][:max(0, GAMES - len(mine_open))]   # 예전 3·5·7폴더 표도 한 자리씩 차지
-        for game in free:
+        # 12/11 MIX: 들고 있는 표의 경기 수를 빼고 모자란 만큼만 새로 (2경기 → 3 → 4 → 5 순서)
+        have = {}
+        for s_ in mine_open:
+            have[s_["size"]] = have.get(s_["size"], 0) + 1
+        want = [n for n in sorted(MIX) for _ in range(max(0, MIX[n] - have.get(n, 0)))]
+        for game, need in zip(free, want):
             pool = [l for l in best if l["match_id"] not in used]
-            legs, prob = [], 1.0
+            legs = []
             for l in pool:
-                if len(legs) >= MAX_LEGS:
-                    break
-                if len(legs) >= MIN_LEGS and prob * l["prob"] < STOP_PROB:
+                if len(legs) >= need:
                     break
                 if legs and not _same_window(legs, l):
                     continue
-                legs.append(l); prob *= l["prob"]
-            if len(legs) < MIN_LEGS:
-                log(f"배팅: {m.name} 게임 {game}부터는 고를 경기가 부족해 이번엔 쉽니다 ({len(pool)}경기)")
-                break   # 뒤 칸도 같은 경기들에서 고르니 더 볼 필요 없음
+                legs.append(l)
+            if len(legs) < need:
+                log(f"배팅: {m.name} {need}경기 표는 고를 경기가 부족해 이번엔 쉽니다 ({len(pool)}경기)")
+                continue   # 더 큰 표는 경기가 더 필요하니 어차피 못 채움 → 다음 칸도 대개 쉼
+            prob = math.prod(l["prob"] for l in legs)
             if acc["bankroll"] <= MIN_STAKE:   # 12/3: 5만 원 이하 = 파산 💀 → 100만 원 충전해서 다시 시작 (충전액은 시즌 손익에서 뺌)
                 top = book.get("start_bankroll", START_BANKROLL)
                 acc.setdefault("busts", []).append({"at": now.strftime("%Y-%m-%d %H:%M"), "left": acc["bankroll"]})
