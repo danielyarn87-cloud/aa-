@@ -361,7 +361,9 @@ const CAND = {minEdge: .05, maxEdge: .4, maxOdds: 3.5, t2Odds: 2.0, t2Edge: -.05
    지난 기록(11/30, 해외 배당): 확률 50%+ 37/65 57% +11.1% · 50% 미만 8/16 50% +38.5% (표본 적음) */
 const candGrade = l => l.tier === 1 ? (l.p >= .5 ? 1 : 2) : l.tier === 2 ? 3 : 0;
 const gradeTag = g => g ? `<span class="cd-gr g${g}">${g}등급${g === 3 ? ' · 차선' : ''}</span>` : '';
-const candTier = l => l.odds <= CAND.maxOdds && l.edge >= CAND.minEdge && l.edge <= CAND.maxEdge ? 1 : l.odds <= CAND.t2Odds && l.edge >= CAND.t2Edge ? 2 : 0;
+/* 12/11: 3등급(차선) 삭제 — 지난 기록 40/74 54% −51,300원(한 경기당 −7%), 조합도 숨겨서 쓸 데가 없음. 되살리려면 SHOW_T3 = true */
+const SHOW_T3 = false;
+const candTier = l => l.odds <= CAND.maxOdds && l.edge >= CAND.minEdge && l.edge <= CAND.maxEdge ? 1 : SHOW_T3 && l.odds <= CAND.t2Odds && l.edge >= CAND.t2Edge ? 2 : 0;
 const pc1 = x => (x * 100).toFixed(1) + '%';
 const candOdds = m => ({...(m.odds || {}), ...Object.fromEntries(Object.entries(m.odds_now || {}).filter(([, v]) => v))});
 function candLegsOf(m, oddsSrc) {
@@ -541,7 +543,7 @@ async function renderCand() {
         <label class="cd-po"><input type="checkbox" id="cdProto" ${protoOnly ? 'checked' : ''}> 프로토 배당 넣은 것만 조합</label>
         <span class="cd-cnt">후보 <b class="num">${legs.length}</b>개 (전체 ${allLegs.length}개)</span></div>
       <div class="cd-acc"><b class="cd-acc-h">등급별 적중률 <small>지금까지 후보로 뜬 선택 · 한 경기씩</small></b>
-        ${[1, 2, 3].map(g => { const [w, n, pl] = pg(g); return `<div class="cd-acc-i">${gradeTag(g)}<b class="num cd-acc-p">${n ? (w / n * 100).toFixed(1) + '%' : '–'}</b><small class="num">${w}/${n} · <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></small></div>`; }).join('')}</div>
+        ${(SHOW_T3 ? [1, 2, 3] : [1, 2]).map(g => { const [w, n, pl] = pg(g); return `<div class="cd-acc-i">${gradeTag(g)}<b class="num cd-acc-p">${n ? (w / n * 100).toFixed(1) + '%' : '–'}</b><small class="num">${w}/${n} · <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></small></div>`; }).join('')}</div>
       ${SHOW_COMBOS && t1n < 4 && legs.some(l => l.tier === 2) ? `<p class="cd-short">1·2등급 후보가 ${t1n}경기뿐인 날이에요. 아래 <b>3등급(차선)</b>(4명 일치 + 배당 2.0 이하, 이득 거의 없음)으로 조합을 채웠어요. 안 거는 것도 좋은 선택이에요.</p>` : ''}
       ${legs.length ? legs.sort((x, y) => (x.grade || 4) - (y.grade || 4) || String(x.m.kickoff_iso || '').localeCompare(String(y.m.kickoff_iso || '')) || y.edge - x.edge).map(l => { const sv = saved[l.key] || {}, ops = l.kind === 'ou' ? Object.keys(l.m.over_probs || {[l.line]: 1}) : [];
         const isNew = newKeys.has(l.key), cg = chg[l.key];
@@ -564,7 +566,7 @@ async function renderCand() {
           <div class="cd-nums"><div><small>모두 맞을 확률</small><b class="num">${pc1(P)}</b></div><div><small>합친 배당</small><b class="num">${O.toFixed(2)}</b></div><div><small>기대 손익</small><b class="num">${won((P * O - 1) * 10000)}</b></div></div></div>`; }).join('')}</div>` : ''}
       <h2 class="cd-h2">지난 후보 성적 <small>끝난 경기에 같은 규칙 · 분석 때 해외 배당 · 1만 원씩</small></h2>
       <div class="cd-past">${[1, 2].map(g => { const [w, n, pl] = pg(g); return `<div><small>${g}등급 한 경기씩</small><b class="num">${w} / ${n}</b> <span class="${pl >= 0 ? 'plus' : 'minus'}">${won(pl)}</span></div>`; }).join('')}
-        <div><small>3등급(차선) 한 경기씩</small><b class="num">${p2w} / ${past2.length}</b> <span class="${p2pl >= 0 ? 'plus' : 'minus'}">${won(p2pl)}</span></div>
+        ${SHOW_T3 ? `<div><small>3등급(차선) 한 경기씩</small><b class="num">${p2w} / ${past2.length}</b> <span class="${p2pl >= 0 ? 'plus' : 'minus'}">${won(p2pl)}</span></div>` : ''}
         ${pastCombo.map(c => `<div><small>1·2등급 ${c.n}경기 조합 (하루 1장)</small><b class="num">${c.won} / ${c.days}일</b> <span class="${c.pl >= 0 ? 'plus' : 'minus'}">${won(c.pl)}</span></div>`).join('')}</div>
       <div class="cd-warn">해외 배당·우리 확률로 계산한 참고값이에요. 프로토는 배당과 기준점이 다를 수 있으니 꼭 직접 넣어 확인하세요. 합법 구매처는 베트맨(프로토)뿐이에요. 잃어도 괜찮은 금액만. 도박 문제 상담 1336.</div>
     </div></section>`;
