@@ -380,6 +380,8 @@ def create_app(company: Company) -> Flask:
                         "company_mine": lg.company_stats(d.id, ids=mine),
                         "members": mark(lg.member_stats(d.id)),                      # 토론 후 최종
                         "members_initial": mark(lg.member_stats(d.id, stage="initial")),  # 혼자 처음 낸 1차 분석
+                        "members_daily": lg.member_daily(d.id, "initial"),          # 12/11 카드 누르면 보는 날짜별 1차 성적
+                        "members_daily_final": lg.member_daily(d.id, "debate"),
                         "members_mine": mark(lg.member_stats(d.id, ids=mine)),       # 내가 고른 경기만
                         "weights": {m.name: w.get(m.id, 1.0) for m in company.voters(d.id)}})
         return jsonify({"departments": out, "min_samples": company.policy.min_samples_for_weight})

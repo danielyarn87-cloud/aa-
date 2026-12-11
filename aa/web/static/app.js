@@ -1649,6 +1649,28 @@ function dBadge(now, was, unit = '') {
 const rankMove = (now, was) => (!was || was === now) ? '' : `<span class="rkmv ${was > now ? 'up' : 'dn'}">${was > now ? '▲' : '▼'}${Math.abs(was - now)}</span>`;
 /* ---------- 인사평가 ---------- */
 /* 토론 전(1차) 적중률 순위: 누가 처음부터 잘 맞히는지 */
+/* 12/11 인사평가 카드 누르면: 날짜별 누적 적중률 그래프(1차) + 최근 날짜 기록 */
+function frHist(days, color) {
+  if (!days || !days.length) return '<p class="small mute">아직 채점된 경기가 없어요.</p>';
+  let n = 0, h1 = 0, h2 = 0;
+  const cum = days.map(([day, c, a, b]) => { n += c; h1 += a; h2 += b; return {day, c, a, b, n, p1: h1 / n, p2: h2 / n}; });
+  const pts = cum.filter(x => x.n >= 10);   /* 10경기 전에는 들쭉날쭉해서 그래프에서 뺌 */
+  const W = 320, H = 130, L = 30, R = 8, T = 8, B = 20;
+  const lo = Math.max(0, Math.floor(Math.min(...pts.map(x => Math.min(x.p1, x.p2))) * 10) / 10 - .05), hi = Math.min(1, Math.ceil(Math.max(...pts.map(x => Math.max(x.p1, x.p2))) * 10) / 10 + .05);
+  const X = i => L + (pts.length < 2 ? (W - L - R) / 2 : i * (W - L - R) / (pts.length - 1)), Y = v => T + (hi - v) / (hi - lo || 1) * (H - T - B);
+  const path = k => pts.map((x, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(x[k]).toFixed(1)}`).join('');
+  const grid = [lo, (lo + hi) / 2, hi].map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e5e7eb"/><text x="${L - 4}" y="${Y(v) + 4}" text-anchor="end" font-size="10" fill="#888">${Math.round(v * 100)}%</text>`).join('');
+  const md = s => s.slice(5).replace('-', '/');
+  const svg = pts.length ? `<svg class="fr-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="날짜별 누적 적중률">${grid}
+    <path d="${path('p1')}" fill="none" stroke="${esc(color)}" stroke-width="2.5"/><path d="${path('p2')}" fill="none" stroke="${esc(color)}" stroke-width="2" stroke-dasharray="5 4" opacity=".7"/>
+    <text x="${L}" y="${H - 4}" font-size="10" fill="#888">${md(pts[0].day)}</text><text x="${W - R}" y="${H - 4}" font-size="10" fill="#888" text-anchor="end">${md(pts[pts.length - 1].day)}</text></svg>
+    <div class="fr-leg small mute"><span><i style="background:${esc(color)}"></i>승무패</span><span><svg width="18" height="6" style="vertical-align:middle;margin-right:4px"><line x1="0" y1="3" x2="18" y2="3" stroke="${esc(color)}" stroke-width="2" stroke-dasharray="4 3"/></svg>언더/오버</span> · 누적 (10경기부터)</div>` : '';
+  const rows = cum.slice(-7).reverse().map((x, k, arr) => { const prev = cum[cum.indexOf(x) - 1];
+    return `<tr><td>${md(x.day)}</td><td class="r num">${x.c}</td><td class="r num">${x.a}/${x.c}</td><td class="r num">${x.b}/${x.c}</td><td class="r num nw">${pct(x.p1, 1)}${prev ? dBadge(x.p1, prev.p1).replace('<wbr>', '') : ''}</td></tr>`; }).join('');
+  return `${svg}<table class="fr-tbl"><thead><tr><th>날짜</th><th class="r">경기</th><th class="r">승무패</th><th class="r">언오버</th><th class="r">누적 승무패</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+if (!window.__frClick) { window.__frClick = 1;
+  document.addEventListener('click', e => { const c = e.target.closest('.fr-card'); if (!c) return; c.classList.toggle('open'); c.setAttribute('aria-expanded', c.classList.contains('open')); }); }
 function firstRank(d, ini, pin = {}) {
   const rows = d.members.map(x => ({x, i: ini[x.member_id]})).filter(o => o.i && o.i.n);
   if (!rows.length) return '';
@@ -1665,13 +1687,15 @@ function firstRank(d, ini, pin = {}) {
   const pkey = o => Math.round(o.i.acc_1x2 * 1000) + ':' + Math.round(o.i.acc_ou * 1000);
   const prank = id => { const o = prow.find(p => p.id === id); return o ? prow.findIndex(p => pkey(p) === pkey(o)) + 1 : 0; };
   return `<h3 style="margin-top:18px">처음부터 누가 잘 맞히나 <span class="small mute">토론 전 1차 예측 기준</span></h3>
-    <div class="fr-grid">${rows.map((o, k) => `<div class="fr-card" style="--mc:${esc(o.x.color || '#333')}">
+    <p class="small mute" style="margin:-4px 0 8px">카드를 누르면 날짜별로 어떻게 변해 왔는지 보여요.</p>
+    <div class="fr-grid">${rows.map((o, k) => `<div class="fr-card" role="button" tabindex="0" aria-expanded="false" style="--mc:${esc(o.x.color || '#333')}">
       <div class="fr-head"><span class="fr-rank num">${tie(rank[k]) ? '공동 ' : ''}${rank[k]}위${rankMove(rank[k], prank(o.x.member_id))}</span><span class="who-badge sm">${esc(o.x.name)}</span>${o.x.votes === false ? '<span class="small mute">비교용</span>' : ''}</div>
       <div class="fr-nums">
         <div><span class="small mute">승무패</span><b class="num nw">${pct(o.i.acc_1x2, 0)}${dBadge(o.i.acc_1x2, (pin[o.x.member_id] || {}).acc_1x2)}</b><span class="small mute num">${hit(o.i.acc_1x2, o.i.n)} / ${esc(o.i.n)}</span></div>
         <div><span class="small mute">언더/오버</span><b class="num nw">${pct(o.i.acc_ou, 0)}${dBadge(o.i.acc_ou, (pin[o.x.member_id] || {}).acc_ou)}</b><span class="small mute num">${hit(o.i.acc_ou, o.i.n)} / ${esc(o.i.n)}</span></div>
       </div>
-      <div class="small mute">토론 후 변화 · 승무패 <b class="num">${pp(o.x.acc_1x2 - o.i.acc_1x2)}</b> · 언오버 <b class="num">${pp(o.x.acc_ou - o.i.acc_ou)}</b></div>
+      <div class="small mute">토론 후 변화 · 승무패 <b class="num">${pp(o.x.acc_1x2 - o.i.acc_1x2)}</b> · 언오버 <b class="num">${pp(o.x.acc_ou - o.i.acc_ou)}</b> <span class="fr-more">▾</span></div>
+      <div class="fr-hist">${frHist((d.members_daily || {})[o.x.member_id], o.x.color || '#333')}</div>
     </div>`).join('')}</div>
     ${few ? '<p class="small mute" style="margin:6px 0 0">표본 적음: 아직 경기 수가 적어 1~2경기로 순위가 바뀝니다. 50경기 이상 쌓이면 실력 차이로 볼 수 있습니다.</p>' : ''}`;
 }

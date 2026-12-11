@@ -155,6 +155,22 @@ class Ledger:
             )
 
     # ---- 채점 --------------------------------------------------------------
+    def member_daily(self, department: str, stage: str = "initial") -> dict:
+        """12/11 인사평가 분석가 카드를 누르면 보는 날짜별 성적: {member_id: [[날짜, 경기 수, 승무패 적중, 언오버 적중], ...]}"""
+        rows = self.db.execute(
+            "SELECT p.member_id, p.pick_1x2, p.pick_ou, p.line, r.home_goals, r.away_goals, substr(d.kickoff, 1, 10) AS day"
+            " FROM predictions p JOIN results r ON r.match_id = p.match_id JOIN decisions d ON d.match_id = p.match_id"
+            " WHERE p.department = ? AND p.stage = ? AND p.mock = 0", (department, stage)).fetchall()
+        by: dict = {}
+        for r in rows:
+            res = outcome_of(r["home_goals"], r["away_goals"])
+            over = (r["home_goals"] + r["away_goals"]) > r["line"]
+            c = by.setdefault(r["member_id"], {}).setdefault(r["day"], [0, 0, 0])
+            c[0] += 1
+            c[1] += int(r["pick_1x2"] == res)
+            c[2] += int((r["pick_ou"] == "over") == over)
+        return {m: [[d, *v] for d, v in sorted(days.items())] for m, days in by.items()}
+
     def member_stats(self, department: str, include_mock: bool = False, stage: str = "debate",
                      ids: set | None = None) -> list[dict]:
         """분석가별 성적. stage='debate' 는 토론 후 최종, 'initial' 은 혼자 처음 낸 1차 분석. ids 를 주면 그 경기들만."""

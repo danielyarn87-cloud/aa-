@@ -1425,3 +1425,20 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .cd-acc .plus,.cd-acc .cd-dd.plus,.cd-past .plus,.cand .plus{color:#C62828}
 .cd-acc .minus,.cd-acc .cd-dd.minus,.cd-past .minus,.cand .minus{color:#1565C0}
 .roi{background:#fde8e8;color:#C62828}.roi.minus{background:#e3eefb;color:#1565C0}
+
+/* 12/11 인사평가 카드 누르면 날짜별 변화 */
+.fr-card{cursor:pointer}
+.fr-card .fr-hist{display:none;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(0,0,0,.12);cursor:auto}
+.fr-card.open .fr-hist{display:block}
+.fr-card .fr-more{display:inline-block;margin-left:4px;transition:transform .2s}
+.fr-card.open .fr-more{transform:rotate(180deg)}
+.fr-svg{width:100%;height:auto;display:block;background:#fff;border-radius:8px}
+.fr-leg{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:6px 0 8px}
+.fr-leg i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
+.fr-leg i.dash{height:0;border-top:2px dashed;background:none!important}
+.fr-tbl{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border-radius:8px}
+.fr-tbl th,.fr-tbl td{padding:5px 6px;border-bottom:1px solid #f0f0f0;text-align:left}
+.fr-tbl th{font-weight:700;color:#666;font-size:12px}
+.fr-tbl .r{text-align:right}
+.fr-tbl td.nw{white-space:nowrap}.fr-tbl .kdelta{font-size:11px;margin-left:3px;vertical-align:baseline}
+.fr-card.open{grid-column:1/-1}.fr-card.open .fr-svg{max-width:640px}
