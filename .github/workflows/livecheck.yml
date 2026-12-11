@@ -28,3 +28,14 @@ jobs:
           l = get("https://v3.football.api-sports.io/fixtures?live=all", h)
           print("af live", len(l.get("response") or []), l.get("errors"), [x["fixture"]["id"] for x in (l.get("response") or []) if x["league"]["id"] in (3, 2, 848)])
           PY
+      - name: 유튜브 최근 영상 조회수
+        run: |
+          python3 - <<'PY'
+          import urllib.request, xml.etree.ElementTree as ET
+          NS = {"a": "http://www.w3.org/2005/Atom", "media": "http://search.yahoo.com/mrss/", "yt": "http://www.youtube.com/xml/schemas/2015"}
+          u = "https://www.youtube.com/feeds/videos.xml?channel_id=UCV7HEKoes_TA6RzeXGvghpQ"
+          root = ET.fromstring(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read())
+          for e in root.findall("a:entry", NS):
+              st = e.find("media:group/media:community/media:statistics", NS)
+              print("YT", e.findtext("a:published", namespaces=NS)[:16], st.get("views") if st is not None else "?", e.findtext("a:title", namespaces=NS)[:60])
+          PY
