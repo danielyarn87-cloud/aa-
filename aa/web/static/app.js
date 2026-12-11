@@ -1938,8 +1938,8 @@ async function renderBets() {
       <ol class="ps-list">${x.standings.map(r => `<li><span>${esc(r.name)}${skullChip(r.busts)}</span><b class="num">${r.profit >= 0 ? '+' : ''}${W(r.profit)}</b></li>`).join('')}</ol></div>`).join('')}</details>` : '';
   view.innerHTML = `<section class="band"><div class="wrap"><h1>배팅 게임</h1>${seaLabel}<span class="suit-legend">월간 우승 <span class="suit-chip"><span class="b">\u2663\uFE0E</span></span>×4 → <span class="suit-chip"><span class="r">\u2665\uFE0E</span></span>×4 → <span class="suit-chip"><span class="r">\u2666\uFE0E</span></span>×4 → <span class="suit-chip"><span class="b">\u2660\uFE0E</span></span></span>
     <p class="lead mute"><b>매달 1일</b> 모두 ${W(b.start_bankroll)}으로 다시 시작해서 그 달 손익 1위가 우승합니다. 분석가들이 각자 가상 자금 <b>${W(b.start_bankroll)}</b>으로 자기 예측만 믿고 배팅표를 <b>최대 10장</b> 들고 갑니다. 한 경기라도 틀리면 그 장은 바로 끝나고 다음 경기로 새로 겁니다. 10장은 <b>2경기 4장 · 3경기 3장 · 4경기 2장 · 5경기 1장</b>으로 나눠 듭니다. 맞을 가능성이 높은 경기부터 2경기 표에 먼저 넣고, 남은 경기로 3·4·5경기 표를 채웁니다. 장끼리는 서로 다른 경기로 채웁니다. 한 장에 ${W(b.min_stake)}~${W(b.max_stake)}, 경기는 이틀 안에서만 고릅니다. 실제 돈이 아닌 실력 비교용입니다.</p>
-    <div class="grid4">${b.accounts.map(a => { const bs = a.by_size || {}; return `<div class="panel acc-card" aria-pressed="${pick === a.member_id}" style="--mc:${esc(col(a.member_id))}">
-      <span class="who-badge">${esc(a.name)}</span>${suitChip(a.wins)}${skullChip(a.busts)} <span class="small mute">${esc(a.title)}</span>
+    <div class="grid4 acc-grid">${b.accounts.map(a => { const bs = a.by_size || {}; return `<div class="panel acc-card" aria-pressed="${pick === a.member_id}" style="--mc:${esc(col(a.member_id))}">
+      <span class="acc-head"><span class="who-badge">${esc(a.name)}</span>${suitChip(a.wins)}${skullChip(a.busts)}</span><span class="small mute acc-title">${esc(a.title)}</span>
       <span class="num acc-value">${W(a.bankroll)}</span>
       <span class="small" style="display:block;margin:2px 0 8px">손익 <b class="num">${a.profit >= 0 ? '+' : ''}${W(a.profit)}</b> (${((a.profit / (b.start_bankroll + (a.deposited || 0))) * 100).toFixed(1)}%)</span>
       <span class="acc-dep${a.deposited ? ' on' : ''}">충전 <b class="num">${W(a.deposited || 0)}</b></span>
@@ -1950,7 +1950,7 @@ async function renderBets() {
       </div>
       <span class="small mute" style="display:block"><span class="nw">걸어 둔 돈 ${W(a.at_risk)}</span> · <span class="nw">합치면 ${W(a.value)}</span></span>
       ${bustMsg(a)}
-      <div class="acc-actions"><button type="button" class="btn ghost sm" data-who="${esc(a.member_id)}">${pick === a.member_id ? '모두 보기' : '이 사람 배팅만'}</button>
+      <div class="acc-actions acc-bottom"><button type="button" class="btn ghost sm" data-who="${esc(a.member_id)}">${pick === a.member_id ? '모두 보기' : '이 사람 배팅만'}</button>
         ${STATIC ? `<button type="button" class="btn ghost sm" data-topup="${esc(a.member_id)}">＋ 금액 넣기</button>` : ''}</div>
       <div class="topup" id="tu-${esc(a.member_id)}" hidden>
         <div class="chips">${[100000, 500000, 1000000].map(v => `<button type="button" class="chip" data-amt="${v}">${W(v)}</button>`).join('')}</div>

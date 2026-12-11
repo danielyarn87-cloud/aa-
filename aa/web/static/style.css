@@ -1460,3 +1460,14 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .ap-sub{margin-top:10px;font-size:12px;color:var(--mute)}
 .ap-ocs{margin-top:4px}
 .ap-oc span{white-space:nowrap}
+
+/* 12/12 배팅 게임 분석가 카드 높낮이 맞춤: 이름표 줄과 소개 줄을 따로, 버튼은 맨 아래 */
+.acc-card{display:flex;flex-direction:column}
+.acc-card .acc-head{display:flex;align-items:center;gap:4px;flex-wrap:nowrap;min-height:34px}
+.acc-card .acc-title{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:4px 0 2px}
+.acc-card .acc-bottom{margin-top:auto;padding-top:10px}
+.acc-card .bust-msg,.acc-card .acc-bust{flex:none}
+.acc-card .acc-head{justify-content:flex-start}.acc-card .acc-head .who-badge{color:#fff}
+.acc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:1500px){.acc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.acc-grid{grid-template-columns:1fr}}
