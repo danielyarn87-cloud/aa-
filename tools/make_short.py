@@ -26,6 +26,39 @@ MUTED = (178, 200, 186)
 RED = (225, 29, 46)
 INK = (16, 24, 20)
 
+# ---------- 주마다 바뀌는 디자인 (12/11) ----------
+# 유튜브가 '똑같은 자동 영상'으로 보고 추천을 줄이지 않게, 킥오프가 속한 주(월~일)마다 색·무늬·첫 질문을 바꾼다.
+# 주 번호 = 2026-12-07(월)부터 센 주 % 테마 수. 사이트 제목 문구(app.js WEEK_T)도 같은 주 번호로 바뀐다.
+import datetime as _dt
+THEME_FROM = _dt.date(2026, 12, 11)    # 이날 킥오프부터 주간 테마 (그 전 경기는 예전 초록 그대로)
+WEEK0 = _dt.date(2026, 12, 7)
+THEMES = [
+    {"name": "night", "top": (20, 37, 77), "bot": (8, 15, 36), "accent": (34, 211, 238), "muted": (165, 180, 214),
+     "ink": (6, 20, 32), "pattern": "diag", "hook": "stat"},
+    {"name": "sunset", "top": (124, 29, 18), "bot": (46, 10, 10), "accent": (253, 224, 71), "muted": (240, 190, 170),
+     "ink": (40, 14, 4), "pattern": "dots", "hook": "ending"},
+    {"name": "noir", "top": (34, 34, 38), "bot": (10, 10, 12), "accent": (245, 197, 24), "muted": (190, 190, 196),
+     "ink": (16, 16, 16), "pattern": "grid", "hook": "goals"},
+    {"name": "pitch", "top": (13, 92, 53), "bot": (6, 52, 30), "accent": (245, 197, 24), "muted": (178, 200, 186),
+     "ink": (16, 24, 20), "pattern": "pitch", "hook": "who"},
+]
+THEME = THEMES[3]
+
+
+def week_theme(kick_date: "_dt.date | None") -> int:
+    """킥오프 날짜 → 테마 번호. THEME_FROM 전이거나 모르면 예전 초록(3)."""
+    if not kick_date or kick_date < THEME_FROM:
+        return 3
+    return ((kick_date - WEEK0).days // 7) % len(THEMES)
+
+
+def apply_theme(i: int) -> None:
+    global PITCH, PITCH_D, GOLD, MUTED, INK, THEME
+    THEME = THEMES[i]
+    PITCH, PITCH_D, GOLD, MUTED, INK = THEME["top"], THEME["bot"], THEME["accent"], THEME["muted"], THEME["ink"]
+    for f in (text_sprite, logo, background):
+        f.cache_clear()
+
 FONT_DIR = "/usr/share/fonts/opentype/noto/"
 SITE = "raise-fulltime.com"
 # 쇼츠·릴스 화면에서 오른쪽 버튼과 아래 설명 글이 덮는 곳을 피한다
@@ -152,6 +185,24 @@ def background() -> Image.Image:
     lines = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lines)
     line = (255, 255, 255, 22)
+    pat = THEME["pattern"]
+    if pat != "pitch":   # 12/11 주간 테마 무늬
+        if pat == "diag":
+            for x in range(-H, W, 90):
+                d.line((x, H, x + H, 0), fill=(255, 255, 255, 14), width=18)
+        elif pat == "dots":
+            for yy in range(60, H, 70):
+                for xx in range(60 + (35 if (yy // 70) % 2 else 0), W, 70):
+                    d.ellipse((xx - 6, yy - 6, xx + 6, yy + 6), fill=(255, 255, 255, 16))
+            d.ellipse((W - 520, -260, W + 260, 520), outline=GOLD + (60,), width=10)
+        elif pat == "grid":
+            for xx in range(0, W, 120):
+                d.line((xx, 0, xx, H), fill=(255, 255, 255, 12), width=2)
+            for yy in range(0, H, 120):
+                d.line((0, yy, W, yy), fill=(255, 255, 255, 12), width=2)
+            d.rectangle((0, 0, 18, H), fill=GOLD + (200,))
+        bg.alpha_composite(lines)
+        return bg
     # 경기장 선(은은하게)
     d.rectangle((40, 40, W - 40, H - 40), outline=line, width=4)
     d.line((40, H // 2, W - 40, H // 2), fill=line, width=4)
@@ -240,8 +291,24 @@ def load(path: str) -> dict:
             goal_reason = hit[0]
             break
     kr = [KR_STARS[t] for t in (home, away) if t in KR_STARS]
-    hook = (f"{kr[0]} 팀,", "오늘 이길까?") if kr else (f"{home} vs {away}", "누가 이길까?")
+    kd = None
+    mm = re.match(r"(\d{4})-(\d{2})-(\d{2})", str(m.get("kickoff", "")))
+    if mm:
+        kd = _dt.date(*map(int, mm.groups()))
+    theme = week_theme(kd)
+    hk = THEMES[theme]["hook"]
+    fav = "home" if p["home"] >= p["away"] else "away"   # 첫 질문용 (무승부는 빼고 더 높은 쪽)
+    fav_t = home if fav == "home" else away
+    if hk == "stat":
+        hook = (f"{kr[0]} 팀 {round(p[fav] * 100)}%?", "믿어도 될까?") if kr and fav_t in KR_STARS else (f"{fav_t} {round(p[fav] * 100)}%?", "믿어도 될까?")
+    elif hk == "ending":
+        hook = (f"{kr[0]} 출격!", "결말은?") if kr else (f"{home} vs {away}", "결말은?")
+    elif hk == "goals":
+        hook = (f"{kr[0]} 팀 경기", "골 터질까?") if kr else (f"{home} vs {away}", "골 터질까?")
+    else:
+        hook = (f"{kr[0]} 팀,", "오늘 이길까?") if kr else (f"{home} vs {away}", "누가 이길까?")
     return {
+        "theme": theme,
         "hook": hook, "acc": os.environ.get("RAISE_ACC", ""),
         "league": league_label(m.get("league", "")),
         "kickoff": kickoff_label(m.get("kickoff", "")),
@@ -489,6 +556,7 @@ def render_scene(fn, D, dur, out):
 
 def thumbnail(D) -> Image.Image:
     """유튜브·인스타에 올릴 썸네일(1080x1920) = 쇼츠 첫 화면(리그·팀·킥오프 시각). 예측 결과는 넣지 않는다."""
+    apply_theme(D.get("theme", 3))
     img = background().copy()
     scene_title(img, {**D, "acc": ""}, 2.4)   # 첫 장면이 다 나타난 순간 (어둡게 바뀌기 전). 12/5: 썸네일엔 누적 적중률 배지 빼기
     risk_bar(img)
@@ -498,12 +566,14 @@ def thumbnail(D) -> Image.Image:
 def stills(D, outdir):
     """가장 꽉 찬 순간을 그림으로 확인용."""
     os.makedirs(outdir, exist_ok=True)
+    apply_theme(D.get("theme", 3))
     for name, fn, dur in SCENES:
         frame(fn, D, dur - FADE - 0.05, dur).save(f"{outdir}/{name}.jpg", quality=90)
 
 
 def make(src: str, out: str) -> None:
     D = load(src)
+    apply_theme(D.get("theme", 3))
     with tempfile.TemporaryDirectory() as td:
         parts = []
         for name, fn, dur in SCENES:
@@ -523,6 +593,10 @@ def make(src: str, out: str) -> None:
 
 def main():
     src, out = sys.argv[1], sys.argv[2]
+    if "--theme" in sys.argv:   # 시험용: 테마 강제
+        global week_theme
+        n = int(sys.argv[sys.argv.index("--theme") + 1])
+        week_theme = lambda d: n
     if "--stills" in sys.argv:
         stills(load(src), out)
         thumbnail(load(src)).save(os.path.join(out, "thumbnail.jpg"), quality=90)

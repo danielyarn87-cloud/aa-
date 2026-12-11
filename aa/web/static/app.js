@@ -2258,7 +2258,40 @@ v1(D_LEAD.kr, 3); v1(D_LEAD.big, 3); v1(D_LEAD.normal, 4);
 /* 12/9: 유튜브 유입 검색어(축구분석, K리그 분석, 국내축구분석, 미국축구분석)에 맞춘 리그별 검색어. '승무패'는 토토 상품명이라 넣지 않음 */
 const SEARCH_KW = it => { const lg = String(it.league || '');
   return /^K리그/.test(lg) ? ['K리그 분석', '국내축구분석'] : /^MLS/.test(lg) ? ['미국축구분석', 'MLS 분석'] : []; };
-const shortTitleBase = it => newCopy(it) ? pickC(T_POOL[copyKind(it)], it, 't')(it) : shortTitleOld(it);
+/* 12/11 주마다 바뀌는 제목 (tools/make_short.py 주간 테마와 같은 주 번호: 2026-12-07(월)부터 센 주 % 4).
+   유튜브가 '똑같은 자동 영상'으로 보지 않게 영상 디자인과 제목 말투를 매주 같이 바꾼다. 제목의 '홈 vs 원정'은 그대로 */
+const THEME_FROM = '2026-12-11';
+const weekNo = it => { const d = String(it.kickoff || '').slice(0, 10); if (d < THEME_FROM) return -1;
+  return Math.floor((Date.parse(d + 'T00:00:00Z') - Date.parse('2026-12-07T00:00:00Z')) / (7 * 864e5)) % 4; };
+const WEEK_T = [
+  {  /* 0 night: 숫자로 묻기 (영상 첫 화면 'OO 42%? 믿어도 될까?') */
+    kr: [it => `${krWho(it)} 소속팀 승리 확률은? ${it.home} vs ${it.away} 숫자로 보기 #shorts`,
+         it => `🇰🇷 ${krWho(it)} 팀 몇 %? ${it.home} vs ${it.away} 데이터 예측 #shorts`],
+    big: [it => `${it.home} vs ${it.away} 승리 확률 공개 📊 빅매치 데이터 분석 #shorts`,
+          it => `📊 확률로 보는 빅매치 ${it.home} vs ${it.away} #shorts`],
+    normal: [it => `${it.home} vs ${it.away} 확률 믿어도 될까? 📊 #shorts`,
+             it => `📊 숫자로 보는 ${it.home} vs ${it.away} 경기 분석 #shorts`,
+             it => `${it.home} vs ${it.away} 승리 확률 몇 %? 분석가 4명 데이터 #shorts`]},
+  {  /* 1 sunset: 결말 궁금증 */
+    kr: [it => `🇰🇷 ${krWho(it)} 출격! ${it.home} vs ${it.away} 결말은? #shorts`,
+         it => `${krWho(it)} 소속팀 웃을까 울까 ${it.home} vs ${it.away} #shorts`],
+    big: [it => `${it.home} vs ${it.away} 이 경기의 결말은? 🔥 #shorts`,
+          it => `🔥 ${it.home} vs ${it.away} 끝나고 웃는 팀은? #shorts`],
+    normal: [it => `${it.home} vs ${it.away} 결말 미리 보기 🎬 #shorts`,
+             it => `🎬 ${it.home} vs ${it.away} 마지막에 웃는 팀은? #shorts`,
+             it => `${it.home} vs ${it.away} 어떻게 끝날까? 분석가 예측 #shorts`]},
+  {  /* 2 noir: 골 수 */
+    kr: [it => `🇰🇷 ${krWho(it)} 팀 경기 골 터질까? ${it.home} vs ${it.away} #shorts`,
+         it => `${krWho(it)} 소속팀 경기 몇 골? ${it.home} vs ${it.away} 언더오버 #shorts`],
+    big: [it => `⚽ ${it.home} vs ${it.away} 골 폭죽 터질까? 빅매치 분석 #shorts`,
+          it => `${it.home} vs ${it.away} 몇 골 나올까? 빅매치 미리 보기 #shorts`],
+    normal: [it => `⚽ ${it.home} vs ${it.away} 골 터질까? 언더오버 예측 #shorts`,
+             it => `${it.home} vs ${it.away} 몇 골 나올까? 분석가 4명 예측 #shorts`,
+             it => `골 많을까 적을까 ⚽ ${it.home} vs ${it.away} #shorts`]},
+  null,  /* 3 pitch: 예전 초록 영상과 예전 문구(T_POOL) */
+];
+const shortTitleBase = it => { const w = weekNo(it); if (w >= 0 && WEEK_T[w]) return pickC(WEEK_T[w][copyKind(it)], it, 't' + w)(it);
+  return newCopy(it) ? pickC(T_POOL[copyKind(it)], it, 't')(it) : shortTitleOld(it); };
 const shortTitle = it => {
   const t = shortTitleBase(it), kw = SEARCH_KW(it)[0];
   if (!kw || t.includes(kw)) return t;
