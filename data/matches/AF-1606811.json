@@ -20,19 +20,19 @@
     "best_away": 1.82,
     "over": 1.93,
     "best_over": 1.99,
-    "under": 1.81,
+    "under": 1.82,
     "best_under": 1.87,
     "totals": {
       "2.5": {
         "over": 1.93,
-        "under": 1.81
+        "under": 1.82
       },
       "3.5": {
         "over": 3.31,
         "under": 1.29
       },
       "4.5": {
-        "over": 6.5,
+        "over": 6.52,
         "under": 1.08
       }
     },
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-11 06:06 KST",
+  "collected_at": "2026-12-11 14:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

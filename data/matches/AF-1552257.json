@@ -71,8 +71,8 @@
     "2024-03-09 트벤테 2-1 스파르타 로테르담"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Eredivisie",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-11 UEFA Europa Conference League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-06 Eredivisie",
     "away_days_rest": 7
   },
@@ -80,7 +80,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],

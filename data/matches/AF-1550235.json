@@ -12,10 +12,10 @@
   "away_en": "Fiorentina",
   "odds": {
     "line": 2.5,
-    "home": 5.49,
-    "best_home": 6.4,
-    "draw": 4.12,
-    "best_draw": 4.33,
+    "home": 5.43,
+    "best_home": 6.0,
+    "draw": 4.13,
+    "best_draw": 4.5,
     "away": 1.57,
     "best_away": 1.65,
     "over": 1.69,
@@ -28,7 +28,7 @@
         "under": 2.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 13곳 북메이커)",
     "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
     "sport": "soccer_italy_serie_a"
   },
@@ -83,7 +83,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadio Ennio Tardini",
+  "venue": "Ennio Tardini",
   "source_ids": {
     "api_football_fixture": 1550235,
     "home_team": 523,
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

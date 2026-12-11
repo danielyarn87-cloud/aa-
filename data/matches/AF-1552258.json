@@ -32,7 +32,7 @@
         "under": 2.36
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 7곳 북메이커)",
     "event_id": "934a2ba8a412b331d1802edeeda65293",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

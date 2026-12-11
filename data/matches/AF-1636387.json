@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.653,
-    "away_goals": 1.181
+    "home_goals": 1.567,
+    "away_goals": 1.267
   },
   "stats": {
     "basis": "venue",
@@ -25,23 +25,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.995,
-      "xg_against": 0.943,
+      "xg_for": 1.963,
+      "xg_against": 0.975,
       "raw_goals_for": 2.2,
       "raw_goals_against": 0.8,
       "played": 5,
       "record": "4승 0무 1패",
-      "form": "WLWLL"
+      "form": "LWLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.068,
-      "xg_against": 1.37,
+      "xg_for": 1.1,
+      "xg_against": 1.338,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.2,
       "played": 5,
       "record": "1승 3무 1패",
-      "form": "WDDDL"
+      "form": "DDDLL"
     }
   },
   "lineup": {
@@ -62,15 +62,15 @@
     "league": 848,
     "season": 2026
   },
-  "table": "보라츠 바냐루카 26위 3점 (1승0무3패, 득실 -2) / 리가 FC 27위 3점 (0승3무1패, 득실 -2)",
+  "table": "보라츠 바냐루카 30위 3점 (1승0무4패, 득실 -3) / 리가 FC 33위 3점 (0승3무2패, 득실 -7)",
   "head_to_head": [
     "2025-02-05 보라츠 바냐루카 1-2 리가 FC"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Premijer Liga",
-    "home_days_rest": 11,
-    "away_prev": "2026-11-27 UEFA Europa Conference League",
-    "away_days_rest": 21
+    "home_prev": "2026-12-11 UEFA Europa Conference League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-11 UEFA Europa Conference League",
+    "away_days_rest": 7
   },
   "자국 리그 기록 (대륙 대회 참고)": {
     "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
@@ -98,10 +98,9 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"

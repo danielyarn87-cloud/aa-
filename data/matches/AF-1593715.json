@@ -12,23 +12,23 @@
   "away_en": "Melbourne City",
   "odds": {
     "line": 2.5,
-    "home": 3.05,
-    "best_home": 3.2,
-    "draw": 3.55,
-    "best_draw": 3.85,
-    "away": 2.12,
-    "best_away": 2.26,
+    "home": 3.06,
+    "best_home": 3.25,
+    "draw": 3.51,
+    "best_draw": 3.8,
+    "away": 2.14,
+    "best_away": 2.28,
     "over": 1.66,
-    "best_over": 1.72,
-    "under": 2.08,
+    "best_over": 1.74,
+    "under": 2.1,
     "best_under": 2.17,
     "totals": {
       "2.5": {
         "over": 1.66,
-        "under": 2.08
+        "under": 2.1
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
     "event_id": "5eae2c0be463f641cb0115ba318b21ef",
     "sport": "soccer_australia_aleague"
   },
@@ -77,6 +77,7 @@
     "away_absent": [
       "M. Freke (Groin Injury)",
       "R. Kalms (Knee Injury)",
+      "A. Mabil (Red Card)",
       "Q. MacNicol (Thigh Injury)",
       "B. Mazzeo (Ankle Injury)"
     ],
@@ -112,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:06 KST",
+  "collected_at": "2026-12-11 14:05 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 퍼스 글로리 홈 2경기"
   ],

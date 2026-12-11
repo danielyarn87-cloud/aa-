@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.653,
-    "away_goals": 1.181
+    "home_goals": 1.567,
+    "away_goals": 1.267
   },
   "stats": {
     "basis": "venue",
@@ -25,23 +25,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.792,
-      "xg_against": 1.309,
+      "xg_for": 1.74,
+      "xg_against": 1.36,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.5,
       "played": 2,
       "record": "1승 1무 0패",
-      "form": "LDWD"
+      "form": "LDWDW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.909,
-      "xg_against": 1.592,
+      "xg_for": 1.96,
+      "xg_against": 1.54,
       "raw_goals_for": 3.0,
       "raw_goals_against": 1.5,
       "played": 2,
       "record": "2승 0무 0패",
-      "form": "WWLW"
+      "form": "WWLWW"
     }
   },
   "lineup": {
@@ -62,16 +62,16 @@
     "league": 848,
     "season": 2026
   },
-  "table": "츠르베나 즈베즈다 19위 5점 (1승2무1패, 득실 +0) / 트라브존스포르 8위 9점 (3승0무1패, 득실 +4)",
+  "table": "츠르베나 즈베즈다 16위 8점 (2승2무1패, 득실 +1) / 트라브존스포르 3위 12점 (4승0무1패, 득실 +6)",
   "head_to_head": [
     "2022-10-27 츠르베나 즈베즈다 2-1 트라브존스포르",
     "2022-09-15 트라브존스포르 2-1 츠르베나 즈베즈다"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Super Liga",
-    "home_days_rest": 12,
-    "away_prev": "2026-12-07 Süper Lig",
-    "away_days_rest": 11
+    "home_prev": "2026-12-11 UEFA Europa Conference League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-11 UEFA Europa Conference League",
+    "away_days_rest": 7
   },
   "자국 리그 기록 (대륙 대회 참고)": {
     "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
@@ -99,10 +99,9 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)",

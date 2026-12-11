@@ -12,16 +12,16 @@
   "away_en": "Racing Santander",
   "odds": {
     "line": 3.5,
-    "home": 1.39,
-    "best_home": 1.46,
-    "draw": 5.41,
+    "home": 1.38,
+    "best_home": 1.44,
+    "draw": 5.44,
     "best_draw": 5.75,
-    "away": 6.5,
+    "away": 6.49,
     "best_away": 7.4,
     "over": 1.7,
     "best_over": 1.81,
     "under": 2.1,
-    "best_under": 2.22,
+    "best_under": 2.2,
     "totals": {
       "3.5": {
         "over": 1.7,
@@ -32,7 +32,7 @@
         "under": 3.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 8곳 북메이커)",
     "event_id": "52a005e23716872fc40b6471bdfcc80f",
     "sport": "soccer_spain_la_liga"
   },
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:04 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

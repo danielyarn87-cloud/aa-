@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.653,
-    "away_goals": 1.181
+    "home_goals": 1.567,
+    "away_goals": 1.267
   },
   "stats": {
     "basis": "venue",
@@ -25,23 +25,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.745,
-      "xg_against": 1.318,
+      "xg_for": 1.713,
+      "xg_against": 1.35,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.4,
       "played": 5,
       "record": "2승 3무 0패",
-      "form": "WWWWL"
+      "form": "WWWLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.74,
-      "xg_against": 0.826,
+      "xg_for": 0.783,
+      "xg_against": 0.783,
       "raw_goals_for": 0.3,
       "raw_goals_against": 0.0,
       "played": 3,
       "record": "1승 2무 0패",
-      "form": "WWDWW"
+      "form": "WDWWD"
     }
   },
   "lineup": {
@@ -62,11 +62,11 @@
     "league": 848,
     "season": 2026
   },
-  "table": "파나티나이코스 5위 9점 (3승0무1패, 득실 +5) / 브라이턴 2위 10점 (3승1무0패, 득실 +9)",
+  "table": "파나티나이코스 11위 9점 (3승0무2패, 득실 +4) / 브라이턴 5위 11점 (3승2무0패, 득실 +9)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-07 Super League 1",
-    "home_days_rest": 11,
+    "home_prev": "2026-12-11 UEFA Europa Conference League",
+    "home_days_rest": 7,
     "away_prev": "2026-12-11 UEFA Europa Conference League",
     "away_days_rest": 7
   },
@@ -96,10 +96,9 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
-    "The Odds API (배당)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"

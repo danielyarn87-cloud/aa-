@@ -12,14 +12,14 @@
   "away_en": "Tottenham",
   "odds": {
     "line": 2.5,
-    "home": 4.57,
+    "home": 4.56,
     "best_home": 4.9,
-    "draw": 3.75,
+    "draw": 3.74,
     "best_draw": 3.95,
-    "away": 1.74,
-    "best_away": 1.85,
+    "away": 1.75,
+    "best_away": 1.84,
     "over": 1.87,
-    "best_over": 2.02,
+    "best_over": 2.0,
     "under": 1.93,
     "best_under": 2.01,
     "totals": {
@@ -28,7 +28,7 @@
         "under": 1.93
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 14곳 북메이커)",
     "event_id": "3687b7421ae896a7d4f204ac3a424207",
     "sport": "soccer_epl"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:04 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

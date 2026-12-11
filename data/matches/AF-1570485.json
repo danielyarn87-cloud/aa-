@@ -12,8 +12,8 @@
   "away_en": "Athletic Club",
   "odds": {
     "line": 2.5,
-    "home": 3.3,
-    "best_home": 3.55,
+    "home": 3.31,
+    "best_home": 3.5,
     "draw": 3.4,
     "best_draw": 3.65,
     "away": 2.16,
@@ -28,7 +28,7 @@
         "under": 1.86
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "fa2083aa036ed501e5e8290041f38046",
     "sport": "soccer_spain_la_liga"
   },
@@ -80,7 +80,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Estadio Municipal de Riazor",
+  "venue": "Estadio de Riazor",
   "source_ids": {
     "api_football_fixture": 1570485,
     "home_team": 544,
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:04 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

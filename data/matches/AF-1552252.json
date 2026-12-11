@@ -13,7 +13,7 @@
   "odds": {
     "line": 3.5,
     "home": 1.31,
-    "best_home": 1.36,
+    "best_home": 1.35,
     "draw": 5.63,
     "best_draw": 6.25,
     "away": 6.94,
@@ -30,10 +30,6 @@
       "3.5": {
         "over": 1.66,
         "under": 2.1
-      },
-      "4.5": {
-        "over": 2.45,
-        "under": 1.51
       }
     },
     "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 7곳 북메이커)",
@@ -71,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "S. Berghuis (Inactive)",
+      "D. Blind (Inactive)",
+      "Caio Henrique (Thigh Injury)",
+      "K. Dolberg (Knee Injury - ACL)",
+      "Marcos Leonardo (Inactive)",
+      "J. Mokio (Broken Leg)",
+      "M. ter Stegen (Injury)",
+      "O. Wijndal (Inactive)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "J. Amofa (Knee Injury - ACL)",
+      "S. Vink (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Johan Cruijff Arena",
@@ -97,8 +105,8 @@
     "2016-12-15 캄뷔르 2-1 아약스"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Eredivisie",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-11 UEFA Europa Conference League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-06 Eredivisie",
     "away_days_rest": 7
   },
@@ -106,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

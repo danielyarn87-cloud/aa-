@@ -13,22 +13,22 @@
   "odds": {
     "line": 2.5,
     "home": 2.36,
-    "best_home": 2.56,
+    "best_home": 2.54,
     "draw": 3.33,
     "best_draw": 3.52,
-    "away": 2.78,
-    "best_away": 2.95,
-    "over": 1.84,
+    "away": 2.79,
+    "best_away": 3.0,
+    "over": 1.85,
     "best_over": 1.92,
     "under": 1.88,
     "best_under": 1.96,
     "totals": {
       "2.5": {
-        "over": 1.84,
+        "over": 1.85,
         "under": 1.88
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
     "event_id": "a60226165031fbc1245d74aab1891436",
     "sport": "soccer_australia_aleague"
   },
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:06 KST",
+  "collected_at": "2026-12-11 14:05 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 시드니 FC 원정 2경기"
   ],

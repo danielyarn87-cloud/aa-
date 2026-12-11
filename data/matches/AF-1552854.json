@@ -14,21 +14,21 @@
     "line": 2.5,
     "home": 2.15,
     "best_home": 2.32,
-    "draw": 3.54,
+    "draw": 3.55,
     "best_draw": 3.8,
     "away": 3.17,
     "best_away": 3.45,
-    "over": 1.68,
+    "over": 1.67,
     "best_over": 1.76,
     "under": 2.15,
     "best_under": 2.23,
     "totals": {
       "2.5": {
-        "over": 1.68,
+        "over": 1.67,
         "under": 2.15
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
     "event_id": "db66ca98c55cc867b1bec7b9522dd070",
     "sport": "soccer_france_ligue_one"
   },
@@ -63,16 +63,30 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Bidstrup (Foot Injury)",
+      "L. Diarra (Injury)",
+      "J. Duranville (Inactive)",
+      "A. Gomes Rodriguez (Muscle Injury)",
+      "C. Mata (Muscle Injury)",
+      "T. Morton (Groin Injury)",
+      "L. Openda (Leg Injury)",
+      "M. Ouedraogo (Knee Injury - ACL)",
+      "P. Sulc (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "D. Cornelius (Hip Injury)",
+      "Emerson (Knee Injury)",
+      "P. Hojbjerg (Rest)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Parc Olympique Lyonnais",
+  "venue": "Groupama Stadium",
   "source_ids": {
     "api_football_fixture": 1552854,
     "home_team": 80,
@@ -98,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 06:05 KST",
+  "collected_at": "2026-12-11 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
