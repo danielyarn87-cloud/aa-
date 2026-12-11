@@ -1446,3 +1446,9 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .fr-flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 8px;line-height:1.6}
 .fr-flow span.num{background:#fff;border:1px solid #e5e7eb;border-radius:6px;padding:0 6px;font-weight:700}
 .fr-tbl .rkmv{margin-left:3px}
+
+/* 12/11 적중 배팅표 분석가 구분 없이 최신순 */
+.won-who{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:18px 0 6px;font-size:15px}
+.won-who .dot{width:10px;height:10px;border-radius:50%;background:var(--mc);display:inline-block}
+.won-who .pf{color:#C62828}
+.won-title{font-size:20px;margin:22px 0 8px}

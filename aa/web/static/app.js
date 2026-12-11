@@ -1965,7 +1965,12 @@ async function renderBets() {
         <button class="chip" data-bres="all" aria-pressed="${resF === 'all'}">전체 <span class="num">${nDone}</span></button>
         <button class="chip" data-bres="won" aria-pressed="${resF === 'won'}">적중 <span class="num">${nWon}</span></button>
         <button class="chip" data-bres="lost" aria-pressed="${resF === 'lost'}">미적중 <span class="num">${nLost}</span></button></div>` : ''}
-    ${shown.map(a => {
+    ${betView === 'done' && resF === 'won' && pick === 'all' ? (() => {
+      /* 12/11 적중만 볼 때는 분석가 구분 없이 결과 나온 순서(최신 먼저)로 한 줄에 */
+      const wonAll = b.slips.filter(s => s.status === 'won').sort((x, y) => String(y.settled_at || y.placed_at).localeCompare(String(x.settled_at || x.placed_at)));
+      return `<h2 class="won-title">적중 최신순</h2><p class="small mute" style="margin:-6px 0 4px">${wonAll.length}장 · 분석가 구분 없이 결과 나온 순서</p>`
+        + (wonAll.length ? wonAll.map(s => `<div class="won-who"><span class="small mute num">${esc(String(s.settled_at || '').slice(5, 16).replace('-', '.'))} 적중 · ${esc(s.size)}경기 ·</span> <b class="pf num">+${W(s.payout - s.stake)}</b></div>${slip(s, true)}`).join('') : '<p class="empty">아직 적중한 배팅표가 없습니다.</p>');
+    })() : shown.map(a => {
       const mine = mineAll(a.member_id).filter(inView).sort(newest);
       const empty = betView === 'open' ? '진행 중인 배팅이 없습니다. 분석이 끝난 경기가 생기면 자동으로 겁니다.' : '해당하는 배팅 결과가 없습니다.';
       return `<h2 class="who-title" style="--mc:${esc(col(a.member_id))}"><span class="dot"></span>${esc(a.name)}${suitChip(a.wins)}${skullChip(a.busts)}의 ${betView === 'open' ? '배팅' : '배팅 결과'} <span class="small mute">${mine.length}장 · 배팅 적중 ${rate(a.won, a.settled)}</span></h2>${mine.length ? mine.map(s => slip(s, betView === 'done')).join('') : `<p class="empty">${empty}</p>`}`;
