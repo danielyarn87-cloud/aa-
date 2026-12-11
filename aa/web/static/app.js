@@ -1770,15 +1770,18 @@ async function renderPicks() {
   const prankOf = m => pr(m) ? pmem.findIndex(x => pkey(x) === pkey(m)) + 1 : 0;
   const pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
   const LAB = {home: '홈 승', draw: '무', away: '원정 승'};
-  const oc = (m, k) => m.pick[k] ? `<div class="ap-oc"><span>${LAB[k]} 픽</span><b class="num">${pc(m.pick_hit[k], m.pick[k])}</b><small class="num">${m.pick_hit[k]}/${m.pick[k]}</small></div>`
-    : `<div class="ap-oc mute"><span>${LAB[k]} 픽</span><b>-</b><small>고른 적 없음</small></div>`;
+  /* 12/12 숫자 정리: 전날 대비는 바뀐 때만, 경기 수 줄에 작게. 픽 칸은 '홈 승/무/원정 승' + 적중률 + 맞힘/고름 */
+  const apD = (now, was) => { const d = Math.round((now - was) * 1000) / 10; return d ? ` <span class="ap-d ${d > 0 ? 'up' : 'dn'}">${d > 0 ? '▲' : '▼'}${Math.abs(d).toFixed(1)}</span>` : ''; };
+  const oc = (m, k) => m.pick[k] ? `<div class="ap-oc"><span>${LAB[k]}</span><b class="num">${pc(m.pick_hit[k], m.pick[k])}</b><small class="num">${m.pick_hit[k]}/${m.pick[k]}</small></div>`
+    : `<div class="ap-oc mute"><span>${LAB[k]}</span><b>—</b><small>안 고름</small></div>`;
   const cards = mem.map((m, i) => { const [ty, ds] = PERSONA[m.id] || ['', '']; return `<article class="ap-card" style="--c:${esc(col(m, i))}">
     <div class="ap-h"><span class="avatar">${esc(m.name.slice(0, 1))}</span><div><h3>${esc(m.name)}</h3><span class="ap-ty">${esc(ty)}</span></div>${m.n ? `<span class="ap-rk num">${tied(m) ? '공동 ' : ''}${rankOf(m)}위${rankMove(rankOf(m), prankOf(m))}</span>` : ''}</div>
     <p class="ap-ds">${esc(ds)}</p>
-    <div class="ap-big"><div><span>승무패 적중률</span><b class="num nw">${pc(m.hit, m.n)}${pr(m) && m.n ? dBadge(m.hit / m.n, pr(m).hit / pr(m).n) : ''}</b><small class="num">${m.hit} / ${m.n}경기</small></div>
-      <div><span>언더·오버 적중률</span><b class="num nw">${pc(m.ou, m.n)}${pr(m) && m.n ? dBadge(m.ou / m.n, pr(m).ou / pr(m).n) : ''}</b><small class="num">${m.ou} / ${m.n}경기</small></div></div>
+    <div class="ap-big"><div><span>승무패</span><b class="num nw">${pc(m.hit, m.n)}</b><small class="num">${m.hit}/${m.n}${pr(m) && m.n ? apD(m.hit / m.n, pr(m).hit / pr(m).n) : ''}</small></div>
+      <div><span>언더·오버</span><b class="num nw">${pc(m.ou, m.n)}</b><small class="num">${m.ou}/${m.n}${pr(m) && m.n ? apD(m.ou / m.n, pr(m).ou / pr(m).n) : ''}</small></div></div>
+    <div class="ap-sub">고른 결과별 적중률</div>
     <div class="ap-ocs">${oc(m, 'home')}${oc(m, 'draw')}${oc(m, 'away')}</div>
-    <div class="ap-fav"><span>강팀(시장 1순위) 고른 비율</span><div class="ap-fb"><i style="width:${pc(m.fav, m.fav_n)}"></i></div><b class="num">${pc(m.fav, m.fav_n)}</b></div></article>`; }).join('');
+    <div class="ap-fav"><span>강팀(시장 1순위)을 고른 비율</span><div class="ap-fb"><i style="width:${pc(m.fav, m.fav_n)}"></i></div><b class="num">${pc(m.fav, m.fav_n)}</b></div></article>`; }).join('');
   const now = Date.now();
   const up = d.upcoming.filter(u => !(Date.parse(u.kickoff_iso) <= now)).slice(0, 12);
   /* 처음 선택 → 최종 선택 (토론 전 → 토론 뒤). 바뀐 쪽은 '바뀜' 표시 */
