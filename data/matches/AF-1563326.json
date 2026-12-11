@@ -12,23 +12,23 @@
   "away_en": "Swansea",
   "odds": {
     "line": 2.5,
-    "home": 3.13,
+    "home": 3.15,
     "best_home": 3.4,
-    "draw": 3.35,
-    "best_draw": 3.55,
+    "draw": 3.37,
+    "best_draw": 3.6,
     "away": 2.17,
-    "best_away": 2.34,
-    "over": 1.86,
-    "best_over": 1.94,
-    "under": 1.87,
-    "best_under": 1.94,
+    "best_away": 2.3,
+    "over": 1.87,
+    "best_over": 1.96,
+    "under": 1.88,
+    "best_under": 2.02,
     "totals": {
       "2.5": {
-        "over": 1.86,
-        "under": 1.87
+        "over": 1.87,
+        "under": 1.88
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 15곳 북메이커)",
     "event_id": "d9f62b82a8fc709d3ee2614151fd480e",
     "sport": "soccer_efl_champ"
   },
@@ -104,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:04 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

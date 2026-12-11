@@ -1,0 +1,112 @@
+{
+  "id": "AF-1570501",
+  "sport": "soccer",
+  "league": "라리가 Regular Season - 17",
+  "league_id": 140,
+  "league_name": "라리가",
+  "kickoff": "2026-12-19 22:00 KST",
+  "kickoff_iso": "2026-12-19T22:00:00+09:00",
+  "home": "세비야",
+  "away": "라싱 산탄데르",
+  "home_en": "Sevilla",
+  "away_en": "Racing Santander",
+  "odds": {
+    "line": 3.5,
+    "home": 1.49,
+    "best_home": 1.59,
+    "draw": 4.54,
+    "best_draw": 5.1,
+    "away": 5.49,
+    "best_away": 6.2,
+    "over": 2.25,
+    "best_over": 2.38,
+    "under": 1.61,
+    "best_under": 1.68,
+    "totals": {
+      "3.5": {
+        "over": 2.25,
+        "under": 1.61
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.59
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
+    "event_id": "4e063d889e9d5d8bc623315204500961",
+    "sport": "soccer_spain_la_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.618,
+    "away_goals": 1.434
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.714,
+      "xg_against": 1.209,
+      "raw_goals_for": 1.75,
+      "raw_goals_against": 1.125,
+      "played": 8,
+      "record": "4승 2무 2패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.33,
+      "xg_against": 2.485,
+      "raw_goals_for": 1.286,
+      "raw_goals_against": 2.857,
+      "played": 7,
+      "record": "2승 0무 5패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1570501,
+    "home_team": 536,
+    "away_team": 4665,
+    "league": 140,
+    "season": 2026
+  },
+  "table": "세비야 5위 25점 (7승4무4패, 득실 +5) / 라싱 산탄데르 10위 20점 (6승2무7패, 득실 -11)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-12 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.49,
+    "draw": 4.54,
+    "away": 5.49,
+    "over": 2.25,
+    "under": 1.61,
+    "totals": {
+      "3.5": {
+        "over": 2.25,
+        "under": 1.61
+      },
+      "2.5": {
+        "over": 1.5,
+        "under": 2.59
+      }
+    },
+    "event_id": "4e063d889e9d5d8bc623315204500961",
+    "sport": "soccer_spain_la_liga",
+    "at": "2026-12-12 06:04 KST"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "AF-1550241",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 16",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2026-12-19 02:30 KST",
+  "kickoff_iso": "2026-12-19T02:30:00+09:00",
+  "home": "프로시노네",
+  "away": "라치오",
+  "home_en": "Frosinone",
+  "away_en": "Lazio",
+  "odds": {
+    "line": 3.5,
+    "home": 2.71,
+    "best_home": 2.94,
+    "draw": 3.78,
+    "best_draw": 4.1,
+    "away": 2.29,
+    "best_away": 2.44,
+    "over": 1.9,
+    "best_over": 1.97,
+    "under": 1.87,
+    "best_under": 1.97,
+    "totals": {
+      "3.5": {
+        "over": 1.9,
+        "under": 1.87
+      },
+      "2.5": {
+        "over": 1.37,
+        "under": 3.08
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
+    "event_id": "a59c135ff20f24b122d68dc19653f8b5",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.7,
+    "away_goals": 1.393
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.573,
+      "xg_against": 1.325,
+      "raw_goals_for": 2.9,
+      "raw_goals_against": 1.3,
+      "played": 8,
+      "record": "6승 1무 1패",
+      "form": "WLLWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.098,
+      "xg_against": 1.0,
+      "raw_goals_for": 2.4,
+      "raw_goals_against": 0.7,
+      "played": 7,
+      "record": "6승 1무 0패",
+      "form": "WDWWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadio Benito Stirpe",
+  "source_ids": {
+    "api_football_fixture": 1550241,
+    "home_team": 512,
+    "away_team": 487,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "프로시노네 6위 24점 (7승3무4패, 득실 +8) / 라치오 1위 36점 (11승3무0패, 득실 +20)",
+  "head_to_head": [
+    "2026-08-09 프로시노네 1-2 라치오",
+    "2024-08-03 프로시노네 0-2 라치오",
+    "2024-03-16 프로시노네 2-3 라치오",
+    "2023-12-29 라치오 3-1 프로시노네",
+    "2019-02-04 프로시노네 0-1 라치오"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-12 Serie A",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-06 Serie A",
+    "away_days_rest": 12
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-12 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.71,
+    "draw": 3.78,
+    "away": 2.29,
+    "over": 1.9,
+    "under": 1.87,
+    "totals": {
+      "3.5": {
+        "over": 1.9,
+        "under": 1.87
+      },
+      "2.5": {
+        "over": 1.37,
+        "under": 3.08
+      }
+    },
+    "event_id": "a59c135ff20f24b122d68dc19653f8b5",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-12 06:04 KST"
+  }
+}

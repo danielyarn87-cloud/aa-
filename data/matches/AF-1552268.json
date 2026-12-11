@@ -1,0 +1,128 @@
+{
+  "id": "AF-1552268",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 17",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-19 04:00 KST",
+  "kickoff_iso": "2026-12-19T04:00:00+09:00",
+  "home": "텔스타르",
+  "away": "빌럼 2세",
+  "home_en": "Telstar",
+  "away_en": "Willem II",
+  "odds": {
+    "line": 2.5,
+    "home": 1.68,
+    "best_home": 1.78,
+    "draw": 3.85,
+    "best_draw": 4.25,
+    "away": 4.19,
+    "best_away": 4.75,
+    "over": 1.51,
+    "best_over": 1.56,
+    "under": 2.38,
+    "best_under": 2.51,
+    "totals": {
+      "2.5": {
+        "over": 1.51,
+        "under": 2.38
+      },
+      "3.5": {
+        "over": 2.25,
+        "under": 1.64
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 6곳 북메이커)",
+    "event_id": "986482be02b11ae3818dd624e2463771",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.784,
+    "away_goals": 1.97
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.796,
+      "xg_against": 2.428,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 2.6,
+      "played": 8,
+      "record": "1승 3무 4패",
+      "form": "WDLLD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.265,
+      "xg_against": 2.887,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 3.3,
+      "played": 8,
+      "record": "0승 2무 6패",
+      "form": "LDLDW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "BUKO Stadion",
+  "source_ids": {
+    "api_football_fixture": 1552268,
+    "home_team": 427,
+    "away_team": 195,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "텔스타르 16위 11점 (2승5무8패, 득실 -10) / 빌럼 2세 18위 7점 (1승4무10패, 득실 -29)",
+  "head_to_head": [
+    "2025-06-01 빌럼 2세 1-3 텔스타르",
+    "2025-05-29 텔스타르 2-2 빌럼 2세",
+    "2024-05-10 빌럼 2세 3-2 텔스타르",
+    "2023-11-24 텔스타르 1-5 빌럼 2세",
+    "2023-05-05 텔스타르 0-0 빌럼 2세"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-05 Eredivisie",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-06 Eredivisie",
+    "away_days_rest": 13
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-12 06:05 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.68,
+    "draw": 3.85,
+    "away": 4.19,
+    "over": 1.51,
+    "under": 2.38,
+    "totals": {
+      "2.5": {
+        "over": 1.51,
+        "under": 2.38
+      },
+      "3.5": {
+        "over": 2.25,
+        "under": 1.64
+      }
+    },
+    "event_id": "986482be02b11ae3818dd624e2463771",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-12-12 06:05 KST"
+  }
+}

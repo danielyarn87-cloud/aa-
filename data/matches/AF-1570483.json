@@ -13,10 +13,10 @@
   "odds": {
     "line": 2.5,
     "home": 1.31,
-    "best_home": 1.36,
-    "draw": 5.37,
-    "best_draw": 5.72,
-    "away": 9.32,
+    "best_home": 1.35,
+    "draw": 5.41,
+    "best_draw": 5.8,
+    "away": 9.35,
     "best_away": 10.6,
     "over": 1.63,
     "best_over": 1.77,
@@ -26,9 +26,13 @@
       "2.5": {
         "over": 1.63,
         "under": 2.22
+      },
+      "3.5": {
+        "over": 2.76,
+        "under": 1.46
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 9곳 북메이커)",
     "event_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
     "sport": "soccer_spain_la_liga"
   },
@@ -64,20 +68,21 @@
   },
   "lineup": {
     "home_absent": [
+      "A. Baena (Groin Injury)",
       "A. Lookman (Knee Injury)",
       "C. Romero (Personal Reasons)",
       "A. Sorloth (Calf Injury)"
     ],
-    "home_doubtful": [
-      "A. Baena (Groin Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "S. Canos (Knee Injury - ACL)",
       "A. Dieng (Hamstring Injury)",
       "D. Lopez (Knee Injury)",
       "J. Vazquez (Muscle Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "K. van Oevelen (Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -109,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:04 KST",
+  "collected_at": "2026-12-12 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

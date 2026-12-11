@@ -12,23 +12,23 @@
   "away_en": "Brentford",
   "odds": {
     "line": 2.5,
-    "home": 3.05,
-    "best_home": 3.3,
+    "home": 3.13,
+    "best_home": 3.35,
     "draw": 3.47,
     "best_draw": 3.65,
-    "away": 2.27,
-    "best_away": 2.38,
-    "over": 1.73,
-    "best_over": 1.85,
-    "under": 2.09,
-    "best_under": 2.16,
+    "away": 2.23,
+    "best_away": 2.33,
+    "over": 1.78,
+    "best_over": 1.89,
+    "under": 2.04,
+    "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.73,
-        "under": 2.09
+        "over": 1.78,
+        "under": 2.04
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 16곳 북메이커)",
     "event_id": "801891db3ea7475f18fd0a6454759397",
     "sport": "soccer_epl"
   },
@@ -64,28 +64,24 @@
   },
   "lineup": {
     "home_absent": [
-      "J. Andersen (Knee Injury)",
       "C. Bassey (Yellow Cards)",
       "O. Bobb (Groin Injury)",
       "J. King (Ankle Injury)",
+      "H. Larsson (Muscle Injury)",
       "B. Lecomte (Achilles Tendon Injury)",
+      "R. Sessegnon (Hamstring Injury)",
       "E. Smith Rowe (Injury)"
     ],
-    "home_doubtful": [
-      "H. Larsson (Muscle Injury)",
-      "R. Sessegnon (Hamstring Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "N. Collins (Knee Injury)",
-      "K. Furo (Surgery)",
       "R. Henry (Hip Injury)",
       "A. Hickey (Hamstring Injury)",
       "A. Milambo (Injury)",
+      "J. Schuster (Knock)",
       "C. Wilson (Foot Injury)"
     ],
-    "away_doubtful": [
-      "J. Schuster (Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -117,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:04 KST",
+  "collected_at": "2026-12-12 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

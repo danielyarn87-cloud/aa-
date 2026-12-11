@@ -12,27 +12,27 @@
   "away_en": "Tokushima Vortis",
   "odds": {
     "line": 2.5,
-    "home": 1.89,
+    "home": 1.85,
     "best_home": 1.95,
-    "draw": 3.34,
-    "best_draw": 3.54,
-    "away": 3.66,
-    "best_away": 3.8,
-    "over": 1.98,
-    "best_over": 2.03,
-    "under": 1.77,
+    "draw": 3.4,
+    "best_draw": 3.66,
+    "away": 3.83,
+    "best_away": 4.04,
+    "over": 1.97,
+    "best_over": 2.02,
+    "under": 1.78,
     "best_under": 1.82,
     "totals": {
       "2.5": {
-        "over": 1.98,
-        "under": 1.77
+        "over": 1.97,
+        "under": 1.78
       },
       "3.5": {
         "over": 3.41,
         "under": 1.27
       },
       "4.5": {
-        "over": 6.55,
+        "over": 6.54,
         "under": 1.08
       }
     },
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-11 14:05 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

@@ -12,27 +12,27 @@
   "away_en": "Bayer Leverkusen",
   "odds": {
     "line": 3.5,
-    "home": 3.67,
-    "best_home": 4.0,
-    "draw": 4.11,
+    "home": 3.69,
+    "best_home": 3.95,
+    "draw": 4.13,
     "best_draw": 4.41,
     "away": 1.83,
-    "best_away": 1.89,
-    "over": 1.94,
-    "best_over": 2.0,
-    "under": 1.85,
+    "best_away": 1.93,
+    "over": 1.93,
+    "best_over": 2.02,
+    "under": 1.86,
     "best_under": 1.96,
     "totals": {
       "3.5": {
-        "over": 1.94,
-        "under": 1.85
+        "over": 1.93,
+        "under": 1.86
       },
       "2.5": {
-        "over": 1.37,
-        "under": 3.12
+        "over": 1.38,
+        "under": 3.04
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
     "event_id": "142ab5c4e101ef1b5f5213d6d686ef2e",
     "sport": "soccer_germany_bundesliga"
   },
@@ -69,23 +69,24 @@
   "lineup": {
     "home_absent": [
       "F. Agu (Calf Injury)",
+      "S. Alvero (Calf Injury)",
+      "O. Deman (Foot Injury)",
       "S. Musah (Muscle Injury)",
       "M. N'Diaye (Groin Injury)",
       "J. Stage (Muscle Injury)",
       "K. Topp (Knee Injury - ACL)",
       "M. Weiser (Muscle Injury)"
     ],
-    "home_doubtful": [
-      "Arthur (Muscle Injury)",
-      "N. Stark (Illness)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "R. Andrich (Calf Injury)",
       "K. Eichhorn (Illness)",
       "F. Medina (Red Card)",
       "M. Terrier (Muscle Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "P. Schick (Hamstring Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -117,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:04 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

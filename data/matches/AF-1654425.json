@@ -12,23 +12,23 @@
   "away_en": "Seoul E-Land FC",
   "odds": {
     "line": 2.5,
-    "home": 1.89,
-    "best_home": 2.0,
-    "draw": 3.34,
-    "best_draw": 3.57,
-    "away": 3.52,
-    "best_away": 3.74,
+    "home": 1.86,
+    "best_home": 1.95,
+    "draw": 3.35,
+    "best_draw": 3.72,
+    "away": 3.65,
+    "best_away": 4.09,
     "over": 1.84,
-    "best_over": 1.93,
-    "under": 1.84,
-    "best_under": 1.91,
+    "best_over": 1.92,
+    "under": 1.86,
+    "best_under": 1.95,
     "totals": {
       "2.5": {
         "over": 1.84,
-        "under": 1.84
+        "under": 1.86
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 9곳 북메이커)",
     "event_id": "2661b4e79227db0b8dc757ab7f156ec9",
     "sport": "soccer_korea_kleague1"
   },
@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Gwangju Football Stadium",
+  "venue": "Gwangju World Cup Stadium",
   "source_ids": {
     "api_football_fixture": 1654425,
     "home_team": 2759,
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:04 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 서울 이랜드 원정 0경기",

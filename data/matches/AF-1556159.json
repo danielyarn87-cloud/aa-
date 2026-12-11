@@ -12,7 +12,25 @@
   "away_en": "Machida Zelvia",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.18,
+    "best_home": 2.2,
+    "draw": 3.21,
+    "best_draw": 3.25,
+    "away": 3.06,
+    "best_away": 3.1,
+    "over": 1.91,
+    "best_over": 1.93,
+    "under": 1.74,
+    "best_under": 1.76,
+    "totals": {
+      "2.5": {
+        "over": 1.91,
+        "under": 1.74
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 4곳, 언더/오버 4곳 북메이커)",
+    "event_id": "5cf5b8bf9b3afa4fc78c205a510a5181",
+    "sport": "soccer_japan_j_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -80,9 +98,25 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:05 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
-  ]
+  ],
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.18,
+    "draw": 3.21,
+    "away": 3.06,
+    "over": 1.91,
+    "under": 1.74,
+    "totals": {
+      "2.5": {
+        "over": 1.91,
+        "under": 1.74
+      }
+    },
+    "event_id": "5cf5b8bf9b3afa4fc78c205a510a5181",
+    "sport": "soccer_japan_j_league",
+    "at": "2026-12-12 06:05 KST"
+  }
 }

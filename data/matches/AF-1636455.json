@@ -11,8 +11,30 @@
   "home_en": "Monaco",
   "away_en": "Lincoln Red Imps FC",
   "odds": {
-    "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "line": 3.5,
+    "home": 1.02,
+    "best_home": 1.04,
+    "draw": 15.54,
+    "best_draw": 28.0,
+    "away": 50.0,
+    "best_away": 85.0,
+    "over": 1.67,
+    "best_over": 1.72,
+    "under": 2.15,
+    "best_under": 2.2,
+    "totals": {
+      "3.5": {
+        "over": 1.67,
+        "under": 2.15
+      },
+      "2.5": {
+        "over": 1.25,
+        "under": 3.74
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 4곳 북메이커)",
+    "event_id": "ed54680a77b530cac7b71cd152fb638d",
+    "sport": "soccer_uefa_europa_conference_league"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -96,11 +118,32 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:04 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"
-  ]
+  ],
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.02,
+    "draw": 15.54,
+    "away": 50.0,
+    "over": 1.67,
+    "under": 2.15,
+    "totals": {
+      "3.5": {
+        "over": 1.67,
+        "under": 2.15
+      },
+      "2.5": {
+        "over": 1.25,
+        "under": 3.74
+      }
+    },
+    "event_id": "ed54680a77b530cac7b71cd152fb638d",
+    "sport": "soccer_uefa_europa_conference_league",
+    "at": "2026-12-12 06:05 KST"
+  }
 }

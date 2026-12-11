@@ -12,27 +12,27 @@
   "away_en": "Tochigi City",
   "odds": {
     "line": 2.5,
-    "home": 2.33,
-    "best_home": 2.4,
+    "home": 2.34,
+    "best_home": 2.42,
     "draw": 3.43,
-    "best_draw": 3.63,
-    "away": 2.62,
-    "best_away": 2.72,
-    "over": 1.69,
+    "best_draw": 3.68,
+    "away": 2.63,
+    "best_away": 2.75,
+    "over": 1.68,
     "best_over": 1.73,
     "under": 2.08,
     "best_under": 2.12,
     "totals": {
       "2.5": {
-        "over": 1.69,
+        "over": 1.68,
         "under": 2.08
       },
       "3.5": {
-        "over": 2.69,
+        "over": 2.7,
         "under": 1.41
       },
       "4.5": {
-        "over": 4.98,
+        "over": 4.99,
         "under": 1.15
       }
     },
@@ -101,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-11 14:05 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

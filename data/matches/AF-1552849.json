@@ -12,23 +12,23 @@
   "away_en": "Le Mans",
   "odds": {
     "line": 2.5,
-    "home": 2.73,
-    "best_home": 2.88,
-    "draw": 3.4,
-    "best_draw": 3.65,
-    "away": 2.49,
-    "best_away": 2.63,
-    "over": 1.76,
-    "best_over": 1.86,
-    "under": 2.02,
-    "best_under": 2.12,
+    "home": 2.76,
+    "best_home": 2.94,
+    "draw": 3.3,
+    "best_draw": 3.46,
+    "away": 2.53,
+    "best_away": 2.68,
+    "over": 1.9,
+    "best_over": 2.0,
+    "under": 1.89,
+    "best_under": 2.0,
     "totals": {
       "2.5": {
-        "over": 1.76,
-        "under": 2.02
+        "over": 1.9,
+        "under": 1.89
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 14곳 북메이커)",
     "event_id": "3a0779ac46ba3e73bb7dda80861e555d",
     "sport": "soccer_france_ligue_one"
   },
@@ -77,9 +77,7 @@
       "A. Bourabaa (Ankle Injury)",
       "D. Sidibe (Foot Injury)"
     ],
-    "away_doubtful": [
-      "L. Buades (Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -111,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-11 14:04 KST",
+  "collected_at": "2026-12-12 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

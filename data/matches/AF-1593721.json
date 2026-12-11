@@ -1,0 +1,69 @@
+{
+  "id": "AF-1593721",
+  "sport": "soccer",
+  "league": "A리그 Regular Season - 9",
+  "league_id": 188,
+  "league_name": "A리그",
+  "kickoff": "2026-12-19 13:00 KST",
+  "kickoff_iso": "2026-12-19T13:00:00+09:00",
+  "home": "웰링턴 피닉스",
+  "away": "오클랜드 FC",
+  "home_en": "Wellington Phoenix",
+  "away_en": "Auckland",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.697,
+    "away_goals": 1.061
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.727,
+      "xg_against": 1.026,
+      "raw_goals_for": 1.75,
+      "raw_goals_against": 1.0,
+      "played": 4,
+      "record": "3승 0무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.53,
+      "xg_against": 2.182,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 2.667,
+      "played": 3,
+      "record": "1승 1무 1패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Sky Stadium",
+  "source_ids": {
+    "api_football_fixture": 1593721,
+    "home_team": 942,
+    "away_team": 24608,
+    "league": 188,
+    "season": 2026
+  },
+  "table": "웰링턴 피닉스 1위 13점 (4승1무1패, 득실 +6) / 오클랜드 FC 5위 9점 (2승3무1패, 득실 +0)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-12 06:05 KST"
+}
