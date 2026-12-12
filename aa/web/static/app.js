@@ -2795,6 +2795,32 @@ function bbShortsHtml(f) {
 /* 12/12 야구 1단계 무료 시범: 겨울 리그 실제 경기 (/api/bb/winter, 운영자만). 분석 없음 · 비용 0원.
    지금 만든 야구 양식(경기 줄·점수·리그 칩) 그대로, 줄을 누르면 이닝별 점수표. 선발·배당·B/S/O 는 무료 자료에 없음 */
 const BBW_LG = {LMP: ['멕시코', '#0f766e'], LVBP: ['베네수엘라', '#7c2d12'], LIDOM: ['도미니카', '#1d4ed8'], LPB: ['콜롬비아', '#a16207'], LBPRC: ['푸에르토리코', '#be123c'], ABL: ['호주', '#065f46']};
+
+/* 12/12 이긴 팀 줄 전체 형광펜: 이름부터 점수까지 한 줄로 (줄 안에서 이긴 팀 이름 높이를 재서 띠를 그림) */
+function bbWinBands(root) {
+  if (!window._bbBandRs) { window._bbBandRs = 1; let tm; addEventListener('resize', () => { clearTimeout(tm); tm = setTimeout(() => bbWinBands(document.getElementById('view') || document), 150); }); }
+  (root || document).querySelectorAll('.bb-row').forEach(r => {
+    r.querySelectorAll('.bb-band').forEach(x => x.remove());
+    const w = r.querySelector('.bb-win'); if (!w) return;
+    const rb = r.getBoundingClientRect(), wb = w.getBoundingClientRect();
+    const sc = r.querySelector('.bb-sc b.lead') || r.querySelector('.bb-sc b'), sb = sc ? sc.getBoundingClientRect() : null;
+    const band = document.createElement('i'); band.className = 'bb-band';
+    /* 12/12 B안: 축구 골 넣을 때처럼 노란 배경, 줄을 위(원정)·아래(홈) 절반으로 나눠 이긴 팀 절반만 곧게 */
+    const tms = r.querySelectorAll('.bb-tm'), A = tms[0].getBoundingClientRect(), H = tms[1].getBoundingClientRect();
+    const mid = (A.bottom + H.top) / 2 - rb.top;   /* 원정 줄과 홈 줄 사이 */
+    const isAway = w.closest('.bb-tm') === tms[0];
+    /* 12/12 C안: 위·아래 같은 크기 — 이긴 팀 줄을 가운데 두고 같은 높이(두 줄 간격)의 곧은 띠, 줄 끝에서 끝까지 */
+    const wl = isAway ? A : H, bs = r.querySelectorAll('.bb-sc b'), sbx = bs.length === 2 ? bs[isAway ? 0 : 1].getBoundingClientRect() : null;
+    const same = sbx && Math.abs((sbx.top + sbx.bottom) / 2 - (wl.top + wl.bottom) / 2) < 14;   /* 점수가 이름과 같은 줄(PC)이면 점수까지 감싸기 */
+    const t = wl.top - rb.top - 4, b = wl.bottom - rb.top + 4;   /* 점수는 이름 줄과 같은 높이로 맞춰 둠 → 띠는 이긴 팀 줄 높이 그대로 (위·아래 같은 크기) */
+    /* 12/12 D안: 띠는 팀 이름 시작 ~ 점수 끝까지만 (리그·시간 칸, 종료 표시는 칠하지 않음). 폰은 점수가 이름 줄 끝에 붙음 */
+    const tsc = w.closest('.bb-tm').querySelector('.bb-tsc'), inl = tsc && tsc.offsetParent ? tsc.getBoundingClientRect() : null;
+    const se = inl || sbx, tb = r.querySelector('.bb-teams').getBoundingClientRect();
+    const L = tb.left - rb.left - 8, R = (se ? se.right : tb.right) - rb.left + 8;
+    band.style.cssText = `left:${L}px;width:${R - L}px;top:${t}px;height:${b - t}px;border-radius:6px`;
+    r.prepend(band);
+  });
+}
 async function renderBaseballWinter(head) {
   let d;
   try { const r = await fetch('/api/bb/winter', {cache: 'no-store'}); d = await r.json(); if (!r.ok) throw new Error(d.error || r.status); }
@@ -2818,7 +2844,7 @@ async function renderBaseballWinter(head) {
     const row = g => { const st = stOf(g), a = tot(g.as), h = tot(g.hs);
       const meta = `<div class="bb-meta">${lab(g)}<b class="num">${hm(g.ts)}</b>${st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
       const wA = st === 'fin' && +a > +h, wH = st === 'fin' && +h > +a;
-      const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span class="${wA ? 'bb-win' : ''}">${esc(g.away)}</span> <small>원정</small></div><div class="bb-tm"><span class="${wH ? 'bb-win' : ''}">${esc(g.home)}</span> <small>홈</small></div></div>
+      const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span class="${wA ? 'bb-win' : ''}">${esc(g.away)}</span> <small>원정</small>${st === 'pre' ? '' : `<b class="bb-tsc num${+a > +h ? ' lead' : ''}">${a}</b>`}</div><div class="bb-tm"><span class="${wH ? 'bb-win' : ''}">${esc(g.home)}</span> <small>홈</small>${st === 'pre' ? '' : `<b class="bb-tsc num${+h > +a ? ' lead' : ''}">${h}</b>`}</div></div>
         <div class="bb-pk"><span class="bbw-na">분석 없음 · 1단계 무료 시범</span></div></div>`;
       const sc = `<div class="bb-sc num"><b class="${+a > +h ? 'lead' : ''}">${a}</b><b class="${+h > +a ? 'lead' : ''}">${h}</b></div>`;
       const right = st === 'live' ? `<div class="bb-final"><div class="bb-fs">${sc}<span class="bb-tag lv">${esc(innOf(g))}</span></div></div>`
@@ -2837,6 +2863,8 @@ async function renderBaseballWinter(head) {
       ${G.length ? '' : '<p class="empty">오늘 앞뒤로 경기가 없어요.</p>'}</div></section>`;
     view.querySelectorAll('[data-wl]').forEach(b => b.onclick = () => { f = b.dataset.wl; try { localStorage.setItem('aa_bbw_lg', f); } catch (e) {} draw(); });
     view.querySelectorAll('.bbw-click').forEach(r => r.onclick = () => { const id = +r.dataset.w; open.has(id) ? open.delete(id) : open.add(id); draw(); });
+    requestAnimationFrame(() => bbWinBands(view));
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => bbWinBands(view));   /* 글꼴 늦게 오면 줄 위치가 바뀌니 다시 맞춤 */
   };
   draw();
 }
@@ -2874,12 +2902,12 @@ async function renderBaseball(sub) {
     const pickLine = g => Object.entries(g.picks).map(([id, [a, b]]) => `<span class="nw"><b>${esc(BB_NAMES[id])}</b> ${a === b ? esc(short(side(g, b))) : `${esc(short(side(g, a)))} → ${esc(short(side(g, b)))}`}</span>`).join(' · ');
     const top = g => g.p.home >= g.p.away ? 'home' : 'away';
     /* 12/12 선발 투수는 이름·방어율을 칩으로 크게 (야구는 선발이 가장 중요) */
-    const tm = (name, role, sp, era, win) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> <small>${role}</small></span>${sp ? `<span class="bb-sp"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}</div>`;
+    const tm = (name, role, sp, era, win, sc, lead) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> <small>${role}</small></span>${sp ? `<span class="bb-sp"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}${sc != null ? `<b class="bb-tsc num${lead ? ' lead' : ''}">${sc}</b>` : ''}</div>`;
     const star = g => `<button type="button" class="bb-star${fav.has(g.id) ? ' on' : ''}" data-fav="${g.id}" aria-label="관심 경기">${fav.has(g.id) ? '★' : '☆'}</button>`;
     const pk = g => `<div class="bb-pk"><span>승패: ${esc(short(side(g, top(g))))} 승 ${Math.round(g.p[top(g)] * 100)}%</span><span class="ou">언오버 ${g.line} · ${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</span></div>`;
     const row = g => {
       const meta = `<div class="bb-meta">${star(g)}<span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b><span>${esc(g.park)}</span>${g.st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
-      const mid = `<div class="bb-mid"><div class="bb-teams${g.st !== 'fin' && g.asp ? ' has-sp' : ''}">${tm(g.away, '원정', g.st !== 'fin' && g.asp, (BB_DETAIL[g.id] || {sp: [[]]}).sp[0][0], g.st === 'fin' && g.sc[0] > g.sc[1])}${tm(g.home, '홈', g.st !== 'fin' && g.hsp, ((BB_DETAIL[g.id] || {}).sp || [[], []])[1][0], g.st === 'fin' && g.sc[1] > g.sc[0])}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
+      const mid = `<div class="bb-mid"><div class="bb-teams${g.st !== 'fin' && g.asp ? ' has-sp' : ''}">${tm(g.away, '원정', g.st !== 'fin' && g.asp, (BB_DETAIL[g.id] || {sp: [[]]}).sp[0][0], g.st === 'fin' && g.sc[0] > g.sc[1], g.st === 'fin' ? g.sc[0] : null, g.sc && g.sc[0] > g.sc[1])}${tm(g.home, '홈', g.st !== 'fin' && g.hsp, ((BB_DETAIL[g.id] || {}).sp || [[], []])[1][0], g.st === 'fin' && g.sc[1] > g.sc[0], g.st === 'fin' ? g.sc[1] : null, g.sc && g.sc[1] > g.sc[0])}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
       let right = '';
       if (g.st === 'live') right = `<div class="bb-sb"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div>
         <div class="bb-bso"><span class="B">B</span>${bbDots(g.b, 3)}<span class="S">S</span>${bbDots(g.s, 2)}<span class="O">O</span>${bbDots(g.o, 2)}</div>
@@ -2908,6 +2936,8 @@ async function renderBaseball(sub) {
     });
     view.querySelectorAll('[data-go]').forEach(r => { const go = e => { if (e.target.closest('[data-fav]')) return; location.hash = 'bb/' + r.dataset.go; };
       r.onclick = go; r.onkeydown = e => { if (e.key === 'Enter') go(e); }; });
+    requestAnimationFrame(() => bbWinBands(view));   /* 12/12 끝난 경기 이긴 팀 노란 띠 (시범 운영과 같게) */
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => bbWinBands(view));
     view.querySelectorAll('[data-fav]').forEach(b => b.onclick = () => { const id = b.dataset.fav; fav.has(id) ? fav.delete(id) : fav.add(id); try { localStorage.setItem('aa_bb_fav', JSON.stringify([...fav])); } catch (e) {} draw(); });
   };
   draw();

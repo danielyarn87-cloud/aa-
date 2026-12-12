@@ -1662,3 +1662,17 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bbr-sum .wait{background:#fff4d6;color:#92400e}
 .bbr-list{margin:0;padding:4px 12px 8px}.bbr-list li.go{cursor:pointer}.bbr-list li.go:hover{background:#faf8f2}
 .bbr-list .bbt-g .num:first-of-type{color:#777;font-size:13px}
+.bb-row{position:relative}.bb-band{position:absolute;z-index:0;background:#FFE45C;pointer-events:none}
+.bb-row>*:not(.bb-band){position:relative;z-index:1}.bb-row .bb-win{background:none}
+/* 12/12 점수 숫자를 팀 이름 줄과 같은 높이에 (형광펜 띠가 이름→점수로 한 줄로 이어지게) */
+.bb-teams{gap:6px}.bb-tm{line-height:26px;min-height:26px}
+.bb-row.fin .bb-final,.bb-row.live .bb-final{align-self:start}
+.bb-row.fin .bb-sc,.bb-row.live .bb-final .bb-sc{gap:6px}.bb-row.fin .bb-sc b,.bb-row.live .bb-final .bb-sc b{line-height:26px;height:26px;font-size:26px}
+.bb-row.fin .bb-sc,.bb-row.live .bb-final .bb-sc{gap:6px!important;display:flex;flex-direction:column}.bb-row.fin .bb-sc b,.bb-row.live .bb-final .bb-sc b{margin:0!important;padding:0!important}
+
+/* 12/12 폰: 점수를 각 팀 이름 줄 끝에 (오른쪽 위 따로 있던 점수는 숨김) */
+.bb-tsc{display:none}
+@media(max-width:900px){.bb-row.fin .bb-tm,.bb-row.live .bb-tm{display:flex;align-items:center!important;gap:6px;height:26px;min-height:26px}.bb-tsc{display:block;margin:0 0 0 auto!important;padding:0!important;height:26px;font-size:24px;font-weight:900;line-height:26px!important;min-width:1.3em;text-align:center}.bb-tsc.lead{color:#c8102e}
+.bb-row.fin .bb-final .bb-sc,.bb-row.live .bb-final .bb-sc{display:none!important}}
+/* 12/12 결과 칸 이긴 팀: 곧은 노란 띠 (경기·시범 운영과 같은 색) */
+.bbr-list .bb-win{background:#FFE45C!important;padding:1px 6px;margin:0;border-radius:4px}
