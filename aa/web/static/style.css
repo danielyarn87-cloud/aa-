@@ -1676,3 +1676,7 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bb-row.fin .bb-final .bb-sc,.bb-row.live .bb-final .bb-sc{display:none!important}}
 /* 12/12 결과 칸 이긴 팀: 곧은 노란 띠 (경기·시범 운영과 같은 색) */
 .bbr-list .bb-win{background:#FFE45C!important;padding:1px 6px;margin:0;border-radius:4px}
+/* 12/12 홈·원정 칩 */
+.bb-ha{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:800;line-height:1;padding:3px 7px;border-radius:6px;vertical-align:2px;white-space:nowrap;margin-left:4px}
+.bb-ha.h{background:#0d5c35;color:#fff}.bb-ha.a{background:#e7ebf3;color:#2f3b52}
+.bb-ha svg{display:block}

@@ -2797,6 +2797,9 @@ function bbShortsHtml(f) {
 const BBW_LG = {LMP: ['멕시코', '#0f766e'], LVBP: ['베네수엘라', '#7c2d12'], LIDOM: ['도미니카', '#1d4ed8'], LPB: ['콜롬비아', '#a16207'], LBPRC: ['푸에르토리코', '#be123c'], ABL: ['호주', '#065f46']};
 
 /* 12/12 이긴 팀 줄 전체 형광펜: 이름부터 점수까지 한 줄로 (줄 안에서 이긴 팀 이름 높이를 재서 띠를 그림) */
+/* 12/12 홈·원정 표시: 잘 보이는 칩, 홈은 집 모양 */
+const BB_HOUSE = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 1.5 1 7.6h2v6.9h3.8V10h2.4v4.5H13V7.6h2z" fill="currentColor"/></svg>';
+const bbHA = r => r === '홈' ? `<span class="bb-ha h">${BB_HOUSE}홈</span>` : `<span class="bb-ha a">원정</span>`;
 function bbWinBands(root) {
   if (!window._bbBandRs) { window._bbBandRs = 1; let tm; addEventListener('resize', () => { clearTimeout(tm); tm = setTimeout(() => bbWinBands(document.getElementById('view') || document), 150); }); }
   (root || document).querySelectorAll('.bb-row').forEach(r => {
@@ -2808,7 +2811,7 @@ function bbWinBands(root) {
     /* 12/12 B안: 축구 골 넣을 때처럼 노란 배경, 줄을 위(원정)·아래(홈) 절반으로 나눠 이긴 팀 절반만 곧게 */
     const tms = r.querySelectorAll('.bb-tm'), A = tms[0].getBoundingClientRect(), H = tms[1].getBoundingClientRect();
     const mid = (A.bottom + H.top) / 2 - rb.top;   /* 원정 줄과 홈 줄 사이 */
-    const isAway = w.closest('.bb-tm') === tms[0];
+    const isAway = w.closest('.bb-tm') === tms[0];   /* (이름만 남음) 위쪽 줄이면 true — 12/12부터 위는 홈 */
     /* 12/12 C안: 위·아래 같은 크기 — 이긴 팀 줄을 가운데 두고 같은 높이(두 줄 간격)의 곧은 띠, 줄 끝에서 끝까지 */
     const wl = isAway ? A : H, bs = r.querySelectorAll('.bb-sc b'), sbx = bs.length === 2 ? bs[isAway ? 0 : 1].getBoundingClientRect() : null;
     const same = sbx && Math.abs((sbx.top + sbx.bottom) / 2 - (wl.top + wl.bottom) / 2) < 14;   /* 점수가 이름과 같은 줄(PC)이면 점수까지 감싸기 */
@@ -2844,9 +2847,9 @@ async function renderBaseballWinter(head) {
     const row = g => { const st = stOf(g), a = tot(g.as), h = tot(g.hs);
       const meta = `<div class="bb-meta">${lab(g)}<b class="num">${hm(g.ts)}</b>${st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
       const wA = st === 'fin' && +a > +h, wH = st === 'fin' && +h > +a;
-      const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span class="${wA ? 'bb-win' : ''}">${esc(g.away)}</span> <small>원정</small>${st === 'pre' ? '' : `<b class="bb-tsc num${+a > +h ? ' lead' : ''}">${a}</b>`}</div><div class="bb-tm"><span class="${wH ? 'bb-win' : ''}">${esc(g.home)}</span> <small>홈</small>${st === 'pre' ? '' : `<b class="bb-tsc num${+h > +a ? ' lead' : ''}">${h}</b>`}</div></div>
+      const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span class="${wH ? 'bb-win' : ''}">${esc(g.home)}</span> ${bbHA('홈')}${st === 'pre' ? '' : `<b class="bb-tsc num${+h > +a ? ' lead' : ''}">${h}</b>`}</div><div class="bb-tm"><span class="${wA ? 'bb-win' : ''}">${esc(g.away)}</span> ${bbHA('원정')}${st === 'pre' ? '' : `<b class="bb-tsc num${+a > +h ? ' lead' : ''}">${a}</b>`}</div></div>
         <div class="bb-pk"><span class="bbw-na">분석 없음 · 1단계 무료 시범</span></div></div>`;
-      const sc = `<div class="bb-sc num"><b class="${+a > +h ? 'lead' : ''}">${a}</b><b class="${+h > +a ? 'lead' : ''}">${h}</b></div>`;
+      const sc = `<div class="bb-sc num"><b class="${+h > +a ? 'lead' : ''}">${h}</b><b class="${+a > +h ? 'lead' : ''}">${a}</b></div>`;
       const right = st === 'live' ? `<div class="bb-final"><div class="bb-fs">${sc}<span class="bb-tag lv">${esc(innOf(g))}</span></div></div>`
         : st === 'fin' ? `<div class="bb-final"><div class="bb-fs">${sc}<span class="bb-tag end">종료</span></div></div>`
         : st === 'pre' ? `<div class="bb-final"><span class="bb-tag end">경기 전</span></div>` : `<div class="bb-final"><span class="bb-tag end">${esc(g.stl || g.st || '')}</span></div>`;
@@ -2902,19 +2905,19 @@ async function renderBaseball(sub) {
     const pickLine = g => Object.entries(g.picks).map(([id, [a, b]]) => `<span class="nw"><b>${esc(BB_NAMES[id])}</b> ${a === b ? esc(short(side(g, b))) : `${esc(short(side(g, a)))} → ${esc(short(side(g, b)))}`}</span>`).join(' · ');
     const top = g => g.p.home >= g.p.away ? 'home' : 'away';
     /* 12/12 선발 투수는 이름·방어율을 칩으로 크게 (야구는 선발이 가장 중요) */
-    const tm = (name, role, sp, era, win, sc, lead) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> <small>${role}</small></span>${sp ? `<span class="bb-sp"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}${sc != null ? `<b class="bb-tsc num${lead ? ' lead' : ''}">${sc}</b>` : ''}</div>`;
+    const tm = (name, role, sp, era, win, sc, lead) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> ${bbHA(role)}</span>${sp ? `<span class="bb-sp"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}${sc != null ? `<b class="bb-tsc num${lead ? ' lead' : ''}">${sc}</b>` : ''}</div>`;
     const star = g => `<button type="button" class="bb-star${fav.has(g.id) ? ' on' : ''}" data-fav="${g.id}" aria-label="관심 경기">${fav.has(g.id) ? '★' : '☆'}</button>`;
     const pk = g => `<div class="bb-pk"><span>승패: ${esc(short(side(g, top(g))))} 승 ${Math.round(g.p[top(g)] * 100)}%</span><span class="ou">언오버 ${g.line} · ${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</span></div>`;
     const row = g => {
       const meta = `<div class="bb-meta">${star(g)}<span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b><span>${esc(g.park)}</span>${g.st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
-      const mid = `<div class="bb-mid"><div class="bb-teams${g.st !== 'fin' && g.asp ? ' has-sp' : ''}">${tm(g.away, '원정', g.st !== 'fin' && g.asp, (BB_DETAIL[g.id] || {sp: [[]]}).sp[0][0], g.st === 'fin' && g.sc[0] > g.sc[1], g.st === 'fin' ? g.sc[0] : null, g.sc && g.sc[0] > g.sc[1])}${tm(g.home, '홈', g.st !== 'fin' && g.hsp, ((BB_DETAIL[g.id] || {}).sp || [[], []])[1][0], g.st === 'fin' && g.sc[1] > g.sc[0], g.st === 'fin' ? g.sc[1] : null, g.sc && g.sc[1] > g.sc[0])}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
+      const mid = `<div class="bb-mid"><div class="bb-teams${g.st !== 'fin' && g.asp ? ' has-sp' : ''}">${tm(g.home, '홈', g.st !== 'fin' && g.hsp, ((BB_DETAIL[g.id] || {}).sp || [[], []])[1][0], g.st === 'fin' && g.sc[1] > g.sc[0], g.st === 'fin' ? g.sc[1] : null, g.sc && g.sc[1] > g.sc[0])}${tm(g.away, '원정', g.st !== 'fin' && g.asp, (BB_DETAIL[g.id] || {sp: [[]]}).sp[0][0], g.st === 'fin' && g.sc[0] > g.sc[1], g.st === 'fin' ? g.sc[0] : null, g.sc && g.sc[0] > g.sc[1])}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
       let right = '';
-      if (g.st === 'live') right = `<div class="bb-sb"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div>
+      if (g.st === 'live') right = `<div class="bb-sb"><div class="bb-sc num"><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b></div>
         <div class="bb-bso"><span class="B">B</span>${bbDots(g.b, 3)}<span class="S">S</span>${bbDots(g.s, 2)}<span class="O">O</span>${bbDots(g.o, 2)}</div>
         <div class="bb-base">${bbDia(g.bases)}<span class="bb-inn">${esc(g.inn)}</span></div></div>`;
       else if (g.st === 'pre') { const ah = Math.round(g.p.away * 100), hh = 100 - ah;
-        right = `<div class="bb-pre"><div class="bb-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} ${hh}%</i></div>${pk(g)}</div>`; }
-      else right = `<div class="bb-final"><div class="bb-fs"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div><span class="bb-tag end">종료</span></div>
+        right = `<div class="bb-pre"><div class="bb-bar"><i style="width:${hh}%;background:#ea580c">${esc(short(g.home))} ${hh}%</i><i style="width:${ah}%;background:#2563eb;justify-content:flex-end">${esc(short(g.away))} ${ah}%</i></div>${pk(g)}</div>`; }
+      else right = `<div class="bb-final"><div class="bb-fs"><div class="bb-sc num"><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b></div><span class="bb-tag end">종료</span></div>
         <div class="bb-pk">${g.wait ? `<span class="bb-tag wait">⏳ 결과 반영 대기 · ${bbNextSettle()}</span>` : `<span class="bb-tag ${g.hit ? 'ok' : 'no'}">승패 ${g.hit ? '적중' : '빗나감'}</span><span class="bb-tag ${g.ouhit ? 'ok' : 'no'}">언오버 ${g.ouhit ? '적중' : '빗나감'}</span>`}</div></div>`;
       return BB_DETAIL[g.id] ? `<div class="bb-row ${g.st}" data-go="${g.id}" role="link" tabindex="0" aria-label="${esc(g.away)} 대 ${esc(g.home)} 분석 보기">${meta}${mid}${right}</div>` : `<div class="bb-row ${g.st} nolink">${meta}${mid}${right}</div>`;
     };
@@ -2955,17 +2958,17 @@ async function renderBaseballMatch(id) {
   const agreeOU = Object.values(d.op).filter(x => x[1] === g.ou).length;
   const better = (a, b, low) => { const x = parseFloat(a), y = parseFloat(b); if (isNaN(x) || isNaN(y) || x === y) return ['', '']; return (low ? x < y : x > y) ? ['good', ''] : ['', 'good']; };
   const spRows = [['방어율', 1], ['WHIP', 1], ['9이닝당 삼진', 0], ['경기당 이닝', 0], ['최근 3경기 평균자책점', 1], ['이 상대 상대로', null], ['쉰 날', null]]
-    .map(([k, low], i) => { const a = d.sp[0][i], b = d.sp[1][i], [ca, cb] = low == null ? ['', ''] : better(a, b, low);
+    .map(([k, low], i) => { const a = d.sp[1][i], b = d.sp[0][i], [ca, cb] = low == null ? ['', ''] : better(a, b, low);
       return `<tr><td class="${ca}">${esc(a)}</td><td class="k">${k}</td><td class="${cb}">${esc(b)}</td></tr>`; }).join('');
   const batRows = [['팀 타율', 0], ['OPS', 0], ['최근 7경기 경기당 득점', 0], ['상대 선발 손 상대 타율', 0], ['홈런', 0]]
-    .map(([k], i) => { const a = d.bat[0][i], b = d.bat[1][i], [ca, cb] = better(a, b, false); return `<tr><td class="${ca}">${esc(a)}</td><td class="k">${k}</td><td class="${cb}">${esc(b)}</td></tr>`; }).join('');
+    .map(([k], i) => { const a = d.bat[1][i], b = d.bat[0][i], [ca, cb] = better(a, b, false); return `<tr><td class="${ca}">${esc(a)}</td><td class="k">${k}</td><td class="${cb}">${esc(b)}</td></tr>`; }).join('');
   const pmax = Math.max(...d.pen, 300);
-  const pen = [[g.away, d.pen[0], '#ea580c'], [g.home, d.pen[1], '#2563eb']].map(([n, v, c]) => `<div class="r"><span>${esc(short(n))}</span><i><u style="width:${Math.round(v / pmax * 100)}%;background:${c}"></u></i><span class="num">${v}구</span></div>`).join('');
+  const pen = [[g.home, d.pen[1], '#ea580c'], [g.away, d.pen[0], '#2563eb']].map(([n, v, c]) => `<div class="r"><span>${esc(short(n))}</span><i><u style="width:${Math.round(v / pmax * 100)}%;background:${c}"></u></i><span class="num">${v}구</span></div>`).join('');
   const ou3 = d.ou3.map(([l, k, p]) => `<div class="${+l === g.line ? 'on' : ''}"><small>${l}점${+l === g.line ? ' (기준)' : ''}</small><b class="num">${k === 'over' ? '오버' : '언더'} ${Math.round(p * 100)}%</b></div>`).join('');
   const ops = Object.entries(BB_PERSONA).map(([mid, [ty, , c]]) => { const [a, b] = g.picks[mid], [pp, ou, txt] = d.op[mid];
     const pick = a === b ? `${esc(short(side(b)))} 승` : `<span class="chg">${esc(short(side(a)))} 승 → ${esc(short(side(b)))} 승</span>`;
     return `<div class="bbm-an" style="--c:${c}"><h3>${esc(BB_NAMES[mid])} <small>${esc(ty)}</small></h3><div class="p">${pick} ${Math.round(pp * 100)}% · ${ou === 'over' ? '오버' : '언더'}</div><p>${esc(txt)}</p></div>`; }).join('');
-  /* 12/12 점수는 팀 이름 바로 아래 크게 (원정 왼쪽 · 홈 오른쪽), 가운데는 VS / 이닝 / 종료 */
+  /* 12/12 점수는 팀 이름 바로 아래 크게 (홈 왼쪽 · 원정 오른쪽), 가운데는 VS / 이닝 / 종료 */
   const tsc = k => g.st === 'pre' ? '' : `<span class="bbm-big num${g.sc[k] > g.sc[1 - k] ? ' lead' : ''}">${g.sc[k]}</span>`;
   const mid = g.st === 'pre' ? '<span class="x">VS</span>' : `<span class="bbm-mid"><span class="bb-tag ${g.st === 'live' ? 'lv' : 'end'}">${g.st === 'live' ? '● ' + esc(g.inn) : '종료'}</span><span class="colon">:</span></span>`;
   view.innerHTML = `<section class="band bb bbm"><div class="wrap">
@@ -2973,17 +2976,17 @@ async function renderBaseballMatch(id) {
     <a class="bbm-back" href="#bb">← 야구 경기 목록</a>
     <div class="bbm-card">
       <div class="bbm-meta"><span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b> · ${esc(g.park)} · ${esc(d.wx)}</div>
-      <div class="bbm-vs"><div><b>${esc(g.away)}</b><small>원정 · ${rk(d.rank[0])}</small>${tsc(0)}</div>${mid}<div><b>${esc(g.home)}</b><small>홈 · ${rk(d.rank[1])}</small>${tsc(1)}</div></div>
-      <div class="bb-bar bbm-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} 승 ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} 승 ${hh}%</i></div>
-      <div class="bbm-lab"><span>분석팀 평균 확률</span><span>시장 예상 ${esc(short(g.away))} ${Math.round(d.mk.away * 100)}% · ${esc(short(g.home))} ${Math.round(d.mk.home * 100)}%</span></div>
+      <div class="bbm-vs"><div><b>${esc(g.home)}</b><small>${bbHA('홈')} ${rk(d.rank[1])}</small>${tsc(1)}</div>${mid}<div><b>${esc(g.away)}</b><small>${bbHA('원정')} ${rk(d.rank[0])}</small>${tsc(0)}</div></div>
+      <div class="bb-bar bbm-bar"><i style="width:${hh}%;background:#ea580c">${esc(short(g.home))} 승 ${hh}%</i><i style="width:${ah}%;background:#2563eb;justify-content:flex-end">${esc(short(g.away))} 승 ${ah}%</i></div>
+      <div class="bbm-lab"><span>분석팀 평균 확률</span><span>시장 예상 ${esc(short(g.home))} ${Math.round(d.mk.home * 100)}% · ${esc(short(g.away))} ${Math.round(d.mk.away * 100)}%</span></div>
       <div class="bbm-verdict"><div><small>승패 결론 · 4명 중 ${agree1}명</small><b>${esc(short(side(top)))} 승</b></div><div class="ou"><small>언오버 결론 · 기준 ${g.line}점 · 4명 중 ${agreeOU}명</small><b>${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</b></div></div>
     </div>
     <div class="bbm-grid">
       <div class="bbm-card"><h2>⚾ 선발 투수 비교</h2>
-        <div class="bbm-pn"><div><small>${esc(short(g.away))} 선발</small><b>${esc(g.asp || '미정')}</b><em class="num">방어율 ${esc(d.sp[0][0])}</em></div><div><small>${esc(short(g.home))} 선발</small><b>${esc(g.hsp || '미정')}</b><em class="num">방어율 ${esc(d.sp[1][0])}</em></div></div>
+        <div class="bbm-pn"><div><small>${esc(short(g.home))} 선발</small><b>${esc(g.hsp || '미정')}</b><em class="num">방어율 ${esc(d.sp[1][0])}</em></div><div><small>${esc(short(g.away))} 선발</small><b>${esc(g.asp || '미정')}</b><em class="num">방어율 ${esc(d.sp[0][0])}</em></div></div>
         <table class="bbm-t">${spRows}</table></div>
       <div class="bbm-card"><h2>🏏 타선 비교</h2>
-        <table class="bbm-t"><tr><th>${esc(short(g.away))}</th><th></th><th>${esc(short(g.home))}</th></tr>${batRows}</table>
+        <table class="bbm-t"><tr><th>${esc(short(g.home))}</th><th></th><th>${esc(short(g.away))}</th></tr>${batRows}</table>
         <h2 class="bbm-h2">🧤 불펜 피로도 <small>최근 3일 투구 수</small></h2><div class="bbm-pen">${pen}</div></div>
     </div>
     <div class="bbm-card"><h2>📋 그 밖의 변수</h2><div class="bbm-chips">${d.chips.map(c => `<span>${esc(c)}</span>`).join('')}</div></div>
