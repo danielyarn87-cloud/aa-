@@ -1649,4 +1649,16 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bb-teams.has-sp .bb-tm{display:contents}
 .bb-nm{white-space:nowrap}
 @media(max-width:600px){.bb-teams.has-sp{grid-template-columns:minmax(0,max-content) max-content;column-gap:6px}.bb-teams.has-sp .bb-nm small{display:none}}
-@media(max-width:400px){.bb-teams.has-sp{display:flex;flex-direction:column;align-items:flex-start}.bb-teams.has-sp .bb-tm{display:flex;flex-wrap:wrap;gap:4px 6px}.bb-teams.has-sp .bb-nm small{display:inline}}
+@media(max-width:400px){.bb-teams.has-sp{display:flex;flex-direction:column;align-items:flex-start}.bb-teams.has-sp .bb-tm{display:flex;flex-direction:column;align-items:flex-start;gap:3px}.bb-teams.has-sp .bb-nm small{display:inline}}
+/* 12/12 끝난 경기 이긴 팀: 노란 형광펜 */
+.bb-win{background:linear-gradient(transparent 40%,#fde047 40%,#fde047 92%,transparent 92%);padding:0 3px;margin:0 -3px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.bb-mid{min-width:0;container-type:inline-size}
+/* 가운데 칸이 좁으면(예정 경기 줄 등) 팀 이름 아래에 선발 칩 — 그래도 두 칩은 같은 위치에서 시작 */
+@container (max-width:430px){.bb-teams.has-sp{display:flex;flex-direction:column;align-items:flex-start}.bb-teams.has-sp .bb-tm{display:flex;flex-direction:column;align-items:flex-start;gap:3px}.bb-teams.has-sp .bb-nm small{display:inline}}
+
+/* 12/12 야구 결과 칸 · 반영 대기 */
+.bb-tag.wait{background:#fff4d6!important;color:#92400e!important;border:1px solid #f3d27a}
+.bbr-sum{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:15px}.bbr-sum>span{background:#f6f4ee;border-radius:10px;padding:8px 12px}.bbr-sum b{font-size:18px}.bbr-sum small{color:#0d5c35;font-weight:800;margin-left:4px}
+.bbr-sum .wait{background:#fff4d6;color:#92400e}
+.bbr-list{margin:0;padding:4px 12px 8px}.bbr-list li.go{cursor:pointer}.bbr-list li.go:hover{background:#faf8f2}
+.bbr-list .bbt-g .num:first-of-type{color:#777;font-size:13px}

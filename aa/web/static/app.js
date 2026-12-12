@@ -2623,11 +2623,18 @@ const BB_TEST = [
   {id: 't9', lg: 'MLB', st: 'fin', t: '02:20', park: '리글리 필드', away: '밀워키 브루어스', home: '시카고 컵스', sc: [3, 4],
    p: {home: .53, away: .47}, line: 7.5, ou: 'under', oup: .54, hit: true, ouhit: true,
    picks: {kim_data: ['home', 'home'], park_field: ['home', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
+  {id: 't11', lg: 'KBO', st: 'fin', wait: true, t: '14:00', park: '문학', away: '두산 베어스', home: 'SSG 랜더스', sc: [3, 1],   /* 12/12 끝났지만 아직 결과 반영 전 (축구처럼 매시 17분·47분에 반영) */
+   p: {home: .52, away: .48}, line: 8.5, ou: 'under', oup: .56, hit: false, ouhit: true,
+   picks: {kim_data: ['home', 'home'], park_field: ['away', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
   {id: 't10', lg: 'MLB', st: 'fin', t: '03:40', park: '미닛 메이드 파크', away: '시애틀 매리너스', home: '휴스턴 애스트로스', sc: [1, 6],
    p: {home: .56, away: .44}, line: 7.5, ou: 'under', oup: .53, hit: true, ouhit: true,
    picks: {kim_data: ['home', 'home'], park_field: ['home', 'home'], lee_contra: ['home', 'home'], hogu: ['home', 'home']}},
 ];
 const BB_NAMES = {kim_data: '고광렬', park_field: '고니', lee_contra: '아귀', hogu: '호구형'};
+/* 12/12 결과 반영: 축구와 같은 시각(매시 17분·47분)에만 적중률에 들어간다. 끝났지만 반영 전이면 '결과 반영 대기' */
+const bbSettled = g => g.st === 'fin' && !g.wait;
+const bbNextSettle = () => { const k = new Date(Date.now() + 9 * 3600e3), m = k.getUTCMinutes(), h = k.getUTCHours();
+  const [hh, mm] = m < 17 ? [h, 17] : m < 47 ? [h, 47] : [(h + 1) % 24, 17]; return `${String(hh).padStart(2, '0')}:${mm}`; };
 /* 12/12 야구 분석가 성향 (축구와 같은 4명·같은 색, 성향만 야구에 맞게) */
 const BB_PERSONA = {
   kim_data: ['기록 분석형', '시즌 전체 기록(FIP·OPS·득실점 기대 승률)을 믿고, 짧은 연승·연패는 무시해요', '#2563eb'],
@@ -2714,7 +2721,7 @@ const BB_ACC = {
 };
 /* 12/12 경기 화면 맨 위 요약: 축구 운영자 첫 화면처럼 적중률부터 */
 function bbAccTop(f) {
-  const fin = BB_TEST.filter(g => g.st === 'fin' && (f === 'all' || g.lg === f));
+  const fin = BB_TEST.filter(g => bbSettled(g) && (f === 'all' || g.lg === f));
   const A = {...BB_ACC[f], today: [fin.filter(g => g.hit).length, fin.length, fin.filter(g => g.ouhit).length, fin.length]}, pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
   const dd = d => { const v = Math.round(d * 1000) / 10; return v ? `<span class="bba-d ${v > 0 ? 'up' : 'dn'}">${v > 0 ? '▲' : '▼'} ${Math.abs(v).toFixed(1)}</span>` : ''; };
   const big = (cls, lab, [h, n, d], t) => `<div class="bba-big ${cls}"><small>${lab}</small><b class="num">${pc(h, n)}</b><div class="n num">${h} / ${n}경기 ${dd(d)}</div><div class="n num bba-t">오늘 ${t}</div></div>`;
@@ -2723,7 +2730,7 @@ function bbAccTop(f) {
 }
 /* 12/12 '오늘' 칸: 숫자 두 개만 있으면 빈약해서 → 적중률 % + 끝난 경기별 결과 줄 + 진행·예정 수 */
 function bbTodayCard(f, A) {
-  const G = BB_TEST.filter(g => f === 'all' || g.lg === f), fin = G.filter(g => g.st === 'fin');
+  const G = BB_TEST.filter(g => f === 'all' || g.lg === f), fin = G.filter(bbSettled), waitN = G.filter(g => g.st === 'fin' && g.wait).length;
   const live = G.filter(g => g.st === 'live').length, pre = G.filter(g => g.st === 'pre').length;
   A = {today: [fin.filter(g => g.hit).length, fin.length, fin.filter(g => g.ouhit).length, fin.length]};   /* 오늘 숫자는 아래 목록과 맞게 */
   const pc = (a, b) => b ? Math.round(a * 100 / b) + '%' : '-';
@@ -2735,7 +2742,7 @@ function bbTodayCard(f, A) {
   return `<div class="bbm-card bbt"><h2>오늘 <small>끝난 경기 기준</small></h2>
     <div class="bbt-sum"><div><small>승패</small><b class="num">${A.today[0]} / ${A.today[1]}</b><span class="num">${pc(A.today[0], A.today[1])}</span></div>
       <div><small>언더·오버</small><b class="num">${A.today[2]} / ${A.today[3]}</b><span class="num">${pc(A.today[2], A.today[3])}</span></div>
-      <div class="st"><small>남은 경기</small><b class="num">${live + pre}</b><span>진행 중 ${live} · 예정 ${pre}</span></div></div>
+      <div class="st"><small>남은 경기</small><b class="num">${live + pre}</b><span>진행 중 ${live} · 예정 ${pre}${waitN ? ` · 반영 대기 ${waitN}` : ''}</span></div></div>
     ${rows ? `<ul class="bbt-list">${rows}</ul>` : '<p class="small mute">아직 끝난 경기가 없어요.</p>'}</div>`;
 }
 function bbAccHtml(f) {
@@ -2810,7 +2817,8 @@ async function renderBaseballWinter(head) {
       return `<div class="bbw-ls"><table><tr><th></th>${inn.map(k => `<th>${k}</th>`).join('')}${ex ? '<th>연장</th>' : ''}<th class="r">R</th><th>H</th><th>E</th></tr>${row(g.away, g.as)}${row(g.home, g.hs)}</table></div>`; };
     const row = g => { const st = stOf(g), a = tot(g.as), h = tot(g.hs);
       const meta = `<div class="bb-meta">${lab(g)}<b class="num">${hm(g.ts)}</b>${st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
-      const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span>${esc(g.away)}</span> <small>원정</small></div><div class="bb-tm"><span>${esc(g.home)}</span> <small>홈</small></div></div>
+      const wA = st === 'fin' && +a > +h, wH = st === 'fin' && +h > +a;
+      const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span class="${wA ? 'bb-win' : ''}">${esc(g.away)}</span> <small>원정</small></div><div class="bb-tm"><span class="${wH ? 'bb-win' : ''}">${esc(g.home)}</span> <small>홈</small></div></div>
         <div class="bb-pk"><span class="bbw-na">분석 없음 · 1단계 무료 시범</span></div></div>`;
       const sc = `<div class="bb-sc num"><b class="${+a > +h ? 'lead' : ''}">${a}</b><b class="${+h > +a ? 'lead' : ''}">${h}</b></div>`;
       const right = st === 'live' ? `<div class="bb-final"><div class="bb-fs">${sc}<span class="bb-tag lv">${esc(innOf(g))}</span></div></div>`
@@ -2821,7 +2829,7 @@ async function renderBaseballWinter(head) {
     const live = G.filter(g => stOf(g) === 'live'), pre = G.filter(g => stOf(g) === 'pre'), fin = G.filter(g => stOf(g) === 'fin').reverse(), etc = G.filter(g => stOf(g) === 'etc');
     const chip = (k, t) => `<button type="button" class="bb-chip${f === k ? ' on' : ''}" data-wl="${esc(k)}">${esc(t)}</button>`;
     const upd = d.games.length ? new Date(Math.max(...d.games.map(g => g.at || 0)) + 9 * 3600e3).toISOString().slice(11, 16) : '-';
-    view.innerHTML = head + `<p class="bbw-note">⚾ <b>1단계 무료 시범</b> · 겨울 리그 <b>실제 경기</b>예요. 자료는 API-Baseball 무료 요금제(하루 100회)로만 받아요 · 오늘 ${d.used}/${d.cap}회 사용 · 마지막 갱신 ${upd} (오늘 경기는 20분마다)<br>
+    view.innerHTML = head + `<p class="bbw-note">⚾ <b>1단계 무료 시범</b> · 겨울 리그 <b>실제 경기</b>예요. 자료는 API-Baseball 무료 요금제(하루 100회)로만 받아요 · 오늘 ${d.used}/${d.cap}회 사용 · 마지막 갱신 ${upd} (오늘 경기는 축구처럼 매시 17분·47분)<br>
       분석은 하지 않아요(비용 0원). 선발 투수·배당·B/S/O 는 무료 자료에 없어요. 끝났거나 진행 중인 경기를 누르면 이닝별 점수표가 나와요.</p>
       <div class="bb-chips">${chip('all', '전체')}${lgs.map(l => chip(l, `${l} ${(BBW_LG[l] || [''])[0]}`)).join('')}</div>
       ${[...new Set(G.map(g => kst(g.ts).toISOString().slice(0, 10)))].sort().map(day => { const on = g => kst(g.ts).toISOString().slice(0, 10) === day;
@@ -2832,13 +2840,30 @@ async function renderBaseballWinter(head) {
   };
   draw();
 }
+
+/* 12/12 야구 '결과' 칸: 끝난 경기만 날짜별로, 적중 O/X · 반영 대기 (축구 결과 탭처럼) */
+function bbResultsHtml(f) {
+  const G = BB_TEST.filter(g => g.st === 'fin' && (f === 'all' || g.lg === f));
+  if (!G.length) return '<p class="empty">끝난 경기가 없어요.</p>';
+  const S = G.filter(bbSettled), w = G.length - S.length;
+  const pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
+  const short = n => n.split(' ')[0];
+  const ox = ok => `<span class="bbt-ox ${ok ? 'y' : 'n'}">${ok ? 'O' : 'X'}</span>`;
+  const row = g => { const top = g.p.home >= g.p.away ? 'home' : 'away', a = g.sc[0], h = g.sc[1];
+    return `<li${BB_DETAIL[g.id] ? ` data-go="${g.id}" class="go"` : ''}><span class="bbt-g"><span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><span class="num">${esc(g.t)}</span> <b class="${a > h ? 'bb-win' : ''}">${esc(short(g.away))}</b> <span class="num sc">${a} : ${h}</span> <b class="${h > a ? 'bb-win' : ''}">${esc(short(g.home))}</b></span>
+      ${g.wait ? `<span class="bb-tag wait">⏳ 결과 반영 대기 · ${bbNextSettle()}</span>` : `<span class="bbt-p">${ox(g.hit)} 승패 ${esc(short(top === 'home' ? g.home : g.away))} 승</span><span class="bbt-p">${ox(g.ouhit)} ${g.line} ${g.ou === 'over' ? '오버' : '언더'}</span>`}</li>`; };
+  const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  return `<p class="bb-sub small mute">경기가 끝나면 축구와 같은 시각(매시 17분·47분)에 채점해서 적중률에 넣어요 · 반영 전에는 '결과 반영 대기'</p>
+    <div class="bbm-card bbr-sum"><span>승패 <b class="num">${S.filter(g => g.hit).length} / ${S.length}</b> <small class="num">${pc(S.filter(g => g.hit).length, S.length)}</small></span><span>언오버 <b class="num">${S.filter(g => g.ouhit).length} / ${S.length}</b> <small class="num">${pc(S.filter(g => g.ouhit).length, S.length)}</small></span>${w ? `<span class="wait">⏳ 반영 대기 <b class="num">${w}</b></span>` : ''}</div>
+    ${dayGroup(day, `<ul class="bbt-list bbr-list">${G.map(row).join('')}</ul>`)}`;
+}
 async function renderBaseball(sub) {
   bbSwitch(true);
   let fav; try { fav = new Set(JSON.parse(localStorage.getItem('aa_bb_fav') || '[]')); } catch (e) { fav = new Set(); }
   let f; try { f = localStorage.getItem('aa_bb_lg') || 'all'; } catch (e) { f = 'all'; }
   if (sub === 'win') {   /* 12/12 1단계 무료 시범 (겨울 리그 실제 경기) */
     const head = `<section class="band bb"><div class="wrap"><h1>야구</h1>
-      <div class="bb-views" role="tablist"><a href="#bb" role="tab">경기</a><a href="#bb/acc" role="tab">적중률</a><a href="#bb/sh" role="tab">쇼츠</a><a href="#bb/win" class="on bbw-tab" role="tab">🧪 시범 운영</a></div>`;
+      <div class="bb-views" role="tablist"><a href="#bb" role="tab">경기</a><a href="#bb/res" role="tab">결과</a><a href="#bb/acc" role="tab">적중률</a><a href="#bb/sh" role="tab">쇼츠</a><a href="#bb/win" class="on bbw-tab" role="tab">🧪 시범 운영</a></div>`;
     view.innerHTML = head + '<p class="loading">겨울 리그 경기를 불러오는 중…</p></div></section>';
     return renderBaseballWinter(head);
   }
@@ -2849,12 +2874,12 @@ async function renderBaseball(sub) {
     const pickLine = g => Object.entries(g.picks).map(([id, [a, b]]) => `<span class="nw"><b>${esc(BB_NAMES[id])}</b> ${a === b ? esc(short(side(g, b))) : `${esc(short(side(g, a)))} → ${esc(short(side(g, b)))}`}</span>`).join(' · ');
     const top = g => g.p.home >= g.p.away ? 'home' : 'away';
     /* 12/12 선발 투수는 이름·방어율을 칩으로 크게 (야구는 선발이 가장 중요) */
-    const tm = (name, role, sp, era) => `<div class="bb-tm"><span class="bb-nm"><span>${esc(name)}</span> <small>${role}</small></span>${sp ? `<span class="bb-sp"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}</div>`;
+    const tm = (name, role, sp, era, win) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> <small>${role}</small></span>${sp ? `<span class="bb-sp"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}</div>`;
     const star = g => `<button type="button" class="bb-star${fav.has(g.id) ? ' on' : ''}" data-fav="${g.id}" aria-label="관심 경기">${fav.has(g.id) ? '★' : '☆'}</button>`;
     const pk = g => `<div class="bb-pk"><span>승패: ${esc(short(side(g, top(g))))} 승 ${Math.round(g.p[top(g)] * 100)}%</span><span class="ou">언오버 ${g.line} · ${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</span></div>`;
     const row = g => {
       const meta = `<div class="bb-meta">${star(g)}<span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b><span>${esc(g.park)}</span>${g.st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
-      const mid = `<div class="bb-mid"><div class="bb-teams${g.st !== 'fin' && g.asp ? ' has-sp' : ''}">${tm(g.away, '원정', g.st !== 'fin' && g.asp, (BB_DETAIL[g.id] || {sp: [[]]}).sp[0][0])}${tm(g.home, '홈', g.st !== 'fin' && g.hsp, ((BB_DETAIL[g.id] || {}).sp || [[], []])[1][0])}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
+      const mid = `<div class="bb-mid"><div class="bb-teams${g.st !== 'fin' && g.asp ? ' has-sp' : ''}">${tm(g.away, '원정', g.st !== 'fin' && g.asp, (BB_DETAIL[g.id] || {sp: [[]]}).sp[0][0], g.st === 'fin' && g.sc[0] > g.sc[1])}${tm(g.home, '홈', g.st !== 'fin' && g.hsp, ((BB_DETAIL[g.id] || {}).sp || [[], []])[1][0], g.st === 'fin' && g.sc[1] > g.sc[0])}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
       let right = '';
       if (g.st === 'live') right = `<div class="bb-sb"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div>
         <div class="bb-bso"><span class="B">B</span>${bbDots(g.b, 3)}<span class="S">S</span>${bbDots(g.s, 2)}<span class="O">O</span>${bbDots(g.o, 2)}</div>
@@ -2862,7 +2887,7 @@ async function renderBaseball(sub) {
       else if (g.st === 'pre') { const ah = Math.round(g.p.away * 100), hh = 100 - ah;
         right = `<div class="bb-pre"><div class="bb-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} ${hh}%</i></div>${pk(g)}</div>`; }
       else right = `<div class="bb-final"><div class="bb-fs"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div><span class="bb-tag end">종료</span></div>
-        <div class="bb-pk"><span class="bb-tag ${g.hit ? 'ok' : 'no'}">승패 ${g.hit ? '적중' : '빗나감'}</span><span class="bb-tag ${g.ouhit ? 'ok' : 'no'}">언오버 ${g.ouhit ? '적중' : '빗나감'}</span></div></div>`;
+        <div class="bb-pk">${g.wait ? `<span class="bb-tag wait">⏳ 결과 반영 대기 · ${bbNextSettle()}</span>` : `<span class="bb-tag ${g.hit ? 'ok' : 'no'}">승패 ${g.hit ? '적중' : '빗나감'}</span><span class="bb-tag ${g.ouhit ? 'ok' : 'no'}">언오버 ${g.ouhit ? '적중' : '빗나감'}</span>`}</div></div>`;
       return BB_DETAIL[g.id] ? `<div class="bb-row ${g.st}" data-go="${g.id}" role="link" tabindex="0" aria-label="${esc(g.away)} 대 ${esc(g.home)} 분석 보기">${meta}${mid}${right}</div>` : `<div class="bb-row ${g.st} nolink">${meta}${mid}${right}</div>`;
     };
     const sec = (st, title) => { const x = show.filter(g => g.st === st); return x.length ? `<h2 class="bb-h">${title}</h2>${x.map(row).join('')}` : ''; };
@@ -2870,9 +2895,9 @@ async function renderBaseball(sub) {
     view.innerHTML = `<section class="band bb"><div class="wrap">
       <h1>야구</h1>
       <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 실제 경기가 아니고 화면 확인용이에요. 운영자 주소에서만 보여요. 실제 경기는 3월 시범경기부터 붙여요.</p>
-      <div class="bb-views" role="tablist"><a href="#bb" class="${!sub ? 'on' : ''}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a><a href="#bb/sh" class="${sub === 'sh' ? 'on' : ''}" role="tab">쇼츠</a><a href="#bb/win" class="${sub === 'win' ? 'on' : ''} bbw-tab" role="tab">🧪 시범 운영</a></div>
+      <div class="bb-views" role="tablist"><a href="#bb" class="${!sub ? 'on' : ''}" role="tab">경기</a><a href="#bb/res" class="${sub === 'res' ? 'on' : ''}" role="tab">결과</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a><a href="#bb/sh" class="${sub === 'sh' ? 'on' : ''}" role="tab">쇼츠</a><a href="#bb/win" class="${sub === 'win' ? 'on' : ''} bbw-tab" role="tab">🧪 시범 운영</a></div>
       <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${sub ? '' : chip('fav', '관심 경기 ☆')}</div>
-      ${sub === 'sh' ? bbShortsHtml(f) : sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${show.length ? dayGroup(new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10), `<div class="bb-dg">${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}</div>`) : ''}
+      ${sub === 'res' ? bbResultsHtml(f === 'fav' ? 'all' : f) : sub === 'sh' ? bbShortsHtml(f) : sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${show.length ? dayGroup(new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10), `<div class="bb-dg">${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}</div>`) : ''}
       ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}`}
     </div></section>`;
     view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { f = b.dataset.lg; try { localStorage.setItem('aa_bb_lg', f); } catch (e) {} draw(); });
@@ -2965,6 +2990,7 @@ async function route() {
   try {
     if (h === 'bb' && OPERATOR) await renderBaseball();
     else if (h === 'bb/acc' && OPERATOR) await renderBaseball('acc');
+    else if (h === 'bb/res' && OPERATOR) await renderBaseball('res');
     else if (h === 'bb/sh' && OPERATOR) await renderBaseball('sh');
     else if (h === 'bb/win' && OPERATOR) await renderBaseball('win');
     else if (h.startsWith('bb/') && OPERATOR) await renderBaseballMatch(h.slice(3));
