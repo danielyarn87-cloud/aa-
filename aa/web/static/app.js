@@ -2905,7 +2905,7 @@ async function renderBaseball(sub) {
     const pickLine = g => Object.entries(g.picks).map(([id, [a, b]]) => `<span class="nw"><b>${esc(BB_NAMES[id])}</b> ${a === b ? esc(short(side(g, b))) : `${esc(short(side(g, a)))} → ${esc(short(side(g, b)))}`}</span>`).join(' · ');
     const top = g => g.p.home >= g.p.away ? 'home' : 'away';
     /* 12/12 선발 투수는 이름·방어율을 칩으로 크게 (야구는 선발이 가장 중요) */
-    const tm = (name, role, sp, era, win, sc, lead) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> ${bbHA(role)}</span>${sp ? `<span class="bb-sp"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}${sc != null ? `<b class="bb-tsc num${lead ? ' lead' : ''}">${sc}</b>` : ''}</div>`;
+    const tm = (name, role, sp, era, win, sc, lead) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> ${bbHA(role)}</span>${sp ? `<span class="bb-sp ${role === '홈' ? 'h' : 'a'}"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}${sc != null ? `<b class="bb-tsc num${lead ? ' lead' : ''}">${sc}</b>` : ''}</div>`;
     const star = g => `<button type="button" class="bb-star${fav.has(g.id) ? ' on' : ''}" data-fav="${g.id}" aria-label="관심 경기">${fav.has(g.id) ? '★' : '☆'}</button>`;
     const pk = g => `<div class="bb-pk"><span>승패: ${esc(short(side(g, top(g))))} 승 ${Math.round(g.p[top(g)] * 100)}%</span><span class="ou">언오버 ${g.line} · ${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</span></div>`;
     const row = g => {

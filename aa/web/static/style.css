@@ -1680,3 +1680,8 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bb-ha{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:800;line-height:1;padding:3px 7px;border-radius:6px;vertical-align:2px;white-space:nowrap;margin-left:4px}
 .bb-ha.h{background:#0d5c35;color:#fff}.bb-ha.a{background:#e7ebf3;color:#2f3b52}
 .bb-ha svg{display:block}
+/* 12/12 선발 칩·선발 상자 색: 홈 초록 · 원정 파랑 (같은 팀처럼 보이지 않게, 홈·원정 칩과 같은 색) */
+.bb-sp.h{background:#c9ecd6!important;border:2px solid #1f8a52!important}.bb-sp.h i{background:#0d5c35}
+.bb-sp.a{background:#d3e0fb!important;border:2px solid #3d63b8!important}.bb-sp.a i{background:#2f4a7d}
+.bbm-pn div:first-child{background:#c9ecd6!important;border-color:#1f8a52}.bbm-pn div:first-child small{color:#0d5c35}
+.bbm-pn div:last-child{background:#d3e0fb!important;border-color:#3d63b8}.bbm-pn div:last-child small{color:#2f4a7d}
