@@ -2752,14 +2752,15 @@ async function renderBaseballMatch(id) {
   const ops = Object.entries(BB_PERSONA).map(([mid, [ty, , c]]) => { const [a, b] = g.picks[mid], [pp, ou, txt] = d.op[mid];
     const pick = a === b ? `${esc(short(side(b)))} 승` : `<span class="chg">${esc(short(side(a)))} 승 → ${esc(short(side(b)))} 승</span>`;
     return `<div class="bbm-an" style="--c:${c}"><h3>${esc(BB_NAMES[mid])} <small>${esc(ty)}</small></h3><div class="p">${pick} ${Math.round(pp * 100)}% · ${ou === 'over' ? '오버' : '언더'}</div><p>${esc(txt)}</p></div>`; }).join('');
-  const score = g.st === 'pre' ? '' : `<div class="bbm-score num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><span>:</span><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b><span class="bb-tag ${g.st === 'live' ? 'lv' : 'end'}">${g.st === 'live' ? '● ' + esc(g.inn) : '종료'}</span></div>`;
+  /* 12/12 점수는 팀 이름 바로 아래 크게 (원정 왼쪽 · 홈 오른쪽), 가운데는 VS / 이닝 / 종료 */
+  const tsc = k => g.st === 'pre' ? '' : `<span class="bbm-big num${g.sc[k] > g.sc[1 - k] ? ' lead' : ''}">${g.sc[k]}</span>`;
+  const mid = g.st === 'pre' ? '<span class="x">VS</span>' : `<span class="bbm-mid"><span class="bb-tag ${g.st === 'live' ? 'lv' : 'end'}">${g.st === 'live' ? '● ' + esc(g.inn) : '종료'}</span><span class="colon">:</span></span>`;
   view.innerHTML = `<section class="band bb bbm"><div class="wrap">
     <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 숫자와 의견은 모두 가짜예요.</p>
     <a class="bbm-back" href="#bb">← 야구 경기 목록</a>
     <div class="bbm-card">
       <div class="bbm-meta"><span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b> · ${esc(g.park)} · ${esc(d.wx)}</div>
-      <div class="bbm-vs"><div><b>${esc(g.away)}</b><small>원정 · ${rk(d.rank[0])}</small></div><span class="x">VS</span><div><b>${esc(g.home)}</b><small>홈 · ${rk(d.rank[1])}</small></div></div>
-      ${score}
+      <div class="bbm-vs"><div><b>${esc(g.away)}</b><small>원정 · ${rk(d.rank[0])}</small>${tsc(0)}</div>${mid}<div><b>${esc(g.home)}</b><small>홈 · ${rk(d.rank[1])}</small>${tsc(1)}</div></div>
       <div class="bb-bar bbm-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} 승 ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} 승 ${hh}%</i></div>
       <div class="bbm-lab"><span>분석팀 평균 확률</span><span>시장 예상 ${esc(short(g.away))} ${Math.round(d.mk.away * 100)}% · ${esc(short(g.home))} ${Math.round(d.mk.home * 100)}%</span></div>
       <div class="bbm-verdict"><div><small>승패 결론 · 4명 중 ${agree1}명</small><b>${esc(short(side(top)))} 승</b></div><div class="ou"><small>언오버 결론 · 기준 ${g.line}점 · 4명 중 ${agreeOU}명</small><b>${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</b></div></div>

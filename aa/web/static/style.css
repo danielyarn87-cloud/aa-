@@ -1548,3 +1548,16 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bbm-an .p{font-size:13px;font-weight:800;margin-bottom:4px}.bbm-an .p .chg{color:#ea580c}.bbm-an p{margin:0;font-size:13px;line-height:1.6;color:#333}
 .bbm-risk{font-size:12px;color:#777;text-align:center;line-height:1.7}
 @media(max-width:700px){.bbm-grid,.bbm-ana{grid-template-columns:1fr}.bbm-vs b{font-size:18px}}
+/* 12/12 분석 화면 점수 크게 · 팀 아래 정렬 */
+.bbm-vs{align-items:start}.bbm-vs>div{display:flex;flex-direction:column;align-items:center;gap:2px}
+.bbm-vs .x{align-self:center}
+.bbm-big{display:block;font-size:56px;line-height:1;font-weight:900;margin-top:8px;font-variant-numeric:tabular-nums;color:var(--ink)}.bbm-big.lead{color:#c8102e}
+.bbm-mid{align-self:end;display:flex;flex-direction:column;align-items:center;gap:6px;padding-bottom:6px}
+.bbm-mid .colon{font-size:40px;font-weight:900;color:#bbb;line-height:1}
+@media(max-width:700px){.bbm-big{font-size:44px}.bbm-mid .colon{font-size:30px}}
+.bbm-vs>div>b{font-size:30px;line-height:1.2;word-break:keep-all}   /* 12/12 팀 이름도 크게 */
+.bbm-vs>div>small{font-size:13px}
+@media(max-width:700px){.bbm-vs>div>b{font-size:22px}}
+@media(max-width:400px){.bbm-vs>div>b{font-size:19px}.bbm-vs{gap:6px}}
+.bbm-mid{align-self:stretch;justify-content:space-between;padding:10px 0 12px}.bbm-mid .colon{font-size:44px;color:#999}
+@media(max-width:700px){.bbm-mid{padding:6px 0 8px}.bbm-mid .colon{font-size:34px}}
