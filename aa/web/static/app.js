@@ -2809,7 +2809,7 @@ async function renderBaseballWinter(head) {
       const row = (nm, x) => `<tr><th>${esc(nm)}</th>${inn.map(k => `<td>${cell(x, k)}</td>`).join('')}${ex ? `<td>${cell(x, 'extra')}</td>` : ''}<td class="r">${tot(x)}</td><td>${x && x.hits != null ? x.hits : ''}</td><td>${x && x.errors != null ? x.errors : ''}</td></tr>`;
       return `<div class="bbw-ls"><table><tr><th></th>${inn.map(k => `<th>${k}</th>`).join('')}${ex ? '<th>연장</th>' : ''}<th class="r">R</th><th>H</th><th>E</th></tr>${row(g.away, g.as)}${row(g.home, g.hs)}</table></div>`; };
     const row = g => { const st = stOf(g), a = tot(g.as), h = tot(g.hs);
-      const meta = `<div class="bb-meta">${lab(g)}<b class="num">${hm(g.ts)}</b><span>${md(g.ts)}</span>${st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
+      const meta = `<div class="bb-meta">${lab(g)}<b class="num">${hm(g.ts)}</b>${st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
       const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span>${esc(g.away)}</span> <small>원정</small></div><div class="bb-tm"><span>${esc(g.home)}</span> <small>홈</small></div></div>
         <div class="bb-pk"><span class="bbw-na">분석 없음 · 1단계 무료 시범</span></div></div>`;
       const sc = `<div class="bb-sc num"><b class="${+a > +h ? 'lead' : ''}">${a}</b><b class="${+h > +a ? 'lead' : ''}">${h}</b></div>`;
@@ -2824,7 +2824,8 @@ async function renderBaseballWinter(head) {
     view.innerHTML = head + `<p class="bbw-note">⚾ <b>1단계 무료 시범</b> · 겨울 리그 <b>실제 경기</b>예요. 자료는 API-Baseball 무료 요금제(하루 100회)로만 받아요 · 오늘 ${d.used}/${d.cap}회 사용 · 마지막 갱신 ${upd} (오늘 경기는 20분마다)<br>
       분석은 하지 않아요(비용 0원). 선발 투수·배당·B/S/O 는 무료 자료에 없어요. 끝났거나 진행 중인 경기를 누르면 이닝별 점수표가 나와요.</p>
       <div class="bb-chips">${chip('all', '전체')}${lgs.map(l => chip(l, `${l} ${(BBW_LG[l] || [''])[0]}`)).join('')}</div>
-      ${sec('live', '지금 진행 중', live)}${sec('pre', '경기 전', pre)}${sec('fin', '끝난 경기', fin)}${sec('etc', '연기·취소 등', etc)}
+      ${[...new Set(G.map(g => kst(g.ts).toISOString().slice(0, 10)))].sort().map(day => { const on = g => kst(g.ts).toISOString().slice(0, 10) === day;
+        return dayGroup(day, `<div class="bb-dg">${sec('live', '지금 진행 중', live.filter(on))}${sec('pre', '경기 전', pre.filter(on))}${sec('fin', '끝난 경기', fin.filter(on))}${sec('etc', '연기·취소 등', etc.filter(on))}</div>`); }).join('')}
       ${G.length ? '' : '<p class="empty">오늘 앞뒤로 경기가 없어요.</p>'}</div></section>`;
     view.querySelectorAll('[data-wl]').forEach(b => b.onclick = () => { f = b.dataset.wl; try { localStorage.setItem('aa_bbw_lg', f); } catch (e) {} draw(); });
     view.querySelectorAll('.bbw-click').forEach(r => r.onclick = () => { const id = +r.dataset.w; open.has(id) ? open.delete(id) : open.add(id); draw(); });
@@ -2871,7 +2872,7 @@ async function renderBaseball(sub) {
       <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 실제 경기가 아니고 화면 확인용이에요. 운영자 주소에서만 보여요. 실제 경기는 3월 시범경기부터 붙여요.</p>
       <div class="bb-views" role="tablist"><a href="#bb" class="${!sub ? 'on' : ''}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a><a href="#bb/sh" class="${sub === 'sh' ? 'on' : ''}" role="tab">쇼츠</a><a href="#bb/win" class="${sub === 'win' ? 'on' : ''} bbw-tab" role="tab">🧪 시범 운영</a></div>
       <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${sub ? '' : chip('fav', '관심 경기 ☆')}</div>
-      ${sub === 'sh' ? bbShortsHtml(f) : sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
+      ${sub === 'sh' ? bbShortsHtml(f) : sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${show.length ? dayGroup(new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10), `<div class="bb-dg">${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}</div>`) : ''}
       ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}`}
     </div></section>`;
     view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { f = b.dataset.lg; try { localStorage.setItem('aa_bb_lg', f); } catch (e) {} draw(); });

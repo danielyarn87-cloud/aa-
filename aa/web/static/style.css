@@ -1641,3 +1641,5 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bbw-ls th,.bbw-ls td{padding:5px 7px;text-align:center;border-bottom:1px solid #eee;white-space:nowrap}
 .bbw-ls tr th:first-child{text-align:left;max-width:9em;overflow:hidden;text-overflow:ellipsis}.bbw-ls .r{font-weight:900;color:#c8102e}
 .bb-row[data-w] .bb-meta{padding-left:0}
+.bb-dg{padding:4px 12px 8px}.bb-dg .bb-h:first-child{margin-top:8px}
+@media(max-width:600px){.bb-dg{padding:2px 6px 6px}}
