@@ -2722,6 +2722,37 @@ function bbAccHtml(f) {
     ${f === 'all' ? `<div class="bbm-card"><h2>리그별</h2><table class="bba-lg"><tr><th>리그</th><th>승패</th><th>언오버</th></tr>${lg}</table></div>` : ''}
     <div class="bbm-card"><h2>분석가 순위 <small>승패 적중률 순 · 같으면 언오버</small></h2><div class="bba-hd"><span></span><span></span><span>승패</span><span>언오버</span></div><div class="bba-rk">${rk}</div></div>`;
 }
+
+/* 12/12 야구 쇼츠 칸 (운영자 · 테스트). 영상은 실제 경기부터 만들어지고, 지금은 첫 화면 미리보기와 글 복사만 */
+function bbShortText(g) {
+  const d = BB_DETAIL[g.id] || {}, short = n => n.split(' ')[0], tag = n => '#' + n.replace(/\s+/g, '');
+  const top = g.p.home >= g.p.away ? 'home' : 'away', topN = top === 'home' ? g.home : g.away;
+  const sp = g.asp && g.hsp ? `선발 ${g.asp} vs ${g.hsp}` : '';
+  const title = `${g.away} vs ${g.home} ${sp ? sp + ' ' : ''}승부 예측 | ${g.lg === 'KBO' ? 'KBO 분석' : 'MLB 분석'} #shorts`.slice(0, 100);
+  const risk = '예측은 참고용 정보이며 결과를 보장하지 않아요. 도박 문제 상담 국번 없이 1336';
+  const body = `${g.lg} ${g.away} vs ${g.home}\n${sp ? sp + (d.sp ? ` (방어율 ${d.sp[0][0]} vs ${d.sp[1][0]})` : '') + '\n' : ''}RAISE 분석가 4명의 결론: ${short(topN)} 승 ${Math.round(g.p[top] * 100)}% · 언오버 ${g.line} ${g.ou === 'over' ? '오버' : '언더'}\n\n전체 분석 👉 raise-fulltime.com\n${risk}`;
+  const tags5 = ['#야구', '#' + g.lg, tag(g.away), tag(g.home), '#레이즈풀타임'];
+  return {title, yt: title + '\n\n' + body + '\n\n#야구 #야구분석 #' + g.lg + ' ' + tag(g.away) + ' ' + tag(g.home),
+    insta: body + '\n\n' + tags5.join(' '), naver: `${short(g.away)} vs ${short(g.home)} 누가 이길까? ⚾\n` + body + '\n\n' + tags5.join(' '),
+    tags: ['야구', '야구분석', g.lg, g.away, g.home, g.asp, g.hsp, '레이즈풀타임'].filter(Boolean).join(', ')};
+}
+function bbShortsHtml(f) {
+  const list = BB_TEST.filter(g => g.st !== 'fin' && (f === 'all' || f === 'fav' || g.lg === f));
+  const card = g => { const t = bbShortText(g), d = BB_DETAIL[g.id] || {};
+    return `<li class="bbs-row"><div class="bbs-thumb ${g.lg.toLowerCase()}" aria-label="쇼츠 첫 화면 미리보기">
+        <span class="lg">${g.lg} · ${esc(g.t)}</span><b>${esc(g.away)}</b><i>vs</i><b>${esc(g.home)}</b><em>누가 이길까?</em>
+        ${g.asp ? `<span class="sp">선발 ${esc(g.asp)} · ${esc(g.hsp)}</span>` : ''}<span class="rs">예측은 참고용 · 1336</span></div>
+      <div class="bbs-body"><span class="sh-meta"><span class="num">${esc(g.t)}</span><span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span></span>
+        <b class="bbs-title">${esc(t.title)}</b>
+        <span class="sh-st wait">🧪 테스트 · 영상은 3월 실제 경기부터 자동으로 만들어져요</span>
+        <div class="sh-act"><button type="button" class="btn" disabled title="실제 경기부터">🎬 영상 받기</button>
+          <button type="button" class="btn ghost" data-bbc="yt" data-id="${g.id}">유튜브 글 복사</button>
+          <button type="button" class="btn ghost" data-bbc="insta" data-id="${g.id}">인스타 글 복사</button>
+          <button type="button" class="btn ghost" data-bbc="naver" data-id="${g.id}">네이버 글 복사</button>
+          <button type="button" class="btn ghost" data-bbc="tags" data-id="${g.id}">태그 복사</button></div></div></li>`; };
+  return `<p class="bb-sub small mute">축구 쇼츠와 같은 방식 · 경기마다 영상 받기와 유튜브·인스타·네이버 글 복사 · 인스타·네이버 해시태그는 5개</p>
+    ${list.length ? `<ul class="bbs-list">${list.map(card).join('')}</ul>` : '<p class="empty">쇼츠를 만들 경기가 없어요.</p>'}`;
+}
 async function renderBaseball(sub) {
   bbSwitch(true);
   let fav; try { fav = new Set(JSON.parse(localStorage.getItem('aa_bb_fav') || '[]')); } catch (e) { fav = new Set(); }
@@ -2754,12 +2785,17 @@ async function renderBaseball(sub) {
     view.innerHTML = `<section class="band bb"><div class="wrap">
       <h1>야구</h1>
       <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 실제 경기가 아니고 화면 확인용이에요. 운영자 주소에서만 보여요. 실제 경기는 3월 시범경기부터 붙여요.</p>
-      <div class="bb-views" role="tablist"><a href="#bb" class="${sub === 'acc' ? '' : 'on'}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a></div>
-      <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${sub === 'acc' ? '' : chip('fav', '관심 경기 ☆')}</div>
-      ${sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
+      <div class="bb-views" role="tablist"><a href="#bb" class="${!sub ? 'on' : ''}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a><a href="#bb/sh" class="${sub === 'sh' ? 'on' : ''}" role="tab">쇼츠</a></div>
+      <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${sub ? '' : chip('fav', '관심 경기 ☆')}</div>
+      ${sub === 'sh' ? bbShortsHtml(f) : sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
       ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}`}
     </div></section>`;
     view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { f = b.dataset.lg; try { localStorage.setItem('aa_bb_lg', f); } catch (e) {} draw(); });
+    view.querySelectorAll('[data-bbc]').forEach(b => b.onclick = async () => {
+      const t = bbShortText(BB_TEST.find(x => x.id === b.dataset.id)), k = b.dataset.bbc;
+      const msg = {yt: '유튜브 제목과 설명을 복사했어요. 첫 줄이 제목이에요.', insta: '인스타 글을 복사했어요 (해시태그 5개).', naver: '네이버 클립 글을 복사했어요 (해시태그 5개).', tags: '유튜브 태그를 복사했어요.'}[k];
+      try { await navigator.clipboard.writeText(t[k]); toast(msg); } catch (e) { toast('복사하지 못했어요. 브라우저가 막았을 수 있어요.'); }
+    });
     view.querySelectorAll('[data-go]').forEach(r => { const go = e => { if (e.target.closest('[data-fav]')) return; location.hash = 'bb/' + r.dataset.go; };
       r.onclick = go; r.onkeydown = e => { if (e.key === 'Enter') go(e); }; });
     view.querySelectorAll('[data-fav]').forEach(b => b.onclick = () => { const id = b.dataset.fav; fav.has(id) ? fav.delete(id) : fav.add(id); try { localStorage.setItem('aa_bb_fav', JSON.stringify([...fav])); } catch (e) {} draw(); });
@@ -2844,6 +2880,7 @@ async function route() {
   try {
     if (h === 'bb' && OPERATOR) await renderBaseball();
     else if (h === 'bb/acc' && OPERATOR) await renderBaseball('acc');
+    else if (h === 'bb/sh' && OPERATOR) await renderBaseball('sh');
     else if (h.startsWith('bb/') && OPERATOR) await renderBaseballMatch(h.slice(3));
     else if (h.startsWith('m-')) await renderMatch(decodeURIComponent(h.slice(2)));
     else if (h === 'team') await renderTeam();

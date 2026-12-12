@@ -1603,3 +1603,15 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bbm-pn small{display:block;font-size:12px;color:#0d5c35;font-weight:800}.bbm-pn b{font-size:22px!important;font-weight:900}
 .bbm-pn em{display:block;font-style:normal;font-weight:900;font-size:18px;color:#b45309;margin-top:2px}
 .bb-sp em,.bbm-pn em{color:#C62828!important}   /* 12/12 방어율 빨강 (사장님 선택) */
+
+/* 12/12 야구 쇼츠 칸 (테스트) */
+.bbs-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.bbs-row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.bbs-thumb{aspect-ratio:9/16;border-radius:10px;background:linear-gradient(#14254d,#08102a);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;padding:8px;position:relative;overflow:hidden}
+.bbs-thumb.kbo{background:linear-gradient(#7c1d12,#2e0a0a)}
+.bbs-thumb .lg{font-size:10px;font-weight:800;opacity:.85}.bbs-thumb b{font-size:13px;font-weight:900;line-height:1.2;word-break:keep-all}.bbs-thumb i{font-style:normal;font-size:11px;color:#fde047;font-weight:900}
+.bbs-thumb em{font-style:normal;font-size:15px;font-weight:900;color:#fde047;margin-top:6px}.bbs-thumb .sp{font-size:9.5px;margin-top:6px;background:rgba(255,255,255,.15);border-radius:6px;padding:2px 5px}
+.bbs-thumb .rs{position:absolute;bottom:5px;font-size:7.5px;opacity:.7}
+.bbs-body{display:flex;flex-direction:column;gap:6px;min-width:0}.bbs-title{font-size:15px;line-height:1.4}
+.bbs-body .sh-act{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:520px){.bbs-row{grid-template-columns:96px minmax(0,1fr);gap:10px}.bbs-thumb b{font-size:11px}.bbs-thumb em{font-size:12px}}
