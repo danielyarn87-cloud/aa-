@@ -12,23 +12,23 @@
   "away_en": "Charlotte",
   "odds": {
     "line": 2.5,
-    "home": 2.05,
-    "best_home": 2.15,
-    "draw": 3.53,
+    "home": 2.06,
+    "best_home": 2.18,
+    "draw": 3.58,
     "best_draw": 3.8,
-    "away": 3.29,
+    "away": 3.28,
     "best_away": 3.55,
     "over": 1.67,
-    "best_over": 1.74,
-    "under": 2.13,
-    "best_under": 2.26,
+    "best_over": 1.76,
+    "under": 2.15,
+    "best_under": 2.28,
     "totals": {
       "2.5": {
         "over": 1.67,
-        "under": 2.13
+        "under": 2.15
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
     "event_id": "d9795ac995843c6f3604b572a4522468",
     "sport": "soccer_usa_mls"
   },
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST",
+  "collected_at": "2026-12-12 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

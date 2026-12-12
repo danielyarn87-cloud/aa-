@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.596,
-    "away_goals": 1.242
+    "home_goals": 1.593,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -26,7 +26,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 2.214,
-      "xg_against": 1.44,
+      "xg_against": 1.439,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.5,
       "played": 10,
@@ -34,7 +34,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.825,
+      "xg_for": 1.824,
       "xg_against": 1.445,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.4,
@@ -60,10 +60,10 @@
     "league": 40,
     "season": 2026
   },
-  "table": "버밍엄 5위 33점 (9승6무5패, 득실 +12) / 웨스트햄 13위 28점 (7승7무6패, 득실 +12)",
+  "table": "버밍엄 5위 33점 (9승6무5패, 득실 +12) / 웨스트햄 14위 28점 (7승7무6패, 득실 +12)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST"
+  "collected_at": "2026-12-12 14:05 KST"
 }

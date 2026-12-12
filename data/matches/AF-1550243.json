@@ -12,8 +12,8 @@
   "away_en": "Inter",
   "odds": {
     "line": 3.5,
-    "home": 8.5,
-    "best_home": 9.5,
+    "home": 8.53,
+    "best_home": 9.6,
     "draw": 5.82,
     "best_draw": 6.2,
     "away": 1.29,
@@ -32,7 +32,7 @@
         "under": 2.98
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
     "event_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
     "sport": "soccer_italy_serie_a"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:04 KST",
+  "collected_at": "2026-12-12 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

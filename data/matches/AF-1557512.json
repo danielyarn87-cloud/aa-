@@ -12,20 +12,20 @@
   "away_en": "Tottenham",
   "odds": {
     "line": 2.5,
-    "home": 4.55,
+    "home": 4.5,
     "best_home": 4.9,
-    "draw": 3.73,
+    "draw": 3.7,
     "best_draw": 3.95,
-    "away": 1.76,
+    "away": 1.77,
     "best_away": 1.85,
-    "over": 1.87,
-    "best_over": 2.0,
-    "under": 1.93,
-    "best_under": 2.01,
+    "over": 1.88,
+    "best_over": 1.99,
+    "under": 1.92,
+    "best_under": 2.0,
     "totals": {
       "2.5": {
-        "over": 1.87,
-        "under": 1.93
+        "over": 1.88,
+        "under": 1.92
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 16곳 북메이커)",
@@ -64,10 +64,21 @@
   },
   "lineup": {
     "home_absent": [
-      "C. Hughes (Groin Injury)"
+      "J. Gelhardt (Muscle Injury)",
+      "T. Iroegbunam (Hamstring Injury)",
+      "E. Matazo (Knee Injury)",
+      "H. Morita (Muscle Injury)",
+      "E. Stroud (Calf Injury)",
+      "M. Targett (Ankle Injury)",
+      "R. Vaz (Inactive)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "M. Mudryk (Ankle Injury)",
+      "W. Odobert (Knee Injury - ACL)",
+      "Savio (Muscle Injury)",
+      "X. Simons (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -100,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:04 KST",
+  "collected_at": "2026-12-12 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

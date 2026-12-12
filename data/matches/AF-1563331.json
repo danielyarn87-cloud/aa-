@@ -13,11 +13,11 @@
   "odds": {
     "line": 2.5,
     "home": 1.82,
-    "best_home": 1.87,
-    "draw": 3.67,
+    "best_home": 1.9,
+    "draw": 3.69,
     "best_draw": 3.9,
-    "away": 3.96,
-    "best_away": 4.2,
+    "away": 3.98,
+    "best_away": 4.24,
     "over": 1.75,
     "best_over": 1.8,
     "under": 2.04,
@@ -28,11 +28,11 @@
         "under": 2.04
       },
       "3.5": {
-        "over": 2.86,
+        "over": 2.82,
         "under": 1.39
       },
       "4.5": {
-        "over": 5.22,
+        "over": 5.15,
         "under": 1.14
       }
     },
@@ -41,8 +41,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.596,
-    "away_goals": 1.242
+    "home_goals": 1.593,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -50,8 +50,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.522,
-      "xg_against": 0.979,
+      "xg_for": 1.521,
+      "xg_against": 0.978,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.9,
       "played": 10,
@@ -60,8 +60,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.517,
-      "xg_against": 2.061,
+      "xg_for": 1.516,
+      "xg_against": 2.06,
       "raw_goals_for": 1.6,
       "raw_goals_against": 2.2,
       "played": 10,
@@ -95,7 +95,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "셰필드 유나이티드 8위 29점 (7승8무5패, 득실 +6) / 번리 22위 16점 (2승10무8패, 득실 -10)",
+  "table": "셰필드 유나이티드 9위 29점 (7승8무5패, 득실 +6) / 번리 22위 16점 (2승10무8패, 득실 -10)",
   "head_to_head": [
     "2025-04-21 번리 2-1 셰필드 유나이티드",
     "2024-12-26 셰필드 유나이티드 0-2 번리",
@@ -113,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST",
+  "collected_at": "2026-12-12 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

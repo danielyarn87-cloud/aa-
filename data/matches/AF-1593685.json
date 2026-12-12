@@ -38,27 +38,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.697,
-    "away_goals": 1.061
+    "home_goals": 1.6,
+    "away_goals": 1.057
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (1경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.773,
-      "xg_against": 1.296,
-      "raw_goals_for": 2.0,
-      "raw_goals_against": 2.0,
-      "played": 1,
-      "record": "0승 1무 0패",
-      "form": "LLDLL"
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.36,
+      "xg_against": 1.234,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.5,
+      "played": 2,
+      "record": "0승 1무 1패",
+      "form": "LDLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (1경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.296,
-      "xg_against": 1.523,
+      "xg_for": 1.293,
+      "xg_against": 1.45,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
       "played": 1,
@@ -84,7 +84,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "애들레이드 유나이티드 12위 1점 (0승1무4패, 득실 -8) / 브리즈번 로어 6위 8점 (2승2무0패, 득실 +2)",
+  "table": "애들레이드 유나이티드 12위 1점 (0승1무5패, 득실 -9) / 브리즈번 로어 7위 8점 (2승2무0패, 득실 +2)",
   "head_to_head": [
     "2026-01-24 브리즈번 로어 2-3 애들레이드 유나이티드",
     "2025-12-07 애들레이드 유나이티드 0-1 브리즈번 로어",
@@ -93,8 +93,8 @@
     "2024-11-23 브리즈번 로어 2-3 애들레이드 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 A-League",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-11 A-League",
+    "home_days_rest": 3,
     "away_prev": "2026-11-21 A-League",
     "away_days_rest": 23
   },
@@ -102,9 +102,9 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST",
+  "collected_at": "2026-12-12 14:05 KST",
   "빠진 자료": [
-    "홈·원정 기록 3경기 미만: 애들레이드 유나이티드 홈 1경기, 브리즈번 로어 원정 1경기"
+    "홈·원정 기록 3경기 미만: 애들레이드 유나이티드 홈 2경기, 브리즈번 로어 원정 1경기"
   ],
   "odds_first": {
     "line": 3.5,

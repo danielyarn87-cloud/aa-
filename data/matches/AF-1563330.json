@@ -13,26 +13,26 @@
   "odds": {
     "line": 2.5,
     "home": 1.51,
-    "best_home": 1.55,
+    "best_home": 1.57,
     "draw": 4.2,
-    "best_draw": 4.53,
+    "best_draw": 4.46,
     "away": 5.78,
-    "best_away": 6.09,
-    "over": 1.65,
-    "best_over": 1.7,
-    "under": 2.19,
-    "best_under": 2.29,
+    "best_away": 6.1,
+    "over": 1.66,
+    "best_over": 1.71,
+    "under": 2.18,
+    "best_under": 2.22,
     "totals": {
       "2.5": {
-        "over": 1.65,
-        "under": 2.19
+        "over": 1.66,
+        "under": 2.18
       },
       "3.5": {
-        "over": 2.63,
-        "under": 1.44
+        "over": 2.68,
+        "under": 1.43
       },
       "4.5": {
-        "over": 4.77,
+        "over": 4.83,
         "under": 1.16
       }
     },
@@ -41,8 +41,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.596,
-    "away_goals": 1.242
+    "home_goals": 1.593,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -50,8 +50,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.676,
-      "xg_against": 0.979,
+      "xg_for": 1.675,
+      "xg_against": 0.978,
       "raw_goals_for": 1.7,
       "raw_goals_against": 0.9,
       "played": 10,
@@ -60,8 +60,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.825,
-      "xg_against": 1.984,
+      "xg_for": 0.824,
+      "xg_against": 1.983,
       "raw_goals_for": 0.7,
       "raw_goals_against": 2.1,
       "played": 10,
@@ -92,7 +92,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "QPR 9위 29점 (7승8무5패, 득실 +5) / 왓퍼드 21위 17점 (4승5무11패, 득실 -16)",
+  "table": "QPR 10위 29점 (7승8무5패, 득실 +5) / 왓퍼드 21위 17점 (4승5무11패, 득실 -16)",
   "head_to_head": [
     "2026-04-03 QPR 2-1 왓퍼드",
     "2025-08-16 왓퍼드 2-1 QPR",
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST",
+  "collected_at": "2026-12-12 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

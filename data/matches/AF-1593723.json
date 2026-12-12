@@ -12,12 +12,30 @@
   "away_en": "Melbourne Victory",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.2,
+    "best_home": 2.31,
+    "draw": 3.37,
+    "best_draw": 3.5,
+    "away": 2.83,
+    "best_away": 3.1,
+    "over": 1.88,
+    "best_over": 1.93,
+    "under": 1.88,
+    "best_under": 1.91,
+    "totals": {
+      "2.5": {
+        "over": 1.88,
+        "under": 1.88
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "event_id": "8ad28af1e4a1746cbcb042c3a0a0e365",
+    "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.697,
-    "away_goals": 1.061
+    "home_goals": 1.6,
+    "away_goals": 1.057
   },
   "stats": {
     "basis": "venue",
@@ -25,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.818,
-      "xg_against": 1.037,
+      "xg_for": 1.76,
+      "xg_against": 1.034,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
       "played": 2,
@@ -34,8 +52,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.312,
-      "xg_against": 1.727,
+      "xg_for": 1.31,
+      "xg_against": 1.686,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.75,
       "played": 4,
@@ -60,10 +78,27 @@
     "league": 188,
     "season": 2026
   },
-  "table": "멜버른 시티 8위 7점 (2승1무2패, 득실 -2) / 멜버른 빅토리 9위 5점 (0승5무1패, 득실 -1)",
+  "table": "멜버른 시티 4위 10점 (3승1무2패, 득실 -1) / 멜버른 빅토리 9위 5점 (0승5무1패, 득실 -1)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST"
+  "collected_at": "2026-12-12 14:05 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.2,
+    "draw": 3.37,
+    "away": 2.83,
+    "over": 1.88,
+    "under": 1.88,
+    "totals": {
+      "2.5": {
+        "over": 1.88,
+        "under": 1.88
+      }
+    },
+    "event_id": "8ad28af1e4a1746cbcb042c3a0a0e365",
+    "sport": "soccer_australia_aleague",
+    "at": "2026-12-12 14:05 KST"
+  }
 }

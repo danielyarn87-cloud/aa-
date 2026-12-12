@@ -11,13 +11,31 @@
   "home_en": "Brisbane Roar",
   "away_en": "Western Sydney Wanderers",
   "odds": {
-    "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "line": 3.5,
+    "home": 2.72,
+    "best_home": 2.82,
+    "draw": 3.61,
+    "best_draw": 3.75,
+    "away": 2.09,
+    "best_away": 2.2,
+    "over": 2.27,
+    "best_over": 2.27,
+    "under": 1.59,
+    "best_under": 1.59,
+    "totals": {
+      "3.5": {
+        "over": 2.27,
+        "under": 1.59
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 6곳, 언더/오버 1곳 북메이커)",
+    "event_id": "3c3aaed2563a689287e6f1894eb8c46e",
+    "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.697,
-    "away_goals": 1.061
+    "home_goals": 1.6,
+    "away_goals": 1.057
   },
   "stats": {
     "basis": "venue",
@@ -25,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.349,
-      "xg_against": 0.864,
+      "xg_for": 1.3,
+      "xg_against": 0.862,
       "raw_goals_for": 1.0,
       "raw_goals_against": 0.667,
       "played": 3,
@@ -34,8 +52,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.697,
-      "xg_against": 1.182,
+      "xg_for": 0.695,
+      "xg_against": 1.134,
       "raw_goals_for": 0.333,
       "raw_goals_against": 0.667,
       "played": 3,
@@ -60,10 +78,27 @@
     "league": 188,
     "season": 2026
   },
-  "table": "브리즈번 로어 6위 8점 (2승2무0패, 득실 +2) / 웨스턴 시드니 원더러스 2위 11점 (3승2무1패, 득실 +5)",
+  "table": "브리즈번 로어 7위 8점 (2승2무0패, 득실 +2) / 웨스턴 시드니 원더러스 3위 11점 (3승2무1패, 득실 +5)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST"
+  "collected_at": "2026-12-12 14:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.72,
+    "draw": 3.61,
+    "away": 2.09,
+    "over": 2.27,
+    "under": 1.59,
+    "totals": {
+      "3.5": {
+        "over": 2.27,
+        "under": 1.59
+      }
+    },
+    "event_id": "3c3aaed2563a689287e6f1894eb8c46e",
+    "sport": "soccer_australia_aleague",
+    "at": "2026-12-12 14:05 KST"
+  }
 }

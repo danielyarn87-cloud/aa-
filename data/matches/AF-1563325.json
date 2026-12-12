@@ -12,24 +12,24 @@
   "away_en": "Southampton",
   "odds": {
     "line": 3.5,
-    "home": 2.82,
-    "best_home": 3.0,
-    "draw": 3.78,
+    "home": 2.86,
+    "best_home": 3.15,
+    "draw": 3.8,
     "best_draw": 4.1,
-    "away": 2.2,
-    "best_away": 2.33,
-    "over": 1.94,
-    "best_over": 2.04,
+    "away": 2.18,
+    "best_away": 2.29,
+    "over": 1.95,
+    "best_over": 2.12,
     "under": 1.79,
-    "best_under": 1.85,
+    "best_under": 1.87,
     "totals": {
       "3.5": {
-        "over": 1.94,
+        "over": 1.95,
         "under": 1.79
       },
       "2.5": {
-        "over": 1.39,
-        "under": 2.96
+        "over": 1.42,
+        "under": 2.87
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.596,
-    "away_goals": 1.242
+    "home_goals": 1.593,
+    "away_goals": 1.237
   },
   "stats": {
     "basis": "venue",
@@ -48,7 +48,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 2.214,
-      "xg_against": 1.748,
+      "xg_against": 1.747,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.9,
       "played": 10,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.133,
-      "xg_against": 1.522,
+      "xg_for": 1.132,
+      "xg_against": 1.521,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.5,
       "played": 10,
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST",
+  "collected_at": "2026-12-12 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

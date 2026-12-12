@@ -12,11 +12,11 @@
   "away_en": "Genoa",
   "odds": {
     "line": 2.5,
-    "home": 1.82,
-    "best_home": 1.89,
+    "home": 1.83,
+    "best_home": 1.9,
     "draw": 3.77,
     "best_draw": 4.0,
-    "away": 4.02,
+    "away": 4.03,
     "best_away": 4.38,
     "over": 1.69,
     "best_over": 1.76,
@@ -28,7 +28,7 @@
         "under": 2.13
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 12곳 북메이커)",
     "event_id": "782e788027c3b83404872cc28710d661",
     "sport": "soccer_italy_serie_a"
   },
@@ -63,13 +63,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Carnesecchi (Knee Injury)",
+      "I. Hien (Muscle Injury)",
+      "F. Kessie (Back Injury)",
+      "G. Raspadori (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "T. Baldanzi (Calf Injury)",
+      "L. Colombo (Knee Injury - ACL)",
+      "J. Nuredini (Injury)",
+      "L. Ostigard (Illness)"
+    ],
+    "away_doubtful": [
+      "S. Otoa (Ankle Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "New Balance Arena",
@@ -98,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:04 KST",
+  "collected_at": "2026-12-12 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

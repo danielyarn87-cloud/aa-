@@ -14,14 +14,14 @@
     "line": 3.5,
     "home": 1.53,
     "best_home": 1.59,
-    "draw": 4.73,
-    "best_draw": 5.0,
-    "away": 5.22,
-    "best_away": 5.6,
+    "draw": 4.71,
+    "best_draw": 5.1,
+    "away": 5.24,
+    "best_away": 5.8,
     "over": 1.91,
     "best_over": 2.03,
     "under": 1.88,
-    "best_under": 1.97,
+    "best_under": 1.99,
     "totals": {
       "3.5": {
         "over": 1.91,
@@ -32,7 +32,7 @@
         "under": 3.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
     "event_id": "d8cb57580af2597eaa8fff65dce6c22f",
     "sport": "soccer_germany_bundesliga"
   },
@@ -119,7 +119,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST",
+  "collected_at": "2026-12-12 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

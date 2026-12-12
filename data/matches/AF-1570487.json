@@ -12,19 +12,19 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 2.5,
-    "home": 2.56,
+    "home": 2.55,
     "best_home": 2.74,
     "draw": 3.18,
     "best_draw": 3.38,
     "away": 2.84,
     "best_away": 3.05,
-    "over": 2.08,
-    "best_over": 2.22,
+    "over": 2.09,
+    "best_over": 2.24,
     "under": 1.74,
     "best_under": 1.83,
     "totals": {
       "2.5": {
-        "over": 2.08,
+        "over": 2.09,
         "under": 1.74
       }
     },
@@ -63,13 +63,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "A. Calatrava (Knee Injury - ACL)",
+      "O. El Hilali (Red Card)",
+      "K. Garcia (Hamstring Injury)",
+      "U. Gonzalez (Injury)",
+      "G. Moscardo (Knee Injury - ACL)"
+    ],
+    "home_doubtful": [
+      "R. Fernandez (Knee Injury)",
+      "R. Hinojo (Groin Injury)"
+    ],
+    "away_absent": [
+      "I. Aspas (Muscle Injury)",
+      "A. Nunez (Surgery)"
+    ],
+    "away_doubtful": [
+      "S. Caceres (Hamstring Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "RCDE Stadium",
@@ -98,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 06:04 KST",
+  "collected_at": "2026-12-12 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

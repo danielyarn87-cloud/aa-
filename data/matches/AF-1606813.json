@@ -12,27 +12,27 @@
   "away_en": "Vanraure Hachinohe",
   "odds": {
     "line": 2.5,
-    "home": 2.29,
-    "best_home": 2.4,
-    "draw": 3.16,
+    "home": 2.3,
+    "best_home": 2.38,
+    "draw": 3.18,
     "best_draw": 3.35,
     "away": 2.86,
     "best_away": 2.95,
-    "over": 2.02,
+    "over": 2.01,
     "best_over": 2.09,
     "under": 1.74,
     "best_under": 1.79,
     "totals": {
       "2.5": {
-        "over": 2.02,
+        "over": 2.01,
         "under": 1.74
       },
       "3.5": {
-        "over": 3.5,
+        "over": 3.49,
         "under": 1.26
       },
       "4.5": {
-        "over": 6.95,
+        "over": 6.92,
         "under": 1.07
       }
     },
@@ -103,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-12 06:05 KST",
+  "collected_at": "2026-12-12 14:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
