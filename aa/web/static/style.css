@@ -1471,3 +1471,47 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .acc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:1500px){.acc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:600px){.acc-grid{grid-template-columns:1fr}}
+
+/* =========== 12/12 ⚾ 야구 (운영자 · 테스트 데이터) =========== */
+.sport-sw{display:flex;gap:6px;margin-left:auto;margin-right:8px}
+.sport-sw a{display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:12px;font-size:15px;font-weight:800;color:#cfe5d7;text-decoration:none;border:1.5px solid rgba(255,255,255,.3);white-space:nowrap}
+.sport-sw a.on{background:#FFD54A;color:#0b3d22;border-color:#FFD54A}
+body.sport-bb .nav a.on{background:transparent;color:inherit}
+@media(max-width:600px){.top{flex-wrap:wrap}.sport-sw{margin:0;width:100%;order:3}.sport-sw a{flex:1;justify-content:center;font-size:15px;padding:8px 6px}}
+.bb-test{background:#fff7d6;border:1px solid #f0d77a;border-radius:10px;padding:8px 12px;font-size:14px;margin:6px 0 12px}
+.bb-chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.bb-chip{padding:6px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font:inherit;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer}
+.bb-chip.on{background:#0d5c35;color:#fff;border-color:#0d5c35}
+.bb-h{font-size:16px;margin:18px 2px 8px;color:#555}
+.bb-row{background:#fff;border-radius:14px;border:1px solid var(--line);padding:12px 14px;margin-bottom:10px;display:grid;grid-template-columns:150px minmax(0,1fr) minmax(230px,280px);gap:14px;align-items:center}
+.bb-row.live{border-left:5px solid #d62828}
+.bb-meta{font-size:13px;color:#666;display:flex;flex-direction:column;align-items:flex-start;gap:2px;position:relative;padding-left:26px}
+.bb-meta b{font-size:17px;color:var(--ink)}
+.bb-star{position:absolute;left:0;top:0;background:none;border:0;font-size:20px;color:#c99a00;cursor:pointer;padding:0;line-height:1}
+.bb-lg{display:inline-block;font-size:11px;font-weight:800;padding:1px 7px;border-radius:5px;color:#fff}
+.bb-lg.kbo{background:#c8102e}.bb-lg.mlb{background:#0b2a6b}
+.bb-teams{display:flex;flex-direction:column;gap:6px}
+.bb-tm{font-weight:700;font-size:16px;line-height:1.3}.bb-tm small{font-weight:400;color:#888;font-size:12px;white-space:nowrap}
+.bb-who{margin-top:6px;line-height:1.6}.bb-who b{color:#333}
+.bb-pk{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;margin-top:8px}
+.bb-pk span{padding:3px 9px;border-radius:999px;background:#eef6f0;color:#0d5c35;font-weight:700;white-space:nowrap}
+.bb-pk span.ou{background:#f1eefe;color:#3c3489}
+.bb-sb{display:grid;grid-template-columns:auto auto auto;align-items:center;gap:12px;justify-content:end}
+.bb-sc{display:flex;flex-direction:column;align-items:center;gap:2px}
+.bb-sc b,.bb-fs b{font-size:28px;line-height:1.05;font-weight:900}.bb-sc b.lead,.bb-fs b.lead{color:#c8102e}
+.bb-bso{display:grid;grid-template-columns:auto auto;gap:3px 5px;font-size:11px;font-weight:900;align-items:center}
+.bb-bso i{display:inline-flex;gap:3px}.bb-bso u{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ddd}
+.bb-bso .B{color:#2f9e44}.bb-bso .S{color:#e8a317}.bb-bso .O{color:#d62828}
+.bb-bso .B+i u.on{background:#2f9e44}.bb-bso .S+i u.on{background:#e8a317}.bb-bso .O+i u.on{background:#d62828}
+.bb-base{display:flex;flex-direction:column;align-items:center;gap:2px}.bb-dia{width:64px;height:64px}
+.bb-inn{font-size:12px;font-weight:800;color:#0d5c35;white-space:nowrap}
+.bb-bar{height:24px;border-radius:6px;overflow:hidden;display:flex;font-size:12px;font-weight:800;color:#fff}
+.bb-bar i{display:flex;align-items:center;padding:0 8px;font-style:normal;white-space:nowrap;overflow:hidden}
+.bb-pre .bb-pk{justify-content:flex-end}
+.bb-final{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.bb-fs{display:flex;align-items:center;gap:10px}.bb-fs>span:not(.bb-tag){font-size:20px;color:#aaa}
+.bb-tag{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;white-space:nowrap}
+.bb-tag.lv{background:#fdecec;color:#b91c1c}.bb-tag.ok{background:#fdecec!important;color:#C62828!important}.bb-tag.no{background:#e3eefb!important;color:#1565C0!important}.bb-tag.end{background:#eee;color:#555}
+@media(max-width:900px){.bb-row{grid-template-columns:minmax(0,1fr) auto}.bb-row .bb-mid{grid-column:1/-1;order:3}.bb-meta{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 8px}}
+@media(max-width:400px){.bb-sb{gap:8px}.bb-dia{width:54px;height:54px}.bb-sc b,.bb-fs b{font-size:24px}.bb-row{padding:10px}}
+@media(max-width:900px){.bb-row.pre{grid-template-columns:minmax(0,1fr)}.bb-row.pre .bb-pre{order:2}.bb-row.pre .bb-mid{order:3}.bb-pre .bb-pk{justify-content:flex-start}}

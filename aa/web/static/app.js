@@ -2588,6 +2588,89 @@ const subPath = () => {
 const onSubPage = () => { const p = subPath(); return SUBS.test(p) || p.startsWith('match/'); };   // 첫 주소(/)가 아닌 화면
 /* 회원 주소: 경기 링크는 검색엔진용 진짜 주소(/match/…), 운영자 주소는 지금처럼 #m- */
 const matchHref = (id, slug) => MEMBER && slug ? '/match/' + encodeURIComponent(slug) : '#m-' + encodeURIComponent(id);   // 진짜 주소(/about 등)로도 열리는 안내 페이지 (미들웨어가 index.html 을 돌려줌)
+
+/* =====================================================================
+   ⚾ 야구 (12/12, 운영자 주소에서만 · 테스트 데이터)
+   KBO + MLB. 실제 경기 자료는 3월 시범경기 때 API-Baseball 유료 요금제로 붙인다 (프로젝트 문서 baseball-plan.md).
+   지금은 아래 BB_TEST 가짜 경기로 화면만 만든다. 회원 주소에는 축구/야구 탭도, #bb 화면도 없다.
+   ===================================================================== */
+const BB_TEST = [
+  {id: 't1', lg: 'KBO', st: 'live', t: '18:30', park: '잠실', away: 'KT 위즈', home: 'LG 트윈스', asp: '고영표', hsp: '임찬규',
+   sc: [5, 9], inn: '7회말', b: 2, s: 1, o: 2, bases: [1, 0, 1], p: {home: .58, away: .42}, line: 8.5, ou: 'under', oup: .54,
+   picks: {kim_data: ['home', 'home'], park_field: ['away', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
+  {id: 't2', lg: 'MLB', st: 'live', t: '08:10', park: '다저 스타디움', away: '샌디에이고 파드리스', home: 'LA 다저스', asp: '다르빗슈', hsp: '야마모토',
+   sc: [3, 2], inn: '4회초', b: 1, s: 2, o: 0, bases: [0, 1, 0], p: {home: .61, away: .39}, line: 8.5, ou: 'over', oup: .52,
+   picks: {kim_data: ['home', 'home'], park_field: ['home', 'home'], lee_contra: ['away', 'home'], hogu: ['home', 'home']}},
+  {id: 't3', lg: 'KBO', st: 'pre', t: '18:30', park: '고척', away: '한화 이글스', home: '키움 히어로즈', asp: '문동주', hsp: '하영민',
+   p: {home: .41, away: .59}, line: 9.5, ou: 'under', oup: .56,
+   picks: {kim_data: ['away', 'away'], park_field: ['away', 'away'], lee_contra: ['home', 'away'], hogu: ['away', 'away']}},
+  {id: 't4', lg: 'MLB', st: 'pre', t: '09:05', park: '펜웨이 파크', away: '뉴욕 양키스', home: '보스턴 레드삭스', asp: '콜', hsp: '크로셰',
+   p: {home: .48, away: .52}, line: 8.5, ou: 'over', oup: .55,
+   picks: {kim_data: ['away', 'away'], park_field: ['home', 'away'], lee_contra: ['home', 'home'], hogu: ['away', 'away']}},
+  {id: 't5', lg: 'KBO', st: 'fin', t: '14:00', park: '사직', away: '삼성 라이온즈', home: '롯데 자이언츠', sc: [4, 6],
+   p: {home: .55, away: .45}, line: 9.5, ou: 'over', oup: .53, hit: true, ouhit: false,
+   picks: {kim_data: ['home', 'home'], park_field: ['home', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
+  {id: 't6', lg: 'MLB', st: 'fin', t: '05:10', park: '시티 필드', away: '애틀랜타 브레이브스', home: '뉴욕 메츠', sc: [7, 3],
+   p: {home: .52, away: .48}, line: 8.5, ou: 'over', oup: .57, hit: false, ouhit: true,
+   picks: {kim_data: ['home', 'home'], park_field: ['away', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
+];
+const BB_NAMES = {kim_data: '고광렬', park_field: '고니', lee_contra: '아귀', hogu: '호구형'};
+function bbSwitch(on) {
+  if (!OPERATOR) return;
+  let sw = document.querySelector('.sport-sw');
+  if (!sw) {
+    sw = document.createElement('div'); sw.className = 'sport-sw'; sw.setAttribute('role', 'tablist'); sw.setAttribute('aria-label', '종목');
+    sw.innerHTML = '<a href="#" data-sp="soccer" role="tab">⚽ 축구</a><a href="#bb" data-sp="bb" role="tab">⚾ 야구</a>';
+    document.querySelector('.top .brand').after(sw);
+  }
+  sw.querySelectorAll('a').forEach(a => { const me = a.dataset.sp === (on ? 'bb' : 'soccer'); a.classList.toggle('on', me); a.setAttribute('aria-selected', me); });
+  document.body.classList.toggle('sport-bb', on);
+}
+function bbDia(b) {   /* 주자 다이아몬드: [1루, 2루, 3루], 주자 있으면 노랑 */
+  const base = (x, y, on) => `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" transform="rotate(45 ${x} ${y})" fill="${on ? '#FFD54A' : '#ddd'}" ${on ? 'stroke="#b88a00"' : ''}/>`;
+  return `<svg class="bb-dia" viewBox="0 0 70 70" aria-label="주자 ${['1루', '2루', '3루'].filter((_, i) => b[i]).join('·') || '없음'}"><rect x="17" y="17" width="36" height="36" transform="rotate(45 35 35)" fill="#e8f3ec" stroke="#0d5c35" stroke-width="2"/>${base(58, 35, b[0])}${base(35, 13, b[1])}${base(12, 35, b[2])}<path d="M35 54l5 5-5 5-5-5z" fill="#fff" stroke="#0d5c35"/></svg>`;
+}
+const bbDots = (n, max, cls) => `<i>${Array.from({length: max}, (_, i) => `<u class="${i < n ? 'on' : ''}"></u>`).join('')}</i>`;
+async function renderBaseball() {
+  bbSwitch(true);
+  let fav; try { fav = new Set(JSON.parse(localStorage.getItem('aa_bb_fav') || '[]')); } catch (e) { fav = new Set(); }
+  let f; try { f = localStorage.getItem('aa_bb_lg') || 'all'; } catch (e) { f = 'all'; }
+  const draw = () => {
+    const show = BB_TEST.filter(g => f === 'all' || (f === 'fav' ? fav.has(g.id) : g.lg === f));
+    const side = (g, k) => k === 'home' ? g.home : g.away;
+    const short = n => n.split(' ')[0];
+    const pickLine = g => Object.entries(g.picks).map(([id, [a, b]]) => `<span class="nw"><b>${esc(BB_NAMES[id])}</b> ${a === b ? esc(short(side(g, b))) : `${esc(short(side(g, a)))} → ${esc(short(side(g, b)))}`}</span>`).join(' · ');
+    const top = g => g.p.home >= g.p.away ? 'home' : 'away';
+    const tm = (name, role, sp) => `<div class="bb-tm"><span>${esc(name)}</span> <small>${role}${sp ? ' · 선발 ' + esc(sp) : ''}</small></div>`;
+    const star = g => `<button type="button" class="bb-star${fav.has(g.id) ? ' on' : ''}" data-fav="${g.id}" aria-label="관심 경기">${fav.has(g.id) ? '★' : '☆'}</button>`;
+    const pk = g => `<div class="bb-pk"><span>승패: ${esc(short(side(g, top(g))))} 승 ${Math.round(g.p[top(g)] * 100)}%</span><span class="ou">언오버 ${g.line} · ${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</span></div>`;
+    const row = g => {
+      const meta = `<div class="bb-meta">${star(g)}<span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b><span>${esc(g.park)}</span>${g.st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
+      const mid = `<div class="bb-mid"><div class="bb-teams">${tm(g.away, '원정', g.st !== 'fin' && g.asp)}${tm(g.home, '홈', g.st !== 'fin' && g.hsp)}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
+      let right = '';
+      if (g.st === 'live') right = `<div class="bb-sb"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div>
+        <div class="bb-bso"><span class="B">B</span>${bbDots(g.b, 3)}<span class="S">S</span>${bbDots(g.s, 2)}<span class="O">O</span>${bbDots(g.o, 2)}</div>
+        <div class="bb-base">${bbDia(g.bases)}<span class="bb-inn">${esc(g.inn)}</span></div></div>`;
+      else if (g.st === 'pre') { const ah = Math.round(g.p.away * 100), hh = 100 - ah;
+        right = `<div class="bb-pre"><div class="bb-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} ${hh}%</i></div>${pk(g)}</div>`; }
+      else right = `<div class="bb-final"><div class="bb-fs num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><span>:</span><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b><span class="bb-tag end">종료</span></div>
+        <div class="bb-pk"><span class="bb-tag ${g.hit ? 'ok' : 'no'}">승패 ${g.hit ? '적중' : '빗나감'}</span><span class="bb-tag ${g.ouhit ? 'ok' : 'no'}">언오버 ${g.ouhit ? '적중' : '빗나감'}</span></div></div>`;
+      return `<div class="bb-row ${g.st}">${meta}${mid}${right}</div>`;
+    };
+    const sec = (st, title) => { const x = show.filter(g => g.st === st); return x.length ? `<h2 class="bb-h">${title}</h2>${x.map(row).join('')}` : ''; };
+    const chip = (k, lab) => `<button type="button" class="bb-chip${f === k ? ' on' : ''}" data-lg="${k}">${lab}</button>`;
+    view.innerHTML = `<section class="band bb"><div class="wrap">
+      <h1>야구</h1>
+      <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 실제 경기가 아니고 화면 확인용이에요. 운영자 주소에서만 보여요. 실제 경기는 3월 시범경기부터 붙여요.</p>
+      <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${chip('fav', '관심 경기 ☆')}</div>
+      ${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
+      ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}
+    </div></section>`;
+    view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { f = b.dataset.lg; try { localStorage.setItem('aa_bb_lg', f); } catch (e) {} draw(); });
+    view.querySelectorAll('[data-fav]').forEach(b => b.onclick = () => { const id = b.dataset.fav; fav.has(id) ? fav.delete(id) : fav.add(id); try { localStorage.setItem('aa_bb_fav', JSON.stringify([...fav])); } catch (e) {} draw(); });
+  };
+  draw();
+}
 async function route() {
   const pk = subPath();
   const keepHash = pk === 'help';   // /help#my 는 고객센터 안의 위치
@@ -2612,8 +2695,10 @@ async function route() {
   document.querySelectorAll('.mem-link').forEach(a => a.hidden = !OPERATOR);   /* 회원 관리: 운영자 주소만 */
   if (h !== 'run') clearInterval(runPoll);
   parkAd();
+  bbSwitch(h === 'bb');   /* 12/12 운영자: 맨 위 ⚽ 축구 / ⚾ 야구 탭 */
   try {
-    if (h.startsWith('m-')) await renderMatch(decodeURIComponent(h.slice(2)));
+    if (h === 'bb' && OPERATOR) await renderBaseball();
+    else if (h.startsWith('m-')) await renderMatch(decodeURIComponent(h.slice(2)));
     else if (h === 'team') await renderTeam();
     else if (h === 'record') await renderRecord();
     else if (h === 'bets') await renderBets();
