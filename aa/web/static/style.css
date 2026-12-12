@@ -1643,3 +1643,4 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bb-row[data-w] .bb-meta{padding-left:0}
 .bb-dg{padding:4px 12px 8px}.bb-dg .bb-h:first-child{margin-top:8px}
 @media(max-width:600px){.bb-dg{padding:2px 6px 6px}}
+.bb-pk{align-items:center}.bb-pk>span{display:inline-flex!important;align-items:center;line-height:1.4!important;min-height:0!important;margin:0!important}   /* 12/12 승패·언오버 칩 높이·줄 맞춤 (다른 규칙이 첫 칩을 block 으로 키움) */
