@@ -13,15 +13,15 @@
   "odds": {
     "line": 2.5,
     "home": 1.54,
-    "best_home": 1.62,
-    "draw": 4.2,
+    "best_home": 1.6,
+    "draw": 4.22,
     "best_draw": 4.42,
-    "away": 5.85,
-    "best_away": 6.4,
+    "away": 5.88,
+    "best_away": 6.8,
     "over": 1.78,
-    "best_over": 1.88,
+    "best_over": 1.86,
     "under": 2.03,
-    "best_under": 2.1,
+    "best_under": 2.14,
     "totals": {
       "2.5": {
         "over": 1.78,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.618,
-    "away_goals": 1.434
+    "home_goals": 1.609,
+    "away_goals": 1.455
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.387,
-      "xg_against": 1.773,
+      "xg_for": 1.384,
+      "xg_against": 1.779,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.9,
       "played": 8,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.43,
-      "xg_against": 1.885,
+      "xg_for": 0.436,
+      "xg_against": 1.883,
       "raw_goals_for": 0.0,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -92,7 +92,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "레알 소시에다드 7위 22점 (7승1무8패, 득실 -8) / 헤타페 17위 13점 (3승4무8패, 득실 -16)",
+  "table": "레알 소시에다드 8위 22점 (7승1무8패, 득실 -8) / 헤타페 18위 13점 (3승4무8패, 득실 -16)",
   "head_to_head": [
     "2026-04-22 레알 소시에다드 0-1 헤타페",
     "2026-01-09 헤타페 1-2 레알 소시에다드",
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 23:46 KST",
+  "collected_at": "2026-12-13 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

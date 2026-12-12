@@ -12,15 +12,15 @@
   "away_en": "Manchester United",
   "odds": {
     "line": 3.5,
-    "home": 3.1,
+    "home": 3.13,
     "best_home": 3.3,
-    "draw": 3.77,
+    "draw": 3.78,
     "best_draw": 3.95,
     "away": 2.13,
     "best_away": 2.24,
     "over": 2.27,
     "best_over": 2.4,
-    "under": 1.6,
+    "under": 1.61,
     "best_under": 1.67,
     "totals": {
       "2.5": {
@@ -29,7 +29,7 @@
       },
       "3.5": {
         "over": 2.27,
-        "under": 1.6
+        "under": 1.61
       }
     },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 6곳 북메이커)",
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.557,
-    "away_goals": 1.193
+    "home_goals": 1.535,
+    "away_goals": 1.215
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.519,
-      "xg_against": 2.198,
+      "xg_for": 1.512,
+      "xg_against": 2.205,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.7,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.848,
-      "xg_against": 1.867,
+      "xg_for": 0.855,
+      "xg_against": 1.861,
       "raw_goals_for": 0.7,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 23:46 KST",
+  "collected_at": "2026-12-13 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

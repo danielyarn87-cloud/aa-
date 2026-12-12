@@ -1,0 +1,128 @@
+{
+  "id": "AF-1552269",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 17",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-20 05:00 KST",
+  "kickoff_iso": "2026-12-20T05:00:00+09:00",
+  "home": "위트레흐트",
+  "away": "헤이렌베인",
+  "home_en": "Utrecht",
+  "away_en": "Heerenveen",
+  "odds": {
+    "line": 3.5,
+    "home": 2.89,
+    "best_home": 3.15,
+    "draw": 3.68,
+    "best_draw": 3.95,
+    "away": 2.1,
+    "best_away": 2.25,
+    "over": 2.05,
+    "best_over": 2.12,
+    "under": 1.69,
+    "best_under": 1.76,
+    "totals": {
+      "3.5": {
+        "over": 2.05,
+        "under": 1.69
+      },
+      "2.5": {
+        "over": 1.44,
+        "under": 2.65
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
+    "event_id": "17eac1300540c6ee370a04dc0f45d6e0",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.784,
+    "away_goals": 1.97
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.865,
+      "xg_against": 2.691,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 3.0,
+      "played": 7,
+      "record": "1승 2무 4패",
+      "form": "LLLWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.201,
+      "xg_against": 1.515,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 1.4,
+      "played": 7,
+      "record": "4승 2무 1패",
+      "form": "WWWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadion Galgenwaard",
+  "source_ids": {
+    "api_football_fixture": 1552269,
+    "home_team": 207,
+    "away_team": 210,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "위트레흐트 14위 15점 (4승3무8패, 득실 -17) / 헤이렌베인 4위 30점 (9승3무3패, 득실 +12)",
+  "head_to_head": [
+    "2026-05-21 위트레흐트 3-2 헤이렌베인",
+    "2026-02-01 헤이렌베인 1-1 위트레흐트",
+    "2025-09-28 위트레흐트 2-2 헤이렌베인",
+    "2025-03-30 위트레흐트 2-0 헤이렌베인",
+    "2024-08-17 헤이렌베인 1-1 위트레흐트"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Eredivisie",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-06 Eredivisie",
+    "away_days_rest": 13
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-13 06:05 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 2.89,
+    "draw": 3.68,
+    "away": 2.1,
+    "over": 2.05,
+    "under": 1.69,
+    "totals": {
+      "3.5": {
+        "over": 2.05,
+        "under": 1.69
+      },
+      "2.5": {
+        "over": 1.44,
+        "under": 2.65
+      }
+    },
+    "event_id": "17eac1300540c6ee370a04dc0f45d6e0",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-12-13 06:05 KST"
+  }
+}

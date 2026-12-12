@@ -12,9 +12,9 @@
   "away_en": "SC Freiburg",
   "odds": {
     "line": 2.5,
-    "home": 11.43,
+    "home": 11.54,
     "best_home": 12.9,
-    "draw": 5.9,
+    "draw": 5.95,
     "best_draw": 6.49,
     "away": 1.22,
     "best_away": 1.25,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 23:46 KST",
+  "collected_at": "2026-12-13 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 카우노 잘기리스 홈 2경기"

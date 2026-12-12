@@ -1,0 +1,112 @@
+{
+  "id": "AF-1557520",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 16",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-20 23:00 KST",
+  "kickoff_iso": "2026-12-20T23:00:00+09:00",
+  "home": "브라이턴",
+  "away": "입스위치",
+  "home_en": "Brighton",
+  "away_en": "Ipswich",
+  "odds": {
+    "line": 3.5,
+    "home": 1.36,
+    "best_home": 1.43,
+    "draw": 5.02,
+    "best_draw": 5.6,
+    "away": 7.34,
+    "best_away": 9.0,
+    "over": 2.28,
+    "best_over": 2.42,
+    "under": 1.6,
+    "best_under": 1.66,
+    "totals": {
+      "3.5": {
+        "over": 2.28,
+        "under": 1.6
+      },
+      "2.5": {
+        "over": 1.54,
+        "under": 2.5
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 8곳 북메이커)",
+    "event_id": "e659a79df5633ddadf312a6330fbc67b",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.535,
+    "away_goals": 1.215
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.178,
+      "xg_against": 0.627,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.333,
+      "played": 6,
+      "record": "4승 1무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.24,
+      "xg_against": 2.146,
+      "raw_goals_for": 1.25,
+      "raw_goals_against": 2.375,
+      "played": 8,
+      "record": "1승 1무 6패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Amex Stadium",
+  "source_ids": {
+    "api_football_fixture": 1557520,
+    "home_team": 51,
+    "away_team": 57,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "브라이턴 5위 24점 (7승3무4패, 득실 +16) / 입스위치 18위 12점 (3승3무9패, 득실 -13)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-13 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.36,
+    "draw": 5.02,
+    "away": 7.34,
+    "over": 2.28,
+    "under": 1.6,
+    "totals": {
+      "3.5": {
+        "over": 2.28,
+        "under": 1.6
+      },
+      "2.5": {
+        "over": 1.54,
+        "under": 2.5
+      }
+    },
+    "event_id": "e659a79df5633ddadf312a6330fbc67b",
+    "sport": "soccer_epl",
+    "at": "2026-12-13 06:04 KST"
+  }
+}

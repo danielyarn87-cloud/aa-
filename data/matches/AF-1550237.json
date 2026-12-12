@@ -1,0 +1,119 @@
+{
+  "id": "AF-1550237",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 16",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2026-12-20 02:00 KST",
+  "kickoff_iso": "2026-12-20T02:00:00+09:00",
+  "home": "AC 밀란",
+  "away": "코모",
+  "home_en": "AC Milan",
+  "away_en": "Como",
+  "odds": {
+    "line": 2.5,
+    "home": 2.56,
+    "best_home": 2.8,
+    "draw": 3.42,
+    "best_draw": 3.65,
+    "away": 2.56,
+    "best_away": 2.78,
+    "over": 1.75,
+    "best_over": 1.83,
+    "under": 2.05,
+    "best_under": 2.13,
+    "totals": {
+      "2.5": {
+        "over": 1.75,
+        "under": 2.05
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "event_id": "63ec986b44f57f7b3ac8236fcb1f5436",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.678,
+    "away_goals": 1.392
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.393,
+      "xg_against": 1.188,
+      "raw_goals_for": 2.7,
+      "raw_goals_against": 1.1,
+      "played": 7,
+      "record": "6승 0무 1패",
+      "form": "WWWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.543,
+      "xg_against": 1.476,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.4,
+      "played": 8,
+      "record": "4승 1무 3패",
+      "form": "WLWWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1550237,
+    "home_team": 489,
+    "away_team": 895,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "AC 밀란 4위 33점 (10승3무1패, 득실 +16) / 코모 5위 29점 (9승2무3패, 득실 +11)",
+  "head_to_head": [
+    "2026-02-18 AC 밀란 1-1 코모",
+    "2026-01-15 코모 1-3 AC 밀란",
+    "2025-03-15 AC 밀란 2-1 코모",
+    "2025-01-14 코모 1-2 AC 밀란"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-11 UEFA Europa League",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-13 Serie A",
+    "away_days_rest": 6
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-13 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.56,
+    "draw": 3.42,
+    "away": 2.56,
+    "over": 1.75,
+    "under": 2.05,
+    "totals": {
+      "2.5": {
+        "over": 1.75,
+        "under": 2.05
+      }
+    },
+    "event_id": "63ec986b44f57f7b3ac8236fcb1f5436",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-13 06:04 KST"
+  }
+}

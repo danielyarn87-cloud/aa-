@@ -12,12 +12,12 @@
   "away_en": "SC Freiburg",
   "odds": {
     "line": 2.5,
-    "home": 2.39,
-    "best_home": 2.5,
-    "draw": 3.54,
+    "home": 2.42,
+    "best_home": 2.56,
+    "draw": 3.53,
     "best_draw": 3.78,
-    "away": 2.78,
-    "best_away": 3.0,
+    "away": 2.76,
+    "best_away": 2.93,
     "over": 1.69,
     "best_over": 1.79,
     "under": 2.14,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.083,
-    "away_goals": 1.343
+    "home_goals": 2.096,
+    "away_goals": 1.386
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.694,
-      "xg_against": 1.914,
+      "xg_for": 1.699,
+      "xg_against": 1.929,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.2,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.379,
-      "xg_against": 1.406,
+      "xg_for": 1.395,
+      "xg_against": 1.411,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.0,
       "played": 5,
@@ -86,7 +86,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "마인츠 9위 16점 (5승1무6패, 득실 +0) / 프라이부르크 4위 24점 (7승3무2패, 득실 +11)",
+  "table": "마인츠 12위 16점 (5승1무6패, 득실 +0) / 프라이부르크 4위 24점 (7승3무2패, 득실 +11)",
   "head_to_head": [
     "2026-04-12 마인츠 0-1 프라이부르크",
     "2025-11-30 프라이부르크 4-0 마인츠",
@@ -104,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 23:46 KST",
+  "collected_at": "2026-12-13 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

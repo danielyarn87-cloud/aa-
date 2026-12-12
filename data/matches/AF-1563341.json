@@ -1,0 +1,120 @@
+{
+  "id": "AF-1563341",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 22",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-20 00:00 KST",
+  "kickoff_iso": "2026-12-20T00:00:00+09:00",
+  "home": "노리치",
+  "away": "울버햄프턴",
+  "home_en": "Norwich",
+  "away_en": "Wolves",
+  "odds": {
+    "line": 2.5,
+    "home": 2.77,
+    "best_home": 3.07,
+    "draw": 3.32,
+    "best_draw": 3.7,
+    "away": 2.15,
+    "best_away": 2.38,
+    "over": 1.59,
+    "best_over": 1.61,
+    "under": 2.23,
+    "best_under": 2.35,
+    "totals": {
+      "2.5": {
+        "over": 1.59,
+        "under": 2.23
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 8곳 북메이커)",
+    "event_id": "ebc41bd1b9bad71c2a6bae1d6acea5f7",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.593,
+    "away_goals": 1.237
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.675,
+      "xg_against": 1.439,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.5,
+      "played": 10,
+      "record": "4승 2무 4패",
+      "form": "WDDDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.362,
+      "xg_against": 1.214,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.1,
+      "played": 10,
+      "record": "5승 3무 2패",
+      "form": "WWDWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Carrow Road",
+  "source_ids": {
+    "api_football_fixture": 1563341,
+    "home_team": 71,
+    "away_team": 39,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "노리치 15위 28점 (8승4무8패, 득실 +9) / 울버햄프턴 1위 41점 (12승5무3패, 득실 +16)",
+  "head_to_head": [
+    "2022-05-15 울버햄프턴 1-1 노리치",
+    "2022-02-05 울버햄프턴 0-1 노리치",
+    "2021-11-27 노리치 0-0 울버햄프턴",
+    "2020-02-23 울버햄프턴 3-0 노리치",
+    "2019-12-21 노리치 1-2 울버햄프턴"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-09 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-09 Championship",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-13 06:05 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.77,
+    "draw": 3.32,
+    "away": 2.15,
+    "over": 1.59,
+    "under": 2.23,
+    "totals": {
+      "2.5": {
+        "over": 1.59,
+        "under": 2.23
+      }
+    },
+    "event_id": "ebc41bd1b9bad71c2a6bae1d6acea5f7",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-13 06:05 KST"
+  }
+}

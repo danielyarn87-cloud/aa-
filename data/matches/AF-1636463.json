@@ -12,11 +12,11 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 3.4,
+    "home": 3.42,
     "best_home": 3.55,
-    "draw": 3.44,
+    "draw": 3.46,
     "best_draw": 3.62,
-    "away": 2.02,
+    "away": 2.01,
     "best_away": 2.12,
     "over": 1.88,
     "best_over": 1.92,
@@ -104,7 +104,7 @@
     "브라이턴": {
       "리그": "England Premier League",
       "시즌": 2026,
-      "순위": 4,
+      "순위": 5,
       "승점": 24,
       "경기": 14,
       "승무패": "7승 3무 4패",
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 23:46 KST",
+  "collected_at": "2026-12-13 06:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

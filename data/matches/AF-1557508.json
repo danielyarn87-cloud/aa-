@@ -13,7 +13,7 @@
   "odds": {
     "line": 2.5,
     "home": 1.69,
-    "best_home": 1.77,
+    "best_home": 1.78,
     "draw": 3.97,
     "best_draw": 4.21,
     "away": 4.73,
@@ -21,7 +21,7 @@
     "over": 1.71,
     "best_over": 1.79,
     "under": 2.14,
-    "best_under": 2.28,
+    "best_under": 2.24,
     "totals": {
       "2.5": {
         "over": 1.71,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.557,
-    "away_goals": 1.193
+    "home_goals": 1.535,
+    "away_goals": 1.215
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.186,
-      "xg_against": 0.598,
+      "xg_for": 2.178,
+      "xg_against": 0.605,
       "raw_goals_for": 2.5,
       "raw_goals_against": 0.3,
       "played": 6,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.848,
-      "xg_against": 1.587,
+      "xg_for": 0.855,
+      "xg_against": 1.581,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.6,
       "played": 7,
@@ -90,7 +90,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "브라이턴 4위 24점 (7승3무4패, 득실 +16) / 에버턴 13위 18점 (4승6무4패, 득실 -3)",
+  "table": "브라이턴 5위 24점 (7승3무4패, 득실 +16) / 에버턴 13위 18점 (4승6무4패, 득실 -3)",
   "head_to_head": [
     "2026-01-31 브라이턴 1-1 에버턴",
     "2025-08-24 에버턴 2-0 브라이턴",
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 23:46 KST",
+  "collected_at": "2026-12-13 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
