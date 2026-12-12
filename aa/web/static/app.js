@@ -2687,7 +2687,34 @@ function bbDia(b) {   /* 주자 다이아몬드: [1루, 2루, 3루], 주자 있�
   return `<svg class="bb-dia" viewBox="0 0 70 70" aria-label="주자 ${['1루', '2루', '3루'].filter((_, i) => b[i]).join('·') || '없음'}"><rect x="17" y="17" width="36" height="36" transform="rotate(45 35 35)" fill="#e8f3ec" stroke="#0d5c35" stroke-width="2"/>${base(58, 35, b[0])}${base(35, 13, b[1])}${base(12, 35, b[2])}<path d="M35 54l5 5-5 5-5-5z" fill="#fff" stroke="#0d5c35"/></svg>`;
 }
 const bbDots = (n, max, cls) => `<i>${Array.from({length: max}, (_, i) => `<u class="${i < n ? 'on' : ''}"></u>`).join('')}</i>`;
-async function renderBaseball() {
+
+/* 12/12 야구 적중률 (운영자 · 테스트 데이터). 축구보다 간단히: 큰 숫자 2개 · 오늘 · 리그별 · 분석가 순위 */
+const BB_ACC = {
+  all: {w: [124, 216, .008], o: [115, 216, -.003], today: [4, 6, 3, 6]},
+  KBO: {w: [58, 98, .012], o: [51, 98, -.006], today: [2, 3, 1, 3]},
+  MLB: {w: [66, 118, .004], o: [64, 118, .001], today: [2, 3, 2, 3]},
+  members: {   /* [승패 맞힘, 언오버 맞힘, 경기 수, 어제 순위] 리그별 */
+    all: {park_field: [127, 111, 216, 2], kim_data: [125, 118, 216, 1], lee_contra: [117, 119, 216, 3], hogu: [116, 107, 216, 4]},
+    KBO: {park_field: [57, 49, 98, 1], kim_data: [60, 54, 98, 2], lee_contra: [52, 53, 98, 3], hogu: [53, 47, 98, 4]},
+    MLB: {park_field: [70, 62, 118, 2], kim_data: [65, 64, 118, 1], lee_contra: [65, 66, 118, 3], hogu: [63, 60, 118, 4]},
+  },
+};
+function bbAccHtml(f) {
+  const A = BB_ACC[f], pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
+  const dd = d => { const v = Math.round(d * 1000) / 10; return v ? `<span class="bba-d ${v > 0 ? 'up' : 'dn'}">${v > 0 ? '▲' : '▼'} ${Math.abs(v).toFixed(1)}</span>` : ''; };
+  const big = (cls, lab, [h, n, d]) => `<div class="bba-big ${cls}"><small>${lab}</small><b class="num">${pc(h, n)}</b><div class="n num">${h} / ${n}경기 ${dd(d)}</div></div>`;
+  const lg = ['KBO', 'MLB'].map(k => { const x = BB_ACC[k]; return `<tr><td><span class="bb-lg ${k.toLowerCase()}">${k}</span><small>${x.w[1]}경기</small></td><td class="num"><b>${pc(x.w[0], x.w[1])}</b></td><td class="num">${pc(x.o[0], x.o[1])}</td></tr>`; }).join('');
+  const M = BB_ACC.members[f];
+  const rows = Object.entries(M).sort((a, b) => (b[1][0] - a[1][0]) || (b[1][1] - a[1][1]));
+  const rk = rows.map(([id, [h, o, n, y]], i) => { const r = i + 1, [ty, , c] = BB_PERSONA[id], mv = y - r;
+    return `<div class="bba-r" style="--c:${c}"><span class="no num">${r}${mv ? `<span class="mv ${mv > 0 ? 'up' : 'dn'}">${mv > 0 ? '▲' : '▼'}${Math.abs(mv)}</span>` : ''}</span><span class="nm"><b>${esc(BB_NAMES[id])}</b><small>${esc(ty)}${id === 'hogu' ? ' · 투표 안 함' : ''}</small></span><span class="v num"><b>${pc(h, n)}</b><small>${h}/${n}</small></span><span class="v num"><b>${pc(o, n)}</b><small>${o}/${n}</small></span></div>`; }).join('');
+  return `<p class="bb-sub small mute">경기가 끝나면 자동으로 채점해요 · 분석가 4명의 토론 후 최종 예측 기준</p>
+    <div class="bba-bigs">${big('w', '승패 적중률', A.w)}${big('o', '언더·오버 적중률', A.o)}</div>
+    <div class="bbm-card"><h2>오늘 <small>끝난 경기만</small></h2><div class="bba-today"><span>승패 <b class="num">${A.today[0]} / ${A.today[1]}</b></span><span>언오버 <b class="num">${A.today[2]} / ${A.today[3]}</b></span></div></div>
+    ${f === 'all' ? `<div class="bbm-card"><h2>리그별</h2><table class="bba-lg"><tr><th>리그</th><th>승패</th><th>언오버</th></tr>${lg}</table></div>` : ''}
+    <div class="bbm-card"><h2>분석가 순위 <small>승패 적중률 순 · 같으면 언오버</small></h2><div class="bba-hd"><span></span><span></span><span>승패</span><span>언오버</span></div><div class="bba-rk">${rk}</div></div>`;
+}
+async function renderBaseball(sub) {
   bbSwitch(true);
   let fav; try { fav = new Set(JSON.parse(localStorage.getItem('aa_bb_fav') || '[]')); } catch (e) { fav = new Set(); }
   let f; try { f = localStorage.getItem('aa_bb_lg') || 'all'; } catch (e) { f = 'all'; }
@@ -2718,9 +2745,10 @@ async function renderBaseball() {
     view.innerHTML = `<section class="band bb"><div class="wrap">
       <h1>야구</h1>
       <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 실제 경기가 아니고 화면 확인용이에요. 운영자 주소에서만 보여요. 실제 경기는 3월 시범경기부터 붙여요.</p>
-      <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${chip('fav', '관심 경기 ☆')}</div>
-      ${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
-      ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}
+      <div class="bb-views" role="tablist"><a href="#bb" class="${sub === 'acc' ? '' : 'on'}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a></div>
+      <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${sub === 'acc' ? '' : chip('fav', '관심 경기 ☆')}</div>
+      ${sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
+      ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}`}
     </div></section>`;
     view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { f = b.dataset.lg; try { localStorage.setItem('aa_bb_lg', f); } catch (e) {} draw(); });
     view.querySelectorAll('[data-go]').forEach(r => { const go = e => { if (e.target.closest('[data-fav]')) return; location.hash = 'bb/' + r.dataset.go; };
@@ -2806,6 +2834,7 @@ async function route() {
   bbSwitch(h === 'bb' || h.startsWith('bb/'));   /* 12/12 운영자: 맨 위 ⚽ 축구 / ⚾ 야구 탭 */
   try {
     if (h === 'bb' && OPERATOR) await renderBaseball();
+    else if (h === 'bb/acc' && OPERATOR) await renderBaseball('acc');
     else if (h.startsWith('bb/') && OPERATOR) await renderBaseballMatch(h.slice(3));
     else if (h.startsWith('m-')) await renderMatch(decodeURIComponent(h.slice(2)));
     else if (h === 'team') await renderTeam();
