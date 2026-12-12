@@ -1593,3 +1593,12 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 @media(max-width:400px){.bba-r,.bba-hd{grid-template-columns:2.1em minmax(0,1fr) auto auto!important}.bba-r .no{font-size:17px}.bba-r .nm b{font-size:15px}.bba-r .v{min-width:3.6em}.bba-hd span:nth-child(n+3){min-width:3.6em}}
 .bba-top{margin-top:4px}.bba-big .bba-t{opacity:.85;font-size:13px}
 .bba-more{margin:-4px 0 4px;text-align:right;font-size:14px}.bba-more a{color:#0d5c35;font-weight:700;text-decoration:none}
+
+/* 12/12 선발 투수 강조 */
+.bb-tm{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
+.bb-sp{display:inline-flex;align-items:center;gap:5px;background:#fff6d6;border:1.5px solid #e9c23a;border-radius:999px;padding:2px 10px 2px 4px;font-size:14px;white-space:nowrap}
+.bb-sp i{font-style:normal;font-size:11px;font-weight:800;color:#fff;background:#0d5c35;border-radius:999px;padding:1px 7px}
+.bb-sp b{font-weight:900;color:#1f2a24}.bb-sp em{font-style:normal;font-weight:800;color:#b45309;font-size:13px}
+.bbm-pn div{border:2px solid #e9c23a;background:#fff9e6!important;padding:10px 8px!important}
+.bbm-pn small{display:block;font-size:12px;color:#0d5c35;font-weight:800}.bbm-pn b{font-size:22px!important;font-weight:900}
+.bbm-pn em{display:block;font-style:normal;font-weight:900;font-size:18px;color:#b45309;margin-top:2px}
