@@ -1591,3 +1591,5 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bba-r .nm{min-width:0}.bba-r .nm b{white-space:nowrap}.bba-r .nm small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:400px){.bba-r{padding:8px 8px}.bba-hd{padding:0 8px 4px}.bba-r,.bba-hd{gap:4px!important}.bba-r .v b{font-size:15px}}
 @media(max-width:400px){.bba-r,.bba-hd{grid-template-columns:2.1em minmax(0,1fr) auto auto!important}.bba-r .no{font-size:17px}.bba-r .nm b{font-size:15px}.bba-r .v{min-width:3.6em}.bba-hd span:nth-child(n+3){min-width:3.6em}}
+.bba-top{margin-top:4px}.bba-big .bba-t{opacity:.85;font-size:13px}
+.bba-more{margin:-4px 0 4px;text-align:right;font-size:14px}.bba-more a{color:#0d5c35;font-weight:700;text-decoration:none}

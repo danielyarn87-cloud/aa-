@@ -2699,6 +2699,14 @@ const BB_ACC = {
     MLB: {park_field: [70, 62, 118, 2], kim_data: [65, 64, 118, 1], lee_contra: [65, 66, 118, 3], hogu: [63, 60, 118, 4]},
   },
 };
+/* 12/12 경기 화면 맨 위 요약: 축구 운영자 첫 화면처럼 적중률부터 */
+function bbAccTop(f) {
+  const A = BB_ACC[f], pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
+  const dd = d => { const v = Math.round(d * 1000) / 10; return v ? `<span class="bba-d ${v > 0 ? 'up' : 'dn'}">${v > 0 ? '▲' : '▼'} ${Math.abs(v).toFixed(1)}</span>` : ''; };
+  const big = (cls, lab, [h, n, d], t) => `<div class="bba-big ${cls}"><small>${lab}</small><b class="num">${pc(h, n)}</b><div class="n num">${h} / ${n}경기 ${dd(d)}</div><div class="n num bba-t">오늘 ${t}</div></div>`;
+  return `<div class="bba-bigs bba-top">${big('w', '승패 적중률', A.w, A.today[0] + ' / ' + A.today[1])}${big('o', '언더·오버 적중률', A.o, A.today[2] + ' / ' + A.today[3])}</div>
+    <p class="bba-more"><a href="#bb/acc">리그별 · 분석가 순위 보기 →</a></p>`;
+}
 function bbAccHtml(f) {
   const A = BB_ACC[f], pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
   const dd = d => { const v = Math.round(d * 1000) / 10; return v ? `<span class="bba-d ${v > 0 ? 'up' : 'dn'}">${v > 0 ? '▲' : '▼'} ${Math.abs(v).toFixed(1)}</span>` : ''; };
@@ -2747,7 +2755,7 @@ async function renderBaseball(sub) {
       <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 실제 경기가 아니고 화면 확인용이에요. 운영자 주소에서만 보여요. 실제 경기는 3월 시범경기부터 붙여요.</p>
       <div class="bb-views" role="tablist"><a href="#bb" class="${sub === 'acc' ? '' : 'on'}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a></div>
       <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${sub === 'acc' ? '' : chip('fav', '관심 경기 ☆')}</div>
-      ${sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
+      ${sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
       ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}`}
     </div></section>`;
     view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { f = b.dataset.lg; try { localStorage.setItem('aa_bb_lg', f); } catch (e) {} draw(); });
