@@ -18,17 +18,16 @@ jobs:
           s = get("/status"); print("STATUS", json.dumps(s.get("response"), ensure_ascii=False)[:400], s.get("errors"))
           lg = get("/leagues?search=KBO"); print("KBO", [(x["id"], x["name"], x["country"]["name"], [y["season"] for y in x.get("seasons", [])][-3:]) for x in lg.get("response", [])])
           lg2 = get("/leagues?search=MLB"); print("MLB", [(x["id"], x["name"], [y["season"] for y in x.get("seasons", [])][-3:]) for x in lg2.get("response", [])])
-          for lid, name in ((5, "KBO"), (1, "MLB")):
-              g = get(f"/games?league={lid}&season=2024&date=2024-08-15")
+          import datetime as dt
+          for d in (dt.date.today() - dt.timedelta(days=1), dt.date.today(), dt.date.today() + dt.timedelta(days=1)):
+              g = get(f"/games?date={d}")
               res = g.get("response") or []
-              print(name, "games", len(res), g.get("errors"))
+              lg = {}
+              for x in res:
+                  k = f'{x["league"]["id"]} {x["league"]["name"]} ({x["country"]["name"]})'
+                  lg[k] = lg.get(k, 0) + 1
+              print("DAY", d, len(res), g.get("errors"), sorted(lg.items(), key=lambda t: -t[1])[:15])
               if res:
-                  print(name, "SAMPLE", json.dumps(res[0], ensure_ascii=False)[:1500])
-                  gid = res[0]["id"]
-                  o = get(f"/odds?game={gid}"); print(name, "ODDS", len(o.get("response") or []), json.dumps(o.get("response") or [], ensure_ascii=False)[:600])
-          for p in ("/teams/statistics?league=5&season=2024&team=1",):
-              try:
-                  t = get(p); print("TEAMSTAT", json.dumps(t.get("response"), ensure_ascii=False)[:500], t.get("errors"))
-              except Exception as e:
-                  print("TEAMSTAT 실패", e)
+                  print("SAMPLE", json.dumps(res[0], ensure_ascii=False)[:900])
+                  o = get(f"/odds?game={res[0]['id']}"); print("ODDS", len(o.get("response") or []), o.get("errors"), json.dumps(o.get("response") or [], ensure_ascii=False)[:300])
           PY
