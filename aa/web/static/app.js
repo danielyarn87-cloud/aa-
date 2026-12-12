@@ -2797,6 +2797,33 @@ function bbShortsHtml(f) {
 const BBW_LG = {LMP: ['멕시코', '#0f766e'], LVBP: ['베네수엘라', '#7c2d12'], LIDOM: ['도미니카', '#1d4ed8'], LPB: ['콜롬비아', '#a16207'], LBPRC: ['푸에르토리코', '#be123c'], ABL: ['호주', '#065f46']};
 
 /* 12/12 이긴 팀 줄 전체 형광펜: 이름부터 점수까지 한 줄로 (줄 안에서 이긴 팀 이름 높이를 재서 띠를 그림) */
+/* 12/12 언오버 기준점 수정 (운영자): 분석가가 본 3개 기준(BB_DETAIL.ou3) 안에서만 바꿈 → 표시·채점 모두 바꾼 기준.
+   지금은 테스트 데이터라 이 브라우저에 저장(aa_bb_ou). 실제 운영 때는 서버(KV)에 저장해 채점에 씀. */
+const BB_OU_KEY = 'aa_bb_ou';
+const bbOuSaved = () => { try { return JSON.parse(localStorage.getItem(BB_OU_KEY) || '{}'); } catch (e) { return {}; } };
+function bbOuApply() {
+  const S = bbOuSaved();
+  BB_TEST.forEach(g => {
+    if (!g._ou0) g._ou0 = {line: g.line, ou: g.ou, oup: g.oup, ouhit: g.ouhit};
+    const o = g._ou0, ou3 = (BB_DETAIL[g.id] || {}).ou3 || [], hit = ou3.find(x => +x[0] === +S[g.id]);
+    if (hit && +hit[0] !== +o.line) {
+      g.line = +hit[0]; g.ou = hit[1]; g.oup = hit[2]; g.ouEdited = o.line;
+      if (g.st === 'fin' && g.sc) { const t = g.sc[0] + g.sc[1]; g.ouhit = g.ou === 'over' ? t > g.line : t < g.line; }
+    } else { Object.assign(g, o); delete g.ouEdited; }
+  });
+}
+const bbOuOpen = {};   /* 열려 있는 수정 상자: 경기 id → 고르는 중인 기준 */
+function bbOuEditor(g) {
+  const ou3 = ((BB_DETAIL[g.id] || {}).ou3 || []).slice().sort((a, b) => a[0] - b[0]);
+  if (!ou3.length) return '';
+  const cur = bbOuOpen[g.id], i = Math.max(0, ou3.findIndex(x => +x[0] === +cur));
+  const ls = ou3.map(([l, k, q]) => `<button type="button" class="${+l === +cur ? 'on' : ''}" data-oul="${g.id}" data-v="${l}">${l} ${k === 'over' ? '오버' : '언더'} ${Math.round(q * 100)}%</button>`).join('');
+  return `<div class="ou-ed"><h4>✏️ 언오버 기준점 수정 <small>운영자만 · 처음 ${g._ou0.line}</small></h4>
+    <div class="ou-st"><button type="button" data-oum="${g.id}" data-d="-1" ${i <= 0 ? 'disabled' : ''} aria-label="기준 내리기">−</button><b class="num">${cur}</b><button type="button" data-oum="${g.id}" data-d="1" ${i >= ou3.length - 1 ? 'disabled' : ''} aria-label="기준 올리기">+</button></div>
+    <div class="ou-ls">${ls}</div>
+    <p class="ou-note">분석가들이 본 기준 안에서만 바꿀 수 있어요. 저장하면 화면과 적중률 채점 모두 이 기준으로 해요.</p>
+    <div class="ou-bt"><button type="button" class="s" data-ous="${g.id}">저장</button><button type="button" class="r" data-our="${g.id}">처음 기준</button><button type="button" class="r" data-ouc="${g.id}">닫기</button></div></div>`;
+}
 /* 12/12 홈·원정 표시: 잘 보이는 칩, 홈은 집 모양 */
 const BB_HOUSE = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 1.5 1 7.6h2v6.9h3.8V10h2.4v4.5H13V7.6h2z" fill="currentColor"/></svg>';
 const bbHA = r => r === '홈' ? `<span class="bb-ha h">${BB_HOUSE}홈</span>` : `<span class="bb-ha a">원정</span>`;
@@ -2899,6 +2926,7 @@ async function renderBaseball(sub) {
     return renderBaseballWinter(head);
   }
   const draw = () => {
+    bbOuApply();
     const show = BB_TEST.filter(g => f === 'all' || (f === 'fav' ? fav.has(g.id) : g.lg === f));
     const side = (g, k) => k === 'home' ? g.home : g.away;
     const short = n => n.split(' ')[0];
@@ -2907,7 +2935,7 @@ async function renderBaseball(sub) {
     /* 12/12 선발 투수는 이름·방어율을 칩으로 크게 (야구는 선발이 가장 중요) */
     const tm = (name, role, sp, era, win, sc, lead, live) => `<div class="bb-tm"><span class="bb-nm"><span class="${win ? 'bb-win' : ''}">${esc(name)}</span> ${bbHA(role)}${live != null ? `<b class="bb-tsc num${live[1] ? ' lead' : ''}">${live[0]}</b>` : ''}</span>${sp ? `<span class="bb-sp ${role === '홈' ? 'h' : 'a'}"><i>선발</i><b>${esc(sp)}</b>${era ? `<em class="num">방어율 ${esc(era)}</em>` : ''}</span>` : ''}${sc != null ? `<b class="bb-tsc num${lead ? ' lead' : ''}">${sc}</b>` : ''}</div>`;
     const star = g => `<button type="button" class="bb-star${fav.has(g.id) ? ' on' : ''}" data-fav="${g.id}" aria-label="관심 경기">${fav.has(g.id) ? '★' : '☆'}</button>`;
-    const pk = g => `<div class="bb-pk"><span>승패: ${esc(short(side(g, top(g))))} 승 ${Math.round(g.p[top(g)] * 100)}%</span><span class="ou">언오버 ${g.line} · ${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</span></div>`;
+    const pk = g => `<div class="bb-pk"><span>승패: ${esc(short(side(g, top(g))))} 승 ${Math.round(g.p[top(g)] * 100)}%</span><span class="ou">언오버 ${g.ouEdited != null ? `<s class="ou-old">${g.ouEdited}</s> ` : ''}${g.line} · ${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%${g.ouEdited != null ? ' <i class="ou-mod">수정됨</i>' : ''}${g.st === 'pre' && (BB_DETAIL[g.id] || {}).ou3 ? `<button type="button" class="ou-pen" data-oue="${g.id}" aria-label="언오버 기준점 수정">✏️</button>` : ''}</span></div>${g.st === 'pre' && bbOuOpen[g.id] != null ? bbOuEditor(g) : ''}`;
     const row = g => {
       const meta = `<div class="bb-meta">${star(g)}<span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b><span>${esc(g.park)}</span>${g.st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
       const mid = `<div class="bb-mid"><div class="bb-teams${g.st !== 'fin' && g.asp ? ' has-sp' : ''}">${tm(g.home, '홈', g.st !== 'fin' && g.hsp, ((BB_DETAIL[g.id] || {}).sp || [[], []])[1][0], g.st === 'fin' && g.sc[1] > g.sc[0], g.st === 'fin' ? g.sc[1] : null, g.sc && g.sc[1] > g.sc[0], g.st === 'live' ? [g.sc[1], g.sc[1] > g.sc[0]] : null)}${tm(g.away, '원정', g.st !== 'fin' && g.asp, (BB_DETAIL[g.id] || {sp: [[]]}).sp[0][0], g.st === 'fin' && g.sc[0] > g.sc[1], g.st === 'fin' ? g.sc[0] : null, g.sc && g.sc[0] > g.sc[1], g.st === 'live' ? [g.sc[0], g.sc[0] > g.sc[1]] : null)}</div>${g.st === 'pre' ? `<div class="bb-who small mute">분석가 1차 → 최종: ${pickLine(g)}</div>` : pk(g)}</div>`;
@@ -2941,6 +2969,15 @@ async function renderBaseball(sub) {
       r.onclick = go; r.onkeydown = e => { if (e.key === 'Enter') go(e); }; });
     requestAnimationFrame(() => bbWinBands(view));   /* 12/12 끝난 경기 이긴 팀 노란 띠 (시범 운영과 같게) */
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => bbWinBands(view));
+    const stop = e => e.stopPropagation();
+    view.querySelectorAll('.ou-ed').forEach(x => x.onclick = stop);
+    view.querySelectorAll('[data-oue]').forEach(b => b.onclick = e => { stop(e); const g = BB_TEST.find(x => x.id === b.dataset.oue); bbOuOpen[g.id] != null ? delete bbOuOpen[g.id] : (bbOuOpen[g.id] = g.line); draw(); });
+    view.querySelectorAll('[data-oul]').forEach(b => b.onclick = e => { stop(e); bbOuOpen[b.dataset.oul] = +b.dataset.v; draw(); });
+    view.querySelectorAll('[data-oum]').forEach(b => b.onclick = e => { stop(e); const id = b.dataset.oum, L = ((BB_DETAIL[id] || {}).ou3 || []).map(x => +x[0]).sort((a, c) => a - c), i = L.indexOf(+bbOuOpen[id]) + +b.dataset.d; if (L[i] != null) bbOuOpen[id] = L[i]; draw(); });
+    const saveOu = (id, v) => { const S = bbOuSaved(); if (v == null) delete S[id]; else S[id] = v; try { localStorage.setItem(BB_OU_KEY, JSON.stringify(S)); } catch (e) {} delete bbOuOpen[id]; draw(); };
+    view.querySelectorAll('[data-ous]').forEach(b => b.onclick = e => { stop(e); const id = b.dataset.ous, g = BB_TEST.find(x => x.id === id); saveOu(id, +bbOuOpen[id] === +g._ou0.line ? null : +bbOuOpen[id]); toast('언오버 기준점을 저장했어요.'); });
+    view.querySelectorAll('[data-our]').forEach(b => b.onclick = e => { stop(e); saveOu(b.dataset.our, null); toast('처음 기준점으로 되돌렸어요.'); });
+    view.querySelectorAll('[data-ouc]').forEach(b => b.onclick = e => { stop(e); delete bbOuOpen[b.dataset.ouc]; draw(); });
     view.querySelectorAll('[data-fav]').forEach(b => b.onclick = () => { const id = b.dataset.fav; fav.has(id) ? fav.delete(id) : fav.add(id); try { localStorage.setItem('aa_bb_fav', JSON.stringify([...fav])); } catch (e) {} draw(); });
   };
   draw();
@@ -2948,6 +2985,7 @@ async function renderBaseball(sub) {
 
 async function renderBaseballMatch(id) {
   bbSwitch(true);
+  bbOuApply();
   const g = BB_TEST.find(x => x.id === id), d = BB_DETAIL[id];
   if (!g || !d) { location.replace('#bb'); return; }
   const short = n => n.split(' ')[0], side = k => k === 'home' ? g.home : g.away;
