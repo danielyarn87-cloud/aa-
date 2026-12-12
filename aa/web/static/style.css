@@ -1672,7 +1672,7 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 
 /* 12/12 폰: 점수를 각 팀 이름 줄 끝에 (오른쪽 위 따로 있던 점수는 숨김) */
 .bb-tsc{display:none}
-@media(max-width:900px){.bb-row.fin .bb-tm,.bb-row.live .bb-tm{display:flex;align-items:center!important;gap:6px;height:26px;min-height:26px}.bb-tsc{display:block;margin:0 0 0 auto!important;padding:0!important;height:26px;font-size:24px;font-weight:900;line-height:26px!important;min-width:1.3em;text-align:center}.bb-tsc.lead{color:#c8102e}
+@media(max-width:900px){.bb-row.fin .bb-tm:has(.bb-tsc),.bb-row.live .bb-tm:has(.bb-tsc){display:flex;align-items:center!important;gap:6px;height:26px;min-height:26px}.bb-tsc{display:block;margin:0 0 0 auto!important;padding:0!important;height:26px;font-size:24px;font-weight:900;line-height:26px!important;min-width:1.3em;text-align:center}.bb-tsc.lead{color:#c8102e}
 .bb-row.fin .bb-final .bb-sc,.bb-row.live .bb-final .bb-sc{display:none!important}}
 /* 12/12 결과 칸 이긴 팀: 곧은 노란 띠 (경기·시범 운영과 같은 색) */
 .bbr-list .bb-win{background:#FFE45C!important;padding:1px 6px;margin:0;border-radius:4px}
