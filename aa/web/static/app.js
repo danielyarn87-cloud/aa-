@@ -2613,6 +2613,19 @@ const BB_TEST = [
   {id: 't6', lg: 'MLB', st: 'fin', t: '05:10', park: '시티 필드', away: '애틀랜타 브레이브스', home: '뉴욕 메츠', sc: [7, 3],
    p: {home: .52, away: .48}, line: 8.5, ou: 'over', oup: .57, hit: false, ouhit: true,
    picks: {kim_data: ['home', 'home'], park_field: ['away', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
+  /* 12/12 '오늘' 칸이 빈약해 보여서 끝난 경기 4개 더 (상세 분석 화면은 없음) */
+  {id: 't7', lg: 'KBO', st: 'fin', t: '14:00', park: '광주', away: 'SSG 랜더스', home: 'KIA 타이거즈', sc: [2, 5],
+   p: {home: .57, away: .43}, line: 8.5, ou: 'under', oup: .55, hit: true, ouhit: true,
+   picks: {kim_data: ['home', 'home'], park_field: ['home', 'home'], lee_contra: ['away', 'home'], hogu: ['home', 'home']}},
+  {id: 't8', lg: 'KBO', st: 'fin', t: '14:00', park: '창원', away: '두산 베어스', home: 'NC 다이노스', sc: [8, 7],
+   p: {home: .54, away: .46}, line: 9.5, ou: 'under', oup: .52, hit: false, ouhit: false,
+   picks: {kim_data: ['home', 'home'], park_field: ['away', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
+  {id: 't9', lg: 'MLB', st: 'fin', t: '02:20', park: '리글리 필드', away: '밀워키 브루어스', home: '시카고 컵스', sc: [3, 4],
+   p: {home: .53, away: .47}, line: 7.5, ou: 'under', oup: .54, hit: true, ouhit: true,
+   picks: {kim_data: ['home', 'home'], park_field: ['home', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
+  {id: 't10', lg: 'MLB', st: 'fin', t: '03:40', park: '미닛 메이드 파크', away: '시애틀 매리너스', home: '휴스턴 애스트로스', sc: [1, 6],
+   p: {home: .56, away: .44}, line: 7.5, ou: 'under', oup: .53, hit: true, ouhit: true,
+   picks: {kim_data: ['home', 'home'], park_field: ['home', 'home'], lee_contra: ['home', 'home'], hogu: ['home', 'home']}},
 ];
 const BB_NAMES = {kim_data: '고광렬', park_field: '고니', lee_contra: '아귀', hogu: '호구형'};
 /* 12/12 야구 분석가 성향 (축구와 같은 4명·같은 색, 성향만 야구에 맞게) */
@@ -2701,11 +2714,29 @@ const BB_ACC = {
 };
 /* 12/12 경기 화면 맨 위 요약: 축구 운영자 첫 화면처럼 적중률부터 */
 function bbAccTop(f) {
-  const A = BB_ACC[f], pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
+  const fin = BB_TEST.filter(g => g.st === 'fin' && (f === 'all' || g.lg === f));
+  const A = {...BB_ACC[f], today: [fin.filter(g => g.hit).length, fin.length, fin.filter(g => g.ouhit).length, fin.length]}, pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
   const dd = d => { const v = Math.round(d * 1000) / 10; return v ? `<span class="bba-d ${v > 0 ? 'up' : 'dn'}">${v > 0 ? '▲' : '▼'} ${Math.abs(v).toFixed(1)}</span>` : ''; };
   const big = (cls, lab, [h, n, d], t) => `<div class="bba-big ${cls}"><small>${lab}</small><b class="num">${pc(h, n)}</b><div class="n num">${h} / ${n}경기 ${dd(d)}</div><div class="n num bba-t">오늘 ${t}</div></div>`;
   return `<div class="bba-bigs bba-top">${big('w', '승패 적중률', A.w, A.today[0] + ' / ' + A.today[1])}${big('o', '언더·오버 적중률', A.o, A.today[2] + ' / ' + A.today[3])}</div>
     <p class="bba-more"><a href="#bb/acc">리그별 · 분석가 순위 보기 →</a></p>`;
+}
+/* 12/12 '오늘' 칸: 숫자 두 개만 있으면 빈약해서 → 적중률 % + 끝난 경기별 결과 줄 + 진행·예정 수 */
+function bbTodayCard(f, A) {
+  const G = BB_TEST.filter(g => f === 'all' || g.lg === f), fin = G.filter(g => g.st === 'fin');
+  const live = G.filter(g => g.st === 'live').length, pre = G.filter(g => g.st === 'pre').length;
+  A = {today: [fin.filter(g => g.hit).length, fin.length, fin.filter(g => g.ouhit).length, fin.length]};   /* 오늘 숫자는 아래 목록과 맞게 */
+  const pc = (a, b) => b ? Math.round(a * 100 / b) + '%' : '-';
+  const ox = ok => `<span class="bbt-ox ${ok ? 'y' : 'n'}">${ok ? 'O' : 'X'}</span>`;
+  const short = n => n.split(' ')[0];
+  const rows = fin.map(g => { const top = g.p.home >= g.p.away ? 'home' : 'away', topN = top === 'home' ? g.home : g.away;
+    return `<li><span class="bbt-g"><span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span> <b>${esc(short(g.away))}</b> <span class="num sc">${g.sc[0]} : ${g.sc[1]}</span> <b>${esc(short(g.home))}</b></span>
+      <span class="bbt-p">${ox(g.hit)} 승패 ${esc(short(topN))} 승</span><span class="bbt-p">${ox(g.ouhit)} ${g.line} ${g.ou === 'over' ? '오버' : '언더'}</span></li>`; }).join('');
+  return `<div class="bbm-card bbt"><h2>오늘 <small>끝난 경기 기준</small></h2>
+    <div class="bbt-sum"><div><small>승패</small><b class="num">${A.today[0]} / ${A.today[1]}</b><span class="num">${pc(A.today[0], A.today[1])}</span></div>
+      <div><small>언더·오버</small><b class="num">${A.today[2]} / ${A.today[3]}</b><span class="num">${pc(A.today[2], A.today[3])}</span></div>
+      <div class="st"><small>남은 경기</small><b class="num">${live + pre}</b><span>진행 중 ${live} · 예정 ${pre}</span></div></div>
+    ${rows ? `<ul class="bbt-list">${rows}</ul>` : '<p class="small mute">아직 끝난 경기가 없어요.</p>'}</div>`;
 }
 function bbAccHtml(f) {
   const A = BB_ACC[f], pc = (a, b) => b ? (a * 100 / b).toFixed(1) + '%' : '-';
@@ -2718,7 +2749,7 @@ function bbAccHtml(f) {
     return `<div class="bba-r" style="--c:${c}"><span class="no num">${r}${mv ? `<span class="mv ${mv > 0 ? 'up' : 'dn'}">${mv > 0 ? '▲' : '▼'}${Math.abs(mv)}</span>` : ''}</span><span class="nm"><b>${esc(BB_NAMES[id])}</b><small>${esc(ty)}${id === 'hogu' ? ' · 투표 안 함' : ''}</small></span><span class="v num"><b>${pc(h, n)}</b><small>${h}/${n}</small></span><span class="v num"><b>${pc(o, n)}</b><small>${o}/${n}</small></span></div>`; }).join('');
   return `<p class="bb-sub small mute">경기가 끝나면 자동으로 채점해요 · 분석가 4명의 토론 후 최종 예측 기준</p>
     <div class="bba-bigs">${big('w', '승패 적중률', A.w)}${big('o', '언더·오버 적중률', A.o)}</div>
-    <div class="bbm-card"><h2>오늘 <small>끝난 경기만</small></h2><div class="bba-today"><span>승패 <b class="num">${A.today[0]} / ${A.today[1]}</b></span><span>언오버 <b class="num">${A.today[2]} / ${A.today[3]}</b></span></div></div>
+    ${bbTodayCard(f, A)}
     ${f === 'all' ? `<div class="bbm-card"><h2>리그별</h2><table class="bba-lg"><tr><th>리그</th><th>승패</th><th>언오버</th></tr>${lg}</table></div>` : ''}
     <div class="bbm-card"><h2>분석가 순위 <small>승패 적중률 순 · 같으면 언오버</small></h2><div class="bba-hd"><span></span><span></span><span>승패</span><span>언오버</span></div><div class="bba-rk">${rk}</div></div>`;
 }
@@ -2778,7 +2809,7 @@ async function renderBaseball(sub) {
         right = `<div class="bb-pre"><div class="bb-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} ${hh}%</i></div>${pk(g)}</div>`; }
       else right = `<div class="bb-final"><div class="bb-fs"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div><span class="bb-tag end">종료</span></div>
         <div class="bb-pk"><span class="bb-tag ${g.hit ? 'ok' : 'no'}">승패 ${g.hit ? '적중' : '빗나감'}</span><span class="bb-tag ${g.ouhit ? 'ok' : 'no'}">언오버 ${g.ouhit ? '적중' : '빗나감'}</span></div></div>`;
-      return `<div class="bb-row ${g.st}" data-go="${g.id}" role="link" tabindex="0" aria-label="${esc(g.away)} 대 ${esc(g.home)} 분석 보기">${meta}${mid}${right}</div>`;
+      return BB_DETAIL[g.id] ? `<div class="bb-row ${g.st}" data-go="${g.id}" role="link" tabindex="0" aria-label="${esc(g.away)} 대 ${esc(g.home)} 분석 보기">${meta}${mid}${right}</div>` : `<div class="bb-row ${g.st} nolink">${meta}${mid}${right}</div>`;
     };
     const sec = (st, title) => { const x = show.filter(g => g.st === st); return x.length ? `<h2 class="bb-h">${title}</h2>${x.map(row).join('')}` : ''; };
     const chip = (k, lab) => `<button type="button" class="bb-chip${f === k ? ' on' : ''}" data-lg="${k}">${lab}</button>`;

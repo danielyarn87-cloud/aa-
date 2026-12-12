@@ -1615,3 +1615,16 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bbs-body{display:flex;flex-direction:column;gap:6px;min-width:0}.bbs-title{font-size:15px;line-height:1.4}
 .bbs-body .sh-act{display:flex;flex-wrap:wrap;gap:6px}
 @media(max-width:520px){.bbs-row{grid-template-columns:96px minmax(0,1fr);gap:10px}.bbs-thumb b{font-size:11px}.bbs-thumb em{font-size:12px}}
+
+/* 12/12 야구 적중률 '오늘' 칸 채우기 */
+.bbt-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.bbt-sum>div{background:#f6f4ee;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.bbt-sum small{font-size:12px;color:#777}.bbt-sum b{font-size:24px;font-weight:900;line-height:1.1}.bbt-sum span{font-size:13px;color:#0d5c35;font-weight:800}
+.bbt-sum .st span{color:#777;font-weight:600}
+.bbt-list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column}
+.bbt-list li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:9px 2px;border-top:1px solid #f0ede4;font-size:14px}
+.bbt-g{display:inline-flex;align-items:center;gap:6px;flex:1 1 220px;white-space:nowrap}.bbt-g .sc{font-weight:900;font-size:16px}
+.bbt-p{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;color:#444}
+.bbt-ox{display:inline-flex;width:22px;height:22px;border-radius:50%;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:12px}.bbt-ox.y{background:#C62828}.bbt-ox.n{background:#1565C0}
+@media(max-width:420px){.bbt-sum{gap:6px}.bbt-sum>div{padding:8px}.bbt-sum b{font-size:20px}}
+.bb-row.nolink{cursor:default}.bb-row.nolink:hover{box-shadow:none}
