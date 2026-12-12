@@ -2801,7 +2801,20 @@ const BBW_LG = {LMP: ['멕시코', '#0f766e'], LVBP: ['베네수엘라', '#7c2d1
    지금은 테스트 데이터라 이 브라우저에 저장(aa_bb_ou). 실제 운영 때는 서버(KV)에 저장해 채점에 씀. */
 const BB_OU_KEY = 'aa_bb_ou';
 const bbOuSaved = () => { try { return JSON.parse(localStorage.getItem(BB_OU_KEY) || '{}'); } catch (e) { return {}; } };
+/* 12/12 언오버 기준 7개: 배당 기준점(가운데) ± 3점. 테스트 데이터는 분석한 기준의 %에서 정규분포(표준편차 3점)로 만듦.
+   실제 운영 때는 분석가 4명이 7개 기준마다 직접 % 를 냄. */
+const bbPhi = x => { const t = 1 / (1 + .2316419 * Math.abs(x)), d = .3989423 * Math.exp(-x * x / 2), q = d * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - q : q; };
+function bbOu7() {
+  BB_TEST.forEach(g => { const d = BB_DETAIL[g.id]; if (!d || !d.ou3 || d.ou7) return;
+    const L0 = g._ou0 ? g._ou0.line : g.line, k0 = g._ou0 ? g._ou0.ou : g.ou, p0 = g._ou0 ? g._ou0.oup : g.oup, sd = 3;
+    const pOver0 = k0 === 'over' ? p0 : 1 - p0, inv = q => { let lo = -5, hi = 5; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; bbPhi(m) < q ? lo = m : hi = m; } return (lo + hi) / 2; };
+    const mu = L0 + sd * inv(pOver0);   /* P(over L0) = 1 - Φ((L0 - μ)/σ) */
+    d.ou7 = [-3, -2, -1, 0, 1, 2, 3].map(k => { const L = L0 + k, po = k ? 1 - bbPhi((L - mu) / sd) : pOver0; return [String(L), po >= .5 ? 'over' : 'under', +(po >= .5 ? po : 1 - po).toFixed(2)]; });
+    d.ou3 = d.ou7; });
+}
 function bbOuApply() {
+  BB_TEST.forEach(g => { if (!g._ou0) g._ou0 = {line: g.line, ou: g.ou, oup: g.oup, ouhit: g.ouhit}; });
+  bbOu7();
   const S = bbOuSaved();
   BB_TEST.forEach(g => {
     if (!g._ou0) g._ou0 = {line: g.line, ou: g.ou, oup: g.oup, ouhit: g.ouhit};
@@ -2821,7 +2834,7 @@ function bbOuEditor(g) {
   return `<div class="ou-ed"><h4>✏️ 언오버 기준점 수정 <small>운영자만 · 처음 ${g._ou0.line}</small></h4>
     <div class="ou-st"><button type="button" data-oum="${g.id}" data-d="-1" ${i <= 0 ? 'disabled' : ''} aria-label="기준 내리기">−</button><b class="num">${cur}</b><button type="button" data-oum="${g.id}" data-d="1" ${i >= ou3.length - 1 ? 'disabled' : ''} aria-label="기준 올리기">+</button></div>
     <div class="ou-ls">${ls}</div>
-    <p class="ou-note">분석가들이 본 기준 안에서만 바꿀 수 있어요. 저장하면 화면과 적중률 채점 모두 이 기준으로 해요.</p>
+    <p class="ou-note">배당 기준점 위아래 3점까지 7개 중에 골라요. 저장하면 화면과 적중률 채점 모두 이 기준으로 해요.</p>
     <div class="ou-bt"><button type="button" class="s" data-ous="${g.id}">저장</button><button type="button" class="r" data-our="${g.id}">처음 기준</button><button type="button" class="r" data-ouc="${g.id}">닫기</button></div></div>`;
 }
 /* 12/12 홈·원정 표시: 잘 보이는 칩, 홈은 집 모양 */
@@ -3002,7 +3015,7 @@ async function renderBaseballMatch(id) {
     .map(([k], i) => { const a = d.bat[1][i], b = d.bat[0][i], [ca, cb] = better(a, b, false); return `<tr><td class="${ca}">${esc(a)}</td><td class="k">${k}</td><td class="${cb}">${esc(b)}</td></tr>`; }).join('');
   const pmax = Math.max(...d.pen, 300);
   const pen = [[g.home, d.pen[1], '#ea580c'], [g.away, d.pen[0], '#2563eb']].map(([n, v, c]) => `<div class="r"><span>${esc(short(n))}</span><i><u style="width:${Math.round(v / pmax * 100)}%;background:${c}"></u></i><span class="num">${v}구</span></div>`).join('');
-  const ou3 = d.ou3.map(([l, k, p]) => `<div class="${+l === g.line ? 'on' : ''}"><small>${l}점${+l === g.line ? ' (기준)' : ''}</small><b class="num">${k === 'over' ? '오버' : '언더'} ${Math.round(p * 100)}%</b></div>`).join('');
+  const ou3 = d.ou3.map(([l, k, p]) => `<div class="${+l === g.line ? 'on' : ''}"><small>${l}점${+l === g.line ? ' <span class="nw">(기준)</span>' : ''}</small><b class="num">${k === 'over' ? '오버' : '언더'} ${Math.round(p * 100)}%</b></div>`).join('');
   const ops = Object.entries(BB_PERSONA).map(([mid, [ty, , c]]) => { const [a, b] = g.picks[mid], [pp, ou, txt] = d.op[mid];
     const pick = a === b ? `${esc(short(side(b)))} 승` : `<span class="chg">${esc(short(side(a)))} 승 → ${esc(short(side(b)))} 승</span>`;
     return `<div class="bbm-an" style="--c:${c}"><h3>${esc(BB_NAMES[mid])} <small>${esc(ty)}</small></h3><div class="p">${pick} ${Math.round(pp * 100)}% · ${ou === 'over' ? '오버' : '언더'}</div><p>${esc(txt)}</p></div>`; }).join('');
@@ -3028,7 +3041,7 @@ async function renderBaseballMatch(id) {
         <h2 class="bbm-h2">🧤 불펜 피로도 <small>최근 3일 투구 수</small></h2><div class="bbm-pen">${pen}</div></div>
     </div>
     <div class="bbm-card"><h2>📋 그 밖의 변수</h2><div class="bbm-chips">${d.chips.map(c => `<span>${esc(c)}</span>`).join('')}</div></div>
-    <div class="bbm-card"><h2>🔢 총점 언더·오버</h2><div class="bbm-ou">${ou3}</div><p class="bbm-ouT">${esc(d.ouTxt)}</p></div>
+    <div class="bbm-card"><h2>🔢 총점 언더·오버 <small>기준 7개</small></h2><div class="bbm-ou">${ou3}</div><p class="bbm-ouT">${esc(d.ouTxt)}</p></div>
     <div class="bbm-card"><h2>👥 분석가 4명 의견 <small>1차 → 토론 후 최종</small></h2><div class="bbm-ana">${ops}</div></div>
     <p class="bbm-risk">예측은 참고용 정보예요 · 결과를 보장하지 않으며 배팅을 권하지 않아요<br>불법 스포츠도박은 처벌 대상이에요 · 도박 문제 상담 국번 없이 1336</p>
   </div></section>`;

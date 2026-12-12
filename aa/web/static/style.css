@@ -1706,3 +1706,5 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .ou-bt{display:flex;gap:6px}.ou-bt button{flex:1;height:36px;border-radius:9px;font-weight:800;border:0;cursor:pointer}.ou-bt .s{background:#3c3489;color:#fff}.ou-bt .r{background:#eee;color:#333}
 .bb-pk span.ou{gap:4px}.ou-pen{margin-left:2px;padding:2px 7px!important}.ou-bt button{white-space:nowrap}
 .ou-ed h4 small{white-space:nowrap;display:inline-block}
+.bbm-ou div{flex:1 1 80px}@media(max-width:600px){.bbm-ou div{flex:1 1 28%}}
+.bbm-ou{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))}.bbm-ou div{padding:8px 4px}@media(max-width:700px){.bbm-ou{grid-template-columns:repeat(4,minmax(0,1fr))}.bbm-ou b{font-size:14px}}
