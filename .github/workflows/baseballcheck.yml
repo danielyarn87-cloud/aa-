@@ -1,0 +1,34 @@
+name: 야구 자료 점검
+# 12/12 야구(KBO·MLB) 준비: API-Baseball 이 같은 API-Sports 키로 되는지, 어떤 항목이 나오는지 요약만 출력 (키는 출력하지 않음)
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 점검
+        env:
+          K: ${{ secrets.API_FOOTBALL_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          B = "https://v1.baseball.api-sports.io"
+          def get(p):
+              r = urllib.request.urlopen(urllib.request.Request(B + p, headers={"x-apisports-key": os.environ["K"]}), timeout=30)
+              return json.loads(r.read())
+          s = get("/status"); print("STATUS", json.dumps(s.get("response"), ensure_ascii=False)[:400], s.get("errors"))
+          lg = get("/leagues?search=KBO"); print("KBO", [(x["id"], x["name"], x["country"]["name"], [y["season"] for y in x.get("seasons", [])][-3:]) for x in lg.get("response", [])])
+          lg2 = get("/leagues?search=MLB"); print("MLB", [(x["id"], x["name"], [y["season"] for y in x.get("seasons", [])][-3:]) for x in lg2.get("response", [])])
+          for lid, name in ((5, "KBO"), (1, "MLB")):
+              g = get(f"/games?league={lid}&season=2026&date=2026-08-15")
+              res = g.get("response") or []
+              print(name, "games", len(res), g.get("errors"))
+              if res:
+                  print(name, "SAMPLE", json.dumps(res[0], ensure_ascii=False)[:1500])
+                  gid = res[0]["id"]
+                  o = get(f"/odds?game={gid}"); print(name, "ODDS", len(o.get("response") or []), json.dumps(o.get("response") or [], ensure_ascii=False)[:600])
+          for p in ("/teams/statistics?league=5&season=2026&team=1",):
+              try:
+                  t = get(p); print("TEAMSTAT", json.dumps(t.get("response"), ensure_ascii=False)[:500], t.get("errors"))
+              except Exception as e:
+                  print("TEAMSTAT 실패", e)
+          PY
