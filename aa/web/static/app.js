@@ -2615,6 +2615,62 @@ const BB_TEST = [
    picks: {kim_data: ['home', 'home'], park_field: ['away', 'home'], lee_contra: ['away', 'away'], hogu: ['home', 'home']}},
 ];
 const BB_NAMES = {kim_data: '고광렬', park_field: '고니', lee_contra: '아귀', hogu: '호구형'};
+/* 12/12 야구 분석가 성향 (축구와 같은 4명·같은 색, 성향만 야구에 맞게) */
+const BB_PERSONA = {
+  kim_data: ['기록 분석형', '시즌 전체 기록(FIP·OPS·득실점 기대 승률)을 믿고, 짧은 연승·연패는 무시해요', '#2563eb'],
+  park_field: ['매치업 중시형', '오늘 선발과 상대 타선의 궁합, 좌우 투수별 성적, 라인업·결장·불펜 가용 투수를 봐요', '#15803d'],
+  lee_contra: ['변수 추구형', '구장·바람·날씨, 이동일·연전 피로, 불펜 과부하처럼 다들 놓치는 변수를 찾아요', '#ea580c'],
+  hogu: ['상식형', '순위·최근 성적·유명 선수만 보는 일반 팬의 눈 (투표 안 함)', '#9333ea'],
+};
+/* 경기별 상세 (테스트용 가짜 숫자). sp: [평균자책점, WHIP, 9이닝당 삼진, 경기당 이닝, 최근 3경기 평균자책점, 이 상대 상대로, 쉰 날] */
+const BB_DETAIL = {
+  t1: {dome: false, wx: '맑음 · 바람 약함', rank: ['5위 (70승 70패)', '1위 (85승 55패)'], mk: {home: .60, away: .40},
+    sp: [['2.98', '1.15', '7.2', '6.1', '3.40', '3경기 1승 1패 · 3.60', '5일'], ['3.65', '1.24', '7.8', '5.6', '2.70', '2경기 2승 · 2.25', '6일']],
+    bat: [['.266', '.735', '4.6', '.258', '121'], ['.282', '.789', '5.7', '.271', '139']], pen: [210, 120],
+    chips: ['🌤️ 잠실 야외 · 바람 약함', '📈 LG 최근 10경기 7승 3패', '🩹 KT 주전 포수 결장', '🔁 맞대결 올해 LG 10승 6패'],
+    ou3: [['7.5', 'over', .55], ['8.5', 'under', .54], ['9.5', 'under', .62]], ouTxt: '잠실은 넓은 구장이라 홈런이 적어요. 두 선발 모두 6이닝 가까이 버텨서 언더 쪽으로 봤어요.',
+    op: {kim_data: [.61, 'under', '시즌 득실점 기대 승률이 LG가 8푼 높아요. 짧은 흐름보다 시즌 기록을 믿고 LG로 봤어요.'],
+      park_field: [.57, 'under', 'KT 주전 포수가 빠져 고영표의 볼 배합이 흔들릴 수 있어요. 처음엔 KT를 봤지만 토론 뒤 LG로 바꿨어요.'],
+      lee_contra: [.52, 'over', 'KT는 이동일 다음이지만 LG 불펜이 이틀 연속 많이 던졌어요. 박빙이라 KT를 끝까지 지지했어요.'],
+      hogu: [.60, 'under', '1위 LG가 홈에서 하니까 LG가 이길 것 같아요.']}},
+  t2: {dome: false, wx: '맑음 · 바깥으로 부는 바람 3m/s', rank: ['서부 2위 (90승 72패)', '서부 1위 (98승 64패)'], mk: {home: .59, away: .41},
+    sp: [['3.31', '1.08', '8.6', '5.9', '2.95', '2경기 1승 · 3.00', '5일'], ['2.85', '1.02', '9.8', '6.0', '2.10', '3경기 2승 · 2.40', '5일']],
+    bat: [['.252', '.718', '4.4', '.241', '178'], ['.259', '.771', '5.3', '.250', '230']], pen: [155, 180],
+    chips: ['🌬️ 바깥으로 부는 바람 · 홈런 증가', '🏟️ 다저 스타디움 투수 친화', '📈 다저스 최근 10경기 8승 2패'],
+    ou3: [['7.5', 'over', .58], ['8.5', 'over', .52], ['9.5', 'under', .59]], ouTxt: '두 선발이 강하지만 바깥으로 부는 바람 때문에 홈런이 늘 수 있어 8.5 오버를 근소하게 봤어요.',
+    op: {kim_data: [.63, 'over', '야마모토의 FIP 2.7은 리그 최상위예요. 다저스 타선 OPS도 높아 다저스로 봤어요.'],
+      park_field: [.60, 'over', '샌디에이고 타선이 우완 강속구에 약해요. 다저스 쪽 매치업이 유리해요.'],
+      lee_contra: [.55, 'over', '처음엔 바람 때문에 샌디에이고 장타를 봤지만, 다저스 불펜이 더 쉬었다는 점에 동의해 다저스로 바꿨어요.'],
+      hogu: [.62, 'over', '오타니가 있는 다저스가 이길 것 같아요.']}},
+  t3: {dome: true, wx: '실내 (돔)', rank: ['3위 (78승 62패)', '9위 (58승 82패)'], mk: {home: .44, away: .56},
+    sp: [['3.12', '1.11', '9.4', '5.8', '2.45', '2경기 1승 · 3.86', '6일'], ['4.85', '1.42', '6.8', '5.2', '6.10', '3경기 1패 · 5.40', '5일']],
+    bat: [['.271', '.762', '5.3', '.255', '148'], ['.258', '.701', '3.9', '.249', '102']], pen: [142, 268],
+    chips: ['🏟️ 고척돔 실내 · 날씨 영향 없음', '🩹 키움 주전 유격수 결장', '📈 한화 최근 10경기 7승 3패', '📉 키움 최근 10경기 3승 7패', '🔁 맞대결 올해 한화 9승 5패', '📅 한화 이동일 다음 경기'],
+    ou3: [['8.5', 'over', .51], ['9.5', 'under', .56], ['10.5', 'under', .64]], ouTxt: '두 선발 모두 최근 실점이 적고 고척돔은 홈런이 적게 나오는 구장이라 9.5 언더로 봤어요. 다만 키움 불펜이 지쳐 있어 후반 대량 실점 가능성은 남아요.',
+    op: {kim_data: [.61, 'under', '선발 FIP 차이가 1.7점이고 타선 OPS도 한화가 앞서요. 시즌 기록 전체가 같은 방향이라 한화로 봤어요.'],
+      park_field: [.57, 'under', '키움 주전 유격수가 빠져 수비가 흔들려요. 문동주는 땅볼 유도가 많아 키움 내야 실책 가능성이 커요.'],
+      lee_contra: [.53, 'over', '처음엔 한화가 이동일 다음이라 지칠 거라 봤지만, 불펜 피로는 키움이 더 크다는 지적을 받아들였어요. 키움 불펜이 지쳐 점수는 많이 날 것 같아요.'],
+      hogu: [.60, 'under', '순위 차이가 크고 한화가 요즘 잘해서 한화가 이길 것 같아요.']}},
+  t4: {dome: false, wx: '흐림 · 안쪽으로 부는 바람 4m/s', rank: ['동부 1위 (94승 68패)', '동부 3위 (85승 77패)'], mk: {home: .47, away: .53},
+    sp: [['3.05', '1.06', '10.1', '6.2', '3.60', '4경기 2승 1패 · 3.20', '5일'], ['2.95', '1.04', '11.2', '5.7', '2.20', '2경기 1승 · 2.70', '6일']],
+    bat: [['.256', '.781', '5.1', '.248', '241'], ['.262', '.744', '4.8', '.244', '190']], pen: [170, 140],
+    chips: ['🌬️ 안쪽으로 부는 바람 · 장타 감소', '🧱 펜웨이 그린 몬스터 · 2루타 많음', '🔁 맞대결 올해 양키스 8승 5패'],
+    ou3: [['7.5', 'over', .57], ['8.5', 'over', .55], ['9.5', 'under', .56]], ouTxt: '바람은 안쪽이지만 펜웨이는 2루타가 많이 나와 8.5 오버로 봤어요.',
+    op: {kim_data: [.54, 'over', '양키스 타선 OPS가 리그 1위권이에요. 선발은 비슷해 타선 차이로 양키스를 봤어요.'],
+      park_field: [.52, 'over', '크로셰가 좌투라 양키스 우타자가 유리해요. 처음엔 보스턴을 봤지만 좌우 매치업을 보고 양키스로 바꿨어요.'],
+      lee_contra: [.55, 'under', '안쪽 바람에 펜웨이 3연전 마지막 경기라 양 팀 불펜이 지쳤어요. 시장이 양키스로 쏠려 보스턴을 골랐어요.'],
+      hogu: [.55, 'over', '양키스가 더 유명하고 순위도 높아서 양키스요.']}},
+  t5: {dome: false, wx: '맑음', rank: ['4위 (74승 66패)', '6위 (68승 72패)'], mk: {home: .53, away: .47},
+    sp: [['3.90', '1.30', '7.0', '5.5', '4.20', '2경기 1패 · 4.50', '5일'], ['3.70', '1.25', '7.5', '5.8', '3.10', '3경기 2승 · 3.30', '6일']],
+    bat: [['.270', '.760', '5.0', '.262', '150'], ['.275', '.748', '5.2', '.268', '118']], pen: [180, 150],
+    chips: ['🌤️ 사직 야외', '📈 롯데 홈 최근 5경기 4승'], ou3: [['8.5', 'over', .58], ['9.5', 'over', .53], ['10.5', 'under', .57]], ouTxt: '사직은 타자 친화 구장이라 9.5 오버로 봤어요.',
+    op: {kim_data: [.56, 'over', '롯데 선발 FIP가 더 좋아요.'], park_field: [.55, 'over', '삼성 타선이 우투수에 약해요.'], lee_contra: [.52, 'over', '삼성 불펜 과부하로 롯데를 봤어요.'], hogu: [.55, 'over', '롯데 홈 경기라 롯데요.']}},
+  t6: {dome: false, wx: '맑음', rank: ['동부 2위 (89승 73패)', '동부 4위 (84승 78패)'], mk: {home: .51, away: .49},
+    sp: [['3.40', '1.18', '8.8', '5.9', '3.90', '2경기 1승 · 3.50', '5일'], ['3.20', '1.12', '9.1', '6.0', '2.80', '3경기 2승 · 2.90', '5일']],
+    bat: [['.258', '.752', '4.9', '.250', '210'], ['.255', '.735', '4.6', '.247', '186']], pen: [160, 175],
+    chips: ['🌤️ 시티 필드 야외', '🔁 맞대결 올해 메츠 7승 6패'], ou3: [['7.5', 'over', .61], ['8.5', 'over', .57], ['9.5', 'over', .51]], ouTxt: '두 타선 모두 홈런이 많아 8.5 오버로 봤어요.',
+    op: {kim_data: [.53, 'over', '메츠 선발 FIP가 근소하게 좋아요.'], park_field: [.51, 'over', '처음엔 애틀랜타를 봤지만 메츠 좌타 라인업이 유리해 바꿨어요.'], lee_contra: [.52, 'over', '메츠 3연전 첫 경기라 불펜이 쉬었지만, 애틀랜타 장타력을 믿었어요.'], hogu: [.54, 'over', '홈팀 메츠요.']}},
+};
 function bbSwitch(on) {
   if (!OPERATOR) return;
   let sw = document.querySelector('.sport-sw');
@@ -2655,7 +2711,7 @@ async function renderBaseball() {
         right = `<div class="bb-pre"><div class="bb-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} ${hh}%</i></div>${pk(g)}</div>`; }
       else right = `<div class="bb-final"><div class="bb-fs"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div><span class="bb-tag end">종료</span></div>
         <div class="bb-pk"><span class="bb-tag ${g.hit ? 'ok' : 'no'}">승패 ${g.hit ? '적중' : '빗나감'}</span><span class="bb-tag ${g.ouhit ? 'ok' : 'no'}">언오버 ${g.ouhit ? '적중' : '빗나감'}</span></div></div>`;
-      return `<div class="bb-row ${g.st}">${meta}${mid}${right}</div>`;
+      return `<div class="bb-row ${g.st}" data-go="${g.id}" role="link" tabindex="0" aria-label="${esc(g.away)} 대 ${esc(g.home)} 분석 보기">${meta}${mid}${right}</div>`;
     };
     const sec = (st, title) => { const x = show.filter(g => g.st === st); return x.length ? `<h2 class="bb-h">${title}</h2>${x.map(row).join('')}` : ''; };
     const chip = (k, lab) => `<button type="button" class="bb-chip${f === k ? ' on' : ''}" data-lg="${k}">${lab}</button>`;
@@ -2667,9 +2723,60 @@ async function renderBaseball() {
       ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}
     </div></section>`;
     view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { f = b.dataset.lg; try { localStorage.setItem('aa_bb_lg', f); } catch (e) {} draw(); });
+    view.querySelectorAll('[data-go]').forEach(r => { const go = e => { if (e.target.closest('[data-fav]')) return; location.hash = 'bb/' + r.dataset.go; };
+      r.onclick = go; r.onkeydown = e => { if (e.key === 'Enter') go(e); }; });
     view.querySelectorAll('[data-fav]').forEach(b => b.onclick = () => { const id = b.dataset.fav; fav.has(id) ? fav.delete(id) : fav.add(id); try { localStorage.setItem('aa_bb_fav', JSON.stringify([...fav])); } catch (e) {} draw(); });
   };
   draw();
+}
+
+async function renderBaseballMatch(id) {
+  bbSwitch(true);
+  const g = BB_TEST.find(x => x.id === id), d = BB_DETAIL[id];
+  if (!g || !d) { location.replace('#bb'); return; }
+  const short = n => n.split(' ')[0], side = k => k === 'home' ? g.home : g.away;
+  const rk = t => t.split(' (').map((x, i) => `<span class="nw">${i ? '(' : ''}${esc(x)}</span>`).join(' ');   /* '3위 (78승 62패)' 가 글자 중간에서 안 잘리게 */
+  const top = g.p.home >= g.p.away ? 'home' : 'away';
+  const ah = Math.round(g.p.away * 100), hh = 100 - ah;
+  const fin = Object.values(g.picks).map(x => x[1]), agree1 = fin.filter(x => x === top).length;
+  const agreeOU = Object.values(d.op).filter(x => x[1] === g.ou).length;
+  const better = (a, b, low) => { const x = parseFloat(a), y = parseFloat(b); if (isNaN(x) || isNaN(y) || x === y) return ['', '']; return (low ? x < y : x > y) ? ['good', ''] : ['', 'good']; };
+  const spRows = [['평균자책점', 1], ['WHIP', 1], ['9이닝당 삼진', 0], ['경기당 이닝', 0], ['최근 3경기 평균자책점', 1], ['이 상대 상대로', null], ['쉰 날', null]]
+    .map(([k, low], i) => { const a = d.sp[0][i], b = d.sp[1][i], [ca, cb] = low == null ? ['', ''] : better(a, b, low);
+      return `<tr><td class="${ca}">${esc(a)}</td><td class="k">${k}</td><td class="${cb}">${esc(b)}</td></tr>`; }).join('');
+  const batRows = [['팀 타율', 0], ['OPS', 0], ['최근 7경기 경기당 득점', 0], ['상대 선발 손 상대 타율', 0], ['홈런', 0]]
+    .map(([k], i) => { const a = d.bat[0][i], b = d.bat[1][i], [ca, cb] = better(a, b, false); return `<tr><td class="${ca}">${esc(a)}</td><td class="k">${k}</td><td class="${cb}">${esc(b)}</td></tr>`; }).join('');
+  const pmax = Math.max(...d.pen, 300);
+  const pen = [[g.away, d.pen[0], '#ea580c'], [g.home, d.pen[1], '#2563eb']].map(([n, v, c]) => `<div class="r"><span>${esc(short(n))}</span><i><u style="width:${Math.round(v / pmax * 100)}%;background:${c}"></u></i><span class="num">${v}구</span></div>`).join('');
+  const ou3 = d.ou3.map(([l, k, p]) => `<div class="${+l === g.line ? 'on' : ''}"><small>${l}점${+l === g.line ? ' (기준)' : ''}</small><b class="num">${k === 'over' ? '오버' : '언더'} ${Math.round(p * 100)}%</b></div>`).join('');
+  const ops = Object.entries(BB_PERSONA).map(([mid, [ty, , c]]) => { const [a, b] = g.picks[mid], [pp, ou, txt] = d.op[mid];
+    const pick = a === b ? `${esc(short(side(b)))} 승` : `<span class="chg">${esc(short(side(a)))} 승 → ${esc(short(side(b)))} 승</span>`;
+    return `<div class="bbm-an" style="--c:${c}"><h3>${esc(BB_NAMES[mid])} <small>${esc(ty)}</small></h3><div class="p">${pick} ${Math.round(pp * 100)}% · ${ou === 'over' ? '오버' : '언더'}</div><p>${esc(txt)}</p></div>`; }).join('');
+  const score = g.st === 'pre' ? '' : `<div class="bbm-score num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><span>:</span><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b><span class="bb-tag ${g.st === 'live' ? 'lv' : 'end'}">${g.st === 'live' ? '● ' + esc(g.inn) : '종료'}</span></div>`;
+  view.innerHTML = `<section class="band bb bbm"><div class="wrap">
+    <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 숫자와 의견은 모두 가짜예요.</p>
+    <a class="bbm-back" href="#bb">← 야구 경기 목록</a>
+    <div class="bbm-card">
+      <div class="bbm-meta"><span class="bb-lg ${g.lg.toLowerCase()}">${g.lg}</span><b class="num">${g.t}</b> · ${esc(g.park)} · ${esc(d.wx)}</div>
+      <div class="bbm-vs"><div><b>${esc(g.away)}</b><small>원정 · ${rk(d.rank[0])}</small></div><span class="x">VS</span><div><b>${esc(g.home)}</b><small>홈 · ${rk(d.rank[1])}</small></div></div>
+      ${score}
+      <div class="bb-bar bbm-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} 승 ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} 승 ${hh}%</i></div>
+      <div class="bbm-lab"><span>분석팀 평균 확률</span><span>시장 예상 ${esc(short(g.away))} ${Math.round(d.mk.away * 100)}% · ${esc(short(g.home))} ${Math.round(d.mk.home * 100)}%</span></div>
+      <div class="bbm-verdict"><div><small>승패 결론 · 4명 중 ${agree1}명</small><b>${esc(short(side(top)))} 승</b></div><div class="ou"><small>언오버 결론 · 기준 ${g.line}점 · 4명 중 ${agreeOU}명</small><b>${g.ou === 'over' ? '오버' : '언더'} ${Math.round(g.oup * 100)}%</b></div></div>
+    </div>
+    <div class="bbm-grid">
+      <div class="bbm-card"><h2>⚾ 선발 투수 비교</h2>
+        <div class="bbm-pn"><div><b>${esc(g.asp || '미정')}</b><small>${esc(short(g.away))}</small></div><div><b>${esc(g.hsp || '미정')}</b><small>${esc(short(g.home))}</small></div></div>
+        <table class="bbm-t">${spRows}</table></div>
+      <div class="bbm-card"><h2>🏏 타선 비교</h2>
+        <table class="bbm-t"><tr><th>${esc(short(g.away))}</th><th></th><th>${esc(short(g.home))}</th></tr>${batRows}</table>
+        <h2 class="bbm-h2">🧤 불펜 피로도 <small>최근 3일 투구 수</small></h2><div class="bbm-pen">${pen}</div></div>
+    </div>
+    <div class="bbm-card"><h2>📋 그 밖의 변수</h2><div class="bbm-chips">${d.chips.map(c => `<span>${esc(c)}</span>`).join('')}</div></div>
+    <div class="bbm-card"><h2>🔢 총점 언더·오버</h2><div class="bbm-ou">${ou3}</div><p class="bbm-ouT">${esc(d.ouTxt)}</p></div>
+    <div class="bbm-card"><h2>👥 분석가 4명 의견 <small>1차 → 토론 후 최종</small></h2><div class="bbm-ana">${ops}</div></div>
+    <p class="bbm-risk">예측은 참고용 정보예요 · 결과를 보장하지 않으며 배팅을 권하지 않아요<br>불법 스포츠도박은 처벌 대상이에요 · 도박 문제 상담 국번 없이 1336</p>
+  </div></section>`;
 }
 async function route() {
   const pk = subPath();
@@ -2695,9 +2802,10 @@ async function route() {
   document.querySelectorAll('.mem-link').forEach(a => a.hidden = !OPERATOR);   /* 회원 관리: 운영자 주소만 */
   if (h !== 'run') clearInterval(runPoll);
   parkAd();
-  bbSwitch(h === 'bb');   /* 12/12 운영자: 맨 위 ⚽ 축구 / ⚾ 야구 탭 */
+  bbSwitch(h === 'bb' || h.startsWith('bb/'));   /* 12/12 운영자: 맨 위 ⚽ 축구 / ⚾ 야구 탭 */
   try {
     if (h === 'bb' && OPERATOR) await renderBaseball();
+    else if (h.startsWith('bb/') && OPERATOR) await renderBaseballMatch(h.slice(3));
     else if (h.startsWith('m-')) await renderMatch(decodeURIComponent(h.slice(2)));
     else if (h === 'team') await renderTeam();
     else if (h === 'record') await renderRecord();

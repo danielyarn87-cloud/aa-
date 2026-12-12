@@ -1517,3 +1517,34 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 @media(max-width:900px){.bb-row.pre{grid-template-columns:minmax(0,1fr)}.bb-row.pre .bb-pre{order:2}.bb-row.pre .bb-mid{order:3}.bb-pre .bb-pk{justify-content:flex-start}}
 .bb-final .bb-fs{gap:12px}.bb-final .bb-sc{min-width:1.2em}   /* 12/12 끝난 경기 점수도 진행 중처럼 원정(위)·홈(아래) 세로 정렬 */
 .bb-sc b{display:block;text-align:center;min-width:1.2em}
+
+/* 12/12 야구 경기 분석 화면 (테스트) */
+.bb-row{cursor:pointer}.bb-row:hover{box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.bbm-back{display:inline-block;font-size:14px;color:#0d5c35;font-weight:700;text-decoration:none;margin-bottom:8px}
+.bbm-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.bbm-card h2{font-size:17px;margin:2px 0 10px}.bbm-card h2 small{font-weight:400;color:#888;font-size:12px}
+.bbm-meta{font-size:13px;color:#666;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bbm-vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:12px 0 4px;text-align:center}
+.bbm-vs b{display:block;font-size:22px;font-weight:900}.bbm-vs small{color:#888;font-size:12px}.bbm-vs .x{font-weight:900;color:#c99a00}
+.bbm-score{display:flex;justify-content:center;align-items:center;gap:12px;margin:6px 0}.bbm-score b{font-size:32px;font-weight:900}.bbm-score b.lead{color:#c8102e}.bbm-score>span:not(.bb-tag){color:#aaa;font-size:22px}
+.bbm-bar{height:30px;font-size:14px;margin-top:10px}
+.bbm-lab{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#777;margin-top:4px}
+.bbm-verdict{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.bbm-verdict div{flex:1 1 200px;border-radius:12px;padding:10px 14px;background:#0d5c35;color:#fff}.bbm-verdict div.ou{background:#3c3489}
+.bbm-verdict small{display:block;font-size:12px;opacity:.85}.bbm-verdict b{font-size:20px}
+.bbm-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bbm-t{width:100%;border-collapse:collapse;font-size:14px}.bbm-t th,.bbm-t td{padding:7px 6px;border-bottom:1px solid #f0ede4;text-align:center;font-variant-numeric:tabular-nums}
+.bbm-t th{font-size:12px;color:#777}.bbm-t td.k{color:#777;font-size:13px}.bbm-t td.good{color:#C62828;font-weight:800}
+.bbm-pn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px;text-align:center}.bbm-pn div{background:#f6f4ee;border-radius:10px;padding:8px}.bbm-pn b{display:block;font-size:17px}.bbm-pn small{color:#888;font-size:12px}
+.bbm-h2{margin-top:14px!important}
+.bbm-pen{display:flex;flex-direction:column;gap:8px}.bbm-pen .r{display:grid;grid-template-columns:5em 1fr 3.4em;gap:8px;align-items:center;font-size:13px}
+.bbm-pen i{height:10px;border-radius:99px;background:#e5e7eb;overflow:hidden;display:block}.bbm-pen u{display:block;height:100%}
+.bbm-chips{display:flex;flex-wrap:wrap;gap:6px}.bbm-chips span{font-size:13px;padding:4px 10px;border-radius:999px;background:#f1f5f2;border:1px solid #e1e8e3}
+.bbm-ou{display:flex;gap:6px;flex-wrap:wrap}.bbm-ou div{flex:1 1 90px;text-align:center;background:#f6f4ee;border-radius:10px;padding:8px}.bbm-ou div.on{background:#f1eefe;outline:2px solid #3c3489}.bbm-ou small{display:block;font-size:12px;color:#777}.bbm-ou b{font-size:16px}
+.bbm-ouT{font-size:13px;color:#555;margin:8px 0 0}
+.bbm-ana{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bbm-an{border:1px solid var(--line);border-radius:12px;padding:10px 12px;border-top:4px solid var(--c)}
+.bbm-an h3{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between;align-items:center}.bbm-an h3 small{font-size:12px;color:#888;font-weight:400}
+.bbm-an .p{font-size:13px;font-weight:800;margin-bottom:4px}.bbm-an .p .chg{color:#ea580c}.bbm-an p{margin:0;font-size:13px;line-height:1.6;color:#333}
+.bbm-risk{font-size:12px;color:#777;text-align:center;line-height:1.7}
+@media(max-width:700px){.bbm-grid,.bbm-ana{grid-template-columns:1fr}.bbm-vs b{font-size:18px}}
