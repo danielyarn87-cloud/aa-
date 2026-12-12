@@ -1628,3 +1628,16 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bbt-ox{display:inline-flex;width:22px;height:22px;border-radius:50%;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:12px}.bbt-ox.y{background:#C62828}.bbt-ox.n{background:#1565C0}
 @media(max-width:420px){.bbt-sum{gap:6px}.bbt-sum>div{padding:8px}.bbt-sum b{font-size:20px}}
 .bb-row.nolink{cursor:default}.bb-row.nolink:hover{box-shadow:none}
+
+/* 12/12 야구 1단계 무료 시범 (겨울 리그) */
+.bb-views{overflow-x:auto;scrollbar-width:none}.bb-views a{white-space:nowrap}
+.bb-views a.bbw-tab{color:#b45309}.bb-views a.bbw-tab.on{color:#b45309;border-bottom-color:#b45309}
+.bbw-note{background:#ecfdf3;border:1px solid #a7e3bf;border-radius:10px;padding:8px 12px;font-size:13.5px;line-height:1.6;margin:6px 0 12px}
+.bbw-c{display:block;font-size:11px;color:#888}
+.bbw-na{background:#f3f4f6!important;color:#6b7280!important;font-weight:600!important}
+.bbw-click{cursor:pointer}
+.bbw-lsw{grid-column:1/-1;order:9}
+.bbw-ls{overflow-x:auto}.bbw-ls table{border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;min-width:100%}
+.bbw-ls th,.bbw-ls td{padding:5px 7px;text-align:center;border-bottom:1px solid #eee;white-space:nowrap}
+.bbw-ls tr th:first-child{text-align:left;max-width:9em;overflow:hidden;text-overflow:ellipsis}.bbw-ls .r{font-weight:900;color:#c8102e}
+.bb-row[data-w] .bb-meta{padding-left:0}

@@ -2784,10 +2784,63 @@ function bbShortsHtml(f) {
   return `<p class="bb-sub small mute">축구 쇼츠와 같은 방식 · 경기마다 영상 받기와 유튜브·인스타·네이버 글 복사 · 인스타·네이버 해시태그는 5개</p>
     ${list.length ? `<ul class="bbs-list">${list.map(card).join('')}</ul>` : '<p class="empty">쇼츠를 만들 경기가 없어요.</p>'}`;
 }
+
+/* 12/12 야구 1단계 무료 시범: 겨울 리그 실제 경기 (/api/bb/winter, 운영자만). 분석 없음 · 비용 0원.
+   지금 만든 야구 양식(경기 줄·점수·리그 칩) 그대로, 줄을 누르면 이닝별 점수표. 선발·배당·B/S/O 는 무료 자료에 없음 */
+const BBW_LG = {LMP: ['멕시코', '#0f766e'], LVBP: ['베네수엘라', '#7c2d12'], LIDOM: ['도미니카', '#1d4ed8'], LPB: ['콜롬비아', '#a16207'], LBPRC: ['푸에르토리코', '#be123c'], ABL: ['호주', '#065f46']};
+async function renderBaseballWinter(head) {
+  let d;
+  try { const r = await fetch('/api/bb/winter', {cache: 'no-store'}); d = await r.json(); if (!r.ok) throw new Error(d.error || r.status); }
+  catch (e) { view.innerHTML = head + `<p class="empty">겨울 리그 경기를 불러오지 못했어요 (${esc(e.message)}).</p></div></section>`; return; }
+  let f; try { f = localStorage.getItem('aa_bbw_lg') || 'all'; } catch (e) { f = 'all'; }
+  const open = new Set();
+  const kst = ts => new Date(ts * 1000 + 9 * 3600e3), hm = ts => kst(ts).toISOString().slice(11, 16), md = ts => { const x = kst(ts); return `${x.getUTCMonth() + 1}/${x.getUTCDate()}`; };
+  const todayK = kst(Date.now() / 1000).toISOString().slice(0, 10);
+  const stOf = g => /^IN/.test(g.st || '') || g.st === 'LIVE' ? 'live' : /^(FT|AOT)$/.test(g.st || '') ? 'fin' : g.st === 'NS' ? 'pre' : 'etc';
+  const innOf = g => { const n = (g.st || '').match(/^IN(\d+)/); return n ? n[1] + '회' : (g.stl || '진행 중'); };
+  const draw = () => {
+    const lgs = [...new Set(d.games.map(g => g.lg))];
+    const G = d.games.filter(g => f === 'all' || g.lg === f);
+    const lab = g => { const [k, c] = BBW_LG[g.lg] || [g.country || '', '#444']; return `<span class="bb-lg" style="background:${c}">${esc(g.lg)}</span><small class="bbw-c">${esc(k)}</small>`; };
+    const tot = x => x && x.total != null ? x.total : '-';
+    const lineTbl = g => { const inn = Object.keys((g.hs && g.hs.innings) || {}).filter(k => k !== 'extra');
+      const cell = (x, k) => x && x.innings && x.innings[k] != null ? x.innings[k] : '';
+      const ex = (g.hs && g.hs.innings && g.hs.innings.extra != null) || (g.as && g.as.innings && g.as.innings.extra != null);
+      const row = (nm, x) => `<tr><th>${esc(nm)}</th>${inn.map(k => `<td>${cell(x, k)}</td>`).join('')}${ex ? `<td>${cell(x, 'extra')}</td>` : ''}<td class="r">${tot(x)}</td><td>${x && x.hits != null ? x.hits : ''}</td><td>${x && x.errors != null ? x.errors : ''}</td></tr>`;
+      return `<div class="bbw-ls"><table><tr><th></th>${inn.map(k => `<th>${k}</th>`).join('')}${ex ? '<th>연장</th>' : ''}<th class="r">R</th><th>H</th><th>E</th></tr>${row(g.away, g.as)}${row(g.home, g.hs)}</table></div>`; };
+    const row = g => { const st = stOf(g), a = tot(g.as), h = tot(g.hs);
+      const meta = `<div class="bb-meta">${lab(g)}<b class="num">${hm(g.ts)}</b><span>${md(g.ts)}</span>${st === 'live' ? ' <span class="bb-tag lv">● LIVE</span>' : ''}</div>`;
+      const mid = `<div class="bb-mid"><div class="bb-teams"><div class="bb-tm"><span>${esc(g.away)}</span> <small>원정</small></div><div class="bb-tm"><span>${esc(g.home)}</span> <small>홈</small></div></div>
+        <div class="bb-pk"><span class="bbw-na">분석 없음 · 1단계 무료 시범</span></div></div>`;
+      const sc = `<div class="bb-sc num"><b class="${+a > +h ? 'lead' : ''}">${a}</b><b class="${+h > +a ? 'lead' : ''}">${h}</b></div>`;
+      const right = st === 'live' ? `<div class="bb-final"><div class="bb-fs">${sc}<span class="bb-tag lv">${esc(innOf(g))}</span></div></div>`
+        : st === 'fin' ? `<div class="bb-final"><div class="bb-fs">${sc}<span class="bb-tag end">종료</span></div></div>`
+        : st === 'pre' ? `<div class="bb-final"><span class="bb-tag end">경기 전</span></div>` : `<div class="bb-final"><span class="bb-tag end">${esc(g.stl || g.st || '')}</span></div>`;
+      return `<div class="bb-row ${st}${st === 'pre' ? '' : ' bbw-click'}" data-w="${g.id}">${meta}${mid}${right}${open.has(g.id) && st !== 'pre' ? `<div class="bbw-lsw">${lineTbl(g)}</div>` : ''}</div>`; };
+    const sec = (st, title, list) => list.length ? `<h2 class="bb-h">${title} <small class="mute">${list.length}경기</small></h2>${list.map(row).join('')}` : '';
+    const live = G.filter(g => stOf(g) === 'live'), pre = G.filter(g => stOf(g) === 'pre'), fin = G.filter(g => stOf(g) === 'fin').reverse(), etc = G.filter(g => stOf(g) === 'etc');
+    const chip = (k, t) => `<button type="button" class="bb-chip${f === k ? ' on' : ''}" data-wl="${esc(k)}">${esc(t)}</button>`;
+    const upd = d.games.length ? new Date(Math.max(...d.games.map(g => g.at || 0)) + 9 * 3600e3).toISOString().slice(11, 16) : '-';
+    view.innerHTML = head + `<p class="bbw-note">⚾ <b>1단계 무료 시범</b> · 겨울 리그 <b>실제 경기</b>예요. 자료는 API-Baseball 무료 요금제(하루 100회)로만 받아요 · 오늘 ${d.used}/${d.cap}회 사용 · 마지막 갱신 ${upd} (오늘 경기는 20분마다)<br>
+      분석은 하지 않아요(비용 0원). 선발 투수·배당·B/S/O 는 무료 자료에 없어요. 끝났거나 진행 중인 경기를 누르면 이닝별 점수표가 나와요.</p>
+      <div class="bb-chips">${chip('all', '전체')}${lgs.map(l => chip(l, `${l} ${(BBW_LG[l] || [''])[0]}`)).join('')}</div>
+      ${sec('live', '지금 진행 중', live)}${sec('pre', '경기 전', pre)}${sec('fin', '끝난 경기', fin)}${sec('etc', '연기·취소 등', etc)}
+      ${G.length ? '' : '<p class="empty">오늘 앞뒤로 경기가 없어요.</p>'}</div></section>`;
+    view.querySelectorAll('[data-wl]').forEach(b => b.onclick = () => { f = b.dataset.wl; try { localStorage.setItem('aa_bbw_lg', f); } catch (e) {} draw(); });
+    view.querySelectorAll('.bbw-click').forEach(r => r.onclick = () => { const id = +r.dataset.w; open.has(id) ? open.delete(id) : open.add(id); draw(); });
+  };
+  draw();
+}
 async function renderBaseball(sub) {
   bbSwitch(true);
   let fav; try { fav = new Set(JSON.parse(localStorage.getItem('aa_bb_fav') || '[]')); } catch (e) { fav = new Set(); }
   let f; try { f = localStorage.getItem('aa_bb_lg') || 'all'; } catch (e) { f = 'all'; }
+  if (sub === 'win') {   /* 12/12 1단계 무료 시범 (겨울 리그 실제 경기) */
+    const head = `<section class="band bb"><div class="wrap"><h1>야구</h1>
+      <div class="bb-views" role="tablist"><a href="#bb" role="tab">경기</a><a href="#bb/acc" role="tab">적중률</a><a href="#bb/sh" role="tab">쇼츠</a><a href="#bb/win" class="on bbw-tab" role="tab">🧪 시범 운영</a></div>`;
+    view.innerHTML = head + '<p class="loading">겨울 리그 경기를 불러오는 중…</p></div></section>';
+    return renderBaseballWinter(head);
+  }
   const draw = () => {
     const show = BB_TEST.filter(g => f === 'all' || (f === 'fav' ? fav.has(g.id) : g.lg === f));
     const side = (g, k) => k === 'home' ? g.home : g.away;
@@ -2816,7 +2869,7 @@ async function renderBaseball(sub) {
     view.innerHTML = `<section class="band bb"><div class="wrap">
       <h1>야구</h1>
       <p class="bb-test">🧪 <b>테스트 데이터</b>예요. 실제 경기가 아니고 화면 확인용이에요. 운영자 주소에서만 보여요. 실제 경기는 3월 시범경기부터 붙여요.</p>
-      <div class="bb-views" role="tablist"><a href="#bb" class="${!sub ? 'on' : ''}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a><a href="#bb/sh" class="${sub === 'sh' ? 'on' : ''}" role="tab">쇼츠</a></div>
+      <div class="bb-views" role="tablist"><a href="#bb" class="${!sub ? 'on' : ''}" role="tab">경기</a><a href="#bb/acc" class="${sub === 'acc' ? 'on' : ''}" role="tab">적중률</a><a href="#bb/sh" class="${sub === 'sh' ? 'on' : ''}" role="tab">쇼츠</a><a href="#bb/win" class="${sub === 'win' ? 'on' : ''} bbw-tab" role="tab">🧪 시범 운영</a></div>
       <div class="bb-chips">${chip('all', '전체')}${chip('KBO', 'KBO')}${chip('MLB', 'MLB')}${sub ? '' : chip('fav', '관심 경기 ☆')}</div>
       ${sub === 'sh' ? bbShortsHtml(f) : sub === 'acc' ? bbAccHtml(f === 'fav' ? 'all' : f) : `${bbAccTop(f === 'fav' ? 'all' : f)}${sec('live', '지금 진행 중')}${sec('pre', '오늘 예정')}${sec('fin', '끝난 경기')}
       ${show.length ? '' : '<p class="empty">해당하는 경기가 없어요.</p>'}`}
@@ -2912,6 +2965,7 @@ async function route() {
     if (h === 'bb' && OPERATOR) await renderBaseball();
     else if (h === 'bb/acc' && OPERATOR) await renderBaseball('acc');
     else if (h === 'bb/sh' && OPERATOR) await renderBaseball('sh');
+    else if (h === 'bb/win' && OPERATOR) await renderBaseball('win');
     else if (h.startsWith('bb/') && OPERATOR) await renderBaseballMatch(h.slice(3));
     else if (h.startsWith('m-')) await renderMatch(decodeURIComponent(h.slice(2)));
     else if (h === 'team') await renderTeam();
