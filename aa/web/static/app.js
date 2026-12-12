@@ -2653,7 +2653,7 @@ async function renderBaseball() {
         <div class="bb-base">${bbDia(g.bases)}<span class="bb-inn">${esc(g.inn)}</span></div></div>`;
       else if (g.st === 'pre') { const ah = Math.round(g.p.away * 100), hh = 100 - ah;
         right = `<div class="bb-pre"><div class="bb-bar"><i style="width:${ah}%;background:#ea580c">${esc(short(g.away))} ${ah}%</i><i style="width:${hh}%;background:#2563eb;justify-content:flex-end">${esc(short(g.home))} ${hh}%</i></div>${pk(g)}</div>`; }
-      else right = `<div class="bb-final"><div class="bb-fs num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><span>:</span><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b><span class="bb-tag end">종료</span></div>
+      else right = `<div class="bb-final"><div class="bb-fs"><div class="bb-sc num"><b class="${g.sc[0] > g.sc[1] ? 'lead' : ''}">${g.sc[0]}</b><b class="${g.sc[1] > g.sc[0] ? 'lead' : ''}">${g.sc[1]}</b></div><span class="bb-tag end">종료</span></div>
         <div class="bb-pk"><span class="bb-tag ${g.hit ? 'ok' : 'no'}">승패 ${g.hit ? '적중' : '빗나감'}</span><span class="bb-tag ${g.ouhit ? 'ok' : 'no'}">언오버 ${g.ouhit ? '적중' : '빗나감'}</span></div></div>`;
       return `<div class="bb-row ${g.st}">${meta}${mid}${right}</div>`;
     };

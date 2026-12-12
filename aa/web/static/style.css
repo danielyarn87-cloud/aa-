@@ -1515,3 +1515,5 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 @media(max-width:900px){.bb-row{grid-template-columns:minmax(0,1fr) auto}.bb-row .bb-mid{grid-column:1/-1;order:3}.bb-meta{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 8px}}
 @media(max-width:400px){.bb-sb{gap:8px}.bb-dia{width:54px;height:54px}.bb-sc b,.bb-fs b{font-size:24px}.bb-row{padding:10px}}
 @media(max-width:900px){.bb-row.pre{grid-template-columns:minmax(0,1fr)}.bb-row.pre .bb-pre{order:2}.bb-row.pre .bb-mid{order:3}.bb-pre .bb-pk{justify-content:flex-start}}
+.bb-final .bb-fs{gap:12px}.bb-final .bb-sc{min-width:1.2em}   /* 12/12 끝난 경기 점수도 진행 중처럼 원정(위)·홈(아래) 세로 정렬 */
+.bb-sc b{display:block;text-align:center;min-width:1.2em}
