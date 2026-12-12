@@ -12,7 +12,25 @@
   "away_en": "Cardiff",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.13,
+    "best_home": 2.3,
+    "draw": 3.58,
+    "best_draw": 3.85,
+    "away": 2.75,
+    "best_away": 2.95,
+    "over": 1.49,
+    "best_over": 1.51,
+    "under": 2.39,
+    "best_under": 2.43,
+    "totals": {
+      "2.5": {
+        "over": 1.49,
+        "under": 2.39
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "event_id": "9789a7f8225a374b763c6b2b9c925168",
+    "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -24,34 +42,38 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.906,
       "xg_against": 1.67,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.8,
       "played": 10,
-      "record": "2승 1무 7패"
+      "record": "2승 1무 7패",
+      "form": "LDLLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.901,
       "xg_against": 1.906,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.0,
       "played": 10,
-      "record": "0승 3무 7패"
+      "record": "0승 3무 7패",
+      "form": "LLLWD"
     }
   },
   "lineup": {
     "home_absent": [],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "C. Chambers (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Ashton Gate Stadium",
   "source_ids": {
     "api_football_fixture": 1563336,
@@ -61,9 +83,40 @@
     "season": 2026
   },
   "table": "브리스틀 시티 20위 19점 (5승4무11패, 득실 -16) / 카디프 18위 22점 (5승7무8패, 득실 -7)",
+  "head_to_head": [
+    "2025-02-15 카디프 1-1 브리스틀 시티",
+    "2024-10-06 브리스틀 시티 1-1 카디프",
+    "2024-03-02 브리스틀 시티 0-1 카디프",
+    "2023-10-28 카디프 2-0 브리스틀 시티",
+    "2023-03-04 카디프 2-0 브리스틀 시티"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-10 Championship",
+    "home_days_rest": 9,
+    "away_prev": "2026-12-09 Championship",
+    "away_days_rest": 10
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 14:05 KST"
+  "collected_at": "2026-12-12 23:46 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.13,
+    "draw": 3.58,
+    "away": 2.75,
+    "over": 1.49,
+    "under": 2.39,
+    "totals": {
+      "2.5": {
+        "over": 1.49,
+        "under": 2.39
+      }
+    },
+    "event_id": "9789a7f8225a374b763c6b2b9c925168",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-12 23:46 KST"
+  }
 }

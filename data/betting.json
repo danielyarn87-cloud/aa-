@@ -27626,7 +27626,7 @@
       ],
       "status": "lost",
       "payout": 0,
-      "settled_at": "2026-12-12 23:47 KST"
+      "settled_at": "2026-12-12 23:46 KST"
     },
     {
       "id": "202612110447-park_field-g7",
@@ -28835,7 +28835,7 @@
       ],
       "status": "lost",
       "payout": 0,
-      "settled_at": "2026-12-12 23:47 KST"
+      "settled_at": "2026-12-12 23:46 KST"
     },
     {
       "id": "202612110717-kim_data-g10",
@@ -29089,7 +29089,7 @@
       ],
       "status": "lost",
       "payout": 0,
-      "settled_at": "2026-12-12 23:47 KST"
+      "settled_at": "2026-12-12 23:46 KST"
     },
     {
       "id": "202612110717-park_field-g7",
@@ -30414,7 +30414,7 @@
       ],
       "status": "lost",
       "payout": 0,
-      "settled_at": "2026-12-12 23:47 KST"
+      "settled_at": "2026-12-12 23:46 KST"
     },
     {
       "id": "202612111606-hogu-g12",
@@ -31125,7 +31125,7 @@
       "payout": null
     },
     {
-      "id": "202612122347-kim_data-g7",
+      "id": "202612122346-kim_data-g7",
       "member_id": "kim_data",
       "member_name": "고광렬",
       "season": "2026-12",
@@ -31134,7 +31134,7 @@
       "days": [
         "2026-12-13"
       ],
-      "placed_at": "2026-12-12 23:47 KST",
+      "placed_at": "2026-12-12 23:46 KST",
       "stake": 50000,
       "combined_odds": 14.56,
       "prob": 0.0751,
@@ -31210,7 +31210,7 @@
       "payout": null
     },
     {
-      "id": "202612122347-park_field-g3",
+      "id": "202612122346-park_field-g3",
       "member_id": "park_field",
       "member_name": "고니",
       "season": "2026-12",
@@ -31219,7 +31219,7 @@
       "days": [
         "2026-12-14"
       ],
-      "placed_at": "2026-12-12 23:47 KST",
+      "placed_at": "2026-12-12 23:46 KST",
       "stake": 50000,
       "combined_odds": 2.56,
       "prob": 0.366,
@@ -31256,7 +31256,7 @@
       "payout": null
     },
     {
-      "id": "202612122347-park_field-g5",
+      "id": "202612122346-park_field-g5",
       "member_id": "park_field",
       "member_name": "고니",
       "season": "2026-12",
@@ -31266,7 +31266,7 @@
         "2026-12-13",
         "2026-12-14"
       ],
-      "placed_at": "2026-12-12 23:47 KST",
+      "placed_at": "2026-12-12 23:46 KST",
       "stake": 50000,
       "combined_odds": 7.35,
       "prob": 0.1171,
@@ -31329,7 +31329,7 @@
       "payout": null
     },
     {
-      "id": "202612122347-hogu-g5",
+      "id": "202612122346-hogu-g5",
       "member_id": "hogu",
       "member_name": "호구형",
       "season": "2026-12",
@@ -31339,7 +31339,7 @@
         "2026-12-13",
         "2026-12-14"
       ],
-      "placed_at": "2026-12-12 23:47 KST",
+      "placed_at": "2026-12-12 23:46 KST",
       "stake": 50000,
       "combined_odds": 2.84,
       "prob": 0.3481,

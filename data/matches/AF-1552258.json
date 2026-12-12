@@ -12,27 +12,27 @@
   "away_en": "Fortuna Sittard",
   "odds": {
     "line": 2.5,
-    "home": 1.66,
-    "best_home": 1.73,
-    "draw": 4.0,
-    "best_draw": 4.3,
-    "away": 4.56,
-    "best_away": 4.9,
-    "over": 1.6,
-    "best_over": 1.64,
-    "under": 2.32,
+    "home": 1.7,
+    "best_home": 1.79,
+    "draw": 3.88,
+    "best_draw": 4.1,
+    "away": 4.4,
+    "best_away": 4.8,
+    "over": 1.56,
+    "best_over": 1.65,
+    "under": 2.33,
     "best_under": 2.48,
     "totals": {
+      "2.5": {
+        "over": 1.56,
+        "under": 2.33
+      },
       "3.5": {
         "over": 2.35,
-        "under": 1.52
-      },
-      "2.5": {
-        "over": 1.6,
-        "under": 2.32
+        "under": 1.54
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 9곳 북메이커)",
     "event_id": "934a2ba8a412b331d1802edeeda65293",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -76,15 +76,15 @@
     "home_doubtful": [],
     "away_absent": [
       "R. Bayram (Knee Injury)",
-      "M. Branderhorst (Inactive)",
-      "E. Michut (Inactive)",
-      "O. Romeny (Inactive)",
-      "D. Sinkgraven (Inactive)",
-      "L. Zeefuik (Injury)"
+      "P. Brittijn (Inactive)",
+      "O. Romeny (Inactive)"
     ],
     "away_doubtful": [
-      "P. Brittijn (Inactive)",
-      "Y. Oukili (Inactive)"
+      "M. Branderhorst (Inactive)",
+      "E. Michut (Inactive)",
+      "Y. Oukili (Inactive)",
+      "D. Sinkgraven (Inactive)",
+      "L. Zeefuik (Injury)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 14:05 KST",
+  "collected_at": "2026-12-12 23:47 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

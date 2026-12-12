@@ -12,23 +12,23 @@
   "away_en": "FC Tokyo",
   "odds": {
     "line": 2.5,
-    "home": 6.65,
+    "home": 6.73,
     "best_home": 8.2,
-    "draw": 4.12,
-    "best_draw": 4.42,
-    "away": 1.43,
+    "draw": 4.14,
+    "best_draw": 4.49,
+    "away": 1.44,
     "best_away": 1.49,
-    "over": 1.88,
-    "best_over": 1.98,
+    "over": 1.89,
+    "best_over": 2.02,
     "under": 1.84,
-    "best_under": 1.87,
+    "best_under": 1.88,
     "totals": {
       "2.5": {
-        "over": 1.88,
+        "over": 1.89,
         "under": 1.84
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
     "event_id": "94aad591d2ad258595da052911bb88ad",
     "sport": "soccer_japan_j_league"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 14:05 KST",
+  "collected_at": "2026-12-12 23:47 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

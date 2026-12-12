@@ -24,22 +24,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.466,
-      "xg_against": 1.675,
-      "raw_goals_for": 1.444,
-      "raw_goals_against": 1.778,
-      "played": 9,
-      "record": "5승 0무 4패"
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.508,
+      "xg_against": 1.7,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.8,
+      "played": 10,
+      "record": "5승 1무 4패",
+      "form": "WLLDW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.175,
-      "xg_against": 1.466,
-      "raw_goals_for": 1.111,
-      "raw_goals_against": 1.444,
-      "played": 9,
-      "record": "3승 0무 6패"
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.085,
+      "xg_against": 1.585,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.6,
+      "played": 10,
+      "record": "3승 0무 7패",
+      "form": "WLLDL"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Best Denki Stadium",
   "source_ids": {
     "api_football_fixture": 1556191,
@@ -61,9 +63,26 @@
     "season": 2026
   },
   "table": "아비스파 후쿠오카 서부 10위 21점 (7승0무11패, 득실 -10) / 시미즈 S펄스 서부 7위 24점 (8승0무10패, 득실 -2)",
+  "head_to_head": [
+    "2026-09-12 시미즈 S펄스 1-0 아비스파 후쿠오카",
+    "2026-05-10 시미즈 S펄스 1-1 아비스파 후쿠오카",
+    "2026-03-18 아비스파 후쿠오카 1-1 시미즈 S펄스",
+    "2025-08-23 아비스파 후쿠오카 0-0 시미즈 S펄스",
+    "2025-04-20 시미즈 S펄스 3-1 아비스파 후쿠오카"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 J1 League",
+    "home_days_rest": 12,
+    "away_prev": "2026-12-12 J1 League",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 14:05 KST"
+  "collected_at": "2026-12-12 23:47 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ]
 }

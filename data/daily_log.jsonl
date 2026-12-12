@@ -86,3 +86,4 @@
 {"at": "2026-12-11 14:04 KST", "settled": 0, "collected": 120, "analyzed": [], "errors": [], "joined": 0, "betting": {"settled": 0, "placed": 0}}
 {"at": "2026-12-12 06:04 KST", "settled": 0, "collected": 143, "analyzed": [], "errors": [], "joined": 0, "betting": {"settled": 0, "placed": 0}}
 {"at": "2026-12-12 14:04 KST", "settled": 0, "collected": 133, "analyzed": [], "errors": [], "joined": 0, "betting": {"settled": 0, "placed": 0}}
+{"at": "2026-12-12 23:46 KST", "settled": 3, "collected": 120, "analyzed": ["AF-1550227", "AF-1550231", "AF-1557512", "AF-1570487", "AF-1593685"], "errors": [], "joined": 0, "betting": {"settled": 4, "placed": 4}}

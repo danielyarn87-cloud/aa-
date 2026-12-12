@@ -24,22 +24,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.55,
-      "xg_against": 1.258,
-      "raw_goals_for": 1.556,
-      "raw_goals_against": 1.222,
-      "played": 9,
-      "record": "6승 0무 3패"
+      "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.815,
+      "xg_against": 1.162,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 1.1,
+      "played": 10,
+      "record": "7승 0무 3패",
+      "form": "WLWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.758,
-      "xg_against": 1.55,
-      "raw_goals_for": 1.889,
-      "raw_goals_against": 1.556,
-      "played": 9,
-      "record": "4승 0무 5패"
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.7,
+      "xg_against": 1.508,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 1.5,
+      "played": 10,
+      "record": "4승 1무 5패",
+      "form": "LLWDW"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Noevir Stadium",
   "source_ids": {
     "api_football_fixture": 1556199,
@@ -61,9 +63,26 @@
     "season": 2026
   },
   "table": "비셀 고베 서부 1위 35점 (11승0무7패, 득실 +4) / 요코하마 F. 마리노스 동부 7위 20점 (6승0무12패, 득실 -3)",
+  "head_to_head": [
+    "2026-08-22 요코하마 F. 마리노스 1-0 비셀 고베",
+    "2025-08-30 비셀 고베 1-0 요코하마 F. 마리노스",
+    "2025-05-21 요코하마 F. 마리노스 1-2 비셀 고베",
+    "2024-08-11 요코하마 F. 마리노스 1-2 비셀 고베",
+    "2024-04-07 비셀 고베 1-2 요코하마 F. 마리노스"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-12 J1 League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-09 Emperor Cup",
+    "away_days_rest": 9
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 14:05 KST"
+  "collected_at": "2026-12-12 23:47 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)"
+  ]
 }

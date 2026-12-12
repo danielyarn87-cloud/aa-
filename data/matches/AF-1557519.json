@@ -12,27 +12,27 @@
   "away_en": "Newcastle",
   "odds": {
     "line": 3.5,
-    "home": 1.78,
+    "home": 1.79,
     "best_home": 1.86,
-    "draw": 4.0,
+    "draw": 4.01,
     "best_draw": 4.25,
-    "away": 3.86,
+    "away": 3.87,
     "best_away": 4.21,
-    "over": 2.19,
+    "over": 2.2,
     "best_over": 2.38,
-    "under": 1.65,
+    "under": 1.64,
     "best_under": 1.68,
     "totals": {
       "3.5": {
-        "over": 2.19,
-        "under": 1.65
+        "over": 2.2,
+        "under": 1.64
       },
       "2.5": {
         "over": 1.5,
         "under": 2.63
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
     "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
     "sport": "soccer_epl"
   },
@@ -46,22 +46,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.879,
-      "xg_against": 0.78,
+      "xg_against": 0.762,
       "raw_goals_for": 2.0,
-      "raw_goals_against": 0.625,
+      "raw_goals_against": 0.6,
       "played": 8,
-      "record": "4승 3무 1패"
+      "record": "4승 3무 1패",
+      "form": "LWWDD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.286,
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.264,
       "xg_against": 1.519,
-      "raw_goals_for": 1.333,
+      "raw_goals_for": 1.3,
       "raw_goals_against": 1.5,
       "played": 6,
-      "record": "3승 1무 2패"
+      "record": "3승 1무 2패",
+      "form": "DDWWL"
     }
   },
   "lineup": {
@@ -70,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Brentford Community Stadium",
   "source_ids": {
     "api_football_fixture": 1557519,
@@ -83,11 +85,25 @@
     "season": 2026
   },
   "table": "브렌트퍼드 6위 22점 (5승7무2패, 득실 +13) / 뉴캐슬 12위 19점 (5승4무5패, 득실 -2)",
+  "head_to_head": [
+    "2026-02-07 뉴캐슬 2-3 브렌트퍼드",
+    "2025-11-09 브렌트퍼드 3-1 뉴캐슬",
+    "2025-04-02 뉴캐슬 2-1 브렌트퍼드",
+    "2024-12-18 뉴캐슬 3-1 브렌트퍼드",
+    "2024-12-07 브렌트퍼드 4-2 뉴캐슬"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-06 Premier League",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-06 Premier League",
+    "away_days_rest": 12
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 14:04 KST",
+  "collected_at": "2026-12-12 23:46 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.78,

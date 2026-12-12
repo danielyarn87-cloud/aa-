@@ -12,19 +12,19 @@
   "away_en": "Charlotte",
   "odds": {
     "line": 2.5,
-    "home": 2.06,
-    "best_home": 2.18,
-    "draw": 3.58,
-    "best_draw": 3.8,
-    "away": 3.28,
+    "home": 2.05,
+    "best_home": 2.16,
+    "draw": 3.57,
+    "best_draw": 3.75,
+    "away": 3.31,
     "best_away": 3.55,
-    "over": 1.67,
+    "over": 1.66,
     "best_over": 1.76,
     "under": 2.15,
-    "best_under": 2.28,
+    "best_under": 2.3,
     "totals": {
       "2.5": {
-        "over": 1.67,
+        "over": 1.66,
         "under": 2.15
       }
     },
@@ -75,9 +75,7 @@
       "T. Ream (Achilles Tendon Injury)"
     ],
     "away_doubtful": [
-      "A. Doucoure (Inactive)",
-      "H. Kessler (Muscle Injury)",
-      "A. Saint-Maximin (Muscle Injury)"
+      "A. Doucoure (Inactive)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -110,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-12 14:05 KST",
+  "collected_at": "2026-12-12 23:47 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
