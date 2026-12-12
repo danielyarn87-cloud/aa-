@@ -1685,3 +1685,12 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bb-sp.a{background:#d3e0fb!important;border:2px solid #3d63b8!important}.bb-sp.a i{background:#2f4a7d}
 .bbm-pn div:first-child{background:#c9ecd6!important;border-color:#1f8a52}.bbm-pn div:first-child small{color:#0d5c35}
 .bbm-pn div:last-child{background:#d3e0fb!important;border-color:#3d63b8}.bbm-pn div:last-child small{color:#2f4a7d}
+/* 12/12 진행 중 경기: 점수를 각 팀 이름 줄 끝에 (위쪽 숫자 두 개는 숨김) · 구장 이름 한 줄 */
+.bb-meta>span:not(.bb-lg):not(.bb-tag){white-space:nowrap}
+.bb-row.live .bb-sb .bb-sc{display:none}
+.bb-row.live .bb-teams.has-sp,.bb-row.live .bb-teams{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px!important}
+.bb-row.live .bb-teams .bb-tm{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:4px!important;height:auto!important}
+.bb-row.live .bb-nm{display:flex;align-items:center;gap:6px;width:100%}
+.bb-row.live .bb-sp{align-self:flex-start}.bb-row.live .bb-teams{width:max-content;max-width:100%;min-width:min(100%,228px)}@media(min-width:901px){.bb-row.live .bb-teams{min-width:225px}}.bb-row.live .bb-nm .bb-tsc{padding-left:14px!important}
+.bb-nm .bb-tsc{display:block!important;margin-left:auto!important;font-size:30px;font-weight:900;line-height:1!important;height:auto;min-width:1.2em;text-align:right}.bb-nm .bb-tsc.lead{color:#c8102e}
+@media(min-width:901px){.bb-row.live{grid-template-columns:150px minmax(300px,max-content) max-content;justify-content:start;column-gap:48px}}
