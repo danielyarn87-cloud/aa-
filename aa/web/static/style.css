@@ -1602,3 +1602,4 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .bbm-pn div{border:2px solid #e9c23a;background:#fff9e6!important;padding:10px 8px!important}
 .bbm-pn small{display:block;font-size:12px;color:#0d5c35;font-weight:800}.bbm-pn b{font-size:22px!important;font-weight:900}
 .bbm-pn em{display:block;font-style:normal;font-weight:900;font-size:18px;color:#b45309;margin-top:2px}
+.bb-sp em,.bbm-pn em{color:#C62828!important}   /* 12/12 방어율 빨강 (사장님 선택) */
