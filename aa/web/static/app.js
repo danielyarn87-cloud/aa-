@@ -2702,9 +2702,9 @@ function bbSwitch(on) {
   sw.querySelectorAll('a').forEach(a => { const me = a.dataset.sp === (on ? 'bb' : 'soccer'); a.classList.toggle('on', me); a.setAttribute('aria-selected', me); });
   document.body.classList.toggle('sport-bb', on);
 }
-function bbDia(b) {   /* 주자 다이아몬드: [1루, 2루, 3루], 주자 있으면 노랑 */
-  const base = (x, y, on) => `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" transform="rotate(45 ${x} ${y})" fill="${on ? '#FFD54A' : '#ddd'}" ${on ? 'stroke="#b88a00"' : ''}/>`;
-  return `<svg class="bb-dia" viewBox="0 0 70 70" aria-label="주자 ${['1루', '2루', '3루'].filter((_, i) => b[i]).join('·') || '없음'}"><rect x="17" y="17" width="36" height="36" transform="rotate(45 35 35)" fill="#e8f3ec" stroke="#0d5c35" stroke-width="2"/>${base(58, 35, b[0])}${base(35, 13, b[1])}${base(12, 35, b[2])}<path d="M35 54l5 5-5 5-5-5z" fill="#fff" stroke="#0d5c35"/></svg>`;
+function bbDia(b) {   /* 주자 다이아몬드 D-2 (12/12): 밝은 잔디 + 흙 내야 + 금색 테두리, 주자 있으면 주황 빛 · [1루, 2루, 3루] */
+  const base = (x, y, on) => (on ? `<circle cx="${x}" cy="${y}" r="11" fill="#ffb020" opacity=".5"/>` : '') + `<rect x="${x - 6}" y="${y - 6}" width="12" height="12" transform="rotate(45 ${x} ${y})" fill="${on ? '#ff9f0a' : '#fff'}" stroke="#fff" stroke-width="1.5"/>`;
+  return `<svg class="bb-dia" viewBox="0 0 70 70" aria-label="주자 ${['1루', '2루', '3루'].filter((_, i) => b[i]).join('·') || '없음'}"><rect x="1.5" y="1.5" width="67" height="67" rx="12" fill="#2f9a55" stroke="#F5C518" stroke-width="3"/><rect x="18" y="18" width="34" height="34" transform="rotate(45 35 35)" fill="#c08a52" opacity=".7"/><rect x="18" y="18" width="34" height="34" transform="rotate(45 35 35)" fill="none" stroke="#fff" stroke-width="1.5" opacity=".85"/>${base(58, 35, b[0])}${base(35, 13, b[1])}${base(12, 35, b[2])}<path d="M35 53l5 5-5 5-5-5z" fill="#fff"/></svg>`;
 }
 const bbDots = (n, max, cls) => `<i>${Array.from({length: max}, (_, i) => `<u class="${i < n ? 'on' : ''}"></u>`).join('')}</i>`;
 
