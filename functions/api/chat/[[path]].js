@@ -22,7 +22,10 @@ export async function onRequestGet({ request, env, params }) {
       h.set("X-Chat-Gid", [...dg.slice(0, 8)].map((b) => b.toString(16).padStart(2, "0")).join(""));
     }
   }
-  const room = env.CHAT.get(env.CHAT.idFromName("main"));
+  // 12/12 채팅방 축구(main) / 야구(baseball). 야구 방은 지금은 운영자만 (야구 회원 공개 때 열기)
+  const wantBB = new URL(request.url).searchParams.get("room") === "bb";
+  if (wantBB && !admin) return json({ error: "forbidden" }, 403);
+  const room = env.CHAT.get(env.CHAT.idFromName(wantBB ? "baseball" : "main"));
   if (sub === "reports") {
     if (!admin) return json({ error: "forbidden" }, 403);
     return room.fetch(new Request("https://chat/reports", { headers: h }));

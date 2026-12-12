@@ -3375,6 +3375,7 @@ const Chat = {
     el.id = 'chat'; el.className = 'chat'; el.setAttribute('aria-label', '실시간 채팅');
     el.innerHTML = `<div class="ch-h"><div><span class="live" aria-hidden="true"></span><b>실시간 채팅</b> <small class="ch-on"></small></div>
       <div class="ch-hb"><button type="button" class="ch-min" aria-label="채팅 접기" title="접기">◀</button><button type="button" class="ch-x" aria-label="채팅 닫기">×</button></div></div>
+      ${OPERATOR ? `<div class="ch-rooms" role="tablist" aria-label="채팅방"><button type="button" data-room="main" role="tab">⚽ 축구</button><button type="button" data-room="bb" role="tab">⚾ 야구</button></div>` : ''}
       <div class="ch-n">분석은 예측일 뿐이에요 · 돈 거는 이야기·링크·홍보는 제재돼요 · 불법 도박 홍보는 즉시 차단</div>
       <div class="ch-l" aria-live="polite"><p class="ch-sys">채팅방에 연결하는 중…</p></div>
       <p class="ch-flash" role="status"></p>
@@ -3400,6 +3401,17 @@ const Chat = {
     el.querySelector('.ch-x').onclick = () => this.show(false);
     el.querySelector('.ch-min').onclick = () => { store.set('aa_chat_min', '1'); this.layout(); };
     el.querySelector('.ch-l').addEventListener('click', e => this.onListClick(e));
+    /* 12/12 운영자: 채팅방 축구/야구 나눔 (야구 방은 운영자만, 회원 공개는 야구 공개 때) */
+    this.room = OPERATOR && store.get('aa_chat_room') === 'bb' ? 'bb' : 'main';
+    const markRoom = () => el.querySelectorAll('[data-room]').forEach(b => { const on = b.dataset.room === this.room; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+    markRoom();
+    el.querySelectorAll('[data-room]').forEach(b => b.onclick = () => {
+      if (b.dataset.room === this.room) return;
+      this.room = b.dataset.room; store.set('aa_chat_room', this.room === 'bb' ? 'bb' : ''); markRoom();
+      this.list = []; this.unread = 0; this.badge(); this.status('채팅방에 연결하는 중…');
+      if (this.ws) { this.ws.onclose = null; try { this.ws.close(); } catch (e) {} }
+      this.tries = 0; this.connect();
+    });
     addEventListener('resize', () => this.layout());
     const hdr = document.querySelector('.top');
     const setTop = () => document.documentElement.style.setProperty('--toph', (hdr ? hdr.getBoundingClientRect().height : 60) + 'px');
@@ -3424,11 +3436,12 @@ const Chat = {
   },
   connect() {
     let ws;
-    try { ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/api/chat'); } catch (e) { return this.status('채팅방 준비 중이에요.'); }
+    try { ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/api/chat' + (this.room === 'bb' ? '?room=bb' : '')); } catch (e) { return this.status('채팅방 준비 중이에요.'); }
     this.ws = ws;
     ws.onopen = () => { this.tries = 0; this.ok = true; };
     ws.onmessage = ev => { let d; try { d = JSON.parse(ev.data); } catch (e) { return; } this.on(d); };
     ws.onclose = () => {
+      if (this.ws !== ws) return;   /* 방을 바꿔서 닫은 옛 연결 */
       this.ok = false;
       if (this.tries === 0 && !this.list.length) this.status('채팅방 준비 중이에요. 잠시 후 다시 연결할게요.');
       const wait = Math.min(30000, 3000 * 2 ** this.tries++);

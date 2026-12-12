@@ -1561,3 +1561,7 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 @media(max-width:400px){.bbm-vs>div>b{font-size:19px}.bbm-vs{gap:6px}}
 .bbm-mid{align-self:stretch;justify-content:space-between;padding:10px 0 12px}.bbm-mid .colon{font-size:44px;color:#999}
 @media(max-width:700px){.bbm-mid{padding:6px 0 8px}.bbm-mid .colon{font-size:34px}}
+/* 12/12 채팅방 축구/야구 탭 (운영자) */
+.chat .ch-rooms{display:flex;gap:6px;padding:8px 12px;background:#0b4a2b;flex:none}
+.chat .ch-rooms button{flex:1;padding:6px 8px;border-radius:10px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#cfe5d7;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.chat .ch-rooms button.on{background:#FFD54A;color:#0b3d22;border-color:#FFD54A}
