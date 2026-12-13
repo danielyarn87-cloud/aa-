@@ -12,12 +12,12 @@
   "away_en": "Hamburger SV",
   "odds": {
     "line": 3.5,
-    "home": 1.86,
+    "home": 1.87,
     "best_home": 1.97,
-    "draw": 3.84,
+    "draw": 3.88,
     "best_draw": 4.1,
-    "away": 3.66,
-    "best_away": 4.0,
+    "away": 3.68,
+    "best_away": 3.9,
     "over": 2.32,
     "best_over": 2.47,
     "under": 1.59,
@@ -28,18 +28,18 @@
         "under": 1.59
       },
       "2.5": {
-        "over": 1.56,
-        "under": 2.36
+        "over": 1.54,
+        "under": 2.4
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 5곳 북메이커)",
     "event_id": "49b6a52e56428849ae93399bf72cae75",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.096,
-    "away_goals": 1.386
+    "home_goals": 2.095,
+    "away_goals": 1.405
   },
   "stats": {
     "basis": "venue",
@@ -48,7 +48,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 2.565,
-      "xg_against": 1.662,
+      "xg_against": 1.668,
       "raw_goals_for": 2.8,
       "raw_goals_against": 1.8,
       "played": 6,
@@ -57,7 +57,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.046,
+      "xg_for": 1.052,
       "xg_against": 2.449,
       "raw_goals_for": 0.9,
       "raw_goals_against": 2.6,
@@ -84,7 +84,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "엘버스베르크 8위 19점 (6승1무6패, 득실 -1) / 함부르크 13위 16점 (5승1무7패, 득실 -15)",
+  "table": "엘버스베르크 8위 19점 (6승1무6패, 득실 -1) / 함부르크 14위 16점 (5승1무7패, 득실 -15)",
   "head_to_head": [
     "2025-03-28 함부르크 0-0 엘버스베르크",
     "2024-10-26 엘버스베르크 4-2 함부르크",
@@ -101,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 23:37 KST",
+  "collected_at": "2026-12-14 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

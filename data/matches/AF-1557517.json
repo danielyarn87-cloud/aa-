@@ -1,0 +1,128 @@
+{
+  "id": "AF-1557517",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 16",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-21 01:30 KST",
+  "kickoff_iso": "2026-12-21T01:30:00+09:00",
+  "home": "아스널",
+  "away": "맨체스터 유나이티드",
+  "home_en": "Arsenal",
+  "away_en": "Manchester United",
+  "odds": {
+    "line": 3.5,
+    "home": 1.41,
+    "best_home": 1.48,
+    "draw": 4.86,
+    "best_draw": 5.3,
+    "away": 6.75,
+    "best_away": 7.8,
+    "over": 2.37,
+    "best_over": 2.46,
+    "under": 1.56,
+    "best_under": 1.64,
+    "totals": {
+      "2.5": {
+        "over": 1.54,
+        "under": 2.44
+      },
+      "3.5": {
+        "over": 2.37,
+        "under": 1.56
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
+    "event_id": "62a071dd8ec7c330800083b0cec9f74c",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.547,
+    "away_goals": 1.25
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.849,
+      "xg_against": 0.883,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 0.7,
+      "played": 6,
+      "record": "5승 1무 0패",
+      "form": "WDDDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.865,
+      "xg_against": 1.864,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 2.0,
+      "played": 7,
+      "record": "0승 3무 4패",
+      "form": "DLLLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Emirates Stadium",
+  "source_ids": {
+    "api_football_fixture": 1557517,
+    "home_team": 42,
+    "away_team": 33,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "아스널 1위 34점 (10승4무1패, 득실 +13) / 맨체스터 유나이티드 19위 11점 (2승5무7패, 득실 -12)",
+  "head_to_head": [
+    "2026-01-25 아스널 2-3 맨체스터 유나이티드",
+    "2025-08-17 맨체스터 유나이티드 0-1 아스널",
+    "2025-03-09 맨체스터 유나이티드 1-1 아스널",
+    "2025-01-12 아스널 1-1 맨체스터 유나이티드",
+    "2024-12-04 아스널 2-0 맨체스터 유나이티드"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-13 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-14 Premier League",
+    "away_days_rest": 6
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-14 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.41,
+    "draw": 4.86,
+    "away": 6.75,
+    "over": 2.37,
+    "under": 1.56,
+    "totals": {
+      "2.5": {
+        "over": 1.54,
+        "under": 2.44
+      },
+      "3.5": {
+        "over": 2.37,
+        "under": 1.56
+      }
+    },
+    "event_id": "62a071dd8ec7c330800083b0cec9f74c",
+    "sport": "soccer_epl",
+    "at": "2026-12-14 06:04 KST"
+  }
+}

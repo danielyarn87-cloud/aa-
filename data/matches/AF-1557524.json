@@ -14,51 +14,51 @@
     "line": 3.5,
     "home": 1.19,
     "best_home": 1.23,
-    "draw": 7.21,
-    "best_draw": 8.1,
-    "away": 12.01,
+    "draw": 7.3,
+    "best_draw": 8.2,
+    "away": 12.09,
     "best_away": 14.1,
     "over": 1.96,
     "best_over": 2.05,
-    "under": 1.8,
+    "under": 1.81,
     "best_under": 1.91,
     "totals": {
       "3.5": {
         "over": 1.96,
-        "under": 1.8
+        "under": 1.81
       },
       "2.5": {
         "over": 1.38,
         "under": 3.06
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
     "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.535,
-    "away_goals": 1.215
+    "home_goals": 1.547,
+    "away_goals": 1.25
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.861,
-      "xg_against": 1.135,
-      "raw_goals_for": 2.0,
-      "raw_goals_against": 1.1,
-      "played": 7,
-      "record": "5승 1무 1패",
-      "form": "LDDWD"
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.949,
+      "xg_against": 1.359,
+      "raw_goals_for": 2.1,
+      "raw_goals_against": 1.4,
+      "played": 8,
+      "record": "5승 2무 1패",
+      "form": "DDWDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.275,
-      "xg_against": 1.23,
+      "xg_for": 1.285,
+      "xg_against": 1.234,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.1,
       "played": 7,
@@ -86,7 +86,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "맨체스터 시티 2위 28점 (8승4무3패, 득실 +10) / 헐 시티 10위 21점 (5승6무3패, 득실 +5)",
+  "table": "맨체스터 시티 2위 28점 (8승4무3패, 득실 +10) / 헐 시티 11위 21점 (5승6무3패, 득실 +5)",
   "head_to_head": [
     "2017-04-08 맨체스터 시티 3-1 헐 시티",
     "2016-12-26 헐 시티 0-3 맨체스터 시티",
@@ -104,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 23:37 KST",
+  "collected_at": "2026-12-14 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

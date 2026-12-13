@@ -12,34 +12,34 @@
   "away_en": "Lazio",
   "odds": {
     "line": 3.5,
-    "home": 2.71,
-    "best_home": 2.88,
+    "home": 2.76,
+    "best_home": 2.91,
     "draw": 3.8,
     "best_draw": 4.1,
-    "away": 2.29,
-    "best_away": 2.51,
+    "away": 2.27,
+    "best_away": 2.42,
     "over": 1.89,
-    "best_over": 1.98,
-    "under": 1.87,
+    "best_over": 1.97,
+    "under": 1.88,
     "best_under": 1.97,
     "totals": {
       "3.5": {
         "over": 1.89,
-        "under": 1.87
+        "under": 1.88
       },
       "2.5": {
         "over": 1.37,
-        "under": 3.08
+        "under": 3.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 14곳 북메이커)",
     "event_id": "a59c135ff20f24b122d68dc19653f8b5",
     "sport": "soccer_italy_serie_a"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.678,
-    "away_goals": 1.392
+    "home_goals": 1.687,
+    "away_goals": 1.388
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.567,
-      "xg_against": 1.325,
+      "xg_for": 2.569,
+      "xg_against": 1.324,
       "raw_goals_for": 2.9,
       "raw_goals_against": 1.3,
       "played": 8,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.098,
-      "xg_against": 0.993,
+      "xg_for": 2.096,
+      "xg_against": 0.996,
       "raw_goals_for": 2.4,
       "raw_goals_against": 0.7,
       "played": 7,
       "record": "6승 1무 0패",
-      "form": "WDWWD"
+      "form": "DWWDW"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 135,
     "season": 2026
   },
-  "table": "프로시노네 6위 27점 (8승3무4패, 득실 +9) / 라치오 1위 36점 (11승3무0패, 득실 +20)",
+  "table": "프로시노네 6위 27점 (8승3무4패, 득실 +9) / 라치오 1위 39점 (12승3무0패, 득실 +21)",
   "head_to_head": [
     "2026-08-09 프로시노네 1-2 라치오",
     "2024-08-03 프로시노네 0-2 라치오",
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-12 Serie A",
     "home_days_rest": 6,
-    "away_prev": "2026-12-06 Serie A",
-    "away_days_rest": 12
+    "away_prev": "2026-12-13 Serie A",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 23:37 KST",
+  "collected_at": "2026-12-14 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

@@ -12,34 +12,34 @@
   "away_en": "1. FC Köln",
   "odds": {
     "line": 3.5,
-    "home": 1.75,
-    "best_home": 1.84,
+    "home": 1.79,
+    "best_home": 1.87,
     "draw": 3.96,
-    "best_draw": 4.25,
-    "away": 4.02,
-    "best_away": 4.6,
+    "best_draw": 4.21,
+    "away": 3.97,
+    "best_away": 4.4,
     "over": 2.32,
     "best_over": 2.49,
-    "under": 1.58,
+    "under": 1.57,
     "best_under": 1.63,
     "totals": {
       "3.5": {
         "over": 2.32,
-        "under": 1.58
+        "under": 1.57
       },
       "2.5": {
         "over": 1.55,
         "under": 2.46
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
     "event_id": "592b678b0f51776333175cc4990ca4fd",
     "sport": "soccer_germany_bundesliga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.096,
-    "away_goals": 1.386
+    "home_goals": 2.095,
+    "away_goals": 1.405
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.699,
-      "xg_against": 1.929,
+      "xg_for": 1.698,
+      "xg_against": 1.935,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.2,
       "played": 6,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.929,
-      "xg_against": 1.899,
+      "xg_for": 0.935,
+      "xg_against": 1.898,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.8,
       "played": 6,
@@ -84,7 +84,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "마인츠 12위 16점 (5승1무6패, 득실 +0) / 쾰른 11위 16점 (4승4무5패, 득실 +2)",
+  "table": "마인츠 12위 16점 (5승1무7패, 득실 -3) / 쾰른 11위 16점 (4승4무5패, 득실 +2)",
   "head_to_head": [
     "2026-01-17 쾰른 2-1 마인츠",
     "2025-08-24 마인츠 0-1 쾰른",
@@ -93,8 +93,8 @@
     "2023-04-15 쾰른 1-1 마인츠"
   ],
   "schedule": {
-    "home_prev": "2026-12-05 Bundesliga",
-    "home_days_rest": 14,
+    "home_prev": "2026-12-13 Bundesliga",
+    "home_days_rest": 6,
     "away_prev": "2026-12-12 Bundesliga",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 23:37 KST",
+  "collected_at": "2026-12-14 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

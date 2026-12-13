@@ -12,14 +12,14 @@
   "away_en": "ADO Den Haag",
   "odds": {
     "line": 3.5,
-    "home": 1.48,
+    "home": 1.46,
     "best_home": 1.55,
-    "draw": 4.48,
-    "best_draw": 4.9,
-    "away": 5.05,
-    "best_away": 5.6,
-    "over": 1.88,
-    "best_over": 1.97,
+    "draw": 4.63,
+    "best_draw": 5.2,
+    "away": 5.3,
+    "best_away": 5.9,
+    "over": 1.9,
+    "best_over": 1.99,
     "under": 1.83,
     "best_under": 1.87,
     "totals": {
@@ -28,11 +28,11 @@
         "under": 3.02
       },
       "3.5": {
-        "over": 1.88,
+        "over": 1.9,
         "under": 1.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
     "event_id": "cfd920b2d2ab74a4aca0d260556fd330",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -93,8 +93,8 @@
     "2016-03-20 ADO 덴하흐 1-0 NEC 네이메헌"
   ],
   "schedule": {
-    "home_prev": "2026-12-11 UEFA Europa League",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-14 Eredivisie",
+    "home_days_rest": 6,
     "away_prev": "2026-12-07 Eredivisie",
     "away_days_rest": 13
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 23:37 KST",
+  "collected_at": "2026-12-14 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

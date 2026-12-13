@@ -1,0 +1,128 @@
+{
+  "id": "AF-1552264",
+  "sport": "soccer",
+  "league": "에레디비시 Regular Season - 17",
+  "league_id": 88,
+  "league_name": "에레디비시",
+  "kickoff": "2026-12-21 00:45 KST",
+  "kickoff_iso": "2026-12-21T00:45:00+09:00",
+  "home": "고 어헤드 이글스",
+  "away": "아약스",
+  "home_en": "GO Ahead Eagles",
+  "away_en": "Ajax",
+  "odds": {
+    "line": 3.5,
+    "home": 4.53,
+    "best_home": 5.0,
+    "draw": 4.4,
+    "best_draw": 4.8,
+    "away": 1.56,
+    "best_away": 1.63,
+    "over": 1.85,
+    "best_over": 1.92,
+    "under": 1.88,
+    "best_under": 1.92,
+    "totals": {
+      "3.5": {
+        "over": 1.85,
+        "under": 1.88
+      },
+      "2.5": {
+        "over": 1.33,
+        "under": 3.17
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
+    "event_id": "bfcd460f28a448ec83a6fc205ec7164d",
+    "sport": "soccer_netherlands_eredivisie"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.774,
+    "away_goals": 1.942
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.212,
+      "xg_against": 1.703,
+      "raw_goals_for": 2.4,
+      "raw_goals_against": 1.6,
+      "played": 7,
+      "record": "4승 2무 1패",
+      "form": "WLLWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.683,
+      "xg_against": 1.232,
+      "raw_goals_for": 3.0,
+      "raw_goals_against": 1.0,
+      "played": 7,
+      "record": "5승 2무 0패",
+      "form": "WDWDW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "De Adelaarshorst",
+  "source_ids": {
+    "api_football_fixture": 1552264,
+    "home_team": 410,
+    "away_team": 194,
+    "league": 88,
+    "season": 2026
+  },
+  "table": "고 어헤드 이글스 9위 20점 (5승5무6패, 득실 -10) / 아약스 3위 32점 (9승5무1패, 득실 +24)",
+  "head_to_head": [
+    "2026-01-17 아약스 2-2 고 어헤드 이글스",
+    "2025-08-17 고 어헤드 이글스 2-2 아약스",
+    "2025-02-23 아약스 2-0 고 어헤드 이글스",
+    "2024-09-21 고 어헤드 이글스 1-1 아약스",
+    "2024-04-04 아약스 1-1 고 어헤드 이글스"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-13 Eredivisie",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-11 UEFA Europa Conference League",
+    "away_days_rest": 9
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-14 06:05 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 4.53,
+    "draw": 4.4,
+    "away": 1.56,
+    "over": 1.85,
+    "under": 1.88,
+    "totals": {
+      "3.5": {
+        "over": 1.85,
+        "under": 1.88
+      },
+      "2.5": {
+        "over": 1.33,
+        "under": 3.17
+      }
+    },
+    "event_id": "bfcd460f28a448ec83a6fc205ec7164d",
+    "sport": "soccer_netherlands_eredivisie",
+    "at": "2026-12-14 06:05 KST"
+  }
+}

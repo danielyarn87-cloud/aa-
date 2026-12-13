@@ -1,0 +1,112 @@
+{
+  "id": "AF-1593725",
+  "sport": "soccer",
+  "league": "A리그 Regular Season - 9",
+  "league_id": 188,
+  "league_name": "A리그",
+  "kickoff": "2026-12-21 17:00 KST",
+  "kickoff_iso": "2026-12-21T17:00:00+09:00",
+  "home": "맥아서 FC",
+  "away": "센트럴코스트 매리너스",
+  "home_en": "Macarthur",
+  "away_en": "Central Coast Mariners",
+  "odds": {
+    "line": 3.5,
+    "home": 1.65,
+    "best_home": 1.74,
+    "draw": 3.85,
+    "best_draw": 4.1,
+    "away": 4.22,
+    "best_away": 4.57,
+    "over": 2.11,
+    "best_over": 2.11,
+    "under": 1.63,
+    "best_under": 1.63,
+    "totals": {
+      "2.5": {
+        "over": 1.61,
+        "under": 2.23
+      },
+      "3.5": {
+        "over": 2.11,
+        "under": 1.63
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 1곳 북메이커)",
+    "event_id": "ffb15b17f355aa995e3429023e9f8a4e",
+    "sport": "soccer_australia_aleague"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.526,
+    "away_goals": 1.053
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.368,
+      "xg_against": 0.88,
+      "raw_goals_for": 1.25,
+      "raw_goals_against": 0.75,
+      "played": 4,
+      "record": "2승 1무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.86,
+      "xg_against": 1.93,
+      "raw_goals_for": 0.667,
+      "raw_goals_against": 2.333,
+      "played": 3,
+      "record": "0승 1무 2패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Campbelltown Stadium",
+  "source_ids": {
+    "api_football_fixture": 1593725,
+    "home_team": 15550,
+    "away_team": 941,
+    "league": 188,
+    "season": 2026
+  },
+  "table": "맥아서 FC 1위 14점 (4승2무1패, 득실 +4) / 센트럴코스트 매리너스 10위 3점 (0승3무4패, 득실 -7)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-14 06:05 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.65,
+    "draw": 3.85,
+    "away": 4.22,
+    "over": 2.11,
+    "under": 1.63,
+    "totals": {
+      "2.5": {
+        "over": 1.61,
+        "under": 2.23
+      },
+      "3.5": {
+        "over": 2.11,
+        "under": 1.63
+      }
+    },
+    "event_id": "ffb15b17f355aa995e3429023e9f8a4e",
+    "sport": "soccer_australia_aleague",
+    "at": "2026-12-14 06:05 KST"
+  }
+}
