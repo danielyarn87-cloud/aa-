@@ -12,19 +12,19 @@
   "away_en": "Celta Vigo",
   "odds": {
     "line": 2.5,
-    "home": 2.55,
-    "best_home": 2.74,
-    "draw": 3.18,
-    "best_draw": 3.38,
-    "away": 2.86,
+    "home": 2.54,
+    "best_home": 2.7,
+    "draw": 3.16,
+    "best_draw": 3.3,
+    "away": 2.87,
     "best_away": 3.05,
-    "over": 2.09,
+    "over": 2.1,
     "best_over": 2.24,
     "under": 1.73,
-    "best_under": 1.83,
+    "best_under": 1.81,
     "totals": {
       "2.5": {
-        "over": 2.09,
+        "over": 2.1,
         "under": 1.73
       }
     },
@@ -71,16 +71,14 @@
       "G. Moscardo (Knee Injury - ACL)"
     ],
     "home_doubtful": [
-      "R. Fernandez (Knee Injury)",
       "R. Hinojo (Groin Injury)"
     ],
     "away_absent": [
       "I. Aspas (Muscle Injury)",
+      "S. Caceres (Hamstring Injury)",
       "A. Nunez (Surgery)"
     ],
-    "away_doubtful": [
-      "S. Caceres (Hamstring Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -112,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:04 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

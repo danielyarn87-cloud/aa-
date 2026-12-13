@@ -12,8 +12,8 @@
   "away_en": "Heerenveen",
   "odds": {
     "line": 3.5,
-    "home": 2.89,
-    "best_home": 3.15,
+    "home": 2.88,
+    "best_home": 3.1,
     "draw": 3.68,
     "best_draw": 3.95,
     "away": 2.1,
@@ -28,8 +28,8 @@
         "under": 1.69
       },
       "2.5": {
-        "over": 1.44,
-        "under": 2.65
+        "over": 1.46,
+        "under": 2.6
       }
     },
     "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
@@ -38,27 +38,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.784,
-    "away_goals": 1.97
+    "home_goals": 1.774,
+    "away_goals": 1.942
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.865,
-      "xg_against": 2.691,
-      "raw_goals_for": 1.9,
-      "raw_goals_against": 3.0,
-      "played": 7,
-      "record": "1승 2무 4패",
-      "form": "LLLWL"
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.793,
+      "xg_against": 2.421,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 2.6,
+      "played": 8,
+      "record": "2승 2무 4패",
+      "form": "LLWLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.201,
-      "xg_against": 1.515,
+      "xg_for": 2.193,
+      "xg_against": 1.512,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.4,
       "played": 7,
@@ -84,7 +84,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "위트레흐트 14위 15점 (4승3무8패, 득실 -17) / 헤이렌베인 4위 30점 (9승3무3패, 득실 +12)",
+  "table": "위트레흐트 11위 18점 (5승3무8패, 득실 -16) / 헤이렌베인 2위 33점 (10승3무3패, 득실 +15)",
   "head_to_head": [
     "2026-05-21 위트레흐트 3-2 헤이렌베인",
     "2026-02-01 헤이렌베인 1-1 위트레흐트",
@@ -93,16 +93,16 @@
     "2024-08-17 헤이렌베인 1-1 위트레흐트"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Eredivisie",
-    "home_days_rest": 13,
-    "away_prev": "2026-12-06 Eredivisie",
-    "away_days_rest": 13
+    "home_prev": "2026-12-13 Eredivisie",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-13 Eredivisie",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

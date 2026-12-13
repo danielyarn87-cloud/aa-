@@ -11,35 +11,35 @@
   "home_en": "Bristol City",
   "away_en": "Cardiff",
   "odds": {
-    "line": 2.5,
-    "home": 2.3,
+    "line": 3.5,
+    "home": 2.31,
     "best_home": 2.62,
     "draw": 3.57,
     "best_draw": 3.85,
-    "away": 2.68,
+    "away": 2.69,
     "best_away": 2.95,
-    "over": 1.5,
-    "best_over": 1.53,
-    "under": 2.43,
-    "best_under": 2.5,
+    "over": 2.29,
+    "best_over": 2.32,
+    "under": 1.59,
+    "best_under": 1.59,
     "totals": {
       "2.5": {
         "over": 1.5,
         "under": 2.43
       },
       "3.5": {
-        "over": 2.27,
+        "over": 2.29,
         "under": 1.59
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 3곳 북메이커)",
     "event_id": "9789a7f8225a374b763c6b2b9c925168",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.593,
-    "away_goals": 1.237
+    "home_goals": 1.594,
+    "away_goals": 1.227
   },
   "stats": {
     "basis": "venue",
@@ -48,22 +48,22 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.906,
-      "xg_against": 1.67,
+      "xg_against": 1.668,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.8,
       "played": 10,
       "record": "2승 1무 7패",
-      "form": "LDLLL"
+      "form": "DLLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.901,
+      "xg_for": 0.899,
       "xg_against": 1.906,
       "raw_goals_for": 0.8,
       "raw_goals_against": 2.0,
       "played": 10,
       "record": "0승 3무 7패",
-      "form": "LLLWD"
+      "form": "LLWDW"
     }
   },
   "lineup": {
@@ -86,7 +86,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "브리스틀 시티 20위 19점 (5승4무11패, 득실 -16) / 카디프 18위 22점 (5승7무8패, 득실 -7)",
+  "table": "브리스틀 시티 20위 19점 (5승4무12패, 득실 -18) / 카디프 16위 25점 (6승7무8패, 득실 -4)",
   "head_to_head": [
     "2025-02-15 카디프 1-1 브리스틀 시티",
     "2024-10-06 브리스틀 시티 1-1 카디프",
@@ -95,16 +95,16 @@
     "2023-03-04 카디프 2-0 브리스틀 시티"
   ],
   "schedule": {
-    "home_prev": "2026-12-10 Championship",
-    "home_days_rest": 9,
-    "away_prev": "2026-12-09 Championship",
-    "away_days_rest": 10
+    "home_prev": "2026-12-13 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-13 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

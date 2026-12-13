@@ -12,20 +12,20 @@
   "away_en": "AZ Alkmaar",
   "odds": {
     "line": 3.5,
-    "home": 4.62,
-    "best_home": 5.1,
-    "draw": 4.11,
-    "best_draw": 4.4,
-    "away": 1.57,
-    "best_away": 1.66,
-    "over": 2.16,
-    "best_over": 2.25,
-    "under": 1.63,
+    "home": 4.68,
+    "best_home": 5.4,
+    "draw": 4.13,
+    "best_draw": 4.5,
+    "away": 1.56,
+    "best_away": 1.64,
+    "over": 2.14,
+    "best_over": 2.23,
+    "under": 1.64,
     "best_under": 1.76,
     "totals": {
       "3.5": {
-        "over": 2.16,
-        "under": 1.63
+        "over": 2.14,
+        "under": 1.64
       },
       "2.5": {
         "over": 1.4,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.784,
-    "away_goals": 1.97
+    "home_goals": 1.774,
+    "away_goals": 1.942
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.165,
-      "xg_against": 2.621,
+      "xg_for": 1.162,
+      "xg_against": 2.613,
       "raw_goals_for": 0.9,
       "raw_goals_against": 2.9,
       "played": 7,
       "record": "2승 0무 5패",
-      "form": "LLLWW"
+      "form": "LLWWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.065,
-      "xg_against": 1.432,
+      "xg_for": 2.057,
+      "xg_against": 1.429,
       "raw_goals_for": 2.1,
       "raw_goals_against": 1.3,
       "played": 8,
@@ -84,7 +84,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "엑셀시오르 10위 17점 (5승2무7패, 득실 -11) / AZ 알크마르 5위 27점 (8승3무4패, 득실 +11)",
+  "table": "엑셀시오르 8위 20점 (6승2무7패, 득실 -9) / AZ 알크마르 5위 27점 (8승3무4패, 득실 +11)",
   "head_to_head": [
     "2026-02-14 엑셀시오르 1-2 AZ 알크마르",
     "2026-01-21 AZ 알크마르 1-1 엑셀시오르",
@@ -93,8 +93,8 @@
     "2023-11-04 엑셀시오르 1-1 AZ 알크마르"
   ],
   "schedule": {
-    "home_prev": "2026-12-07 Eredivisie",
-    "home_days_rest": 12,
+    "home_prev": "2026-12-13 Eredivisie",
+    "home_days_rest": 6,
     "away_prev": "2026-12-11 UEFA Europa League",
     "away_days_rest": 8
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

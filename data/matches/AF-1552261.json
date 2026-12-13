@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.784,
-    "away_goals": 1.97
+    "home_goals": 1.774,
+    "away_goals": 1.942
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.941,
-      "xg_against": 2.537,
+      "xg_for": 1.938,
+      "xg_against": 2.53,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.75,
       "played": 8,
@@ -56,8 +56,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.291,
-      "xg_against": 2.035,
+      "xg_for": 2.283,
+      "xg_against": 2.032,
       "raw_goals_for": 2.429,
       "raw_goals_against": 2.143,
       "played": 7,
@@ -82,12 +82,12 @@
     "league": 88,
     "season": 2026
   },
-  "table": "캄뷔르 9위 19점 (5승4무6패, 득실 -2) / 흐로닝언 11위 17점 (4승5무6패, 득실 -1)",
+  "table": "캄뷔르 10위 19점 (5승4무6패, 득실 -2) / 흐로닝언 12위 17점 (4승5무6패, 득실 -1)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.7,

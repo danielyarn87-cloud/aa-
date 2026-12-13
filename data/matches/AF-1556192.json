@@ -71,8 +71,8 @@
     "2015-04-01 제프 유나이티드 지바 4-4 세레소 오사카"
   ],
   "schedule": {
-    "home_prev": "2026-12-05 J1 League",
-    "home_days_rest": 14,
+    "home_prev": "2026-12-13 J1 League",
+    "home_days_rest": 5,
     "away_prev": "2026-12-12 J1 League",
     "away_days_rest": 6
   },
@@ -80,7 +80,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)"

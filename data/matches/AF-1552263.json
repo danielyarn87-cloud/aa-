@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.784,
-    "away_goals": 1.97
+    "home_goals": 1.774,
+    "away_goals": 1.942
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.035,
-      "xg_against": 1.491,
+      "xg_for": 2.032,
+      "xg_against": 1.483,
       "raw_goals_for": 2.143,
       "raw_goals_against": 1.286,
       "played": 7,
@@ -56,8 +56,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.446,
-      "xg_against": 1.214,
+      "xg_for": 2.439,
+      "xg_against": 1.211,
       "raw_goals_for": 2.625,
       "raw_goals_against": 1.0,
       "played": 8,
@@ -82,12 +82,12 @@
     "league": 88,
     "season": 2026
   },
-  "table": "페예노르트 6위 26점 (7승5무3패, 득실 +17) / 트벤테 3위 30점 (9승3무3패, 득실 +19)",
+  "table": "페예노르트 6위 26점 (7승5무3패, 득실 +17) / 트벤테 4위 30점 (9승3무3패, 득실 +19)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "odds_first": {
     "line": 3.5,
     "home": 2.05,

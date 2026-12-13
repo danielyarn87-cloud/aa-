@@ -12,30 +12,30 @@
   "away_en": "Auckland",
   "odds": {
     "line": 2.5,
-    "home": 2.18,
+    "home": 2.19,
     "best_home": 2.35,
-    "draw": 3.38,
-    "best_draw": 3.5,
-    "away": 2.85,
+    "draw": 3.41,
+    "best_draw": 3.6,
+    "away": 2.87,
     "best_away": 3.05,
-    "over": 1.74,
+    "over": 1.73,
     "best_over": 1.77,
-    "under": 1.95,
-    "best_under": 2.05,
+    "under": 1.99,
+    "best_under": 2.17,
     "totals": {
       "2.5": {
-        "over": 1.74,
-        "under": 1.95
+        "over": 1.73,
+        "under": 1.99
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 9곳 북메이커)",
     "event_id": "cffbbb74eef144fe28064521ac758928",
     "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.6,
-    "away_goals": 1.057
+    "home_goals": 1.526,
+    "away_goals": 1.053
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.714,
-      "xg_against": 1.024,
+      "xg_for": 1.683,
+      "xg_against": 1.023,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.0,
       "played": 4,
@@ -53,13 +53,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.528,
-      "xg_against": 2.15,
+      "xg_for": 1.526,
+      "xg_against": 2.113,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.7,
       "played": 3,
       "record": "1승 1무 1패",
-      "form": "LDDDW"
+      "form": "DDDWL"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "웰링턴 피닉스 2위 13점 (4승1무1패, 득실 +6) / 오클랜드 FC 6위 9점 (2승3무1패, 득실 +0)",
+  "table": "웰링턴 피닉스 2위 13점 (4승1무1패, 득실 +6) / 오클랜드 FC 7위 9점 (2승3무2패, 득실 -1)",
   "head_to_head": [
     "2026-11-07 오클랜드 FC 0-0 웰링턴 피닉스",
     "2026-02-21 웰링턴 피닉스 0-5 오클랜드 FC",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

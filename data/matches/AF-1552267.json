@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.784,
-    "away_goals": 1.97
+    "home_goals": 1.774,
+    "away_goals": 1.942
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.287,
-      "xg_against": 1.701,
+      "xg_for": 1.284,
+      "xg_against": 1.693,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.6,
       "played": 8,
       "record": "2승 3무 3패",
-      "form": "DDWLD"
+      "form": "DWLDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.991,
-      "xg_against": 2.215,
+      "xg_for": 1.983,
+      "xg_against": 2.212,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.4,
       "played": 7,
@@ -84,7 +84,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "포르튀나 시타르트 7위 24점 (6승6무3패, 득실 +0) / 스파르타 로테르담 15위 13점 (3승4무8패, 득실 -15)",
+  "table": "포르튀나 시타르트 7위 24점 (6승6무4패, 득실 -1) / 스파르타 로테르담 15위 13점 (3승4무8패, 득실 -15)",
   "head_to_head": [
     "2026-10-28 스파르타 로테르담 2-2 포르튀나 시타르트",
     "2026-02-07 포르튀나 시타르트 2-2 스파르타 로테르담",
@@ -93,8 +93,8 @@
     "2024-09-28 스파르타 로테르담 1-1 포르튀나 시타르트"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Eredivisie",
-    "home_days_rest": 13,
+    "home_prev": "2026-12-13 Eredivisie",
+    "home_days_rest": 7,
     "away_prev": "2026-12-06 Eredivisie",
     "away_days_rest": 14
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

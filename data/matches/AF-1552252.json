@@ -12,24 +12,24 @@
   "away_en": "Cambuur",
   "odds": {
     "line": 3.5,
-    "home": 1.32,
-    "best_home": 1.37,
-    "draw": 5.68,
-    "best_draw": 6.25,
-    "away": 7.22,
+    "home": 1.31,
+    "best_home": 1.36,
+    "draw": 5.8,
+    "best_draw": 6.4,
+    "away": 7.39,
     "best_away": 9.0,
-    "over": 1.72,
-    "best_over": 1.81,
-    "under": 2.04,
-    "best_under": 2.11,
+    "over": 1.7,
+    "best_over": 1.78,
+    "under": 2.07,
+    "best_under": 2.16,
     "totals": {
       "2.5": {
-        "over": 1.25,
-        "under": 3.64
+        "over": 1.23,
+        "under": 3.89
       },
       "3.5": {
-        "over": 1.72,
-        "under": 2.04
+        "over": 1.7,
+        "under": 2.07
       },
       "4.5": {
         "over": 2.59,
@@ -42,8 +42,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.784,
-    "away_goals": 1.97
+    "home_goals": 1.774,
+    "away_goals": 1.942
   },
   "stats": {
     "basis": "venue",
@@ -51,8 +51,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.232,
-      "xg_against": 1.337,
+      "xg_for": 2.229,
+      "xg_against": 1.33,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.1,
       "played": 8,
@@ -61,8 +61,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.061,
-      "xg_against": 1.655,
+      "xg_for": 2.053,
+      "xg_against": 1.652,
       "raw_goals_for": 2.1,
       "raw_goals_against": 1.6,
       "played": 7,
@@ -100,7 +100,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "아약스 2위 32점 (9승5무1패, 득실 +24) / 캄뷔르 9위 19점 (5승4무6패, 득실 -2)",
+  "table": "아약스 3위 32점 (9승5무1패, 득실 +24) / 캄뷔르 10위 19점 (5승4무6패, 득실 -2)",
   "head_to_head": [
     "2023-02-05 캄뷔르 0-5 아약스",
     "2022-09-03 아약스 4-0 캄뷔르",
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

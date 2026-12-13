@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.6,
-    "away_goals": 1.057
+    "home_goals": 1.526,
+    "away_goals": 1.053
   },
   "stats": {
     "basis": "venue",
@@ -25,21 +25,21 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.36,
-      "xg_against": 1.234,
+      "xg_for": 1.316,
+      "xg_against": 1.232,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 2,
       "record": "0승 1무 1패"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.234,
-      "xg_against": 1.76,
-      "raw_goals_for": 1.5,
+      "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.193,
+      "xg_against": 1.763,
+      "raw_goals_for": 1.333,
       "raw_goals_against": 2.0,
-      "played": 2,
-      "record": "0승 1무 1패"
+      "played": 3,
+      "record": "0승 1무 2패"
     }
   },
   "lineup": {
@@ -60,10 +60,10 @@
     "league": 188,
     "season": 2026
   },
-  "table": "애들레이드 유나이티드 12위 1점 (0승1무5패, 득실 -9) / 뉴캐슬 제츠 11위 2점 (0승2무2패, 득실 -4)",
+  "table": "애들레이드 유나이티드 12위 1점 (0승1무5패, 득실 -9) / 뉴캐슬 제츠 11위 2점 (0승2무3패, 득실 -5)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST"
+  "collected_at": "2026-12-13 14:04 KST"
 }

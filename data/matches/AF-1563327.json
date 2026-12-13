@@ -12,16 +12,16 @@
   "away_en": "Norwich",
   "odds": {
     "line": 2.5,
-    "home": 3.29,
-    "best_home": 3.55,
-    "draw": 3.5,
-    "best_draw": 3.72,
-    "away": 2.05,
+    "home": 3.31,
+    "best_home": 3.6,
+    "draw": 3.47,
+    "best_draw": 3.7,
+    "away": 2.06,
     "best_away": 2.18,
     "over": 1.84,
-    "best_over": 2.02,
+    "best_over": 2.0,
     "under": 1.91,
-    "best_under": 1.95,
+    "best_under": 1.96,
     "totals": {
       "2.5": {
         "over": 1.84,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.593,
-    "away_goals": 1.237
+    "home_goals": 1.594,
+    "away_goals": 1.227
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.137,
-      "xg_against": 1.593,
+      "xg_against": 1.591,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.7,
       "played": 10,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.978,
-      "xg_against": 1.521,
+      "xg_for": 1.975,
+      "xg_against": 1.522,
       "raw_goals_for": 2.2,
       "raw_goals_against": 1.5,
       "played": 10,
@@ -96,7 +96,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 06:05 KST",
+  "collected_at": "2026-12-13 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
