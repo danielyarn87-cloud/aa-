@@ -12,28 +12,28 @@
   "away_en": "Bayern München",
   "odds": {
     "line": 3.5,
-    "home": 3.43,
-    "best_home": 3.9,
-    "draw": 4.18,
-    "best_draw": 4.51,
-    "away": 1.92,
-    "best_away": 2.49,
-    "over": 1.81,
-    "best_over": 1.85,
-    "under": 2.02,
-    "best_under": 2.11,
+    "home": 3.26,
+    "best_home": 3.55,
+    "draw": 4.25,
+    "best_draw": 4.46,
+    "away": 1.96,
+    "best_away": 2.32,
+    "over": 1.68,
+    "best_over": 1.75,
+    "under": 2.21,
+    "best_under": 2.29,
     "totals": {
       "2.5": {
-        "over": 1.31,
-        "under": 3.34
+        "over": 1.27,
+        "under": 3.65
       },
       "3.5": {
-        "over": 1.81,
-        "under": 2.02
+        "over": 1.68,
+        "under": 2.21
       },
       "4.5": {
-        "over": 2.78,
-        "under": 1.43
+        "over": 2.5,
+        "under": 1.52
       }
     },
     "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 14:04 KST",
+  "collected_at": "2026-12-13 23:37 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

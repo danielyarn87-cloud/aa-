@@ -13,19 +13,19 @@
   "odds": {
     "line": 3.5,
     "home": 1.17,
-    "best_home": 1.2,
-    "draw": 6.26,
-    "best_draw": 7.55,
-    "away": 11.45,
-    "best_away": 14.4,
-    "over": 2.05,
-    "best_over": 2.1,
-    "under": 1.74,
-    "best_under": 1.78,
+    "best_home": 1.21,
+    "draw": 6.24,
+    "best_draw": 7.4,
+    "away": 11.27,
+    "best_away": 14.0,
+    "over": 2.02,
+    "best_over": 2.06,
+    "under": 1.76,
+    "best_under": 1.83,
     "totals": {
       "3.5": {
-        "over": 2.05,
-        "under": 1.74
+        "over": 2.02,
+        "under": 1.76
       },
       "2.5": {
         "over": 1.37,
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 14:04 KST",
+  "collected_at": "2026-12-13 23:37 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 카이라트 원정 2경기"

@@ -12,20 +12,20 @@
   "away_en": "Brisbane Roar",
   "odds": {
     "line": 3.5,
-    "home": 2.05,
-    "best_home": 2.12,
+    "home": 2.11,
+    "best_home": 2.21,
     "draw": 3.68,
     "best_draw": 3.9,
-    "away": 3.1,
-    "best_away": 3.22,
-    "over": 2.25,
-    "best_over": 2.31,
-    "under": 1.56,
+    "away": 2.97,
+    "best_away": 3.14,
+    "over": 2.26,
+    "best_over": 2.33,
+    "under": 1.55,
     "best_under": 1.61,
     "totals": {
       "3.5": {
-        "over": 2.25,
-        "under": 1.56
+        "over": 2.26,
+        "under": 1.55
       },
       "2.5": {
         "over": 1.52,
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 14:04 KST",
+  "collected_at": "2026-12-13 23:37 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 애들레이드 유나이티드 홈 2경기, 브리즈번 로어 원정 2경기"
   ],

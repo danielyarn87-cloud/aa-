@@ -12,23 +12,23 @@
   "away_en": "HNK Hajduk Split",
   "odds": {
     "line": 2.5,
-    "home": 1.91,
+    "home": 1.82,
     "best_home": 2.02,
-    "draw": 3.6,
-    "best_draw": 3.79,
-    "away": 3.64,
-    "best_away": 3.77,
-    "over": 1.6,
+    "draw": 3.34,
+    "best_draw": 3.77,
+    "away": 3.4,
+    "best_away": 3.82,
+    "over": 1.61,
     "best_over": 1.65,
-    "under": 2.26,
-    "best_under": 2.38,
+    "under": 2.24,
+    "best_under": 2.32,
     "totals": {
       "2.5": {
-        "over": 1.6,
-        "under": 2.26
+        "over": 1.61,
+        "under": 2.24
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 10곳, 언더/오버 6곳 북메이커)",
     "event_id": "9ad4edc5fa3c819130b3664c02160aff",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 14:04 KST",
+  "collected_at": "2026-12-13 23:37 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

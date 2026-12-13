@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.48,
     "best_home": 1.55,
-    "draw": 4.51,
+    "draw": 4.48,
     "best_draw": 4.9,
-    "away": 5.04,
+    "away": 5.05,
     "best_away": 5.6,
     "over": 1.88,
     "best_over": 1.97,
@@ -46,22 +46,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.393,
-      "xg_against": 2.075,
-      "raw_goals_for": 1.25,
-      "raw_goals_against": 2.125,
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.429,
+      "xg_against": 2.057,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 2.1,
       "played": 8,
-      "record": "0승 4무 4패"
+      "record": "0승 4무 4패",
+      "form": "LWLLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.082,
-      "xg_against": 2.032,
-      "raw_goals_for": 0.714,
-      "raw_goals_against": 2.143,
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.073,
+      "xg_against": 2.002,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 2.1,
       "played": 7,
-      "record": "0승 2무 5패"
+      "record": "0승 2무 5패",
+      "form": "LLWLL"
     }
   },
   "lineup": {
@@ -70,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Goffertstadion",
   "source_ids": {
     "api_football_fixture": 1552265,
@@ -83,11 +85,25 @@
     "season": 2026
   },
   "table": "NEC 네이메헌 13위 17점 (4승5무6패, 득실 -2) / ADO 덴하흐 17위 9점 (2승3무9패, 득실 -13)",
+  "head_to_head": [
+    "2024-02-06 NEC 네이메헌 3-0 ADO 덴하흐",
+    "2017-03-11 ADO 덴하흐 1-0 NEC 네이메헌",
+    "2016-12-10 NEC 네이메헌 3-0 ADO 덴하흐",
+    "2016-09-21 NEC 네이메헌 1-1 ADO 덴하흐",
+    "2016-03-20 ADO 덴하흐 1-0 NEC 네이메헌"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-11 UEFA Europa League",
+    "home_days_rest": 9,
+    "away_prev": "2026-12-07 Eredivisie",
+    "away_days_rest": 13
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 14:04 KST",
+  "collected_at": "2026-12-13 23:37 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.48,

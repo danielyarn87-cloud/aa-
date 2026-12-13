@@ -12,27 +12,27 @@
   "away_en": "Willem II",
   "odds": {
     "line": 2.5,
-    "home": 1.64,
-    "best_home": 1.78,
-    "draw": 3.67,
-    "best_draw": 4.25,
-    "away": 3.99,
-    "best_away": 4.75,
-    "over": 1.51,
+    "home": 1.6,
+    "best_home": 1.74,
+    "draw": 3.81,
+    "best_draw": 4.45,
+    "away": 4.17,
+    "best_away": 4.85,
+    "over": 1.52,
     "best_over": 1.56,
-    "under": 2.38,
-    "best_under": 2.51,
+    "under": 2.37,
+    "best_under": 2.47,
     "totals": {
       "2.5": {
-        "over": 1.51,
-        "under": 2.38
+        "over": 1.52,
+        "under": 2.37
       },
       "3.5": {
-        "over": 2.25,
-        "under": 1.64
+        "over": 2.28,
+        "under": 1.62
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 6곳 북메이커)",
     "event_id": "986482be02b11ae3818dd624e2463771",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 14:04 KST",
+  "collected_at": "2026-12-13 23:37 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

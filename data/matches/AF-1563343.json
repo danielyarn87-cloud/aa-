@@ -12,23 +12,23 @@
   "away_en": "Preston",
   "odds": {
     "line": 2.5,
-    "home": 1.51,
+    "home": 1.52,
     "best_home": 1.6,
-    "draw": 4.09,
+    "draw": 4.21,
     "best_draw": 4.5,
-    "away": 5.22,
-    "best_away": 5.91,
-    "over": 1.61,
+    "away": 5.24,
+    "best_away": 5.8,
+    "over": 1.6,
     "best_over": 1.62,
-    "under": 2.22,
+    "under": 2.21,
     "best_under": 2.29,
     "totals": {
       "2.5": {
-        "over": 1.61,
-        "under": 2.22
+        "over": 1.6,
+        "under": 2.21
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
     "event_id": "605eac3313b1367fa84ee7bddc2e4fce",
     "sport": "soccer_efl_champ"
   },
@@ -66,6 +66,7 @@
     "home_absent": [],
     "home_doubtful": [],
     "away_absent": [
+      "A. McCann (Hamstring Injury)",
       "Pol Valentín (Hamstring Injury)"
     ],
     "away_doubtful": [],
@@ -100,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-13 14:04 KST",
+  "collected_at": "2026-12-13 23:37 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
