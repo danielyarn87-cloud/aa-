@@ -1708,3 +1708,10 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .ou-ed h4 small{white-space:nowrap;display:inline-block}
 .bbm-ou div{flex:1 1 80px}@media(max-width:600px){.bbm-ou div{flex:1 1 28%}}
 .bbm-ou{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))}.bbm-ou div{padding:8px 4px}@media(max-width:700px){.bbm-ou{grid-template-columns:repeat(4,minmax(0,1fr))}.bbm-ou b{font-size:14px}}
+/* 12/13 배팅게임 폴더 수별 1등 */
+.fold-best{margin:12px 0;padding:12px 14px}.fold-best h3{margin:0 0 8px;font-size:16px}.fold-best h3 small{font-size:12px;font-weight:400;margin-left:4px}
+.fold-best table{width:100%;border-collapse:collapse;font-size:14px}.fold-best th,.fold-best td{padding:7px 6px;border-top:1px solid #eee;text-align:left;white-space:nowrap}
+.fold-best thead th{border-top:0;font-size:12px;color:#888;font-weight:600}.fold-best tbody th{font-weight:800;width:4.5em}
+.fold-best td:last-child,.fold-best thead th:last-child{text-align:right}.fold-best .pf{color:#c8102e;font-weight:800}.fold-best .ls{color:#1d4ed8;font-weight:800}
+.fb-who{display:inline-flex;align-items:center;gap:5px;font-weight:800}.fb-who .dot{width:9px;height:9px;border-radius:50%;background:var(--mc)}
+@media(max-width:420px){.fold-best table{font-size:13px}.fold-best th,.fold-best td{padding:6px 3px}.fold-best td small{display:block}}

@@ -1932,6 +1932,24 @@ async function renderBets() {
   const dleft = seaEnd ? Math.round((new Date(seaEnd.getFullYear(), seaEnd.getMonth(), seaEnd.getDate()) - new Date(today.getFullYear(), today.getMonth(), today.getDate())) / 864e5) : 0;
   const seaLabel = sea ? `<span class="season-tag">${seaMo}월 시즌 · ${seaEnd.getDate()}일 마감 <b class="num">${dleft > 0 ? 'D-' + dleft : 'D-DAY'}</b></span>` : '';
   const nm = id => (who[id] && who[id].name) || id;
+  /* 12/13 폴더 수별 1등: 이번 시즌 끝난 묶음만, 손익(받은 돈 − 건 돈) 순. 아무도 못 맞힌 폴더는 '1등 없음' */
+  const foldBest = (() => {
+    const se = String(b.season || ''), A = b.by_fold || {};   /* 서버가 이번 시즌 전체로 센 값 (화면 slips 는 120장까지) */
+    if (!b.by_fold) b.slips.filter(x => x.status !== 'open' && String(x.placed_at || '').startsWith(se)).forEach(x => {
+      const k = x.size, a = ((A[k] = A[k] || {})[x.member_id] = A[k][x.member_id] || {n: 0, w: 0, st: 0, po: 0});
+      a.n++; if (x.status === 'won') a.w++; a.st += x.stake; a.po += x.payout || 0; });
+    const sizes = Object.keys(A).map(Number).sort((x, y) => x - y);
+    if (!sizes.length) return '';
+    const rows = sizes.map(k => {
+      const L = Object.entries(A[k]).map(([id, a]) => ({id, ...a, pl: a.po - a.st})).sort((x, y) => y.pl - x.pl);
+      const tot = L.reduce((t, a) => t + a.n, 0), anyWin = L.some(a => a.w);
+      if (!anyWin) return `<tr class="fb-none"><th>${k}폴더</th><td colspan="3"><span class="mute">1등 없음 · ${tot}장 모두 빗나감</span></td></tr>`;
+      const t = L[0], nm = (who[t.id] || {}).name || t.id, rr = t.st ? Math.round(t.pl * 100 / t.st) : 0, cls = t.pl > 0 ? 'pf' : t.pl < 0 ? 'ls' : '';
+      return `<tr><th>${k}폴더</th><td><span class="fb-who" style="--mc:${esc(col(t.id))}"><span class="dot"></span>${esc(nm)}</span></td><td class="num">${t.w}/${t.n} <small class="mute">${Math.round(t.w * 100 / t.n)}%</small></td><td class="num ${cls}">${t.pl > 0 ? '+' : ''}${W(t.pl)} <small>${rr > 0 ? '+' : rr < 0 ? '−' : ''}${Math.abs(rr)}%</small></td></tr>`;
+    }).join('');
+    return `<div class="panel fold-best"><h3>🏆 폴더 수별 1등 <small class="mute">이번 시즌 · 끝난 묶음 · 손익 순</small></h3>
+      <table><thead><tr><th>폴더</th><th>1등</th><th>적중</th><th>손익 · 수익률</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  })();
   const pastHtml = (b.seasons || []).length ? `<details class="past-seasons"><summary>지난 시즌 우승 기록 <span class="num">(${b.seasons.length})</span></summary>
     ${b.seasons.map(x => `<div class="ps-row"><b>${+x.season.slice(5, 7)}월 시즌</b> <span class="small mute">${esc(x.season.slice(0, 4))}</span>
       ${x.final ? `<span class="ps-win">🏆 ${x.winners.map(w => esc(nm(w))).join(' · ')}${x.winners.length > 1 ? ' (공동)' : ''}</span>` : `<span class="small mute nw">결과 대기 ${x.open}장</span> <span class="small mute nw">끝나면 우승 확정</span>`}
@@ -1958,6 +1976,7 @@ async function renderBets() {
         <input type="password" placeholder="분석 요청 비밀번호" class="tu-pw" value="${esc(store.get('aa_run_pw'))}" autocomplete="current-password">
         <button type="button" class="btn sm tu-go">넣기</button><p class="small tu-msg" role="status"></p>
       </div></div>`; }).join('')}</div>
+    ${foldBest}
     ${pastHtml}
     <div class="bettabs">
       <div class="segbar" role="group" aria-label="배팅 보기">

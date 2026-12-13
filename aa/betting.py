@@ -442,5 +442,15 @@ def summary(company: Company) -> dict:
             if not l.get("reason"):
                 op = finals.get((l["match_id"], s["member_id"]))
                 l["reason"] = _reason(op, l["market"]) if op else ""
+    # 12/13 폴더 수별 성적(이번 시즌 끝난 묶음 전체) — 화면의 '폴더 수별 1등' 표. slips 는 120장까지만 보내므로 여기서 센다
+    fold: dict[str, dict[str, dict]] = {}
+    for s in book["slips"]:
+        if s["status"] == "open" or season_of(s) != cur:
+            continue
+        a = fold.setdefault(str(s["size"]), {}).setdefault(s["member_id"], {"n": 0, "w": 0, "st": 0, "po": 0})
+        a["n"] += 1
+        a["w"] += s["status"] == "won"
+        a["st"] += s["stake"]
+        a["po"] += s.get("payout") or 0
     return {"start_bankroll": start, "min_stake": MIN_STAKE, "max_stake": MAX_STAKE, "sizes": list(SIZES),
-            "accounts": accs, "slips": slips[:120], "season": cur, "seasons": past}
+            "accounts": accs, "slips": slips[:120], "season": cur, "seasons": past, "by_fold": fold}
