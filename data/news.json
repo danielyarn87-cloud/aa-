@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:41:52+09:00",
+ "updated": "2026-12-14T21:41:52+09:00",
  "items": [
   {
    "id": "737217482080",
@@ -1922,6 +1922,22 @@
    "team_en": "Newcastle",
    "match_ids": [
     "AF-1557513"
+   ]
+  },
+  {
+   "id": "814b05a54761",
+   "category": "injury",
+   "impact": "mid",
+   "summary": "렌쉬가 부상에서 복귀해 유벤투스전 출전을 노리고 있다는 소식이다.",
+   "title": "Rensch eyes return from injury vs Juventus",
+   "source": "Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFZWNnhrLXUyX2RoUHR0aVVIZDhJTUpxVVYxOWdlS3NyNHhwV0JSYl9Wc29KMzVYQmtTZmI1YVhGd0RqZXNaOWNzbHdHZDNWVF83M2VmeEFZNTlBUXlpZnBRUHlncW9ET2tuWDM5R3k5dVVuWm9xNmFPdTNDamtpQmZMdTR4bHcwUEV1cA?oc=5",
+   "published": "2026-12-10T17:44:00+09:00",
+   "found": "2026-12-14T21:41:52+09:00",
+   "team": "유벤투스",
+   "team_en": "Juventus",
+   "match_ids": [
+    "AF-1550231"
    ]
   },
   {
@@ -4099,191 +4115,6 @@
    "match_ids": [
     "AF-1557510",
     "AF-1635696"
-   ]
-  },
-  {
-   "id": "01b65fa3cc4c",
-   "category": "injury",
-   "impact": "high",
-   "summary": "클락-솔터, 시르킨, 포쿠가 1월까지 결장할 것으로 발표되어 QPR 수비 전력에 큰 공백이 생겼다.",
-   "title": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDVnhoeVFIOUozakliZWFnOXk1RWg1ME1RRGNLdk0ycXhRd2h5LUZadzh5YkJweFIwTEk1WlNRdzZDNHhjQUxGcXFibC1mZ0x0bDdKZGhKVHQwYjA2bFlYOE9SM1FBYkVS?oc=5",
-   "published": "2026-12-07T21:35:40+09:00",
-   "found": "2026-12-08T00:41:50+09:00",
-   "team": "QPR",
-   "team_en": "QPR",
-   "match_ids": [
-    "AF-1563314",
-    "AF-1563330"
-   ]
-  },
-  {
-   "id": "f71c847aaf6c",
-   "category": "injury",
-   "impact": "high",
-   "summary": "맨체스터 시티전을 앞두고 바르셀로나 결장자 7명이 확정되었고 그중 두 명은 복귀한다.",
-   "title": "Seven confirmed absentees: Flick welcomes back Barcelona duo before Manchester City clash",
-   "source": "LiveScore",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZGdySHVJc0lNUjczdDBQVW1qdEM0cldwbUptNzJ3OU96ZjcwTFpnTi03ZnRpTE1UcVJiSGNWSm0xeGdibm1kZHNtbFh5cjFCZEY1c2dBa2ItanlHeUMxRkgzS0tZdUdJc1pfTmRFY1lmbVE2NEN2UEdZemV1T1ZKSzRGb2tjRFRHdmF0N2dQbHVvNHRZNWVhRHIwR084alRJZnBraXhqWDJBQjdYS1RybEh3TWxscHlrelJWN2gzZ0Y3bVJEQV9RWW9oYVJaLUN2SWZHc0h1Y0xkU09YOFlXem8zSFVwSXM?oc=5",
-   "published": "2026-12-07T21:06:58+09:00",
-   "found": "2026-12-08T00:41:50+09:00",
-   "team": "바르셀로나",
-   "team_en": "Barcelona",
-   "match_ids": [
-    "AF-1570489",
-    "AF-1635626"
-   ]
-  },
-  {
-   "id": "a66ae671737b",
-   "category": "injury",
-   "impact": "high",
-   "summary": "QPR 선수 3명이 새해까지 결장한다.",
-   "title": "QPR trio ruled out until new year",
-   "source": "West London Sport",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQTEtBR3RXNERLRG4zRUliQkNiYl92M0luN1FkeTdFS3htMEkyS1FKcjZQU0tYMzdhQmlsMGtoZkdibEw0YVNDZEFLaDQ3QUtDWTAxaTVWSUJwQm51TEFWSXFiMzd2RjNRQ0lWZnFqZXNwTEJBM04tSw?oc=5",
-   "published": "2026-12-07T21:03:38+09:00",
-   "found": "2026-12-12T15:41:51+09:00",
-   "team": "QPR",
-   "team_en": "QPR",
-   "match_ids": [
-    "AF-1563330"
-   ]
-  },
-  {
-   "id": "3b0dd97e0f91",
-   "category": "injury",
-   "impact": "low",
-   "summary": "노아 에일과 로런트 톨라이의 부상 상황이 업데이트되었고 스트라이커는 스완지전에 결장했다.",
-   "title": "Noah Eile latest and Lorent Tolaj injury update after Bristol City striker misses Swansea defeat",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd21HTnpFV2JBS0c5SHh5WnZ0ZmdOb2hzdDZhcHFKNXlyV0lTYVBZVHExaklVUjVja2NnTjRneEJaN2lhdzViSkRKTGhvQTlQQ2RIZUxRWHNfX0RZSU43QjJKZUYxQS1BMjloN090UkZneFJiTEcyOVBfR1dtZUhGTTlmOA?oc=5",
-   "published": "2026-12-07T20:55:16+09:00",
-   "found": "2026-12-09T09:41:52+09:00",
-   "team": "브리스틀 시티",
-   "team_en": "Bristol City",
-   "match_ids": [
-    "AF-1563319",
-    "AF-1563333"
-   ]
-  },
-  {
-   "id": "8061e6ce7c36",
-   "category": "injury",
-   "impact": "high",
-   "summary": "바르셀로나는 확정 결장 선수 7명이 있고 플릭 감독은 선수 2명의 복귀를 반겼다.",
-   "title": "Seven confirmed absentees: Flick welcomes back Barcelona duo before Manchester City clash",
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SdlJUYk1mU3UyQzRrN1lRZy15amp0ZVV6YjJQT3VuX0kzR3Y2OVdmbEp6TDREQUpINkNmY2NnamNmQ3BiUzdYbGdObzIwb2R6UW9n?oc=5",
-   "published": "2026-12-07T20:50:01+09:00",
-   "found": "2026-12-07T21:41:50+09:00",
-   "team": "바르셀로나",
-   "team_en": "Barcelona",
-   "match_ids": [
-    "AF-1570489",
-    "AF-1635626"
-   ]
-  },
-  {
-   "id": "93e1c9906fb6",
-   "category": "injury",
-   "impact": "high",
-   "summary": "바르셀로나는 라민 야말과 페드리가 부상으로 빠진 채 맨시티를 상대한다.",
-   "title": "Barcelona host Man City in Champions League with Lamine Yamal and Pedri out injured",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IZWdfSTUtRi1RM0JIc1ZFTXUtX3Z5NzJBRndmdmxYLXhWa3lTNktkeE84cG8zTmhwaUNHLV9FNmd2M0tKa25xNjZfX25xYWM?oc=5",
-   "published": "2026-12-07T20:21:00+09:00",
-   "found": "2026-12-08T03:41:52+09:00",
-   "team": "바르셀로나",
-   "team_en": "Barcelona",
-   "match_ids": [
-    "AF-1570489",
-    "AF-1635626"
-   ]
-  },
-  {
-   "id": "f4cd653ca9e7",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "PNE전 무승부 도중 할마르 에크달이 교체되어 부상 상태 확인이 필요하다.",
-   "title": "Burnley injury update after PNE draw as Hjalmar Ekdal forced off",
-   "source": "Burnley Express",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYk9iWXpLdWhTX0R2elczV0VZYWJJUmhycWJDNVRFVTVIYVNMN0VTUnhxYmlZVmZnRmpwdTZfVVhiaktSbkgtZTBRMVY0eDhfV0RUWW5wYXI0S1RfNkN6RFhabUtqVkpXNFcwOWRBX0lId2pBNEloT0VmS1AwbnpkZXl5VzFYM0IyS2tDY3JocTJGbFhERElVZTNfakNMSzVfdThSMXNpM0xCem80aE5MMUFLQXdIMmIxdlNhVmktYVpEZ2c2dVhORw?oc=5",
-   "published": "2026-12-07T20:00:00+09:00",
-   "found": "2026-12-08T00:41:50+09:00",
-   "team": "번리",
-   "team_en": "Burnley",
-   "match_ids": [
-    "AF-1563322",
-    "AF-1563331"
-   ]
-  },
-  {
-   "id": "fbc46327764c",
-   "category": "injury",
-   "impact": "low",
-   "summary": "프레스턴 노스 엔드에 새로운 부상 악재가 나와 포츠머스 출신 선수가 재회전에 결장한다.",
-   "title": "Portsmouth title winner to miss Blues reunion yet again after fresh Preston North End blow",
-   "source": "Portsmouth News",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa0ZDX3R2RkJ2cE1SRnVaLUxBUzR6c0xlb00zN1ZvUTNhRldrandKSU00cUNoQ3FPN1hQckFVeVB1NVVYazlZWkNLSGYyd1hTMTloQk1nX2ZvWnlINnFnekhSalZoY2xjbnFPbVhUUWhmUEZCdkhmNFMtSFR2NWhiVXpwSmJYeXBBVTZNMlFKYkxReGlvUVM2Sno5amprUHB0YmlMYnVadVl6RDFtRnhLV3kyWWx2Mi15NWlidjlkVGpJVXItMU9JaFRuV05sOWxvV01QOE04bmQ5SXIwXzdsVXlJYw?oc=5",
-   "published": "2026-12-07T20:00:00+09:00",
-   "found": "2026-12-08T12:41:48+09:00",
-   "team": "프레스턴",
-   "team_en": "Preston",
-   "match_ids": [
-    "AF-1563321",
-    "AF-1563329"
-   ]
-  },
-  {
-   "id": "af871d4ffbc8",
-   "category": "injury",
-   "impact": "low",
-   "summary": "말라가는 세비야 더비 명단에서 도토르가 부상으로 빠졌다.",
-   "title": "Málaga name 24-man squad for Sevilla derby as Dotor misses out injured",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaR1FUZjBIaUdldnNGbzNzVTRUZjEySlY2eGVURzVGTUhVcWpFZWlvWUtDOGJBSmVUVnlDd1RCTGpYUTYzUnBFQlFPVGl5UjA?oc=5",
-   "published": "2026-12-07T19:33:00+09:00",
-   "found": "2026-12-08T03:41:52+09:00",
-   "team": "말라가",
-   "team_en": "Malaga",
-   "match_ids": [
-    "AF-1570481",
-    "AF-1570489"
-   ]
-  },
-  {
-   "id": "2d4751d812a9",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "라비오가 왼쪽 허벅지 굴근 부상으로 정밀 검사를 받는다.",
-   "title": "Adrien Rabiot to have scan on left thigh flexor injury after AC Milan beat Parma",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TYVlrT3dDY0Naa1dRRUtJYzVlYV9BQnczLS1NM3BVdmFwMDl0YlBmTFM2REM1NURSTnY1OXRMRFdWLTlJZGs2bGJhWkpWMUE?oc=5",
-   "published": "2026-12-07T19:33:00+09:00",
-   "found": "2026-12-12T06:42:00+09:00",
-   "team": "AC 밀란",
-   "team_en": "AC Milan",
-   "match_ids": [
-    "AF-1550234"
-   ]
-  },
-  {
-   "id": "e2a9f452502a",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "플린 다운스가 부상으로 약 2개월간 결장할 전망이다.",
-   "title": "Flynn Downes injury blow: What’s next for Southampton amid his two-month absence?",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTVEMUhmSE9HVjlCaXBSamdLaXZ0VWdVRlVvdWhMWENvSkxwLUVQSC1Mc2doS24tWENUMmV2ODJsc2NZazdmYS1CWndiWEx2M1IyT3p3WHdaVl9mNjA1TzJPa2Q0RFdfWFZpSzFwbG1yOEM0azZnSEVwUENxUzBWbjk5cw?oc=5",
-   "published": "2026-12-07T19:18:48+09:00",
-   "found": "2026-12-07T21:41:50+09:00",
-   "team": "사우샘프턴",
-   "team_en": "Southampton",
-   "match_ids": [
-    "AF-1563322",
-    "AF-1563325"
    ]
   }
  ],
@@ -8149,6 +7980,13 @@
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1M4NHpCaHBUcXJGWGY2ZldPMXlXY3ZBWmRranBxaHdDMTZmQjkwLUZsOWVrWk05Y29Ya0xHclRtYk9rcFNwX0EzampsY2VNY21OaHlSdFFHNUhaOEhiekZzR243T1JjY0czemhHMUVqemdnYnFiaG05ZUtuRVVJemk4VnJfQkNHVmFr?oc=5": "2026-12-14T15:41:50+09:00",
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0VITURpS2wyU0Fkb2prQjJkWUVLOHN6NXlFZ2F6ZkNGd0tuQUtBZnZBY1F4alIwVnVFdGRKdC1VT2wtQURucHM2UVZVUUhnNFFOeUJrdVlMSFFHbXVXeEFfWTJCTkFEWDdmSE1Vci1Ud2hqcjNzS0FQcTdOLXNBZ04zRHJuZ3RrR2p3ZU1MeHRSb2ppUXc?oc=5": "2026-12-14T15:41:50+09:00",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFhJYUhORUZoODZxOVJ1RE1oX1RGb3IwQnBsV3AxVHpzT2VJSTE1UTZwMzJDVEZYdDlVNTVXal9fYmt5cmNWYWVWREZWX3JVRWF0d25oTEV5UXlvUUhNOTN4aFk2SXBwT0xJcGMyOEx2czRteDJFdVBTbVFDS2ZlMzFjejBUQ2ktdlVOTVpR?oc=5": "2026-12-14T18:41:52+09:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHByeXFaR2Rlam1uQ25RMlRwamdsbDB6UnRhZ3JMaXpiTmRsM0N4VUh2VGZlY2xjVUFXeHhyTDYxQXlGOFRrclVHMGVVZllLbHFCWDBQZU54VTdzSGFDdVJCY3Q3czNiZ0pBV3Q0SU54NmZYc1RGQlU2RjdkSW1jaVVUZGJIcHU0dHc4VzEyRmh0OGE3VFVGby1lTkpnM2gtSndtOC1IelI0dHJySjg5WGNaX2pxQQ?oc=5": "2026-12-14T18:41:52+09:00"
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHByeXFaR2Rlam1uQ25RMlRwamdsbDB6UnRhZ3JMaXpiTmRsM0N4VUh2VGZlY2xjVUFXeHhyTDYxQXlGOFRrclVHMGVVZllLbHFCWDBQZU54VTdzSGFDdVJCY3Q3czNiZ0pBV3Q0SU54NmZYc1RGQlU2RjdkSW1jaVVUZGJIcHU0dHc4VzEyRmh0OGE3VFVGby1lTkpnM2gtSndtOC1IelI0dHJySjg5WGNaX2pxQQ?oc=5": "2026-12-14T18:41:52+09:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1nYXFOLXAxLTR6MHJiaFZOajBPdDd4MFYzRkgya2xmTDN5Nnd6REhWbS1TdmRta3pFT1RLbVNJTldyN1J6b1Y4LVN2bzlPSXpFYTE3bDRkZ1I3TnNZcHBES0NaMHhsZ3lPNU1JekZJVUFCekFRVk9kcmpqci1xaEJ0NGY0Vklndl9fVnFIUkEtakR0YkVQUGZuWHVUS202U0dfeGlBUVpGX1ZVckIyNGdMRDc5TlpCN2c?oc=5": "2026-12-14T21:41:52+09:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFZWNnhrLXUyX2RoUHR0aVVIZDhJTUpxVVYxOWdlS3NyNHhwV0JSYl9Wc29KMzVYQmtTZmI1YVhGd0RqZXNaOWNzbHdHZDNWVF83M2VmeEFZNTlBUXlpZnBRUHlncW9ET2tuWDM5R3k5dVVuWm9xNmFPdTNDamtpQmZMdTR4bHcwUEV1cA?oc=5": "2026-12-14T21:41:52+09:00",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXd4TnhUcExpVXNtSDRKcG5MQ0Jab1otdkxyaVBnd244ajdwcGhVZWtYQ3JDeHZlMDU4N2FVSHZOOHU4WnNMbEU3M1dYcC1BYm82czl0cVhjZ2JXOW11ZGJ5QktWTm93WVF2WEU4bVdoekVCN0Y5VndIekIyeGVLZ1F1bw?oc=5": "2026-12-14T21:41:52+09:00",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0JCMzdQZTdtaDIxZkl0OWRsQ3ZPcTZ1aGZrakRnZy1Na1EySzM1MmpKTHUxRjVkT0QzYktUMmg5ZFpmSVBjRHhBNG9scUJTZUpvckFuX1FERjBwQTlRMW9ndDd6TF8tVmRZSU5vR3o0eDhPZHpoU3pCX3FKWTM3VUoyVlBOV3lJSzNiWV9wZmZGaEZXRFlEM3lrTzZJa3AwRHVxZWVMc3NpeEVuVFlDR0ZjdDRiQ3J3eWcyVC0xY1d5YjZDY1FpZ2lMakVucl9kclE?oc=5": "2026-12-14T21:41:52+09:00",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT3VkRFFuNXppY195emtVNldVa0Jub3lsTXRJQXQ3NE9JbTIyOWpuYm9TbWRnX0FQZFFUMmgwdy16czFtQkdfZG5QQ1VCWmV4b1JFTnlJYS00cFlGWkZNak1Zc1N1NEs0ekhZRXB6YXcyQUt2WTNMWUFUOEtQOUpEbHptWGROSWM1UFIzMmJSVHpnNGIzUlVkZkx4RTliWDh1UnR5emhUWkRPOUFSRXh4OEthUm54a0dDcTlUR01hMGJCcnVURllIck5yc0V2emRtUHEwYmFHTllPbG8wc3E1RA?oc=5": "2026-12-14T21:41:52+09:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmpNazl4aUN1Z0VyUWEyV01sSDRLZF9oZHh4eHZTNzhiZy1kYXdDdm1nZDhqM251ZVJZaVVJRU14Q1p1bFZKVi04MVFJTVc0Nkk5MV9ZQmY5MkxPbUQ0Um40WnBGYV80ZDl5YllJR0NYcmlBUFQ1VXYway02Q25LSnFfa3o?oc=5": "2026-12-14T21:41:52+09:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckt1OHNWbjNYMjMzazRkZ3Z2S1VPWFRSMnlBTmdXajhDTGZrWG1RcXpYemVzZFZuWHA5VFotSFA4YXY2Y3I5bTJVMWNuSXo3MEE5ZXA2dGhuZFcxcXdzb0N1cm9lTUJKTWY0TEl1d0RKeG55ZzVsaTMyck9fbEticDFMRjFOWmxWZHR2Z3VkYXpfVmZhWThFc3JlUQ?oc=5": "2026-12-14T21:41:52+09:00"
  }
 }
