@@ -12,31 +12,31 @@
   "away_en": "Heart Of Midlothian",
   "odds": {
     "line": 2.5,
-    "home": 1.93,
-    "best_home": 1.98,
-    "draw": 3.71,
-    "best_draw": 3.82,
-    "away": 3.6,
-    "best_away": 3.71,
-    "over": 1.62,
-    "best_over": 1.67,
-    "under": 2.25,
-    "best_under": 2.32,
+    "home": 2.18,
+    "best_home": 2.28,
+    "draw": 3.6,
+    "best_draw": 3.8,
+    "away": 2.94,
+    "best_away": 3.15,
+    "over": 1.6,
+    "best_over": 1.65,
+    "under": 2.28,
+    "best_under": 2.38,
     "totals": {
       "2.5": {
-        "over": 1.62,
-        "under": 2.25
+        "over": 1.6,
+        "under": 2.28
       },
       "3.5": {
-        "over": 2.48,
-        "under": 1.5
+        "over": 2.44,
+        "under": 1.51
       },
       "4.5": {
-        "over": 4.24,
-        "under": 1.19
+        "over": 4.21,
+        "under": 1.2
       }
     },
-    "source": "API-Football 평균 배당 (승무패 5곳, 언더/오버 5곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -101,12 +101,12 @@
       "리그": "Cyprus 1. Division",
       "시즌": 2026,
       "순위": 6,
-      "승점": 23,
-      "경기": 13,
-      "승무패": "6승 5무 2패",
-      "경기당 득점": 1.31,
-      "경기당 실점": 0.69,
-      "최근 흐름": "WDLWW"
+      "승점": 26,
+      "경기": 14,
+      "승무패": "7승 5무 2패",
+      "경기당 득점": 1.71,
+      "경기당 실점": 0.71,
+      "최근 흐름": "WWDLW"
     },
     "하츠": {
       "리그": "Scotland Premiership",
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 14:04 KST",
+  "collected_at": "2026-12-15 06:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

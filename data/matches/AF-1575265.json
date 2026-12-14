@@ -12,19 +12,19 @@
   "away_en": "1. FC Köln",
   "odds": {
     "line": 3.5,
-    "home": 1.89,
-    "best_home": 1.99,
-    "draw": 3.88,
-    "best_draw": 4.11,
-    "away": 3.67,
-    "best_away": 3.96,
-    "over": 2.33,
-    "best_over": 2.42,
+    "home": 1.93,
+    "best_home": 2.01,
+    "draw": 3.85,
+    "best_draw": 4.2,
+    "away": 3.53,
+    "best_away": 3.8,
+    "over": 2.35,
+    "best_over": 2.45,
     "under": 1.57,
-    "best_under": 1.66,
+    "best_under": 1.65,
     "totals": {
       "3.5": {
-        "over": 2.33,
+        "over": 2.35,
         "under": 1.57
       },
       "2.5": {
@@ -38,27 +38,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.095,
-    "away_goals": 1.405
+    "home_goals": 2.077,
+    "away_goals": 1.419
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.698,
-      "xg_against": 1.935,
-      "raw_goals_for": 1.5,
-      "raw_goals_against": 2.2,
-      "played": 6,
-      "record": "1승 1무 4패",
-      "form": "LLLWW"
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.603,
+      "xg_against": 2.106,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 2.4,
+      "played": 7,
+      "record": "1승 1무 5패",
+      "form": "LLWWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.935,
-      "xg_against": 1.898,
+      "xg_for": 0.94,
+      "xg_against": 1.892,
       "raw_goals_for": 0.7,
       "raw_goals_against": 1.8,
       "played": 6,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 14:04 KST",
+  "collected_at": "2026-12-15 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

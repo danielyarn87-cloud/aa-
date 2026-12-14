@@ -14,25 +14,25 @@
     "line": 3.5,
     "home": 1.17,
     "best_home": 1.2,
-    "draw": 7.27,
+    "draw": 7.33,
     "best_draw": 8.2,
-    "away": 13.21,
+    "away": 13.16,
     "best_away": 15.0,
-    "over": 1.94,
-    "best_over": 2.06,
-    "under": 1.83,
-    "best_under": 1.91,
+    "over": 1.91,
+    "best_over": 2.0,
+    "under": 1.87,
+    "best_under": 1.95,
     "totals": {
       "3.5": {
-        "over": 1.94,
-        "under": 1.83
+        "over": 1.91,
+        "under": 1.87
       },
       "2.5": {
         "over": 1.33,
         "under": 3.21
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 8곳 북메이커)",
     "event_id": "769ad7f91029eea484eeac72017fe866",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 14:04 KST",
+  "collected_at": "2026-12-15 06:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 카이라트 원정 2경기"

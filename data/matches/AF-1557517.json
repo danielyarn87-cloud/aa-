@@ -12,58 +12,58 @@
   "away_en": "Manchester United",
   "odds": {
     "line": 3.5,
-    "home": 1.36,
+    "home": 1.35,
     "best_home": 1.41,
-    "draw": 5.24,
-    "best_draw": 5.8,
-    "away": 7.53,
-    "best_away": 8.4,
-    "over": 2.2,
-    "best_over": 2.3,
-    "under": 1.63,
+    "draw": 5.32,
+    "best_draw": 5.9,
+    "away": 7.76,
+    "best_away": 8.8,
+    "over": 2.17,
+    "best_over": 2.27,
+    "under": 1.67,
     "best_under": 1.74,
     "totals": {
       "3.5": {
-        "over": 2.2,
-        "under": 1.63
+        "over": 2.17,
+        "under": 1.67
       },
       "2.5": {
-        "over": 1.46,
-        "under": 2.75
+        "over": 1.45,
+        "under": 2.76
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 11곳 북메이커)",
     "event_id": "62a071dd8ec7c330800083b0cec9f74c",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.547,
-    "away_goals": 1.25
+    "home_goals": 1.55,
+    "away_goals": 1.248
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.849,
-      "xg_against": 0.883,
-      "raw_goals_for": 2.0,
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.075,
+      "xg_against": 0.864,
+      "raw_goals_for": 2.3,
       "raw_goals_against": 0.7,
-      "played": 6,
-      "record": "5승 1무 0패",
-      "form": "WDDDD"
+      "played": 7,
+      "record": "6승 1무 0패",
+      "form": "DDDDW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.865,
-      "xg_against": 1.864,
-      "raw_goals_for": 0.7,
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.922,
+      "xg_against": 1.877,
+      "raw_goals_for": 0.8,
       "raw_goals_against": 2.0,
-      "played": 7,
-      "record": "0승 3무 4패",
-      "form": "DLLLW"
+      "played": 8,
+      "record": "0승 3무 5패",
+      "form": "LLLWL"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "아스널 1위 34점 (10승4무1패, 득실 +13) / 맨체스터 유나이티드 19위 11점 (2승5무7패, 득실 -12)",
+  "table": "아스널 1위 34점 (10승4무1패, 득실 +13) / 맨체스터 유나이티드 19위 11점 (2승5무8패, 득실 -13)",
   "head_to_head": [
     "2026-01-25 아스널 2-3 맨체스터 유나이티드",
     "2025-08-17 맨체스터 유나이티드 0-1 아스널",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 14:04 KST",
+  "collected_at": "2026-12-15 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

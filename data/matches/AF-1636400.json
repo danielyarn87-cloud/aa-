@@ -12,12 +12,12 @@
   "away_en": "FC Thun",
   "odds": {
     "line": 2.5,
-    "home": 1.69,
-    "best_home": 1.76,
-    "draw": 3.97,
+    "home": 1.68,
+    "best_home": 1.74,
+    "draw": 3.94,
     "best_draw": 4.2,
-    "away": 4.46,
-    "best_away": 4.71,
+    "away": 4.55,
+    "best_away": 4.8,
     "over": 1.58,
     "best_over": 1.62,
     "under": 2.32,
@@ -26,9 +26,13 @@
       "2.5": {
         "over": 1.58,
         "under": 2.32
+      },
+      "3.5": {
+        "over": 2.36,
+        "under": 1.58
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 6곳 북메이커)",
     "event_id": "e5a9bc88e18d49fd74c1336bb8f9ba01",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -117,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 14:04 KST",
+  "collected_at": "2026-12-15 06:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: CSKA 소피아 홈 2경기, 툰 원정 2경기"
