@@ -12,34 +12,34 @@
   "away_en": "Groningen",
   "odds": {
     "line": 3.5,
-    "home": 2.58,
+    "home": 2.59,
     "best_home": 2.8,
-    "draw": 3.64,
+    "draw": 3.65,
     "best_draw": 4.0,
-    "away": 2.33,
-    "best_away": 2.53,
-    "over": 2.04,
+    "away": 2.35,
+    "best_away": 2.52,
+    "over": 2.03,
     "best_over": 2.1,
-    "under": 1.7,
-    "best_under": 1.76,
+    "under": 1.71,
+    "best_under": 1.77,
     "totals": {
       "3.5": {
-        "over": 2.04,
-        "under": 1.7
+        "over": 2.03,
+        "under": 1.71
       },
       "2.5": {
-        "over": 1.42,
-        "under": 2.75
+        "over": 1.4,
+        "under": 2.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
     "event_id": "f899fb2ee707e3a74b06585d50c49aab",
     "sport": "soccer_netherlands_eredivisie"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.774,
-    "away_goals": 1.942
+    "home_goals": 1.796,
+    "away_goals": 1.93
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.938,
-      "xg_against": 2.566,
+      "xg_for": 1.944,
+      "xg_against": 2.563,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.8,
       "played": 8,
       "record": "2승 2무 4패",
-      "form": "WLWDL"
+      "form": "LWDLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.263,
-      "xg_against": 2.002,
+      "xg_for": 2.259,
+      "xg_against": 2.009,
       "raw_goals_for": 2.4,
       "raw_goals_against": 2.1,
       "played": 7,
@@ -84,7 +84,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "캄뷔르 10위 19점 (5승4무6패, 득실 -2) / 흐로닝언 12위 17점 (4승5무6패, 득실 -1)",
+  "table": "캄뷔르 12위 19점 (5승4무7패, 득실 -3) / 흐로닝언 9위 20점 (5승5무6패, 득실 +0)",
   "head_to_head": [
     "2024-04-20 흐로닝언 3-0 캄뷔르",
     "2023-10-29 캄뷔르 2-1 흐로닝언",
@@ -93,8 +93,8 @@
     "2022-09-11 캄뷔르 0-1 흐로닝언"
   ],
   "schedule": {
-    "home_prev": "2026-12-06 Eredivisie",
-    "home_days_rest": 14,
+    "home_prev": "2026-12-14 Eredivisie",
+    "home_days_rest": 6,
     "away_prev": "2026-12-13 Eredivisie",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

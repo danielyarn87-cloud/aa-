@@ -12,20 +12,20 @@
   "away_en": "Getafe",
   "odds": {
     "line": 2.5,
-    "home": 1.52,
-    "best_home": 1.61,
-    "draw": 4.23,
-    "best_draw": 4.4,
-    "away": 5.46,
-    "best_away": 6.1,
-    "over": 1.62,
-    "best_over": 1.66,
-    "under": 2.23,
-    "best_under": 2.3,
+    "home": 1.61,
+    "best_home": 1.68,
+    "draw": 4.07,
+    "best_draw": 4.3,
+    "away": 5.01,
+    "best_away": 5.75,
+    "over": 1.63,
+    "best_over": 1.68,
+    "under": 2.21,
+    "best_under": 2.26,
     "totals": {
       "2.5": {
-        "over": 1.62,
-        "under": 2.23
+        "over": 1.63,
+        "under": 2.21
       }
     },
     "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 6곳 북메이커)",
@@ -86,8 +86,8 @@
     "2020-02-20 헤타페 2-0 아약스"
   ],
   "schedule": {
-    "home_prev": "2026-12-11 UEFA Europa Conference League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-14 Eredivisie",
+    "home_days_rest": 4,
     "away_prev": "2026-12-14 La Liga",
     "away_days_rest": 4
   },
@@ -96,13 +96,13 @@
     "아약스": {
       "리그": "Netherlands Eredivisie",
       "시즌": 2026,
-      "순위": 3,
-      "승점": 32,
-      "경기": 15,
-      "승무패": "9승 5무 1패",
-      "경기당 득점": 2.67,
-      "경기당 실점": 1.07,
-      "최근 흐름": "WDWDW"
+      "순위": 2,
+      "승점": 35,
+      "경기": 16,
+      "승무패": "10승 5무 1패",
+      "경기당 득점": 2.62,
+      "경기당 실점": 1.06,
+      "최근 흐름": "WWDWD"
     },
     "헤타페": {
       "리그": "Spain La Liga",
@@ -120,7 +120,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:04 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

@@ -12,12 +12,12 @@
   "away_en": "Brisbane Roar",
   "odds": {
     "line": 3.5,
-    "home": 2.11,
-    "best_home": 2.22,
-    "draw": 3.68,
+    "home": 2.15,
+    "best_home": 2.26,
+    "draw": 3.69,
     "best_draw": 3.9,
-    "away": 2.97,
-    "best_away": 3.14,
+    "away": 2.94,
+    "best_away": 3.05,
     "over": 2.26,
     "best_over": 2.33,
     "under": 1.55,
@@ -32,14 +32,14 @@
         "under": 2.42
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
     "event_id": "51dd148d76f54144195e8163ef45c1ee",
     "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.526,
-    "away_goals": 1.053
+    "home_goals": 1.513,
+    "away_goals": 1.179
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.316,
-      "xg_against": 1.232,
+      "xg_for": 1.308,
+      "xg_against": 1.307,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 2,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.232,
-      "xg_against": 1.116,
+      "xg_for": 1.307,
+      "xg_against": 1.108,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.5,
       "played": 2,
@@ -89,7 +89,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "애들레이드 유나이티드 12위 1점 (0승1무5패, 득실 -9) / 브리즈번 로어 5위 11점 (3승2무0패, 득실 +3)",
+  "table": "애들레이드 유나이티드 12위 1점 (0승1무5패, 득실 -9) / 브리즈번 로어 4위 11점 (3승2무0패, 득실 +3)",
   "head_to_head": [
     "2026-01-24 브리즈번 로어 2-3 애들레이드 유나이티드",
     "2025-12-07 애들레이드 유나이티드 0-1 브리즈번 로어",
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:05 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 애들레이드 유나이티드 홈 2경기, 브리즈번 로어 원정 2경기"
   ],

@@ -11,32 +11,32 @@
   "home_en": "Monaco",
   "away_en": "Lincoln Red Imps FC",
   "odds": {
-    "line": 3.5,
+    "line": 4.5,
     "home": 1.03,
     "best_home": 1.07,
-    "draw": 14.5,
+    "draw": 16.16,
     "best_draw": 23.0,
-    "away": 45.0,
+    "away": 47.09,
     "best_away": 75.0,
-    "over": 1.64,
-    "best_over": 1.7,
-    "under": 2.15,
-    "best_under": 2.33,
+    "over": 2.15,
+    "best_over": 2.28,
+    "under": 1.67,
+    "best_under": 1.68,
     "totals": {
-      "3.5": {
-        "over": 1.64,
-        "under": 2.15
+      "4.5": {
+        "over": 2.15,
+        "under": 1.67
       },
       "2.5": {
-        "over": 1.21,
-        "under": 4.16
+        "over": 1.19,
+        "under": 4.29
       },
-      "4.5": {
-        "over": 2.28,
-        "under": 1.67
+      "3.5": {
+        "over": 1.56,
+        "under": 2.33
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 3곳 북메이커)",
     "event_id": "ed54680a77b530cac7b71cd152fb638d",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -93,8 +93,8 @@
   "schedule": {
     "home_prev": "2026-12-14 Ligue 1",
     "home_days_rest": 4,
-    "away_prev": "2026-12-11 UEFA Europa Conference League",
-    "away_days_rest": 7
+    "away_prev": "2026-12-14 Premier Division",
+    "away_days_rest": 4
   },
   "자국 리그 기록 (대륙 대회 참고)": {
     "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
@@ -125,7 +125,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

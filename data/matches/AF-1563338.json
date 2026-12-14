@@ -12,11 +12,11 @@
   "away_en": "Lincoln",
   "odds": {
     "line": 2.5,
-    "home": 2.24,
+    "home": 2.26,
     "best_home": 2.38,
-    "draw": 3.26,
+    "draw": 3.27,
     "best_draw": 3.45,
-    "away": 3.01,
+    "away": 3.02,
     "best_away": 3.15,
     "over": 1.98,
     "best_over": 2.06,
@@ -28,14 +28,14 @@
         "under": 1.75
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
     "event_id": "cfcbdc102bed265806a56fe1ccb83684",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.594,
-    "away_goals": 1.227
+    "home_goals": 1.595,
+    "away_goals": 1.23
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.137,
-      "xg_against": 1.437,
+      "xg_against": 1.438,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 10,
@@ -53,13 +53,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.975,
+      "xg_for": 0.976,
       "xg_against": 1.676,
       "raw_goals_for": 0.9,
       "raw_goals_against": 1.7,
       "played": 10,
       "record": "3승 1무 6패",
-      "form": "LLDLW"
+      "form": "LDLWD"
     }
   },
   "lineup": {
@@ -82,7 +82,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "더비 21위 18점 (4승6무11패, 득실 -17) / 링컨 시티 19위 19점 (5승4무11패, 득실 -15)",
+  "table": "더비 21위 18점 (4승6무11패, 득실 -17) / 링컨 시티 19위 20점 (5승5무11패, 득실 -15)",
   "head_to_head": [
     "2026-08-08 더비 1-2 링컨 시티",
     "2024-01-20 링컨 시티 0-0 더비",
@@ -93,14 +93,14 @@
   "schedule": {
     "home_prev": "2026-12-13 Championship",
     "home_days_rest": 7,
-    "away_prev": "2026-12-10 Championship",
-    "away_days_rest": 9
+    "away_prev": "2026-12-13 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

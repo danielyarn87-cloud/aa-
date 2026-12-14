@@ -12,34 +12,34 @@
   "away_en": "Ajax",
   "odds": {
     "line": 3.5,
-    "home": 4.53,
+    "home": 4.46,
     "best_home": 5.0,
-    "draw": 4.4,
+    "draw": 4.38,
     "best_draw": 4.8,
-    "away": 1.56,
+    "away": 1.58,
     "best_away": 1.63,
-    "over": 1.85,
-    "best_over": 1.92,
+    "over": 1.84,
+    "best_over": 1.94,
     "under": 1.88,
     "best_under": 1.92,
     "totals": {
       "3.5": {
-        "over": 1.85,
+        "over": 1.84,
         "under": 1.88
       },
       "2.5": {
         "over": 1.33,
-        "under": 3.17
+        "under": 3.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 9곳 북메이커)",
     "event_id": "bfcd460f28a448ec83a6fc205ec7164d",
     "sport": "soccer_netherlands_eredivisie"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.774,
-    "away_goals": 1.942
+    "home_goals": 1.796,
+    "away_goals": 1.93
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.212,
-      "xg_against": 1.703,
+      "xg_for": 2.219,
+      "xg_against": 1.699,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.6,
       "played": 7,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.683,
-      "xg_against": 1.232,
+      "xg_for": 2.679,
+      "xg_against": 1.239,
       "raw_goals_for": 3.0,
       "raw_goals_against": 1.0,
       "played": 7,
       "record": "5승 2무 0패",
-      "form": "WDWDW"
+      "form": "DWDWW"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "고 어헤드 이글스 9위 20점 (5승5무6패, 득실 -10) / 아약스 3위 32점 (9승5무1패, 득실 +24)",
+  "table": "고 어헤드 이글스 11위 20점 (5승5무6패, 득실 -10) / 아약스 2위 35점 (10승5무1패, 득실 +25)",
   "head_to_head": [
     "2026-01-17 아약스 2-2 고 어헤드 이글스",
     "2025-08-17 고 어헤드 이글스 2-2 아약스",
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-13 Eredivisie",
     "home_days_rest": 7,
-    "away_prev": "2026-12-11 UEFA Europa Conference League",
-    "away_days_rest": 9
+    "away_prev": "2026-12-14 Eredivisie",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

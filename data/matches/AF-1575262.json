@@ -12,27 +12,27 @@
   "away_en": "1899 Hoffenheim",
   "odds": {
     "line": 3.5,
-    "home": 3.56,
-    "best_home": 3.82,
-    "draw": 4.04,
-    "best_draw": 4.36,
-    "away": 1.86,
-    "best_away": 1.91,
+    "home": 3.83,
+    "best_home": 4.07,
+    "draw": 4.11,
+    "best_draw": 4.5,
+    "away": 1.78,
+    "best_away": 1.84,
     "over": 2.14,
     "best_over": 2.22,
-    "under": 1.72,
+    "under": 1.73,
     "best_under": 1.77,
     "totals": {
       "2.5": {
         "over": 1.44,
-        "under": 2.69
+        "under": 2.7
       },
       "3.5": {
         "over": 2.14,
-        "under": 1.72
+        "under": 1.73
       },
       "4.5": {
-        "over": 3.48,
+        "over": 3.47,
         "under": 1.29
       }
     },
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:04 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

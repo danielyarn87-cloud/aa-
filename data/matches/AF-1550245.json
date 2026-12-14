@@ -12,23 +12,23 @@
   "away_en": "Cagliari",
   "odds": {
     "line": 2.5,
-    "home": 2.05,
+    "home": 2.07,
     "best_home": 2.18,
     "draw": 3.19,
     "best_draw": 3.45,
     "away": 3.75,
-    "best_away": 4.21,
-    "over": 2.06,
-    "best_over": 2.17,
+    "best_away": 4.26,
+    "over": 2.07,
+    "best_over": 2.18,
     "under": 1.73,
     "best_under": 1.8,
     "totals": {
       "2.5": {
-        "over": 2.06,
+        "over": 2.07,
         "under": 1.73
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 14곳 북메이커)",
     "event_id": "e00b62b544ba4129ded230c9b0070d16",
     "sport": "soccer_italy_serie_a"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:04 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -12,19 +12,19 @@
   "away_en": "1. FC Köln",
   "odds": {
     "line": 3.5,
-    "home": 1.79,
-    "best_home": 1.87,
-    "draw": 3.96,
-    "best_draw": 4.21,
-    "away": 3.97,
-    "best_away": 4.4,
-    "over": 2.32,
-    "best_over": 2.49,
+    "home": 1.89,
+    "best_home": 1.99,
+    "draw": 3.88,
+    "best_draw": 4.11,
+    "away": 3.67,
+    "best_away": 3.96,
+    "over": 2.33,
+    "best_over": 2.42,
     "under": 1.57,
-    "best_under": 1.63,
+    "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.32,
+        "over": 2.33,
         "under": 1.57
       },
       "2.5": {
@@ -32,7 +32,7 @@
         "under": 2.46
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
     "event_id": "592b678b0f51776333175cc4990ca4fd",
     "sport": "soccer_germany_bundesliga"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:04 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

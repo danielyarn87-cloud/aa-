@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.774,
-    "away_goals": 1.942
+    "home_goals": 1.796,
+    "away_goals": 1.93
   },
   "stats": {
     "basis": "venue",
@@ -25,8 +25,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.932,
-      "xg_against": 1.353,
+      "xg_for": 1.939,
+      "xg_against": 1.349,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.1,
       "played": 7,
@@ -35,8 +35,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.983,
-      "xg_against": 2.212,
+      "xg_for": 1.979,
+      "xg_against": 2.219,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.4,
       "played": 7,
@@ -71,16 +71,16 @@
     "2024-03-09 트벤테 2-1 스파르타 로테르담"
   ],
   "schedule": {
-    "home_prev": "2026-12-11 UEFA Europa Conference League",
-    "home_days_rest": 2,
-    "away_prev": "2026-12-06 Eredivisie",
-    "away_days_rest": 7
+    "home_prev": "2026-12-14 Eredivisie",
+    "home_days_rest": 0,
+    "away_prev": "2026-12-14 Eredivisie",
+    "away_days_rest": 0
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:05 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ],

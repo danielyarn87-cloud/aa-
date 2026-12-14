@@ -12,9 +12,9 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 4.02,
+    "home": 4.07,
     "best_home": 4.3,
-    "draw": 3.59,
+    "draw": 3.62,
     "best_draw": 3.85,
     "away": 1.82,
     "best_away": 1.89,
@@ -28,7 +28,7 @@
         "under": 1.96
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 8곳 북메이커)",
     "event_id": "51e2451bc77c91fa96dad326642e22a9",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -83,8 +83,8 @@
   "table": "파나티나이코스 11위 9점 (3승0무2패, 득실 +4) / 브라이턴 5위 11점 (3승2무0패, 득실 +9)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-11 UEFA Europa Conference League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-14 Super League 1",
+    "home_days_rest": 4,
     "away_prev": "2026-12-13 Premier League",
     "away_days_rest": 4
   },
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

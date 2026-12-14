@@ -14,25 +14,25 @@
     "line": 3.5,
     "home": 1.17,
     "best_home": 1.2,
-    "draw": 7.14,
+    "draw": 7.27,
     "best_draw": 8.2,
-    "away": 12.96,
+    "away": 13.21,
     "best_away": 15.0,
-    "over": 1.95,
+    "over": 1.94,
     "best_over": 2.06,
-    "under": 1.82,
+    "under": 1.83,
     "best_under": 1.91,
     "totals": {
       "3.5": {
-        "over": 1.95,
-        "under": 1.82
+        "over": 1.94,
+        "under": 1.83
       },
       "2.5": {
-        "over": 1.35,
-        "under": 3.06
+        "over": 1.33,
+        "under": 3.21
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 6곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 13곳, 언더/오버 7곳 북메이커)",
     "event_id": "769ad7f91029eea484eeac72017fe866",
     "sport": "soccer_uefa_europa_conference_league"
   },
@@ -87,8 +87,8 @@
   "table": "트벤테 12위 9점 (3승0무2패, 득실 +4) / 카이라트 24위 5점 (1승2무2패, 득실 -6)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-11 UEFA Europa Conference League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-14 Eredivisie",
+    "home_days_rest": 4,
     "away_prev": "2026-12-11 UEFA Europa Conference League",
     "away_days_rest": 7
   },
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 카이라트 원정 2경기"

@@ -12,11 +12,11 @@
   "away_en": "Western Sydney Wanderers",
   "odds": {
     "line": 3.5,
-    "home": 2.77,
+    "home": 2.78,
     "best_home": 2.9,
-    "draw": 3.65,
+    "draw": 3.66,
     "best_draw": 4.0,
-    "away": 2.17,
+    "away": 2.19,
     "best_away": 2.3,
     "over": 2.24,
     "best_over": 2.29,
@@ -32,14 +32,14 @@
         "under": 2.42
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 7곳 북메이커)",
     "event_id": "3c3aaed2563a689287e6f1894eb8c46e",
     "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.526,
-    "away_goals": 1.053
+    "home_goals": 1.513,
+    "away_goals": 1.179
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.263,
-      "xg_against": 0.876,
+      "xg_for": 1.256,
+      "xg_against": 0.939,
       "raw_goals_for": 1.0,
       "raw_goals_against": 0.7,
       "played": 3,
@@ -57,13 +57,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.676,
-      "xg_against": 1.113,
+      "xg_for": 0.739,
+      "xg_against": 1.106,
       "raw_goals_for": 0.3,
       "raw_goals_against": 0.7,
       "played": 3,
       "record": "0승 2무 1패",
-      "form": "WDLWW"
+      "form": "DLWWL"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "브리즈번 로어 5위 11점 (3승2무0패, 득실 +3) / 웨스턴 시드니 원더러스 4위 11점 (3승2무1패, 득실 +5)",
+  "table": "브리즈번 로어 4위 11점 (3승2무0패, 득실 +3) / 웨스턴 시드니 원더러스 5위 11점 (3승2무2패, 득실 +0)",
   "head_to_head": [
     "2026-03-13 브리즈번 로어 2-2 웨스턴 시드니 원더러스",
     "2025-12-13 웨스턴 시드니 원더러스 0-0 브리즈번 로어",
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-12 A-League",
     "home_days_rest": 7,
-    "away_prev": "2026-12-05 A-League",
-    "away_days_rest": 13
+    "away_prev": "2026-12-13 A-League",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

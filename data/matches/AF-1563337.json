@@ -12,11 +12,11 @@
   "away_en": "Stoke City",
   "odds": {
     "line": 2.5,
-    "home": 2.39,
+    "home": 2.41,
     "best_home": 2.58,
-    "draw": 3.32,
+    "draw": 3.33,
     "best_draw": 3.5,
-    "away": 2.75,
+    "away": 2.76,
     "best_away": 3.0,
     "over": 1.85,
     "best_over": 1.89,
@@ -28,14 +28,14 @@
         "under": 1.88
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 14곳 북메이커)",
     "event_id": "716a71781cfd2a2fe8c573ce066ec64a",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.594,
-    "away_goals": 1.227
+    "home_goals": 1.595,
+    "away_goals": 1.23
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.214,
-      "xg_against": 1.437,
+      "xg_against": 1.438,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.5,
       "played": 10,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.206,
+      "xg_for": 1.207,
       "xg_against": 1.522,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.5,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:05 KST",
+  "collected_at": "2026-12-14 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

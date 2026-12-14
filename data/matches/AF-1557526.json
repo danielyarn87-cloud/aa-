@@ -12,23 +12,23 @@
   "away_en": "Crystal Palace",
   "odds": {
     "line": 2.5,
-    "home": 2.19,
-    "best_home": 2.32,
-    "draw": 3.32,
-    "best_draw": 3.51,
-    "away": 3.27,
-    "best_away": 3.45,
+    "home": 2.26,
+    "best_home": 2.44,
+    "draw": 3.36,
+    "best_draw": 3.5,
+    "away": 3.13,
+    "best_away": 3.4,
     "over": 1.97,
-    "best_over": 2.05,
-    "under": 1.82,
+    "best_over": 2.06,
+    "under": 1.81,
     "best_under": 1.89,
     "totals": {
       "2.5": {
         "over": 1.97,
-        "under": 1.82
+        "under": 1.81
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
     "event_id": "d77966ec6ba0c8de6c15541c939b1485",
     "sport": "soccer_epl"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-14 06:04 KST",
+  "collected_at": "2026-12-14 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
