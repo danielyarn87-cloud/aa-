@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:41:55+09:00",
+ "updated": "2026-12-14T15:41:50+09:00",
  "items": [
   {
    "id": "737217482080",
@@ -4435,73 +4435,6 @@
     "AF-1550229",
     "AF-1635637"
    ]
-  },
-  {
-   "id": "a0dab8e457d2",
-   "category": "injury",
-   "impact": "high",
-   "summary": "40million 유로 영입 모이즈 킨이 부상으로 결장해 코모의 계산이 빗나갔다.",
-   "title": "Como's €40m Moise Kean gamble fails as injury keeps striker out",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YY2I4MlRoN1R2VTFjRWVXUm9POFNyTkFIWVVIazE5NURDek1QOVpuSnhKU3U1NkZHTGFELUtjLXRnNWpVaWJYbkZYeEZoMTA?oc=5",
-   "published": "2026-12-07T15:34:00+09:00",
-   "found": "2026-12-07T21:41:50+09:00",
-   "team": "코모",
-   "team_en": "Como",
-   "match_ids": [
-    "AF-1550229",
-    "AF-1635637"
-   ]
-  },
-  {
-   "id": "4c3f5f4c563a",
-   "category": "injury",
-   "impact": "low",
-   "summary": "케시에가 부상으로 힘든 출발 후 아탈란타에 복귀했으며 최근 6경기 무패 흐름에 기여했다.",
-   "title": "Franck Kessié returns to Atalanta: injury-hit start, six-game unbeaten run and goals vs Inter and Lazio",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83Q200eUF5NnBnUHZ3ck5CVXF6TlRrWU9MdV9fWGRmbE82cGFvdXd1clVBcWtEaDlMSnlCN3B1QzVhVVk0bnE5dHdHQjJCWjQ?oc=5",
-   "published": "2026-12-07T15:19:00+09:00",
-   "found": "2026-12-14T09:41:50+09:00",
-   "team": "아탈란타",
-   "team_en": "Atalanta",
-   "match_ids": [
-    "AF-1550227"
-   ]
-  },
-  {
-   "id": "dd085afc5320",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "부상 중이던 젊은 수비수가 복귀에 가까워져 수비 옵션이 늘어날 전망이다.",
-   "title": "Manchester United receive huge injury boost with talented defender close to returning",
-   "source": "Manchester Evening News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUxLckc3OWZCUnZuWGhvOEFkR21RMzE1V19pOXIzNE1maF9CWnNVUy1fR1VUNVFnZTRueGM3ODd4Qlc1MWdBRGdOejg5WXMtRHNqb0hVNlA1RjBHOGtSVktwMzdCXzdBYlNVd3hjdTN1M3pNU1dWMUxQVDFBOEpFSkxhR2wtVUJKQnBJMXZHanBfUWdJTVpSZTg1b1AyNkFjUVIw0gGoAUFVX3lxTFB5bVU5Ri1heEpiQmI2QUdoc1Z4ZFJoR3ZrdFFyVC1qOENFS1g2YzI1a2JtR3c0TU9wVnJSWU1seFh1Z09UckVYNWM1S0VsaTRrWTJfN1NnRmRQY1F5M05kTHU4YVpBcHVRRUpLa1ZlalplUmhIeEdiSjRybmUyc19BSjVzQzJyTzlHZlRxQjhRNDh4OWg1ZkljVGgzcXczZTFpYlJ5ckJ4Mg?oc=5",
-   "published": "2026-12-07T15:00:00+09:00",
-   "found": "2026-12-08T09:41:49+09:00",
-   "team": "맨체스터 유나이티드",
-   "team_en": "Manchester United",
-   "match_ids": [
-    "AF-1557510",
-    "AF-1635696"
-   ]
-  },
-  {
-   "id": "80d40aeb7129",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "콘offset 브래들리가 10개월 만의 무릎 부상에서 복귀해 리버풀 훈련에 합류했다.",
-   "title": "Conor Bradley back in Liverpool training after 10 months out with knee injury",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRV9pZmV2OFlPRjFHZmFBeFR2akdYbFdnQk5pMkVGUFp5end1RVhQNjJkS183LUJSYTZpTUx6a0hyTkhxX2R3ZE5yNHJsSXM?oc=5",
-   "published": "2026-12-07T13:33:00+09:00",
-   "found": "2026-12-08T21:41:53+09:00",
-   "team": "리버풀",
-   "team_en": "Liverpool",
-   "match_ids": [
-    "AF-1557514",
-    "AF-1635687"
-   ]
   }
  ],
  "seen": {
@@ -8686,6 +8619,13 @@
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkNiMXF4RGZrVTBnN0wyaVVDc2JtNUhOZHdDOFJ1cFh6RUlUQ1lFS19Ub0FmbUlRZi12Qlhxbk1JMGJ6TXlobmhnQUpkNWhZREdVMnFHeno4MlZVaEE0c0tLd1g0UFZLT00zZ013S3VGRER0WFduZjdNNTZzZUdPV2FHZjc4U2NUck9DT19zQi1CbS1jdTUwb1VGbVo4YlhBRW5nNE9Kc3dscTJ5cUNvbjRIRVRuYkVwMWNzZDJQX1NMMlBWcnliS3lfMkthdmxF?oc=5": "2026-12-14T12:41:55+09:00",
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0V4anZNMEMwODdDNHNKeWk5U3RVYWxQZk55ejR2SXd2R0dtNk1QWHBGbkNKNWNkZGNlZnFYVnVHSzZiU3QwTUE2bWdqem9mQS0tN1pKWDNEUlVabGw5UkZkcGMydlV2UVgyY0dXRnZlcGJEVlhkcU1wbTJiWTVlMVBDdmZiNmxSazRPNVl5bFJLNFNOTEE?oc=5": "2026-12-14T12:41:55+09:00",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnJGRmVkYV9VWlRibW1NcTN0WDViV0F3ckNBZmNTcVJFcFdZZFdjMUhiYU5PQTRfTm1VRTExa3hYcmowanp5cVRGajVXU3VPNHQ2V21qM25ScEhnTDdCZlJsbXN2NVpiX0huSjNDT1o4eHhXZzNGRnBwZjNpN2R6cUpKTFJPN2pfYnlEdVZfRjg?oc=5": "2026-12-14T12:41:55+09:00",
-  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHVRWHZrWm1qM1g0UmdMcFhFUktxV0M3RU9ZdEhCdzFvLXR5OExYbVpkRTNhWmFTaUxTTV9La3dmZEtBckNTOTd3allaUllTTW5wYU5IcFZkQ1E3dnVJanprclAwZDhHSTM5c0NrOVVEdVh3QkxDWk5EZXFmcW1BcGRxLThpc0VMNUdxVW1fcjdDNUVFWktPTlpNaE9lYjE1NzJHenJzT0dXSjdxTFJQbUpmX2N1OXVZX29yNnhnYk9FM0JQcXRoT1Etb2FpdWItbER2RmRscy1xQnFqNTJLdmZ1RDB0Zw?oc=5": "2026-12-14T12:41:55+09:00"
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHVRWHZrWm1qM1g0UmdMcFhFUktxV0M3RU9ZdEhCdzFvLXR5OExYbVpkRTNhWmFTaUxTTV9La3dmZEtBckNTOTd3allaUllTTW5wYU5IcFZkQ1E3dnVJanprclAwZDhHSTM5c0NrOVVEdVh3QkxDWk5EZXFmcW1BcGRxLThpc0VMNUdxVW1fcjdDNUVFWktPTlpNaE9lYjE1NzJHenJzT0dXSjdxTFJQbUpmX2N1OXVZX29yNnhnYk9FM0JQcXRoT1Etb2FpdWItbER2RmRscy1xQnFqNTJLdmZ1RDB0Zw?oc=5": "2026-12-14T12:41:55+09:00",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0wyZzB6dHlJRjhKOE5VU21CSjhndEoxUEtqd3drZmhRM0V1ZzVZUTN1OXNIb3RNTHJZTG9SckRKdlExVkxNYzkyRTQ1SjNUWFFMc3ZMS29XUlVvdGx1VThoQjJpTm1mSlRSdzhlVk1VcTdwdmo1S2h0QmhDMnNTZmFqYU96R2phbGc?oc=5": "2026-12-14T15:41:50+09:00",
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jc01xTVZ0RTh5eU9GR29uWmlQNzFham1aWGExNnNxa25qUUVOY29SZnJBRV9KUVB4RmxNR3JPVGdrWl9QWE8tVjQ5MFdmRlU?oc=5": "2026-12-14T15:41:50+09:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdG82N1llTkxLeGVoVGJpZUd6Z25HTDI4NWpUVHV4NG9ucVJjd3V2YjcyMVhhVDJPMWpEZGVmcDF0bUZEeC01QlJseTQ4ZHNKSHhTLUdqaUxaLVEzb0c1SDZpZm5ua0ZKQ0hsNHl6dFVxNk9rLUFucUQxWXNjUVF3MDJSQmRuRmU5ZV95RUhmb3hOSEh4UjVPaXZqX1k?oc=5": "2026-12-14T15:41:50+09:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeklkMDFBc29pa3dkeHUwd3hKRjV6bGN5RkR4amFkc0FWcE1sWnZORmI5bXotU1VLOWRsWmpCSHl5UTVMdTBEaUFjZUo4eVBZOWZBSDdldEE4MTgyLTNVLUlKQzI3SHlVMkUySEF5ZWZEYk5qWkFDX0cwU1hSNGZtUGIwdG1sVmc?oc=5": "2026-12-14T15:41:50+09:00",
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QMzc1Y3VTQ2VwTkdmRldPQnFWanpINGxnbmJfSVNuUWxEZDhULXRueTFfVFpIRVZ5Nm5GS1FjWWlvdWpKYmFoU2ltVXdDREE?oc=5": "2026-12-14T15:41:50+09:00",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1M4NHpCaHBUcXJGWGY2ZldPMXlXY3ZBWmRranBxaHdDMTZmQjkwLUZsOWVrWk05Y29Ya0xHclRtYk9rcFNwX0EzampsY2VNY21OaHlSdFFHNUhaOEhiekZzR243T1JjY0czemhHMUVqemdnYnFiaG05ZUtuRVVJemk4VnJfQkNHVmFr?oc=5": "2026-12-14T15:41:50+09:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0VITURpS2wyU0Fkb2prQjJkWUVLOHN6NXlFZ2F6ZkNGd0tuQUtBZnZBY1F4alIwVnVFdGRKdC1VT2wtQURucHM2UVZVUUhnNFFOeUJrdVlMSFFHbXVXeEFfWTJCTkFEWDdmSE1Vci1Ud2hqcjNzS0FQcTdOLXNBZ04zRHJuZ3RrR2p3ZU1MeHRSb2ppUXc?oc=5": "2026-12-14T15:41:50+09:00"
  }
 }
