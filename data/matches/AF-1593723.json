@@ -12,7 +12,7 @@
   "away_en": "Melbourne Victory",
   "odds": {
     "line": 2.5,
-    "home": 2.52,
+    "home": 2.53,
     "best_home": 2.72,
     "draw": 3.3,
     "best_draw": 3.5,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 14:04 KST",
+  "collected_at": "2026-12-16 06:05 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 멜버른 시티 홈 2경기"
   ],

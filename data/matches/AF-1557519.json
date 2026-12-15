@@ -12,34 +12,34 @@
   "away_en": "Newcastle",
   "odds": {
     "line": 2.5,
-    "home": 1.91,
-    "best_home": 2.0,
+    "home": 1.92,
+    "best_home": 2.02,
     "draw": 3.82,
     "best_draw": 4.05,
-    "away": 3.66,
-    "best_away": 3.95,
+    "away": 3.63,
+    "best_away": 3.9,
     "over": 1.59,
-    "best_over": 1.66,
-    "under": 2.33,
-    "best_under": 2.44,
+    "best_over": 1.67,
+    "under": 2.32,
+    "best_under": 2.46,
     "totals": {
       "3.5": {
-        "over": 2.47,
-        "under": 1.54
+        "over": 2.42,
+        "under": 1.61
       },
       "2.5": {
         "over": 1.59,
-        "under": 2.33
+        "under": 2.32
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 11곳 북메이커)",
     "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.55,
-    "away_goals": 1.248
+    "home_goals": 1.553,
+    "away_goals": 1.24
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.877,
-      "xg_against": 0.777,
+      "xg_for": 1.878,
+      "xg_against": 0.775,
       "raw_goals_for": 2.0,
       "raw_goals_against": 0.6,
       "played": 8,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.494,
-      "xg_against": 1.375,
+      "xg_for": 1.492,
+      "xg_against": 1.376,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.3,
       "played": 7,
@@ -84,7 +84,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "브렌트퍼드 5위 25점 (6승7무2패, 득실 +15) / 뉴캐슬 9위 22점 (6승4무5패, 득실 +1)",
+  "table": "브렌트퍼드 5위 25점 (6승7무2패, 득실 +15) / 뉴캐슬 10위 22점 (6승4무5패, 득실 +1)",
   "head_to_head": [
     "2026-02-07 뉴캐슬 2-3 브렌트퍼드",
     "2025-11-09 브렌트퍼드 3-1 뉴캐슬",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 14:04 KST",
+  "collected_at": "2026-12-16 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

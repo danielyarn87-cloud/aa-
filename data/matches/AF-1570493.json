@@ -12,14 +12,14 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 1.77,
+    "home": 1.78,
     "best_home": 1.84,
-    "draw": 3.64,
+    "draw": 3.62,
     "best_draw": 3.94,
-    "away": 4.51,
-    "best_away": 4.87,
+    "away": 4.49,
+    "best_away": 4.85,
     "over": 1.89,
-    "best_over": 1.93,
+    "best_over": 1.94,
     "under": 1.9,
     "best_under": 2.01,
     "totals": {
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.627,
-    "away_goals": 1.435
+    "home_goals": 1.623,
+    "away_goals": 1.432
   },
   "stats": {
     "basis": "venue",
@@ -43,7 +43,7 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.898,
+      "xg_for": 1.897,
       "xg_against": 1.191,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.1,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.41,
-      "xg_against": 1.244,
+      "xg_for": 1.409,
+      "xg_against": 1.243,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.1,
       "played": 8,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 14:04 KST",
+  "collected_at": "2026-12-16 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

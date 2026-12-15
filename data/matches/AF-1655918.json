@@ -1,0 +1,65 @@
+{
+  "id": "AF-1655918",
+  "sport": "soccer",
+  "league": "일왕배 Quarter-finals",
+  "league_id": 102,
+  "league_name": "일왕배",
+  "kickoff": "2026-12-23 19:00 KST",
+  "kickoff_iso": "2026-12-23T19:00:00+09:00",
+  "home": "시미즈 S펄스",
+  "away": "가시마 앤틀러스",
+  "home_en": "Shimizu S-pulse",
+  "away_en": "Kashima",
+  "odds": {
+    "line": 2.5,
+    "note": "API-Football 에 이 경기 배당이 아직 없음"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.5,
+    "away_goals": 1.2
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (0경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.5,
+      "xg_against": 1.2,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 0.0,
+      "played": 0
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (0경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.2,
+      "xg_against": 1.5,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 0.0,
+      "played": 0
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "IAI Stadium Nihondaira",
+  "source_ids": {
+    "api_football_fixture": 1655918,
+    "home_team": 283,
+    "away_team": 290,
+    "league": 102,
+    "season": 2026
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-16 06:05 KST"
+}

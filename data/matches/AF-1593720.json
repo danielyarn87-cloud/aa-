@@ -14,21 +14,21 @@
     "line": 2.5,
     "home": 1.68,
     "best_home": 1.78,
-    "draw": 3.82,
+    "draw": 3.84,
     "best_draw": 4.03,
-    "away": 4.39,
-    "best_away": 5.0,
-    "over": 1.65,
-    "best_over": 1.72,
+    "away": 4.41,
+    "best_away": 4.9,
+    "over": 1.66,
+    "best_over": 1.74,
     "under": 2.1,
     "best_under": 2.2,
     "totals": {
       "2.5": {
-        "over": 1.65,
+        "over": 1.66,
         "under": 2.1
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
     "event_id": "19dc94fc421dfe372265f0bb40f38edd",
     "sport": "soccer_australia_aleague"
   },
@@ -63,13 +63,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "V. Campuzano (Knee Injury - ACL)",
+      "T. Sekine (Muscle Injury)",
+      "A. Walatee (Ankle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "M. Dench (Foot Injury)",
+      "B. Kaltack (Knee Injury)",
+      "T. Lawrence (Muscle Injury)",
+      "C. Nieuwenhof (Knee Injury)",
+      "J. O'Shea (Injury)",
+      "T. Ostler (Broken Jaw)",
+      "L. Sollitt (Inactive)",
+      "S. Sutton (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Sydney Football Stadium",
@@ -98,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 14:04 KST",
+  "collected_at": "2026-12-16 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
