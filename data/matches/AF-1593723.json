@@ -12,23 +12,23 @@
   "away_en": "Melbourne Victory",
   "odds": {
     "line": 2.5,
-    "home": 2.41,
-    "best_home": 2.63,
-    "draw": 3.31,
+    "home": 2.52,
+    "best_home": 2.72,
+    "draw": 3.29,
     "best_draw": 3.5,
-    "away": 2.69,
-    "best_away": 2.83,
-    "over": 1.85,
+    "away": 2.58,
+    "best_away": 2.7,
+    "over": 1.86,
     "best_over": 1.96,
-    "under": 1.87,
+    "under": 1.86,
     "best_under": 1.93,
     "totals": {
       "2.5": {
-        "over": 1.85,
-        "under": 1.87
+        "over": 1.86,
+        "under": 1.86
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 12곳 북메이커)",
     "event_id": "8ad28af1e4a1746cbcb042c3a0a0e365",
     "sport": "soccer_australia_aleague"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 06:04 KST",
+  "collected_at": "2026-12-15 10:51 KST",
   "빠진 자료": [
     "홈·원정 기록 3경기 미만: 멜버른 시티 홈 2경기"
   ],

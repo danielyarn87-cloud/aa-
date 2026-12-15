@@ -12,20 +12,20 @@
   "away_en": "Kairat Almaty",
   "odds": {
     "line": 3.5,
-    "home": 1.17,
-    "best_home": 1.2,
+    "home": 1.18,
+    "best_home": 1.22,
     "draw": 7.33,
     "best_draw": 8.2,
-    "away": 13.16,
+    "away": 13.07,
     "best_away": 15.0,
-    "over": 1.91,
+    "over": 1.9,
     "best_over": 2.0,
-    "under": 1.87,
+    "under": 1.88,
     "best_under": 1.95,
     "totals": {
       "3.5": {
-        "over": 1.91,
-        "under": 1.87
+        "over": 1.9,
+        "under": 1.88
       },
       "2.5": {
         "over": 1.33,
@@ -87,8 +87,8 @@
   "table": "트벤테 12위 9점 (3승0무2패, 득실 +4) / 카이라트 24위 5점 (1승2무2패, 득실 -6)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-14 Eredivisie",
-    "home_days_rest": 4,
+    "home_prev": "2026-12-11 UEFA Europa Conference League",
+    "home_days_rest": 7,
     "away_prev": "2026-12-11 UEFA Europa Conference League",
     "away_days_rest": 7
   },
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 06:04 KST",
+  "collected_at": "2026-12-15 10:50 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 카이라트 원정 2경기"

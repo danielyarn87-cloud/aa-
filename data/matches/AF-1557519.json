@@ -12,11 +12,11 @@
   "away_en": "Newcastle",
   "odds": {
     "line": 2.5,
-    "home": 1.92,
-    "best_home": 2.06,
-    "draw": 3.81,
+    "home": 1.91,
+    "best_home": 2.0,
+    "draw": 3.82,
     "best_draw": 4.05,
-    "away": 3.65,
+    "away": 3.66,
     "best_away": 3.95,
     "over": 1.59,
     "best_over": 1.66,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 06:04 KST",
+  "collected_at": "2026-12-15 10:49 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

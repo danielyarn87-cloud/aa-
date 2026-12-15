@@ -14,7 +14,7 @@
     "line": 3.5,
     "home": 1.13,
     "best_home": 1.16,
-    "draw": 8.52,
+    "draw": 8.5,
     "best_draw": 9.7,
     "away": 17.68,
     "best_away": 21.0,
@@ -87,8 +87,8 @@
   "table": "노르셸란 13위 8점 (2승2무1패, 득실 +3) / KuPS 쿠오피오 36위 1점 (0승1무4패, 득실 -9)",
   "head_to_head": "자료 없음",
   "schedule": {
-    "home_prev": "2026-12-11 UEFA Europa Conference League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-15 DBU Pokalen",
+    "home_days_rest": 3,
     "away_prev": "2026-12-11 UEFA Europa Conference League",
     "away_days_rest": 7
   },
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 06:04 KST",
+  "collected_at": "2026-12-15 10:50 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
