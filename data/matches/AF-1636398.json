@@ -12,27 +12,27 @@
   "away_en": "Trabzonspor",
   "odds": {
     "line": 2.5,
-    "home": 2.21,
-    "best_home": 2.3,
-    "draw": 3.48,
-    "best_draw": 3.66,
-    "away": 2.95,
-    "best_away": 3.13,
+    "home": 2.33,
+    "best_home": 2.42,
+    "draw": 3.47,
+    "best_draw": 3.65,
+    "away": 2.79,
+    "best_away": 2.97,
     "over": 1.62,
     "best_over": 1.67,
-    "under": 2.25,
-    "best_under": 2.29,
+    "under": 2.27,
+    "best_under": 2.3,
     "totals": {
       "2.5": {
         "over": 1.62,
-        "under": 2.25
+        "under": 2.27
       },
       "3.5": {
-        "over": 2.5,
+        "over": 2.46,
         "under": 1.5
       },
       "4.5": {
-        "over": 4.33,
+        "over": 4.3,
         "under": 1.19
       }
     },
@@ -79,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadion Rajko Mit",
+  "venue": "Rajko Mitić Stadion",
   "source_ids": {
     "api_football_fixture": 1636398,
     "home_team": 598,
@@ -127,7 +127,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 10:50 KST",
+  "collected_at": "2026-12-15 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 츠르베나 즈베즈다 홈 2경기, 트라브존스포르 원정 2경기"

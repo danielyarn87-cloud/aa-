@@ -12,10 +12,10 @@
   "away_en": "1899 Hoffenheim",
   "odds": {
     "line": 3.5,
-    "home": 3.83,
+    "home": 3.81,
     "best_home": 4.07,
-    "draw": 4.11,
-    "best_draw": 4.5,
+    "draw": 4.12,
+    "best_draw": 4.55,
     "away": 1.78,
     "best_away": 1.84,
     "over": 2.14,
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 10:50 KST",
+  "collected_at": "2026-12-15 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

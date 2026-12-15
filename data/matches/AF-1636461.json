@@ -12,27 +12,27 @@
   "away_en": "Heart Of Midlothian",
   "odds": {
     "line": 2.5,
-    "home": 2.18,
-    "best_home": 2.28,
-    "draw": 3.6,
-    "best_draw": 3.8,
-    "away": 2.94,
-    "best_away": 3.15,
-    "over": 1.6,
-    "best_over": 1.65,
-    "under": 2.28,
+    "home": 2.24,
+    "best_home": 2.35,
+    "draw": 3.62,
+    "best_draw": 3.89,
+    "away": 2.83,
+    "best_away": 2.99,
+    "over": 1.59,
+    "best_over": 1.62,
+    "under": 2.33,
     "best_under": 2.38,
     "totals": {
       "2.5": {
-        "over": 1.6,
-        "under": 2.28
+        "over": 1.59,
+        "under": 2.33
       },
       "3.5": {
-        "over": 2.44,
-        "under": 1.51
+        "over": 2.42,
+        "under": 1.52
       },
       "4.5": {
-        "over": 4.21,
+        "over": 4.13,
         "under": 1.2
       }
     },
@@ -79,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Alphamega Stadium",
+  "venue": "Stelios Kyriakides Stadium",
   "source_ids": {
     "api_football_fixture": 1636461,
     "home_team": 3403,
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 10:50 KST",
+  "collected_at": "2026-12-15 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

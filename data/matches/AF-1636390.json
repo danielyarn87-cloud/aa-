@@ -12,28 +12,28 @@
   "away_en": "Egnatia Rrogozhinë",
   "odds": {
     "line": 3.5,
-    "home": 1.18,
-    "best_home": 1.22,
-    "draw": 6.61,
-    "best_draw": 7.55,
-    "away": 13.08,
-    "best_away": 16.5,
-    "over": 2.2,
-    "best_over": 2.25,
-    "under": 1.65,
-    "best_under": 1.69,
+    "home": 1.21,
+    "best_home": 1.24,
+    "draw": 6.08,
+    "best_draw": 6.85,
+    "away": 12.04,
+    "best_away": 15.0,
+    "over": 2.23,
+    "best_over": 2.32,
+    "under": 1.63,
+    "best_under": 1.67,
     "totals": {
       "2.5": {
-        "over": 1.47,
-        "under": 2.57
+        "over": 1.49,
+        "under": 2.5
       },
       "3.5": {
-        "over": 2.2,
-        "under": 1.65
+        "over": 2.23,
+        "under": 1.63
       },
       "4.5": {
-        "over": 3.62,
-        "under": 1.26
+        "over": 3.69,
+        "under": 1.25
       }
     },
     "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 6곳 북메이커)",
@@ -79,7 +79,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estádio Municipal de Braga",
   "source_ids": {
     "api_football_fixture": 1636390,
     "home_team": 217,
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-15 10:50 KST",
+  "collected_at": "2026-12-15 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 에그나티아 원정 2경기"
