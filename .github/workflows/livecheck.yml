@@ -26,7 +26,12 @@ jobs:
           r = s.get("response"); r = r[0] if isinstance(r, list) and r else r
           print("status", (r or {}).get("subscription"), (r or {}).get("requests"), s.get("errors"))
           l = get("https://v3.football.api-sports.io/fixtures?live=all", h)
-          print("af live", len(l.get("response") or []), l.get("errors"), [x["fixture"]["id"] for x in (l.get("response") or []) if x["league"]["id"] in (3, 2, 848)])
+          print("af live", len(l.get("response") or []), l.get("errors"))
+          for x in (l.get("response") or []):
+              print("  AF", x["league"]["id"], x["league"]["name"][:24], x["fixture"]["id"], x["fixture"]["status"]["short"], x["fixture"]["status"].get("elapsed"), x["teams"]["home"]["name"][:18], x["goals"]["home"], "-", x["goals"]["away"], x["teams"]["away"]["name"][:18])
+          try:
+              d = get("https://raise-fulltime.com/api/live?t=9"); print("site live keys", list((d.get("live") or {}).keys())[:30])
+          except Exception as e: print("site 실패", e)
           PY
       - name: 유튜브 최근 영상 조회수
         run: |
