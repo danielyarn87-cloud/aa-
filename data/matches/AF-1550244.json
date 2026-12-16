@@ -13,18 +13,18 @@
   "odds": {
     "line": 2.5,
     "home": 1.81,
-    "best_home": 1.92,
+    "best_home": 1.93,
     "draw": 3.69,
     "best_draw": 3.93,
-    "away": 4.2,
+    "away": 4.19,
     "best_away": 4.53,
-    "over": 1.81,
-    "best_over": 1.94,
+    "over": 1.8,
+    "best_over": 1.93,
     "under": 1.98,
     "best_under": 2.07,
     "totals": {
       "2.5": {
-        "over": 1.81,
+        "over": 1.8,
         "under": 1.98
       }
     },
@@ -64,13 +64,17 @@
   },
   "lineup": {
     "home_absent": [
-      "E. Pieragnolo (Jumpers Knee)",
-      "Fali Candé (Jumpers Knee)",
-      "D. Boloca (Muscle Bruise)",
-      "Y. Paz (Jumpers Knee)"
+      "V. Adzic (Knee Injury)",
+      "D. Boloca (Muscle Injury)",
+      "I. Kone (Broken Leg)",
+      "F. Leysen (Knee Injury - ACL)",
+      "S. Turati (Head Injury)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "Diego Carlos (Muscle Injury)",
+      "L. Valenti (Coach's Decision)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -103,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

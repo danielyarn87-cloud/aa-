@@ -13,18 +13,18 @@
   "odds": {
     "line": 2.5,
     "home": 1.78,
-    "best_home": 1.84,
+    "best_home": 1.85,
     "draw": 3.63,
     "best_draw": 3.94,
-    "away": 4.48,
-    "best_away": 4.72,
-    "over": 1.89,
-    "best_over": 1.94,
+    "away": 4.49,
+    "best_away": 4.75,
+    "over": 1.88,
+    "best_over": 1.93,
     "under": 1.9,
     "best_under": 2.01,
     "totals": {
       "2.5": {
-        "over": 1.89,
+        "over": 1.88,
         "under": 1.9
       }
     },
@@ -89,8 +89,8 @@
     "2021-07-31 알라베스 0-1 엘체"
   ],
   "schedule": {
-    "home_prev": "2026-12-12 La Liga",
-    "home_days_rest": 8,
+    "home_prev": "2026-12-17 Copa del Rey",
+    "home_days_rest": 3,
     "away_prev": "2026-12-12 La Liga",
     "away_days_rest": 8
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

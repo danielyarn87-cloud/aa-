@@ -12,31 +12,31 @@
   "away_en": "Sheffield Utd",
   "odds": {
     "line": 2.5,
-    "home": 1.9,
-    "best_home": 1.95,
-    "draw": 3.38,
-    "best_draw": 3.5,
-    "away": 4.0,
+    "home": 1.89,
+    "best_home": 1.91,
+    "draw": 3.4,
+    "best_draw": 3.49,
+    "away": 4.04,
     "best_away": 4.2,
-    "over": 2.04,
+    "over": 2.03,
     "best_over": 2.1,
     "under": 1.75,
     "best_under": 1.78,
     "totals": {
       "2.5": {
-        "over": 2.04,
+        "over": 2.03,
         "under": 1.75
       },
       "3.5": {
-        "over": 3.52,
-        "under": 1.27
+        "over": 3.47,
+        "under": 1.26
       },
       "4.5": {
-        "over": 6.93,
-        "under": 1.07
+        "over": 6.83,
+        "under": 1.06
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 6곳, 언더/오버 5곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

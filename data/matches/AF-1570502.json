@@ -12,12 +12,12 @@
   "away_en": "Espanyol",
   "odds": {
     "line": 2.5,
-    "home": 2.15,
+    "home": 2.14,
     "best_home": 2.27,
     "draw": 3.31,
     "best_draw": 3.48,
-    "away": 3.43,
-    "best_away": 3.65,
+    "away": 3.46,
+    "best_away": 3.75,
     "over": 2.08,
     "best_over": 2.2,
     "under": 1.73,
@@ -63,13 +63,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "S. Canos (Knee Injury - ACL)",
+      "A. Dieng (Hamstring Injury)",
+      "H. Duro (Red Card)",
+      "D. Lopez (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "A. Calatrava (Knee Injury - ACL)",
+      "K. Garcia (Hamstring Injury)",
+      "G. Moscardo (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Estadio de Mestalla",
@@ -89,8 +98,8 @@
     "2023-05-28 발렌시아 2-2 에스파뇰"
   ],
   "schedule": {
-    "home_prev": "2026-12-13 La Liga",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-17 Copa del Rey",
+    "home_days_rest": 2,
     "away_prev": "2026-12-15 La Liga",
     "away_days_rest": 4
   },
@@ -98,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

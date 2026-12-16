@@ -12,24 +12,24 @@
   "away_en": "Real Madrid",
   "odds": {
     "line": 3.5,
-    "home": 8.98,
-    "best_home": 10.0,
-    "draw": 6.02,
-    "best_draw": 6.8,
-    "away": 1.28,
-    "best_away": 1.34,
-    "over": 1.92,
-    "best_over": 2.0,
-    "under": 1.86,
-    "best_under": 1.97,
+    "home": 9.99,
+    "best_home": 11.5,
+    "draw": 6.43,
+    "best_draw": 7.2,
+    "away": 1.24,
+    "best_away": 1.31,
+    "over": 1.89,
+    "best_over": 1.97,
+    "under": 1.89,
+    "best_under": 1.98,
     "totals": {
       "3.5": {
-        "over": 1.92,
-        "under": 1.86
+        "over": 1.89,
+        "under": 1.89
       },
       "2.5": {
-        "over": 1.35,
-        "under": 3.17
+        "over": 1.33,
+        "under": 3.28
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
@@ -93,8 +93,8 @@
     "2016-12-10 레알 마드리드 3-2 데포르티보"
   ],
   "schedule": {
-    "home_prev": "2026-12-14 La Liga",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-17 Copa del Rey",
+    "home_days_rest": 4,
     "away_prev": "2026-12-14 La Liga",
     "away_days_rest": 7
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

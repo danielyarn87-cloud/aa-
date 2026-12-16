@@ -16,8 +16,8 @@
     "best_home": 1.87,
     "draw": 3.65,
     "best_draw": 3.85,
-    "away": 4.4,
-    "best_away": 4.8,
+    "away": 4.42,
+    "best_away": 4.9,
     "over": 1.97,
     "best_over": 2.06,
     "under": 1.83,
@@ -63,13 +63,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "B. Aaronson (Foot Injury)",
+      "M. Joseph (Knee Injury - ACL)",
+      "N. Okafor (Groin Injury)"
+    ],
+    "home_doubtful": [
+      "A. Stach (Hip Injury)"
+    ],
+    "away_absent": [
+      "O. Bobb (Groin Injury)",
+      "J. King (Ankle Injury)",
+      "H. Larsson (Muscle Injury)",
+      "B. Lecomte (Achilles Tendon Injury)",
+      "R. Sessegnon (Hamstring Injury)",
+      "E. Smith Rowe (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Elland Road",
@@ -98,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

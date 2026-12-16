@@ -12,27 +12,27 @@
   "away_en": "Western Sydney Wanderers",
   "odds": {
     "line": 2.5,
-    "home": 2.86,
-    "best_home": 3.12,
-    "draw": 3.55,
+    "home": 2.79,
+    "best_home": 2.95,
+    "draw": 3.56,
     "best_draw": 3.81,
-    "away": 2.18,
-    "best_away": 2.32,
-    "over": 1.61,
+    "away": 2.24,
+    "best_away": 2.35,
+    "over": 1.56,
     "best_over": 1.65,
-    "under": 2.21,
-    "best_under": 2.27,
+    "under": 2.27,
+    "best_under": 2.38,
     "totals": {
       "3.5": {
-        "over": 2.33,
-        "under": 1.5
+        "over": 2.53,
+        "under": 1.48
       },
       "2.5": {
-        "over": 1.61,
-        "under": 2.21
+        "over": 1.56,
+        "under": 2.27
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 8곳 북메이커)",
     "event_id": "3c3aaed2563a689287e6f1894eb8c46e",
     "sport": "soccer_australia_aleague"
   },
@@ -67,13 +67,18 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "D. Valkanis (Leg Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "N. Barrie (Red Card)",
+      "A. Pantazopoulos (Hamstring Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Suncorp Stadium",
@@ -102,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

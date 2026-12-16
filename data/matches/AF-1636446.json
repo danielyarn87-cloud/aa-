@@ -12,31 +12,31 @@
   "away_en": "St. Truiden",
   "odds": {
     "line": 3.5,
-    "home": 2.1,
-    "best_home": 2.18,
-    "draw": 3.7,
+    "home": 2.09,
+    "best_home": 2.15,
+    "draw": 3.72,
     "best_draw": 3.86,
-    "away": 3.06,
+    "away": 3.1,
     "best_away": 3.21,
     "over": 2.23,
-    "best_over": 2.32,
-    "under": 1.64,
-    "best_under": 1.68,
+    "best_over": 2.29,
+    "under": 1.63,
+    "best_under": 1.67,
     "totals": {
       "2.5": {
-        "over": 1.49,
-        "under": 2.51
+        "over": 1.5,
+        "under": 2.45
       },
       "3.5": {
         "over": 2.23,
-        "under": 1.64
+        "under": 1.63
       },
       "4.5": {
-        "over": 3.7,
+        "over": 3.63,
         "under": 1.25
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 6곳, 언더/오버 5곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 신트트라위던 원정 2경기"

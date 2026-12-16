@@ -12,19 +12,19 @@
   "away_en": "Lincoln",
   "odds": {
     "line": 2.5,
-    "home": 2.25,
-    "best_home": 2.38,
-    "draw": 3.25,
-    "best_draw": 3.4,
-    "away": 3.03,
-    "best_away": 3.15,
-    "over": 1.99,
+    "home": 2.24,
+    "best_home": 2.35,
+    "draw": 3.27,
+    "best_draw": 3.45,
+    "away": 3.04,
+    "best_away": 3.2,
+    "over": 1.98,
     "best_over": 2.08,
     "under": 1.75,
     "best_under": 1.79,
     "totals": {
       "2.5": {
-        "over": 1.99,
+        "over": 1.98,
         "under": 1.75
       }
     },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

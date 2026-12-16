@@ -12,19 +12,19 @@
   "away_en": "1. FC Köln",
   "odds": {
     "line": 3.5,
-    "home": 1.88,
-    "best_home": 1.96,
+    "home": 1.89,
+    "best_home": 2.0,
     "draw": 3.88,
     "best_draw": 4.1,
-    "away": 3.66,
+    "away": 3.62,
     "best_away": 3.9,
-    "over": 2.33,
+    "over": 2.34,
     "best_over": 2.42,
     "under": 1.57,
     "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.33,
+        "over": 2.34,
         "under": 1.57
       },
       "2.5": {
@@ -32,7 +32,7 @@
         "under": 2.46
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 9곳 북메이커)",
     "event_id": "592b678b0f51776333175cc4990ca4fd",
     "sport": "soccer_germany_bundesliga"
   },
@@ -67,13 +67,29 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "K. Potulski (Hamstring Injury)",
+      "Silas (Broken Shinbone)"
+    ],
+    "home_doubtful": [
+      "K. Sano (Eye Injury)"
+    ],
+    "away_absent": [
+      "A. Castro-Montes (Calf Injury)",
+      "T. Dallinga (Knee Injury)",
+      "T. Hubers (Knee Injury)",
+      "I. Rondic (Muscle Injury)",
+      "J. Schmied (Muscle Injury)",
+      "M. Schwabe (Back Injury)",
+      "E. Skhiri (Ankle Injury)",
+      "R. van den Berg (Muscle Injury)"
+    ],
+    "away_doubtful": [
+      "B. Sosa (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Mewa Arena",
@@ -102,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

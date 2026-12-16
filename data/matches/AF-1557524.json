@@ -12,20 +12,20 @@
   "away_en": "Hull City",
   "odds": {
     "line": 3.5,
-    "home": 1.22,
+    "home": 1.23,
     "best_home": 1.27,
     "draw": 6.86,
-    "best_draw": 7.5,
-    "away": 10.51,
+    "best_draw": 7.6,
+    "away": 10.36,
     "best_away": 12.4,
-    "over": 2.01,
-    "best_over": 2.07,
-    "under": 1.79,
+    "over": 2.02,
+    "best_over": 2.12,
+    "under": 1.8,
     "best_under": 1.88,
     "totals": {
       "3.5": {
-        "over": 2.01,
-        "under": 1.79
+        "over": 2.02,
+        "under": 1.8
       },
       "2.5": {
         "over": 1.39,
@@ -67,12 +67,21 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Kovacic (Inactive)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "C. Hughes (Groin Injury)"
+      "T. Iroegbunam (Hamstring Injury)",
+      "E. Matazo (Knee Injury)",
+      "H. Morita (Muscle Injury)",
+      "E. Stroud (Calf Injury)",
+      "M. Targett (Ankle Injury)",
+      "R. Vaz (Inactive)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "O. McBurnie (Leg Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -104,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

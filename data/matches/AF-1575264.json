@@ -12,27 +12,27 @@
   "away_en": "Hamburger SV",
   "odds": {
     "line": 3.5,
-    "home": 1.8,
+    "home": 1.79,
     "best_home": 1.88,
-    "draw": 3.96,
+    "draw": 3.97,
     "best_draw": 4.2,
-    "away": 3.91,
-    "best_away": 4.2,
-    "over": 2.3,
+    "away": 3.95,
+    "best_away": 4.3,
+    "over": 2.31,
     "best_over": 2.38,
-    "under": 1.58,
+    "under": 1.59,
     "best_under": 1.68,
     "totals": {
       "3.5": {
-        "over": 2.3,
-        "under": 1.58
+        "over": 2.31,
+        "under": 1.59
       },
       "2.5": {
         "over": 1.51,
         "under": 2.54
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
     "event_id": "49b6a52e56428849ae93399bf72cae75",
     "sport": "soccer_germany_bundesliga"
   },
@@ -67,13 +67,21 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "C. Campbell (Ankle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "M. Muheim (Calf Injury)",
+      "W. Omari (Ankle Injury)",
+      "I. Pherai (Illness)",
+      "Y. Poulsen (Thigh Injury)",
+      "N. Remberg (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Waldstadion Kaiserlinde",
@@ -101,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

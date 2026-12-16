@@ -12,20 +12,20 @@
   "away_en": "Como",
   "odds": {
     "line": 2.5,
-    "home": 2.54,
+    "home": 2.53,
     "best_home": 2.7,
-    "draw": 3.48,
+    "draw": 3.47,
     "best_draw": 3.65,
-    "away": 2.61,
-    "best_away": 2.78,
+    "away": 2.63,
+    "best_away": 2.8,
     "over": 1.74,
     "best_over": 1.83,
-    "under": 2.06,
-    "best_under": 2.14,
+    "under": 2.07,
+    "best_under": 2.16,
     "totals": {
       "2.5": {
         "over": 1.74,
-        "under": 2.06
+        "under": 2.07
       }
     },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 16곳 북메이커)",
@@ -63,13 +63,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
+    "home_absent": [
+      "S. Chukwueze (Hip Injury)",
+      "P. Estupinan (Knee Injury)",
+      "M. Gabbia (Thigh Injury)",
+      "R. Loftus-Cheek (Thigh Injury)",
+      "A. Rabiot (Thigh Injury)",
+      "A. Saelemaekers (Ankle Injury)"
+    ],
+    "home_doubtful": [
+      "P. Terracciano (Shoulder Injury)"
+    ],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": null,
@@ -97,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

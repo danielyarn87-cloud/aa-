@@ -14,18 +14,18 @@
     "line": 3.5,
     "home": 1.38,
     "best_home": 1.43,
-    "draw": 4.98,
-    "best_draw": 5.4,
-    "away": 7.68,
+    "draw": 4.96,
+    "best_draw": 5.3,
+    "away": 7.78,
     "best_away": 9.0,
-    "over": 2.3,
-    "best_over": 2.42,
-    "under": 1.59,
+    "over": 2.31,
+    "best_over": 2.48,
+    "under": 1.6,
     "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.3,
-        "under": 1.59
+        "over": 2.31,
+        "under": 1.6
       },
       "2.5": {
         "over": 1.54,
@@ -68,10 +68,17 @@
   },
   "lineup": {
     "home_absent": [
-      "J. Araujo (Thigh Problems)"
+      "J. Araujo (Thigh Injury)",
+      "J. Sanchez (Ankle Injury)",
+      "A. Scott (Injury)",
+      "A. Toth (Muscle Injury)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "T. Awoniyi (Ankle Injury)",
+      "J. Eccles (Ankle Injury)",
+      "H. Wright (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -95,8 +102,8 @@
     "2013-02-26 본머스 0-2 코번트리"
   ],
   "schedule": {
-    "home_prev": "2026-12-13 Premier League",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-17 League Cup",
+    "home_days_rest": 2,
     "away_prev": "2026-12-14 Premier League",
     "away_days_rest": 5
   },
@@ -104,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

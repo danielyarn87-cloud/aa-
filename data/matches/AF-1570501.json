@@ -14,18 +14,18 @@
     "line": 3.5,
     "home": 1.51,
     "best_home": 1.57,
-    "draw": 4.62,
-    "best_draw": 4.9,
-    "away": 5.45,
-    "best_away": 6.1,
-    "over": 2.19,
-    "best_over": 2.33,
-    "under": 1.65,
-    "best_under": 1.74,
+    "draw": 4.67,
+    "best_draw": 5.0,
+    "away": 5.43,
+    "best_away": 6.0,
+    "over": 2.14,
+    "best_over": 2.27,
+    "under": 1.69,
+    "best_under": 1.77,
     "totals": {
       "3.5": {
-        "over": 2.19,
-        "under": 1.65
+        "over": 2.14,
+        "under": 1.69
       },
       "2.5": {
         "over": 1.44,
@@ -67,13 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "J. Carmona (Broken Leg)",
+      "P. Fernandez (Knee Injury - ACL)",
+      "A. Gonzalez (Knee Injury - ACL)",
+      "A. Sangante (Leg Injury)",
+      "M. Sierra (Shoulder Injury)"
+    ],
+    "home_doubtful": [
+      "I. Romero (Muscle Injury)"
+    ],
+    "away_absent": [
+      "P. Garcia (Muscle Injury)",
+      "M. Gueye (Muscle Injury)",
+      "A. Mantilla (Knee Injury - ACL)",
+      "A. Martin (Muscle Injury)",
+      "P. Ramon (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": null,
@@ -101,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 14:04 KST",
+  "collected_at": "2026-12-17 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
