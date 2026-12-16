@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.32,
     "best_home": 1.36,
-    "draw": 5.99,
+    "draw": 6.0,
     "best_draw": 6.6,
-    "away": 7.46,
+    "away": 7.5,
     "best_away": 8.8,
     "over": 1.61,
     "best_over": 1.72,
@@ -71,13 +71,33 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "H. Kane (Ankle Injury)",
+      "J. Kimmich (Red Card)",
+      "K. Laimer (Ankle Injury)",
+      "J. Musiala (Muscle Injury)",
+      "M. Neuer (Foot Injury)",
+      "M. Olise (Foot Injury)",
+      "I. Saibari (Ankle Injury)",
+      "J. Urbig (Head Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "F. Agu (Calf Injury)",
+      "S. Alvero (Calf Injury)",
+      "O. Deman (Foot Injury)",
+      "M. Friedl (Red Card)",
+      "S. Musah (Muscle Injury)",
+      "M. N'Diaye (Groin Injury)",
+      "Y. Regeer (Concussion)",
+      "J. Stage (Muscle Injury)",
+      "K. Topp (Knee Injury - ACL)",
+      "M. Weiser (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Allianz Arena",
@@ -106,7 +126,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 06:04 KST",
+  "collected_at": "2026-12-16 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 4.5,

@@ -13,10 +13,10 @@
   "odds": {
     "line": 2.5,
     "home": 1.67,
-    "best_home": 1.78,
+    "best_home": 1.73,
     "draw": 4.0,
     "best_draw": 4.24,
-    "away": 4.28,
+    "away": 4.29,
     "best_away": 4.75,
     "over": 1.55,
     "best_over": 1.58,
@@ -68,15 +68,28 @@
   },
   "lineup": {
     "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_doubtful": [
+      "G. Caschili (Inactive)",
+      "E. Demircan (Inactive)",
+      "T. Owusu (Inactive)",
+      "J. Seedorf (Inactive)"
+    ],
+    "away_absent": [
+      "M. Delanghe (Injury)",
+      "J. Hoogma (Knee Injury)",
+      "A. Lachkar (Groin Injury)"
+    ],
+    "away_doubtful": [
+      "T. Didillon Hodl (Inactive)",
+      "F. Stam (Injury)",
+      "U. van Aalst (Inactive)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "BUKO Stadion",
+  "venue": "Sportpark Schoonenberg",
   "source_ids": {
     "api_football_fixture": 1552268,
     "home_team": 427,
@@ -102,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 06:05 KST",
+  "collected_at": "2026-12-16 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -12,20 +12,20 @@
   "away_en": "Getafe",
   "odds": {
     "line": 3.5,
-    "home": 1.45,
+    "home": 1.44,
     "best_home": 1.5,
-    "draw": 4.64,
+    "draw": 4.65,
     "best_draw": 5.1,
-    "away": 6.45,
+    "away": 6.46,
     "best_away": 7.5,
-    "over": 2.39,
-    "best_over": 2.48,
-    "under": 1.58,
-    "best_under": 1.61,
+    "over": 2.38,
+    "best_over": 2.5,
+    "under": 1.59,
+    "best_under": 1.6,
     "totals": {
       "3.5": {
-        "over": 2.39,
-        "under": 1.58
+        "over": 2.38,
+        "under": 1.59
       },
       "2.5": {
         "over": 1.54,
@@ -124,7 +124,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 06:05 KST",
+  "collected_at": "2026-12-16 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

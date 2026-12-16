@@ -12,20 +12,20 @@
   "away_en": "Lazio",
   "odds": {
     "line": 3.5,
-    "home": 2.86,
+    "home": 2.85,
     "best_home": 3.04,
-    "draw": 3.84,
+    "draw": 3.85,
     "best_draw": 4.1,
     "away": 2.21,
     "best_away": 2.33,
     "over": 1.88,
     "best_over": 1.97,
-    "under": 1.89,
-    "best_under": 1.98,
+    "under": 1.9,
+    "best_under": 2.02,
     "totals": {
       "3.5": {
         "over": 1.88,
-        "under": 1.89
+        "under": 1.9
       },
       "2.5": {
         "over": 1.35,
@@ -67,16 +67,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "D. Birligea (Thigh Injury)",
+      "I. Monterisi (Yellow Cards)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "A. Furlanetto (Knee Injury)",
+      "J. Sutalo (Muscle Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadio Benito Stirpe",
+  "venue": "PSC Arena",
   "source_ids": {
     "api_football_fixture": 1550241,
     "home_team": 512,
@@ -102,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 06:04 KST",
+  "collected_at": "2026-12-16 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

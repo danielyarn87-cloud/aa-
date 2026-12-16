@@ -12,19 +12,19 @@
   "away_en": "Cardiff",
   "odds": {
     "line": 3.5,
-    "home": 2.57,
-    "best_home": 2.7,
-    "draw": 3.58,
+    "home": 2.56,
+    "best_home": 2.72,
+    "draw": 3.59,
     "best_draw": 3.85,
     "away": 2.43,
     "best_away": 2.6,
-    "over": 2.28,
+    "over": 2.27,
     "best_over": 2.32,
     "under": 1.56,
     "best_under": 1.6,
     "totals": {
       "3.5": {
-        "over": 2.28,
+        "over": 2.27,
         "under": 1.56
       },
       "2.5": {
@@ -104,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 06:05 KST",
+  "collected_at": "2026-12-16 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

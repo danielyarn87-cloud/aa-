@@ -14,13 +14,13 @@
     "line": 3.5,
     "home": 1.12,
     "best_home": 1.16,
-    "draw": 8.84,
+    "draw": 8.83,
     "best_draw": 10.3,
-    "away": 18.18,
+    "away": 18.1,
     "best_away": 23.0,
-    "over": 1.84,
+    "over": 1.85,
     "best_over": 1.93,
-    "under": 1.94,
+    "under": 1.93,
     "best_under": 2.02,
     "totals": {
       "2.5": {
@@ -28,8 +28,8 @@
         "under": 3.38
       },
       "3.5": {
-        "over": 1.84,
-        "under": 1.94
+        "over": 1.85,
+        "under": 1.93
       }
     },
     "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 8곳 북메이커)",
@@ -121,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 06:05 KST",
+  "collected_at": "2026-12-16 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

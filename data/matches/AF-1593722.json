@@ -13,8 +13,8 @@
   "odds": {
     "line": 2.5,
     "home": 2.86,
-    "best_home": 3.15,
-    "draw": 3.56,
+    "best_home": 3.12,
+    "draw": 3.55,
     "best_draw": 3.81,
     "away": 2.18,
     "best_away": 2.32,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.513,
-    "away_goals": 1.179
+    "home_goals": 1.475,
+    "away_goals": 1.175
   },
   "stats": {
     "basis": "venue",
@@ -47,18 +47,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.256,
-      "xg_against": 0.939,
+      "xg_for": 1.238,
+      "xg_against": 0.938,
       "raw_goals_for": 1.0,
       "raw_goals_against": 0.7,
       "played": 3,
       "record": "1승 2무 0패",
-      "form": "WDWDW"
+      "form": "DWDWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.739,
-      "xg_against": 1.106,
+      "xg_for": 0.738,
+      "xg_against": 1.088,
       "raw_goals_for": 0.3,
       "raw_goals_against": 0.7,
       "played": 3,
@@ -84,7 +84,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "브리즈번 로어 4위 11점 (3승2무0패, 득실 +3) / 웨스턴 시드니 원더러스 5위 11점 (3승2무2패, 득실 +0)",
+  "table": "브리즈번 로어 3위 14점 (4승2무0패, 득실 +4) / 웨스턴 시드니 원더러스 5위 11점 (3승2무2패, 득실 +0)",
   "head_to_head": [
     "2026-03-13 브리즈번 로어 2-2 웨스턴 시드니 원더러스",
     "2025-12-13 웨스턴 시드니 원더러스 0-0 브리즈번 로어",
@@ -93,8 +93,8 @@
     "2024-04-05 웨스턴 시드니 원더러스 1-2 브리즈번 로어"
   ],
   "schedule": {
-    "home_prev": "2026-12-12 A-League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-15 A-League",
+    "home_days_rest": 3,
     "away_prev": "2026-12-13 A-League",
     "away_days_rest": 5
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-16 06:05 KST",
+  "collected_at": "2026-12-16 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
