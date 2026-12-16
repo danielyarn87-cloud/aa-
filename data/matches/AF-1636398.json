@@ -12,27 +12,27 @@
   "away_en": "Trabzonspor",
   "odds": {
     "line": 2.5,
-    "home": 2.22,
+    "home": 2.21,
     "best_home": 2.29,
-    "draw": 3.51,
-    "best_draw": 3.67,
-    "away": 3.0,
+    "draw": 3.52,
+    "best_draw": 3.71,
+    "away": 3.01,
     "best_away": 3.1,
-    "over": 1.62,
+    "over": 1.61,
     "best_over": 1.65,
-    "under": 2.26,
+    "under": 2.27,
     "best_under": 2.32,
     "totals": {
       "2.5": {
-        "over": 1.62,
-        "under": 2.26
+        "over": 1.61,
+        "under": 2.27
       },
       "3.5": {
-        "over": 2.46,
+        "over": 2.44,
         "under": 1.5
       },
       "4.5": {
-        "over": 4.28,
+        "over": 4.29,
         "under": 1.19
       }
     },
@@ -127,7 +127,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 06:36 KST",
+  "collected_at": "2026-12-17 08:26 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 츠르베나 즈베즈다 홈 2경기, 트라브존스포르 원정 2경기"
