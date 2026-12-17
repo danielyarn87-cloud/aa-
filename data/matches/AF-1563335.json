@@ -12,16 +12,16 @@
   "away_en": "West Ham",
   "odds": {
     "line": 2.5,
-    "home": 2.72,
-    "best_home": 2.86,
-    "draw": 3.47,
+    "home": 2.77,
+    "best_home": 2.98,
+    "draw": 3.46,
     "best_draw": 3.65,
-    "away": 2.36,
-    "best_away": 2.52,
+    "away": 2.33,
+    "best_away": 2.5,
     "over": 1.69,
-    "best_over": 1.74,
+    "best_over": 1.77,
     "under": 2.08,
-    "best_under": 2.13,
+    "best_under": 2.16,
     "totals": {
       "2.5": {
         "over": 1.69,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 08:47 KST",
+  "collected_at": "2026-12-17 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

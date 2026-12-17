@@ -16,7 +16,7 @@
     "best_home": 1.57,
     "draw": 4.67,
     "best_draw": 5.0,
-    "away": 5.43,
+    "away": 5.44,
     "best_away": 6.0,
     "over": 2.14,
     "best_over": 2.27,
@@ -90,7 +90,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Estadio Ramón Sánchez-Pizjuán",
   "source_ids": {
     "api_football_fixture": 1570501,
     "home_team": 536,
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 08:47 KST",
+  "collected_at": "2026-12-17 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

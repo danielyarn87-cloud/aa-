@@ -12,14 +12,14 @@
   "away_en": "Auckland",
   "odds": {
     "line": 2.5,
-    "home": 2.08,
+    "home": 2.07,
     "best_home": 2.15,
-    "draw": 3.4,
+    "draw": 3.41,
     "best_draw": 3.6,
-    "away": 3.24,
-    "best_away": 3.55,
+    "away": 3.27,
+    "best_away": 3.6,
     "over": 1.81,
-    "best_over": 1.87,
+    "best_over": 1.89,
     "under": 1.92,
     "best_under": 1.96,
     "totals": {
@@ -79,7 +79,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Sky Stadium",
+  "venue": "Hnry Stadium",
   "source_ids": {
     "api_football_fixture": 1593721,
     "home_team": 942,
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 08:47 KST",
+  "collected_at": "2026-12-17 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

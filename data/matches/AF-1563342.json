@@ -14,18 +14,18 @@
     "line": 2.5,
     "home": 1.6,
     "best_home": 1.67,
-    "draw": 4.14,
+    "draw": 4.13,
     "best_draw": 4.5,
-    "away": 4.76,
+    "away": 4.79,
     "best_away": 5.75,
-    "over": 1.55,
-    "best_over": 1.58,
-    "under": 2.32,
-    "best_under": 2.39,
+    "over": 1.56,
+    "best_over": 1.61,
+    "under": 2.33,
+    "best_under": 2.46,
     "totals": {
       "2.5": {
-        "over": 1.55,
-        "under": 2.32
+        "over": 1.56,
+        "under": 2.33
       },
       "3.5": {
         "over": 2.2,
@@ -78,7 +78,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "St. Mary's Stadium",
   "source_ids": {
     "api_football_fixture": 1563342,
     "home_team": 41,
@@ -103,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 08:47 KST",
+  "collected_at": "2026-12-17 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

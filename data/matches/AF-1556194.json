@@ -72,7 +72,7 @@
     "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Mercari Stadium",
+  "venue": "Japan National Stadium",
   "source_ids": {
     "api_football_fixture": 1556194,
     "home_team": 290,
@@ -89,8 +89,8 @@
     "2025-02-22 가시마 앤틀러스 4-0 도쿄 베르디"
   ],
   "schedule": {
-    "home_prev": "2026-12-13 J1 League",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-16 J1 League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-12 J1 League",
     "away_days_rest": 6
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 08:47 KST",
+  "collected_at": "2026-12-17 14:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],

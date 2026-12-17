@@ -12,20 +12,20 @@
   "away_en": "AZ Alkmaar",
   "odds": {
     "line": 3.5,
-    "home": 3.92,
+    "home": 4.02,
     "best_home": 4.5,
-    "draw": 3.86,
-    "best_draw": 4.1,
-    "away": 1.76,
-    "best_away": 1.84,
-    "over": 2.3,
+    "draw": 3.89,
+    "best_draw": 4.13,
+    "away": 1.74,
+    "best_away": 1.81,
+    "over": 2.29,
     "best_over": 2.38,
-    "under": 1.55,
+    "under": 1.56,
     "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.3,
-        "under": 1.55
+        "over": 2.29,
+        "under": 1.56
       },
       "2.5": {
         "over": 1.53,
@@ -84,7 +84,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadion Woudestein",
+  "venue": "Van Donge & De Roo Stadion",
   "source_ids": {
     "api_football_fixture": 1552262,
     "home_team": 196,
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 08:47 KST",
+  "collected_at": "2026-12-17 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

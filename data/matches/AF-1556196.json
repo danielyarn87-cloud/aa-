@@ -12,31 +12,31 @@
   "away_en": "Fagiano Okayama",
   "odds": {
     "line": 2.5,
-    "home": 2.41,
-    "best_home": 2.5,
-    "draw": 3.19,
+    "home": 2.4,
+    "best_home": 2.44,
+    "draw": 3.2,
     "best_draw": 3.4,
-    "away": 2.97,
+    "away": 2.99,
     "best_away": 3.1,
-    "over": 2.1,
-    "best_over": 2.15,
-    "under": 1.7,
+    "over": 2.09,
+    "best_over": 2.13,
+    "under": 1.71,
     "best_under": 1.74,
     "totals": {
       "2.5": {
-        "over": 2.1,
-        "under": 1.7
+        "over": 2.09,
+        "under": 1.71
       },
       "3.5": {
         "over": 3.64,
         "under": 1.25
       },
       "4.5": {
-        "over": 7.57,
+        "over": 7.86,
         "under": 1.06
       }
     },
-    "source": "API-Football 평균 배당 (승무패 8곳, 언더/오버 7곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 6곳, 언더/오버 5곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -105,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 08:47 KST",
+  "collected_at": "2026-12-17 14:05 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)"
   ],
