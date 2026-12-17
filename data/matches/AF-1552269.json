@@ -12,20 +12,20 @@
   "away_en": "Heerenveen",
   "odds": {
     "line": 3.5,
-    "home": 2.92,
+    "home": 2.91,
     "best_home": 3.1,
-    "draw": 3.71,
+    "draw": 3.72,
     "best_draw": 4.0,
-    "away": 2.12,
-    "best_away": 2.25,
-    "over": 2.07,
+    "away": 2.13,
+    "best_away": 2.28,
+    "over": 2.06,
     "best_over": 2.12,
-    "under": 1.69,
+    "under": 1.7,
     "best_under": 1.76,
     "totals": {
       "3.5": {
-        "over": 2.07,
-        "under": 1.69
+        "over": 2.06,
+        "under": 1.7
       },
       "2.5": {
         "over": 1.46,
@@ -67,13 +67,20 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "V. Jensen (Knee Injury)",
+      "M. Jonathans (Knee Injury - ACL)",
+      "N. Ohio (Knee Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "R. Meerveld (Knee Injury)",
+      "M. Willemsen (Illness)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Stadion Galgenwaard",
@@ -102,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

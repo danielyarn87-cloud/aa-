@@ -12,14 +12,14 @@
   "away_en": "SC Paderborn 07",
   "odds": {
     "line": 3.5,
-    "home": 1.62,
+    "home": 1.61,
     "best_home": 1.7,
-    "draw": 4.5,
+    "draw": 4.51,
     "best_draw": 4.9,
-    "away": 4.52,
-    "best_away": 5.0,
+    "away": 4.56,
+    "best_away": 5.1,
     "over": 1.9,
-    "best_over": 1.99,
+    "best_over": 2.0,
     "under": 1.89,
     "best_under": 1.95,
     "totals": {
@@ -68,15 +68,14 @@
   },
   "lineup": {
     "home_absent": [
-      "M. Komur (Illness)",
+      "C. Matsima (Tooth Injury)",
       "S. Mounie (Injury)"
     ],
-    "home_doubtful": [
-      "Seol Young-Woo (Illness)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "L. Curda (Hip Injury)",
-      "T. Gayret (Knee Injury)"
+      "M. Hansen (Concussion)",
+      "T. Gayret (Knee Injury - ACL)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -109,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

@@ -12,12 +12,12 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 1.76,
-    "best_home": 1.84,
+    "home": 1.78,
+    "best_home": 1.85,
     "draw": 3.65,
     "best_draw": 3.94,
-    "away": 4.57,
-    "best_away": 4.94,
+    "away": 4.52,
+    "best_away": 4.93,
     "over": 1.88,
     "best_over": 1.93,
     "under": 1.91,
@@ -63,13 +63,31 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "F. Garces (Knee Injury - ACL)",
+      "H. Novoa (Knee Injury)",
+      "M. Rodriguez (Knee Injury - ACL)",
+      "A. Sivera (Red Card)"
+    ],
+    "home_doubtful": [
+      "L. Boye (Muscle Injury)"
+    ],
+    "away_absent": [
+      "A. Boayar (Injury)",
+      "F. Buonanotte (Suspended)",
+      "T. Lemar (Muscle Injury)",
+      "F. Redondo Solari (Yellow Cards)",
+      "R. Sanchez (Groin Injury)",
+      "Y. Santiago (Knee Injury)"
+    ],
+    "away_doubtful": [
+      "P. Bigas (Injury)",
+      "A. Sangare (Muscle Injury)",
+      "G. Villar (Muscle Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Estadio Mendizorrotza",
@@ -98,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

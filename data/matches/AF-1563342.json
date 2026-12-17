@@ -12,20 +12,20 @@
   "away_en": "Blackburn",
   "odds": {
     "line": 2.5,
-    "home": 1.6,
-    "best_home": 1.67,
-    "draw": 4.13,
-    "best_draw": 4.5,
-    "away": 4.79,
-    "best_away": 5.75,
+    "home": 1.61,
+    "best_home": 1.69,
+    "draw": 4.12,
+    "best_draw": 4.4,
+    "away": 4.76,
+    "best_away": 5.6,
     "over": 1.56,
     "best_over": 1.61,
-    "under": 2.33,
-    "best_under": 2.46,
+    "under": 2.31,
+    "best_under": 2.44,
     "totals": {
       "2.5": {
         "over": 1.56,
-        "under": 2.33
+        "under": 2.31
       },
       "3.5": {
         "over": 2.2,
@@ -67,10 +67,14 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "F. Downes (Inactive)",
+      "C. Jander (Red Card)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "L. Miller (Achilles Tendon Problems)"
+      "L. Miller (Achilles Tendon Problems)",
+      "O. Afolayan (Inactive)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -103,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

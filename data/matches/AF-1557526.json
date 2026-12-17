@@ -13,13 +13,13 @@
   "odds": {
     "line": 2.5,
     "home": 2.3,
-    "best_home": 2.4,
-    "draw": 3.3,
+    "best_home": 2.42,
+    "draw": 3.31,
     "best_draw": 3.47,
-    "away": 3.13,
-    "best_away": 3.35,
+    "away": 3.12,
+    "best_away": 3.3,
     "over": 1.98,
-    "best_over": 2.08,
+    "best_over": 2.1,
     "under": 1.83,
     "best_under": 1.89,
     "totals": {
@@ -64,11 +64,23 @@
   },
   "lineup": {
     "home_absent": [
-      "R. Mundle (Jumpers Knee)"
+      "O. Alderete (Personal Reasons)",
+      "D. Ballard (Muscle Injury)",
+      "A. Browne (Ankle Injury)",
+      "W. Isidor (Muscle Injury)",
+      "E. Le Fee (Muscle Injury)",
+      "R. Mundle (Knee Injury)",
+      "C. Talbi (Muscle Injury)",
+      "G. Xhaka (Calf Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "C. Rigg (Injury)",
+      "N. Sadiki (Calf Injury)"
+    ],
     "away_absent": [
-      "C. Riad (Jumpers Knee)"
+      "T. Mitchell (Knee Injury)",
+      "C. Riad (Knee Injury - ACL)",
+      "I. Sarr (Groin Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -102,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

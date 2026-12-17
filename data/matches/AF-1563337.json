@@ -12,16 +12,16 @@
   "away_en": "Stoke City",
   "odds": {
     "line": 2.5,
-    "home": 2.47,
-    "best_home": 2.62,
+    "home": 2.49,
+    "best_home": 2.7,
     "draw": 3.34,
-    "best_draw": 3.55,
+    "best_draw": 3.6,
     "away": 2.67,
     "best_away": 2.88,
     "over": 1.86,
-    "best_over": 1.93,
+    "best_over": 1.92,
     "under": 1.88,
-    "best_under": 1.96,
+    "best_under": 1.97,
     "totals": {
       "2.5": {
         "over": 1.86,
@@ -63,13 +63,16 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "B. Amos (Inactive)",
+      "M. Obafemi (Inactive)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Turf Moor",
@@ -98,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

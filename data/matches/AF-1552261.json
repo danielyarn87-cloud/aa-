@@ -14,25 +14,25 @@
     "line": 3.5,
     "home": 2.55,
     "best_home": 2.8,
-    "draw": 3.67,
+    "draw": 3.68,
     "best_draw": 4.0,
-    "away": 2.36,
+    "away": 2.37,
     "best_away": 2.52,
     "over": 2.02,
     "best_over": 2.08,
-    "under": 1.72,
+    "under": 1.73,
     "best_under": 1.8,
     "totals": {
       "3.5": {
         "over": 2.02,
-        "under": 1.72
+        "under": 1.73
       },
       "2.5": {
         "over": 1.4,
         "under": 2.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
     "event_id": "f899fb2ee707e3a74b06585d50c49aab",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -67,13 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "J. Amofa (Knee Injury - ACL)",
+      "I. Baouf (Red Card)",
+      "S. Vink (Injury)"
+    ],
+    "home_doubtful": [
+      "I. Hamache (Injury)"
+    ],
+    "away_absent": [
+      "T. Hernes (Ankle Injury)",
+      "R. Janse (Knee Injury - ACL)",
+      "M. Jeng (Leg Injury)",
+      "D. van der Werff (Injury)"
+    ],
+    "away_doubtful": [
+      "N. Brandis (Inactive)",
+      "J. Mosselaar (Ankle Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Kooi Stadion",
@@ -102,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

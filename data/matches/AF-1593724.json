@@ -4,8 +4,8 @@
   "league": "A리그 Regular Season - 9",
   "league_id": 188,
   "league_name": "A리그",
-  "kickoff": "2026-12-20 15:00 KST",
-  "kickoff_iso": "2026-12-20T15:00:00+09:00",
+  "kickoff": "2026-12-20 17:00 KST",
+  "kickoff_iso": "2026-12-20T17:00:00+09:00",
   "home": "애들레이드 유나이티드",
   "away": "뉴캐슬 제츠",
   "home_en": "Adelaide United",
@@ -14,13 +14,13 @@
     "line": 3.5,
     "home": 2.22,
     "best_home": 2.34,
-    "draw": 3.79,
-    "best_draw": 4.3,
+    "draw": 3.8,
+    "best_draw": 4.2,
     "away": 2.67,
-    "best_away": 2.88,
+    "best_away": 2.84,
     "over": 1.89,
     "best_over": 1.93,
-    "under": 1.82,
+    "under": 1.83,
     "best_under": 1.91,
     "totals": {
       "2.5": {
@@ -29,10 +29,10 @@
       },
       "3.5": {
         "over": 1.89,
-        "under": 1.82
+        "under": 1.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "28c7c49529a439ac71761a494d42a58f",
     "sport": "soccer_australia_aleague"
   },
@@ -67,13 +67,23 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Najdovski (Knee Injury)",
+      "R. White (Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "O. Cockle (Inactive)",
+      "M. Cooper (Foot Injury)",
+      "W. Dobson (Red Card)",
+      "W. Kennedy (Foot Injury)",
+      "A. Nassiep (Inactive)",
+      "K. Walshe (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Coopers Stadium",
@@ -102,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

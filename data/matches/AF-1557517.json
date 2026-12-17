@@ -12,24 +12,24 @@
   "away_en": "Manchester United",
   "odds": {
     "line": 3.5,
-    "home": 1.35,
-    "best_home": 1.41,
-    "draw": 5.36,
+    "home": 1.36,
+    "best_home": 1.42,
+    "draw": 5.38,
     "best_draw": 5.8,
-    "away": 7.62,
+    "away": 7.41,
     "best_away": 8.5,
-    "over": 2.16,
+    "over": 2.17,
     "best_over": 2.3,
     "under": 1.68,
-    "best_under": 1.77,
+    "best_under": 1.78,
     "totals": {
       "3.5": {
-        "over": 2.16,
+        "over": 2.17,
         "under": 1.68
       },
       "2.5": {
-        "over": 1.45,
-        "under": 2.76
+        "over": 1.44,
+        "under": 2.83
       }
     },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 12곳 북메이커)",
@@ -67,13 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "B. Saka (Thigh Injury)",
+      "M. Zubimendi (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "C. Baleba (Thigh Injury)",
+      "L. Martinez (Injury)",
+      "B. Sesko (Leg Injury)",
+      "M. Ugarte (Knee Injury - ACL)",
+      "L. Yoro (Hamstring Injury)"
+    ],
+    "away_doubtful": [
+      "M. Cunha (Injury)",
+      "M. de Ligt (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Emirates Stadium",
@@ -102,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

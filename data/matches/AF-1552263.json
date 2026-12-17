@@ -12,27 +12,27 @@
   "away_en": "Twente",
   "odds": {
     "line": 3.5,
-    "home": 2.09,
+    "home": 2.1,
     "best_home": 2.25,
-    "draw": 3.82,
+    "draw": 3.83,
     "best_draw": 4.1,
     "away": 2.89,
-    "best_away": 3.05,
-    "over": 2.0,
+    "best_away": 3.04,
+    "over": 2.01,
     "best_over": 2.08,
     "under": 1.75,
     "best_under": 1.83,
     "totals": {
       "3.5": {
-        "over": 2.0,
+        "over": 2.01,
         "under": 1.75
       },
       "2.5": {
         "over": 1.38,
-        "under": 2.92
+        "under": 2.89
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "9900b61fc793825ddc8148f9efeb34ea",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -67,13 +67,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "T. Beelen (Broken Leg)",
+      "J. Bos (Knee Injury)",
+      "B. Nieuwkoop (Knee Injury)",
+      "J. St. Juste (Leg Injury)",
+      "T. Wessels (Knee Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "A. Adelgaard (Injury)",
+      "M. Bruns (Injury)",
+      "R. Nijstad (Knee Injury)",
+      "F. Thorvaldsen (Muscle Injury)",
+      "L. Unnerstall (Back Injury)",
+      "T. van den Belt (Injury)",
+      "B. van Rooij (Groin Injury)",
+      "W. Weghorst (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "De Kuip",
@@ -102,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

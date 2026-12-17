@@ -14,25 +14,25 @@
     "line": 2.5,
     "home": 2.13,
     "best_home": 2.25,
-    "draw": 3.75,
-    "best_draw": 3.97,
+    "draw": 3.76,
+    "best_draw": 4.0,
     "away": 3.07,
     "best_away": 3.25,
     "over": 1.6,
     "best_over": 1.66,
-    "under": 2.31,
-    "best_under": 2.46,
+    "under": 2.29,
+    "best_under": 2.42,
     "totals": {
       "2.5": {
         "over": 1.6,
-        "under": 2.31
+        "under": 2.29
       },
       "3.5": {
         "over": 2.3,
         "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 10곳 북메이커)",
     "event_id": "005d267794d4bac59dfb8b4e7231c828",
     "sport": "soccer_germany_bundesliga"
   },
@@ -67,13 +67,24 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Dina Ebimbe (Thigh Injury)",
+      "B. Lasme (Thigh Injury)",
+      "R. Schallenberg (Leg Injury)",
+      "L. Vozar (Thigh Injury)",
+      "M. Wober (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "D. Hashioka (Muscle Injury)",
+      "E. Leopold (Knee Injury - ACL)",
+      "J. Leszczynski (Knee Injury)",
+      "L. Ullrich (Broken Collarbone)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Veltins Arena",
@@ -102,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

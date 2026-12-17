@@ -12,11 +12,11 @@
   "away_en": "Juventus",
   "odds": {
     "line": 2.5,
-    "home": 1.87,
+    "home": 1.9,
     "best_home": 1.99,
-    "draw": 3.58,
+    "draw": 3.54,
     "best_draw": 3.8,
-    "away": 4.05,
+    "away": 3.97,
     "best_away": 4.4,
     "over": 1.69,
     "best_over": 1.79,
@@ -28,7 +28,7 @@
         "under": 2.13
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
     "event_id": "609b2e14389497dc5d19d823b8afba64",
     "sport": "soccer_italy_serie_a"
   },
@@ -63,13 +63,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "G. Mancini (Ankle Injury)",
+      "N. Molina (Muscle Injury)",
+      "L. Pellegrini (Thigh Injury)",
+      "D. Rensch (Muscle Injury)",
+      "Wesley Franca (Groin Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "J. Cabal (Thigh Injury)",
+      "K. Grabara (Knee Injury - ACL)",
+      "M. Locatelli (Knee Injury)",
+      "A. Milik (Inactive)",
+      "K. Thuram (Knee Injury)"
+    ],
+    "away_doubtful": [
+      "J. Ekhator (Illness)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Stadio Olimpico",
@@ -98,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

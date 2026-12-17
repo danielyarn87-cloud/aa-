@@ -12,12 +12,12 @@
   "away_en": "Sheffield Utd",
   "odds": {
     "line": 2.5,
-    "home": 1.89,
-    "best_home": 1.91,
-    "draw": 3.4,
-    "best_draw": 3.49,
-    "away": 4.04,
-    "best_away": 4.2,
+    "home": 1.91,
+    "best_home": 1.95,
+    "draw": 3.38,
+    "best_draw": 3.48,
+    "away": 3.99,
+    "best_away": 4.15,
     "over": 2.03,
     "best_over": 2.1,
     "under": 1.75,
@@ -28,11 +28,11 @@
         "under": 1.75
       },
       "3.5": {
-        "over": 3.47,
+        "over": 3.48,
         "under": 1.26
       },
       "4.5": {
-        "over": 6.83,
+        "over": 6.95,
         "under": 1.06
       }
     },
@@ -72,11 +72,14 @@
   "lineup": {
     "home_absent": [],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "R. Donovan (Inactive)",
+      "T. Chong (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "The Hawthorns",
@@ -105,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

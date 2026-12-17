@@ -12,19 +12,19 @@
   "away_en": "Bologna",
   "odds": {
     "line": 2.5,
-    "home": 2.25,
-    "best_home": 2.36,
-    "draw": 3.29,
+    "home": 2.24,
+    "best_home": 2.35,
+    "draw": 3.3,
     "best_draw": 3.5,
-    "away": 3.2,
-    "best_away": 3.42,
-    "over": 1.93,
-    "best_over": 2.04,
+    "away": 3.21,
+    "best_away": 3.45,
+    "over": 1.92,
+    "best_over": 2.02,
     "under": 1.86,
     "best_under": 1.93,
     "totals": {
       "2.5": {
-        "over": 1.93,
+        "over": 1.92,
         "under": 1.86
       }
     },
@@ -64,11 +64,23 @@
   },
   "lineup": {
     "home_absent": [
-      "R. Sottil (Back Injury)"
+      "F. Parisi (Knee Injury - ACL)",
+      "M. Pongracic (Muscle Injury)",
+      "R. Sottil (Back Injury)",
+      "V. Valdepenas (Muscle Injury)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "J. Enem (Achilles Tendon Injury)",
+      "L. Ferguson (Muscle Injury)",
+      "E. Holm (Thigh Injury)",
+      "J. Miranda (Inactive)",
+      "R. Orsolini (Chest Injury)",
+      "T. Pobega (Yellow Cards)"
+    ],
+    "away_doubtful": [
+      "F. Bernardeschi (Ankle Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -100,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

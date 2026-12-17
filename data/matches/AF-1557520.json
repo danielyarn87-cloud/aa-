@@ -16,15 +16,15 @@
     "best_home": 1.35,
     "draw": 5.53,
     "best_draw": 6.0,
-    "away": 9.0,
+    "away": 9.01,
     "best_away": 10.5,
-    "over": 2.31,
-    "best_over": 2.42,
+    "over": 2.32,
+    "best_over": 2.46,
     "under": 1.59,
     "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.31,
+        "over": 2.32,
         "under": 1.59
       },
       "2.5": {
@@ -68,13 +68,18 @@
   },
   "lineup": {
     "home_absent": [
+      "L. Dunk (Hip Injury)",
+      "E. Ferguson (Ankle Injury)",
       "K. Mitoma (Hamstring Injury)",
-      "O. Azeez (Abdominal Strain)",
-      "E. Ferguson (Sprained Ankle)",
-      "S. Tzimas (Jumpers Knee)"
+      "S. Tzimas (Knee Injury)",
+      "M. Yalcouye (Knee Injury)",
+      "Z. Yohanna (Thigh Injury)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "D. Furlong (Knee Injury)",
+      "E. Palacios (Hamstring Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -98,8 +103,8 @@
     "2015-12-29 브라이턴 0-1 입스위치"
   ],
   "schedule": {
-    "home_prev": "2026-12-13 Premier League",
-    "home_days_rest": 7,
+    "home_prev": "2026-12-18 UEFA Europa Conference League",
+    "home_days_rest": 2,
     "away_prev": "2026-12-13 Premier League",
     "away_days_rest": 7
   },
@@ -107,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:04 KST",
+  "collected_at": "2026-12-18 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

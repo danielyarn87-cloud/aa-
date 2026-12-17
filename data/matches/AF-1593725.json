@@ -12,12 +12,12 @@
   "away_en": "Central Coast Mariners",
   "odds": {
     "line": 2.5,
-    "home": 1.72,
-    "best_home": 1.82,
-    "draw": 3.76,
+    "home": 1.73,
+    "best_home": 1.81,
+    "draw": 3.75,
     "best_draw": 4.0,
-    "away": 4.15,
-    "best_away": 4.4,
+    "away": 4.12,
+    "best_away": 4.38,
     "over": 1.63,
     "best_over": 1.65,
     "under": 2.2,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

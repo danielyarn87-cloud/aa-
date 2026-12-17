@@ -12,7 +12,7 @@
   "away_en": "QPR",
   "odds": {
     "line": 2.5,
-    "home": 2.23,
+    "home": 2.22,
     "best_home": 2.25,
     "draw": 3.22,
     "best_draw": 3.35,
@@ -71,11 +71,15 @@
   },
   "lineup": {
     "home_absent": [
+      "Z. Vyner (Inactive)",
+      "O. Rathbone (Inactive)",
       "S. Revan (Hamstring Injury)",
       "C. O&apos;Hare (Sprained Ankle)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "K. Poku (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -105,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -13,19 +13,19 @@
   "odds": {
     "line": 2.5,
     "home": 2.48,
-    "best_home": 2.62,
+    "best_home": 2.64,
     "draw": 3.53,
     "best_draw": 3.75,
-    "away": 2.52,
+    "away": 2.53,
     "best_away": 2.75,
-    "over": 1.57,
+    "over": 1.56,
     "best_over": 1.62,
-    "under": 2.29,
+    "under": 2.3,
     "best_under": 2.38,
     "totals": {
       "2.5": {
-        "over": 1.57,
-        "under": 2.29
+        "over": 1.56,
+        "under": 2.3
       },
       "3.5": {
         "over": 2.4,
@@ -67,13 +67,21 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "R. Bayram (Knee Injury)",
+      "P. Brittijn (Foot Injury)",
+      "O. Romeny (Ankle Injury)",
+      "S. Zand (Yellow Cards)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "M. Brouwer (Ankle Injury)",
+      "T. Quintero (Thigh Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Fortuna Sittard Stadion",
@@ -102,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-17 14:05 KST",
+  "collected_at": "2026-12-18 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
