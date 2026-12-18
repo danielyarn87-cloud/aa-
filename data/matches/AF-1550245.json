@@ -12,16 +12,16 @@
   "away_en": "Cagliari",
   "odds": {
     "line": 2.5,
-    "home": 2.02,
+    "home": 2.0,
     "best_home": 2.11,
-    "draw": 3.21,
+    "draw": 3.23,
     "best_draw": 3.4,
-    "away": 3.94,
-    "best_away": 4.3,
+    "away": 3.99,
+    "best_away": 4.4,
     "over": 2.07,
     "best_over": 2.17,
     "under": 1.73,
-    "best_under": 1.8,
+    "best_under": 1.82,
     "totals": {
       "2.5": {
         "over": 2.07,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.687,
-    "away_goals": 1.38
+    "home_goals": 1.689,
+    "away_goals": 1.411
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.416,
-      "xg_against": 1.744,
+      "xg_for": 1.417,
+      "xg_against": 1.753,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.9,
       "played": 7,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.104,
+      "xg_for": 1.112,
       "xg_against": 1.915,
       "raw_goals_for": 1.0,
       "raw_goals_against": 2.0,
@@ -65,7 +65,6 @@
   "lineup": {
     "home_absent": [
       "R. Belghali (Shoulder Injury)",
-      "A. Cacciamani (Thigh Injury)",
       "P. Comuzzo (Red Card)",
       "F. Israel (Shoulder Injury)",
       "R. Rodriguez (Inactive)"
@@ -75,8 +74,7 @@
       "M. Felici (Knee Injury - ACL)",
       "R. Kofler (Knee Injury)",
       "J. Liteta (Knee Injury)",
-      "P. Mendy (Red Card)",
-      "Y. Mina (Thigh Injury)"
+      "P. Mendy (Red Card)"
     ],
     "away_doubtful": [
       "N. Grandu (Ankle Injury)"
@@ -112,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:04 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

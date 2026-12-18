@@ -12,23 +12,23 @@
   "away_en": "QPR",
   "odds": {
     "line": 2.5,
-    "home": 2.22,
-    "best_home": 2.25,
-    "draw": 3.23,
-    "best_draw": 3.35,
-    "away": 3.23,
-    "best_away": 3.4,
+    "home": 2.31,
+    "best_home": 2.39,
+    "draw": 3.21,
+    "best_draw": 3.38,
+    "away": 3.08,
+    "best_away": 3.2,
     "over": 2.15,
-    "best_over": 2.21,
+    "best_over": 2.22,
     "under": 1.67,
-    "best_under": 1.69,
+    "best_under": 1.7,
     "totals": {
       "2.5": {
         "over": 2.15,
         "under": 1.67
       },
       "3.5": {
-        "over": 3.8,
+        "over": 3.81,
         "under": 1.23
       },
       "4.5": {
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:04 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

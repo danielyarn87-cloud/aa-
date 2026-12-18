@@ -12,20 +12,20 @@
   "away_en": "Hamburger SV",
   "odds": {
     "line": 3.5,
-    "home": 1.78,
-    "best_home": 1.88,
-    "draw": 4.01,
-    "best_draw": 4.3,
-    "away": 4.02,
-    "best_away": 4.4,
-    "over": 2.29,
-    "best_over": 2.42,
-    "under": 1.6,
-    "best_under": 1.68,
+    "home": 1.73,
+    "best_home": 1.82,
+    "draw": 4.13,
+    "best_draw": 4.4,
+    "away": 4.23,
+    "best_away": 4.7,
+    "over": 2.27,
+    "best_over": 2.4,
+    "under": 1.62,
+    "best_under": 1.7,
     "totals": {
       "3.5": {
-        "over": 2.29,
-        "under": 1.6
+        "over": 2.27,
+        "under": 1.62
       },
       "2.5": {
         "over": 1.51,
@@ -68,7 +68,9 @@
   },
   "lineup": {
     "home_absent": [],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "C. Campbell (Ankle Injury)"
+    ],
     "away_absent": [
       "M. Muheim (Calf Injury)",
       "B. Nadir (Muscle Injury)",
@@ -106,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:04 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

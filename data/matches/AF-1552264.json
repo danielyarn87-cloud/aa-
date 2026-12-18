@@ -12,12 +12,12 @@
   "away_en": "Ajax",
   "odds": {
     "line": 3.5,
-    "home": 4.54,
-    "best_home": 5.0,
-    "draw": 4.4,
-    "best_draw": 4.8,
-    "away": 1.57,
-    "best_away": 1.63,
+    "home": 4.52,
+    "best_home": 4.9,
+    "draw": 4.36,
+    "best_draw": 4.7,
+    "away": 1.59,
+    "best_away": 1.66,
     "over": 1.87,
     "best_over": 1.94,
     "under": 1.86,
@@ -82,7 +82,9 @@
       "J. Mokio (Broken Leg)",
       "O. Wijndal (Knee Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "M. Verkuijl (Muscle Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -114,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:05 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

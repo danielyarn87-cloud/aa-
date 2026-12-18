@@ -12,9 +12,9 @@
   "away_en": "Monza",
   "odds": {
     "line": 2.5,
-    "home": 2.24,
-    "best_home": 2.38,
-    "draw": 3.39,
+    "home": 2.26,
+    "best_home": 2.42,
+    "draw": 3.38,
     "best_draw": 3.62,
     "away": 3.11,
     "best_away": 3.31,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.687,
-    "away_goals": 1.38
+    "home_goals": 1.689,
+    "away_goals": 1.411
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.115,
-      "xg_against": 1.467,
+      "xg_against": 1.476,
       "raw_goals_for": 0.9,
       "raw_goals_against": 1.5,
       "played": 8,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.322,
-      "xg_against": 2.351,
+      "xg_for": 1.33,
+      "xg_against": 2.352,
       "raw_goals_for": 1.3,
       "raw_goals_against": 2.6,
       "played": 8,
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:04 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

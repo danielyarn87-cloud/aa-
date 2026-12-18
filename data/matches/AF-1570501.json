@@ -12,24 +12,24 @@
   "away_en": "Racing Santander",
   "odds": {
     "line": 3.5,
-    "home": 1.52,
+    "home": 1.5,
     "best_home": 1.57,
-    "draw": 4.63,
-    "best_draw": 5.0,
-    "away": 5.36,
-    "best_away": 5.96,
-    "over": 2.16,
+    "draw": 4.72,
+    "best_draw": 5.1,
+    "away": 5.58,
+    "best_away": 6.2,
+    "over": 2.14,
     "best_over": 2.27,
-    "under": 1.68,
-    "best_under": 1.78,
+    "under": 1.7,
+    "best_under": 1.83,
     "totals": {
       "3.5": {
-        "over": 2.16,
-        "under": 1.68
+        "over": 2.14,
+        "under": 1.7
       },
       "2.5": {
-        "over": 1.44,
-        "under": 2.77
+        "over": 1.42,
+        "under": 2.88
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
@@ -71,11 +71,10 @@
       "J. Carmona (Broken Leg)",
       "P. Fernandez (Knee Injury - ACL)",
       "A. Gonzalez (Knee Injury - ACL)",
+      "Marcao (Muscle Injury)",
       "M. Sierra (Shoulder Injury)"
     ],
-    "home_doubtful": [
-      "A. Sangante (Leg Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "P. Garcia (Muscle Injury)",
       "M. Gueye (Muscle Injury)",
@@ -114,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:04 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

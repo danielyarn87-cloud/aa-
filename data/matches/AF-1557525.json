@@ -16,19 +16,19 @@
     "best_home": 2.22,
     "draw": 3.33,
     "best_draw": 3.49,
-    "away": 3.5,
+    "away": 3.52,
     "best_away": 3.75,
-    "over": 2.05,
-    "best_over": 2.14,
-    "under": 1.76,
-    "best_under": 1.84,
+    "over": 2.04,
+    "best_over": 2.12,
+    "under": 1.77,
+    "best_under": 1.87,
     "totals": {
       "2.5": {
-        "over": 2.05,
-        "under": 1.76
+        "over": 2.04,
+        "under": 1.77
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 16곳 북메이커)",
     "event_id": "4f187b95a94aa710c1110225c05a7313",
     "sport": "soccer_epl"
   },
@@ -67,13 +67,16 @@
       "N. Dominguez (Muscle Injury)",
       "J. McAtee (Muscle Injury)",
       "Murillo (Yellow Cards)",
-      "N. Savona (Knee Injury)"
+      "N. Savona (Knee Injury)",
+      "C. Wood (Muscle Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
       "C. Norgaard (Achilles Tendon Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "H. Hackney (Knock)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -105,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:04 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

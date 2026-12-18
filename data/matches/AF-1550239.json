@@ -12,19 +12,19 @@
   "away_en": "Napoli",
   "odds": {
     "line": 3.5,
-    "home": 2.54,
-    "best_home": 2.7,
+    "home": 2.48,
+    "best_home": 2.64,
     "draw": 3.8,
     "best_draw": 4.01,
-    "away": 2.47,
-    "best_away": 2.66,
-    "over": 2.17,
-    "best_over": 2.28,
+    "away": 2.53,
+    "best_away": 2.68,
+    "over": 2.19,
+    "best_over": 2.32,
     "under": 1.65,
     "best_under": 1.77,
     "totals": {
       "3.5": {
-        "over": 2.17,
+        "over": 2.19,
         "under": 1.65
       },
       "2.5": {
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.687,
-    "away_goals": 1.38
+    "home_goals": 1.689,
+    "away_goals": 1.411
   },
   "stats": {
     "basis": "venue",
@@ -48,7 +48,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 2.133,
-      "xg_against": 1.758,
+      "xg_against": 1.767,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.9,
       "played": 8,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.324,
-      "xg_against": 1.276,
+      "xg_for": 1.333,
+      "xg_against": 1.277,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.1,
       "played": 7,
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 14:04 KST",
+  "collected_at": "2026-12-19 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
