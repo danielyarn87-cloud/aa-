@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-18T15:41:57+09:00",
+ "updated": "2026-12-18T18:42:13+09:00",
  "items": [
+  {
+   "id": "29616151230b",
+   "category": "injury",
+   "impact": "high",
+   "summary": "아스널 vs 맨유전에 5명이 결장하며 핵심 선수도 제외됐다.",
+   "title": "Five players set to miss Arsenal vs Man United as key man ruled out",
+   "source": "Manchester Evening News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXlXamc5SGJ1eVVSMzZCMk9UMGJUa3NkTkw4T21YOFZPVk04TmlUaURZVmtiaWFud3U0bXhOWGMwSERQTWMwVF9renVnY1ZpVXh0RW1ZWFJJaTU3RzZFY281blhGcWg2dUpFRl9RN2hLSGpRancwV1RLb05GVDBLUkxaQnpLVVhMVWVVU1Fuck5GV3hrbmNpT3l0aXpIVnRiZms1eHNhWnNheXp10gGyAUFVX3lxTE1kMEhJaVdfMXRiVmM4WDZ6dVpqeVRaNlI1UzVXVmNYamNWQXRBeHdaN0czZGl5cXh0MWs0Q3FUc1MyN0x3VDRCRHdGMW14SnpRblNjMWlCT1lMd2dEZjJHbjdTbHJMVW1ka1BWTlVIb0FXVGZzNTVYcS1TQmc3dWFHUVlpb1JxbWFkc1YzQnVZbmxBd21hNzVDRmxKREZhVUhXVHpQdXZrd1Y4UnpqZHhQX0E?oc=5",
+   "published": "2026-12-18T16:00:00+09:00",
+   "found": "2026-12-18T18:42:13+09:00",
+   "team": "아스널",
+   "team_en": "Arsenal",
+   "match_ids": [
+    "AF-1557517"
+   ]
+  },
   {
    "id": "1426145549f7",
    "category": "injury",
@@ -481,6 +497,22 @@
    "team_en": "Sunderland",
    "match_ids": [
     "AF-1557526"
+   ]
+  },
+  {
+   "id": "cfc29da76a6e",
+   "category": "injury",
+   "impact": "mid",
+   "summary": "나폴리 지오바네가 피오렌티나전 중 부상으로 눈물을 흘리며 경기에서 빠졌다.",
+   "title": "Giovane injured for Napoli, leaves in tears against Fiorentina",
+   "source": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdEpabzlTelU3ZnFJbkRwX0xZQXQ0WTNUSjc2VTJCVkRCeXYyVUFramZHazVuM2wyNEY5YjI4YmxJRHpySUxoQndmbFNoZXE2aGhsdnRaOGlueVRJWUw5VkV2bW9oUmhYUGMxM0xtQWNKdUpCMV9lR3BLRzA2bm1NT3F3QXViYWRSUkJfeURiRWVtbjdDd2M4Vg?oc=5",
+   "published": "2026-12-17T05:56:05+09:00",
+   "found": "2026-12-18T18:42:13+09:00",
+   "team": "나폴리",
+   "team_en": "Napoli",
+   "match_ids": [
+    "AF-1550239"
    ]
   },
   {
@@ -2328,6 +2360,22 @@
    ]
   },
   {
+   "id": "41025e940a24",
+   "category": "injury",
+   "impact": "high",
+   "summary": "비야레알과 라요 바예카노가 각각 4명의 결장자를 안고 토요일 경기를 치른다.",
+   "title": "Villarreal-Rayo Vallecano, Saturday: both have four absentees",
+   "source": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLXpBWlNFTDRmdU5IVE91MFAxRDVVOEp0MXJTQ1ZPNnJITVJwbjQxX1NvR0tJX0VhVk5UcHFXOWR6RG9tUGJMbzRKSXUtSlZBYlVRUUE5TlUyTU9WQy04OFo2Ym9aZWJGcWRwWTU3dEs0SVo0RXJZRGFyLXJXNVRkWUxZUEVSS2ZfbXpLYmNQbDR1cEZsMngwV3hDYUxqMzlzd3lHZg?oc=5",
+   "published": "2026-12-12T03:10:36+09:00",
+   "found": "2026-12-18T18:42:13+09:00",
+   "team": "비야레알",
+   "team_en": "Villarreal",
+   "match_ids": [
+    "AF-1570499"
+   ]
+  },
+  {
    "id": "fee307b4e05d",
    "category": "injury",
    "impact": "high",
@@ -3298,97 +3346,9 @@
     "AF-1563332",
     "AF-1563337"
    ]
-  },
-  {
-   "id": "92225ea15953",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "댄 제임스가 햄스트링 부상으로 안필드 원정에서 제외된다",
-   "title": "Leeds United fans split on Anfield trip as Dan James misses out through hamstring injury",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZaFI0NFhNV2QxNk1MaktPamdJYnRiX083VlZ0SmFYd0Frbkw1ak01Vy13VVBwX01yRk9jZFNBcjJWbllXVDdZRnp4eFdac0E?oc=5",
-   "published": "2026-12-11T18:34:00+09:00",
-   "found": "2026-12-11T21:41:51+09:00",
-   "team": "리즈",
-   "team_en": "Leeds",
-   "match_ids": [
-    "AF-1557514",
-    "AF-1557522"
-   ]
-  },
-  {
-   "id": "819dcc7655a9",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "키난 데이비스가 햄스트링 부상으로 2~3개월 결장할 예정이다.",
-   "title": "Keinan Davis out 2-3 months with hamstring injury at Udinese",
-   "source": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYU5FM0xYNjJIbU1nd21tLXY4bGxlV1lmdGJpaW1HeDVUdUdOSWhMWWQwUlpzYVVKNEFJWkJTRjQ1OHRGTDVabE1aR3ZFa0lyZzZ5N0Z6VzZaYWFqTmp1Skk5Rm1aY0xzZElZUld4M29EZmYxRnlXVzEzSGdrNzRJWGNTNXd2MWUtODhOLXRnUHZLa2dBUGYyOXI1Tk54YWhyWlRhRGRn?oc=5",
-   "published": "2026-12-11T18:25:51+09:00",
-   "found": "2026-12-11T18:41:51+09:00",
-   "team": "우디네세",
-   "team_en": "Udinese",
-   "match_ids": [
-    "AF-1550236",
-    "AF-1550242"
-   ]
-  },
-  {
-   "id": "5faa5c78d5c8",
-   "category": "injury",
-   "impact": "high",
-   "summary": "트벤테 감독은 핵심 부상 선수들이 빠지며 팀이 달라졌다고 인정했다.",
-   "title": "Poulsen admits Twente are a different team without their injured stars",
-   "source": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanMxLTRNNkI1T2p6MXp0aDVDUHNfUjFabFZ2MXFBMnJDYW45UERnYzBoQUZfMG9jTTNjaEFFeGIybFcxWlpjeGdBUHNTWEhEMmd2cXBTeXkxTVFJWW1OaHlORTV1eVFMd1hGZjAtUG5JVW1rRjJWcXNadm03a2hZR2xNMkRJU0tIR0JFd0pUV3ZYYlM0aHEyZnIyd1FfMUNR?oc=5",
-   "published": "2026-12-11T17:11:42+09:00",
-   "found": "2026-12-11T18:41:51+09:00",
-   "team": "트벤테",
-   "team_en": "Twente",
-   "match_ids": [
-    "AF-1552257",
-    "AF-1552263",
-    "AF-1636479"
-   ]
-  },
-  {
-   "id": "50ecc36210f4",
-   "category": "injury",
-   "impact": "low",
-   "summary": "누이스타트의 무릎 부상이 처음 알려진 것보다 심각하지 않다는 보도가 나왔다.",
-   "title": "Twente Defender Ruud Nijstad's Knee Injury Reportedly Less Serious Than First Thought",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVhWTFVIRWVuSjRMQmJpY0VDWFFJTF96SVdoV1V6ZmRob1ZWR0k0TFAzN1NVdFNqQUwwZVJPWFU3YVUyaHVNWVQ4YUFaOVphZ2Q1a01Wcl9IY050OXRnUVp3OGNmVzdKNFdkb2g0X1F4dFlLbWhnSW5ncWZjZ0tmM2gyZzQ?oc=5",
-   "published": "2026-12-11T17:09:00+09:00",
-   "found": "2026-12-12T03:41:57+09:00",
-   "team": "트벤테",
-   "team_en": "Twente",
-   "match_ids": [
-    "AF-1552257",
-    "AF-1552263",
-    "AF-1636479"
-   ]
-  },
-  {
-   "id": "17983584902a",
-   "category": "injury",
-   "impact": "high",
-   "summary": "첼시는 맨체스터 시티전에 주전 7명이 결장할 것으로 보인다.",
-   "title": "The seven players set to miss Man City vs Chelsea with Joao Pedro latest",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oRGREeVhTZFJpbHdKdGoxX3kyTk0tb2tVV0t4SU5ybWFHYnRIWFNoOF9abGZFQ0d6cUVWOXFQaDQzZVM1VUtmLVlvWWZfUUVLaVVrQjRJZDh1Z2ZhaFJEVjlUSER3ano3N2Rna1Z5bk9uQlB5cGQwbkNNdHRnM00?oc=5",
-   "published": "2026-12-11T16:00:00+09:00",
-   "found": "2026-12-11T18:41:51+09:00",
-   "team": "첼시",
-   "team_en": "Chelsea",
-   "match_ids": [
-    "AF-1557515"
-   ]
   }
  ],
  "seen": {
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFhJYUhORUZoODZxOVJ1RE1oX1RGb3IwQnBsV3AxVHpzT2VJSTE1UTZwMzJDVEZYdDlVNTVXal9fYmt5cmNWYWVWREZWX3JVRWF0d25oTEV5UXlvUUhNOTN4aFk2SXBwT0xJcGMyOEx2czRteDJFdVBTbVFDS2ZlMzFjejBUQ2ktdlVOTVpR?oc=5": "2026-12-14T18:41:52+09:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHByeXFaR2Rlam1uQ25RMlRwamdsbDB6UnRhZ3JMaXpiTmRsM0N4VUh2VGZlY2xjVUFXeHhyTDYxQXlGOFRrclVHMGVVZllLbHFCWDBQZU54VTdzSGFDdVJCY3Q3czNiZ0pBV3Q0SU54NmZYc1RGQlU2RjdkSW1jaVVUZGJIcHU0dHc4VzEyRmh0OGE3VFVGby1lTkpnM2gtSndtOC1IelI0dHJySjg5WGNaX2pxQQ?oc=5": "2026-12-14T18:41:52+09:00",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1nYXFOLXAxLTR6MHJiaFZOajBPdDd4MFYzRkgya2xmTDN5Nnd6REhWbS1TdmRta3pFT1RLbVNJTldyN1J6b1Y4LVN2bzlPSXpFYTE3bDRkZ1I3TnNZcHBES0NaMHhsZ3lPNU1JekZJVUFCekFRVk9kcmpqci1xaEJ0NGY0Vklndl9fVnFIUkEtakR0YkVQUGZuWHVUS202U0dfeGlBUVpGX1ZVckIyNGdMRDc5TlpCN2c?oc=5": "2026-12-14T21:41:52+09:00",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFZWNnhrLXUyX2RoUHR0aVVIZDhJTUpxVVYxOWdlS3NyNHhwV0JSYl9Wc29KMzVYQmtTZmI1YVhGd0RqZXNaOWNzbHdHZDNWVF83M2VmeEFZNTlBUXlpZnBRUHlncW9ET2tuWDM5R3k5dVVuWm9xNmFPdTNDamtpQmZMdTR4bHcwUEV1cA?oc=5": "2026-12-14T21:41:52+09:00",
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXd4TnhUcExpVXNtSDRKcG5MQ0Jab1otdkxyaVBnd244ajdwcGhVZWtYQ3JDeHZlMDU4N2FVSHZOOHU4WnNMbEU3M1dYcC1BYm82czl0cVhjZ2JXOW11ZGJ5QktWTm93WVF2WEU4bVdoekVCN0Y5VndIekIyeGVLZ1F1bw?oc=5": "2026-12-14T21:41:52+09:00",
@@ -7504,6 +7464,38 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGN1eEhrSC16T3NCRUx1WW53aWZYQ3hsaFVnRU5OelFrV1lqaEN3Nnoza2p5SFpZeHdPZzVCQVh4VjNuWkRLOFRjaHlEUDZaTnpxX3hMT1ctMnpYcTRGb2daY2p5Z1c3b1FVWUVvMzhuLTQtYXJMWDMzUW95OVVlZFVaZFBRQ3hfQlVRb3Z0X1NVTkhmdFF5VnFMSkpXMGM0T29XbXdn?oc=5": "2026-12-18T15:41:57+09:00",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Qd2RfMzNrTUwyNzdlVHhlQnNkSWpNeS1LeHgxNWtReHpmNGdsZGh1RWZyeG92RXN5TWtDRXpoVkZHTVBCQ3hxbjh6QWZ5QQ?oc=5": "2026-12-18T15:41:57+09:00",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkF4OGw3VFItRzBDbURUOW9wNDU2MDY3MWNtS2prUUxiZ1hBNkt1NjltTmEwWWFKS3o2amFwRVhSTk5Ha0lLX05aTllkYWRDNjg0RXNTUnk4SzJOTUQxSXhoclc1c0J5REhRWFNtM0xMNWw0bHhPOURyYkdnU05sZXRRYUlqLWpUdzNaOWJiQ0F0bW1YWTZyVFEya2E5dUlialR2YVFKd19tOElnbGhSUkloVXFKRkJ5dlVCbFdBXzZFak5tcUlnTFJkNUY?oc=5": "2026-12-18T15:41:57+09:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOam9zUmdIY1F3bS1vMEEybWJVYWZSVXo4dWFkbjYtNDhoZlFuYmh5RkRzbW1PQU42dEFMRTN5QUNYVExDVkZHZksyNDRKbTZsNUJKRF8zNWp3WnM0dXVfeHdzYUVoNEJFektQNVYxR2RfNndzaG9fcmxLdEdtdE5LQ0ktRVZla0VaQWtwVzZGVnlaVW5vLU5SUWVnam9FUm9Ja3c?oc=5": "2026-12-18T15:41:57+09:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOam9zUmdIY1F3bS1vMEEybWJVYWZSVXo4dWFkbjYtNDhoZlFuYmh5RkRzbW1PQU42dEFMRTN5QUNYVExDVkZHZksyNDRKbTZsNUJKRF8zNWp3WnM0dXVfeHdzYUVoNEJFektQNVYxR2RfNndzaG9fcmxLdEdtdE5LQ0ktRVZla0VaQWtwVzZGVnlaVW5vLU5SUWVnam9FUm9Ja3c?oc=5": "2026-12-18T15:41:57+09:00",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0wyZzB6dHlJRjhKOE5VU21CSjhndEoxUEtqd3drZmhRM0V1ZzVZUTN1OXNIb3RNTHJZTG9SckRKdlExVkxNYzkyRTQ1SjNUWFFMc3ZMS29XUlVvdGx1VThoQjJpTm1mSlRSdzhlVk1VcTdwdmo1S2h0QmhDMnNTZmFqYU96R2phbGc?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdEpabzlTelU3ZnFJbkRwX0xZQXQ0WTNUSjc2VTJCVkRCeXYyVUFramZHazVuM2wyNEY5YjI4YmxJRHpySUxoQndmbFNoZXE2aGhsdnRaOGlueVRJWUw5VkV2bW9oUmhYUGMxM0xtQWNKdUpCMV9lR3BLRzA2bm1NT3F3QXViYWRSUkJfeURiRWVtbjdDd2M4Vg?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QUFBZZGg0aVJXOEJHLXJXWVFJalBRc2QxYTFPYWZaVlROaFdxSUxPNHY0bVJCYk1zZW1mS3g3ZmMxYzNIYzRxbXBiX1Iyc2pjcGpDMm14NV80dEE2MzhpWnZxRFJVZHUydnJCOWZR?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDhBMHhJbDdWWHRReV9GWmlkSjBNOEhhZVFVSFAtY2RtWnd0Z0trQS13TUMxZ1RTOVZoSE9XZllKVjF2Z0pVNGl5Tzk1NHdiTHlMZG1YdmdOR0pySTNLQnVpMkd2ajkxeUlBeG1JMDZkR2tpTUVTZUt1aUlzUDJSVNIBhgFBVV95cUxNSEM0VVpaa1JxRkEtaUNCMlhmMldCc2JicU9WeGJ2RHNVZ0pqdGRzamNNa3FpYnB3SGRZS3F6Yy1HUFhFU1h6d0FlV3F0Nk9HWExleERhRGtLUnZQT3RXWjBnb29wNUxiXzN0ZmlEVHFrMjF5c3VqWmJZempnaHk0OXNMWFh1dw?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SWXRqQnR4bkxJMnNqX2FuNU1fT3ZfRFRNQmdDYi14S0VxdGFRZnpBVVBKYjlubFQwWFhhMzQ4NS1uVHJHWEd6R1N2ODZsV3NCV1pheXNWTUJQbmg2MTdhc3JRVkNyRXBLWFhyUG1aMlp2YWFmemRuN0V0SFZVUdIBgwFBVV95cUxPNTJQUkliN1VvcXRqWV9yU0RzNFlDY3Y0bW4yN2hmbXhQZlJEckRIU2h4Ui1RczdnZ2phWVNOZ1M2TGV4SThKZUEzT3N0d1R1WkVUQV9HMTM2YWp3YWw5VlRpc3gyWFR5LTVMcVNKQklwQndwdnlQZ3N2ejhsaXQ4ODE4Zw?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1anliN1RDTlZSNjRxSGpfVHB1Q0tHandvTFFPcUJUck1PYmpyLUxEN3d1UkJScnNzZFMtbERvdi1MTHNIamVPRnNMT0NCbEk?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLUlKbU1kTDRpc3BtUGZqcWlMbmdtYjdGMHlrVmxvb29ZcnpuTl9IMGpTSVlSUkxzUmhsR1ZsMzZDTWdRQ1QzUzk4Ui1wdWlfRkdpMU1jcjNMU2x5d0F6eWZzaU5SR3I2VTFBX3BiVl9YM2ZHR2w3SDFEU0pRRnE1eENhMVBGN1d2Zk1hOEJkenpRbThZZ1JiRWZCT0hwcm1Yb1JVS2xvVGlOdTktSnBtVE1HdGVxWWZPdlJKdG1wQ05YbUV6OTl1dmp1QmdOZUhYTWRlLXV5dVliQUR4VktITlNvYi1aVG05a2tKcWZybHdESTlfTHVDZkFvVXVDZFk?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbXZiNVJXa3d6RGxLU3F6RWRFcTJvdEFvYUt3QXNCdXg1RTdGb2VMcW1ic2N1SktscXZRMTdacENqOVQ3MmN4TWRyNGFLZVhZaS1tNldZV1RmdGRqcFhJcE5qLUgxOVpBN19GSXVHQnF6Z19TSUF2U2lFLXNXbTJ3VmtFM3dpLVU?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXlXamc5SGJ1eVVSMzZCMk9UMGJUa3NkTkw4T21YOFZPVk04TmlUaURZVmtiaWFud3U0bXhOWGMwSERQTWMwVF9renVnY1ZpVXh0RW1ZWFJJaTU3RzZFY281blhGcWg2dUpFRl9RN2hLSGpRancwV1RLb05GVDBLUkxaQnpLVVhMVWVVU1Fuck5GV3hrbmNpT3l0aXpIVnRiZms1eHNhWnNheXp10gGyAUFVX3lxTE1kMEhJaVdfMXRiVmM4WDZ6dVpqeVRaNlI1UzVXVmNYamNWQXRBeHdaN0czZGl5cXh0MWs0Q3FUc1MyN0x3VDRCRHdGMW14SnpRblNjMWlCT1lMd2dEZjJHbjdTbHJMVW1ka1BWTlVIb0FXVGZzNTVYcS1TQmc3dWFHUVlpb1JxbWFkc1YzQnVZbmxBd21hNzVDRmxKREZhVUhXVHpQdXZrd1Y4UnpqZHhQX0E?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVpIMzlaUFNkdkRhb3MwSjc0Z2FQeHFqZ2VOY0lIWFZQcG84TlRpemZfNWk1ak9hSG5RQlgwTWRZTkpRMVhPWHJLR2FDdEJKZGNfbHdyZWJRWDBGQnM4UnhDZ3NweTJWcWFmaVgwc1dHWHdlZDRmR1puNmQtWTltbTVXRTZVM1A1TmtjS3o3QTA?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRktSb0tYQU5teEUyNXRmZHd0VE1OTlhjOTBZUUEzTElxUUF5amlGVjFqODdOWUtubGhZUTR4NVlKRVQxa1NWNC1FUkpWV0dRZzNfNm9qRHJpRTkzX1hVb01yQkxhS0xGRjRTSUpTY3VlQmlFWGhoX0c0T3NMXzYyaGJyWDNyNWZZVXdYT1dFajY0ZEc1MjRubTlEUmxrNzBvbmc?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1M4NHpCaHBUcXJGWGY2ZldPMXlXY3ZBWmRranBxaHdDMTZmQjkwLUZsOWVrWk05Y29Ya0xHclRtYk9rcFNwX0EzampsY2VNY21OaHlSdFFHNUhaOEhiekZzR243T1JjY0czemhHMUVqemdnYnFiaG05ZUtuRVVJemk4VnJfQkNHVmFr?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakJjLTc2cXlBSTRkZmhrS2Z0WnRwZlF5Rksya3ZwVlFycmZkbl9XekgtZXFab3AzYnNEZWVLNHltcG5wb1NtMFlKUjZZUHhJY0JWT003S0VoakhaUkV4R3BpeHNwYUM3dGRCZ1BFNTJ2YXVIeHNqNnVGbXc3VllvWWZ1dVJ5N0dDYWxJUDJOQUdXbF9ZMHRoTzVkdGwxM0VBVXBkSGszRk1ReEd4d1E?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0JTNnlmN3BfRzQ0TUZlZHhIRlpUR3dJUUhfZjhDdzlKWkJtMFU4QjdsOEt2S0F3QlcxeXZXYVFMa0YyN3lNTzJCYmlWY2YwSElsaHBCWXFZTXo0TGhTZHdudEhrX3YzYTJVdDhlZFZ6b2puLXpFOGZGbHJBLW5ubzBZTlJjT1NYNUVOVHJQWQ?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmxteUpVSUV4QmllRWlwNnA2ZzB3SXZYZXExSU0yYTluYkN4MUxNanZfQTZLRWQwN3Y5NTQ5dlloTnVZTXJLQ2FpdmhWX0pWR292NzVQZjJ3OVc5Q2lqbHBBaGNnVjJweU5XLTBLaGFtWmgwdUZ5NmVNT3BEMjhuSWJLTE0tZlBIR2FIZGNHZlM4dGkz?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUFlwRXhXcUthOThMMVAxTGdGTkRmUDdQOTZRYV9YNjdPNFNyOTNmNjU0aTN1dURDdGJndEZHRmthZVNZeVBOSFhPaEtnTlhEWDA3MmNKZmV5dHNSZGl4THhoVmk4YndTb0ktbDF5dUZXTE9pNE9xR296SGxnR2tXNWhVVXNxNXBZZW5YS2pnaGI?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkRaVnpnRFpJOUdqQTNnUjhtV1MzUEJQeHJwZlg4NGZrdFhMZmZEc1htS1o5U2hzWjg1dmthR0VidF9pMFRwbm9LUThYeXhrOHk4S2kzRFZ2S081MHkwX182VXJheF9qNFhMc291QWNsOVFqc0pqNER6TWl4ck1iemJucUUwWmNMTlFKdDZBN2lGaVFQTTAwZ0FjWG40eG0zblRrS0pPTTh4ejhM?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMmx0RFpPcnZjczl2OWF0MkFaT252M3IydjJUSm9JVThQT3d1c09ra0h6NW5Pa1c3NWdqQWZBeEg5aU5VZEJMcmVHRGhLNklvSVFGc0g1dGZKUW9Sa1YtMWZhWC1EUTJsVHJ0bkRDRE1fV0kzbW5mSXMxYk80bV8tZlBOSWFtdmtzaTBvTWF6eElpYmJQVjJOOWdhS2NiTFV4b0NERGF3SU85dENiTEk0elBHaFZFeTZqWW51bVk0SjAzREMwMmdaS1BSN1hBLU13dVc2WWlR?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04dzc5akU5b3NiSFhWZ2FmdDVRZzRjQTRhMHA3dXZNLTBUQm85VUFqNlZTc2ZPYmJqTGFSN1NVVnIydzFrSFVXcXp2dHNpSXVRenBmWlhvZGxnWWdBci0zaW52VHVwNDg?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLXpBWlNFTDRmdU5IVE91MFAxRDVVOEp0MXJTQ1ZPNnJITVJwbjQxX1NvR0tJX0VhVk5UcHFXOWR6RG9tUGJMbzRKSXUtSlZBYlVRUUE5TlUyTU9WQy04OFo2Ym9aZWJGcWRwWTU3dEs0SVo0RXJZRGFyLXJXNVRkWUxZUEVSS2ZfbXpLYmNQbDR1cEZsMngwV3hDYUxqMzlzd3lHZg?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbEcwODNmUXdYR09kOVFpZnNaLUtENjRQYVVBQm5tMXJRN0pWOTNESjZxa1ctZ3pXTXRMVDFYLV9NcjBqcHQwcHhkMDVvc05LZDFGSG9YTTVRZWl2UUIxRDhZQ2FTUHcxYlhod0dVcnlSNndTSlR1QjBUb1VTV1AxTTQzSEZpNEpMZFR3VUc3eF81REVKU3c3SUx0WkN3SnNkb3NkeGh6RXp4ZURvQmt0bms2blY1R3dTRk1BZkxZRzNGVjg?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDhvRXljaUI1elZPLVBNZEhJbUVVMEMwaHVwZjNZN2lEQXhlYWhndWgwVXFjWlFkM21DaHBWdmdEdFhCWHhvZ0J1Ty1LVkdySktyVGxwX3hGX21JWjZjVFJSd1I1T2NDU0p3RWxDNWV3NTJ1c0JjbU5BUmQtVkUwWnN1OENJWHlyeUdyS3FGMUJmaHoxa20wWjAxM1NuU3Q0V1Y4aQ?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxONEhlTGpkcnpEWW8zd2dYSHdWUXdTUGVBR0RxZGE4Rl93TU10YVhIaGpiclRyRWlybVh6SFpNWm5TWFJSNFVaUTBqald1ekdCMzNUSG5mRjBocWlTbnpTVV9feGFJS1RzYmVZT1ZhNzRfX3VsaHA2d3lRNEtCM0gwcVdrR0xBZGxIemMxUno0Q2gzS0tRU1djTVBCUXNQeVF3SW05YS1n?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCb0NhdUNCa0N5c2hNeC1UTGh3X3ZXdFV4YTlVaE1DSHdnbFNZVGo2U3RqUzduV2k1MmM5ZkRrQlpJb0RESDJ1Y1pMcVUyQ3UwMVplWEE0RQ?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHc1LWFuM0ptX3RpcnpuYV9Nd2lDVG44WE9tdmdOVTFCVmV6RUxaMXh1dV9uZUVWa2h5VEcxY29xWlJMNVI0VzdZVGp2bENlRVJxOGZCUDdTQU0wQVlPU2xiR3RpOHozLXF5bFktcHdHcXFVR3kyXy1KdXlqRTVUc3c1NzU2eFFneFVqbDlOUzN6WmYzeE92UU9BMXRwdEp0d1RoNXdiTzcxRElYUk9QWURXWUdhQjlwR3N3SE0xV19Gdw?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODhFbDNTb2dvU3BJY3R3Ulh0clV4dENXRl82MnhOUDRxMkVzb3AxUnAza1dYQXJSS0JZRFJyWVp5aE9lQWE4cmZkUmJFWmczRzVEeGJFWktfX3BvV3kyTVdHV0tWLTJDbjdBV2RxaGl0REREU0JCdHJ6NzlkMXV3MGVVZWUyOGkzb19CWFlLTndwRFU?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTNRRW5xb3JEMC1MUXRmc0tsR3U2NnZiQ0U1bEZFbE80a0ZidXRRakpHdGp0NVlNRG5lTnZ5Y1pjR25sY1ZfZVA3d2phSk5JUXBUd1VVaGZGOFdGMnlDUEtQem1EQUh5YTdIbF9WWF9UMGdSa0dVaTdSWHY4V3lETWV5WVpINTRPdmdoSldOeUNYZ0cxMlpDQVdTeHFEalFNVWl1Y00xS1I2cVR5WDdOc3VPcDhuQQ?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVHhNSlF2aFNUMGxGeFpnMGE5MkNKMi1Xb1U2QlRieGJHVkd4cnBYVmRISVdSczQ5aUlyOHZJcUx2X1hOMERDaDlaZlBPa1gtUTMyakdfZVRIU0YwOUxVdG5UM2MySVJhXzIxMW5LNHhGNlJTdU1xT3pUb0tHZGhhZEpsVGxxSHhpeEpTZWEtTTZCOHk3X2c?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmI1X1dEQUU4U2ZVcndMTFp3RE55SDBUMVp0OGI1WDIxUUd3VXVadmxaQjRROE5qNkF4WG9vajM1dV9TdUM5aWhFeHp4UkE0Zmhodm5mNEwtZkp3Vk5VdlFvWXlDaUpLbjdacHN2a2RxRkpkMFk3bGpkRkhEQ3pqZG1kTFZNNXc?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREozVVJ0d0p2VXpWYVJuOUQyY21qbEpqYlhQUXlLQjEtNGhYeUduOXF0SURXd3hvaW1aVmRqS1pUVTdpV0VyYkN6Ymo2eGZ6TmREVEhTdHV4aGtwVlBFREdCLTk5QzNHSVR2X0JvS2htR3paLXlsN19SQTZ6Q3NWakg5c2FVeVRqWnJWd1lESkxGVkpBRC1ZbEZfeTVOZGFMM0d0ZzFGeFowTzBuWTZmeUd3SEZCdw?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWThvdmZsYm0wekx2WXJpMmd5Z3ppZ3JtU01yQmpyQlNlRzNDcms1YWxYME41NzFhZ1ppMW9jckFlZEhBSFVfd29KVFNZbWdpYU5oM0UtdkJLX01XUjM3VUQ5OFgyNGtFRFliRG9Tc0UxdXdFa0lkTU5fMWhCWm9RUW5nVTBFeDZxVHhLWElOMExnSUdlUldtUXhsLWF5R2M1cUtoQUpmTUxBTnQ0cEE3SFhB?oc=5": "2026-12-18T18:42:13+09:00",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zeXp0ck1zY2VPSjl1T0VzcWJHN0FQNXFMTENoLXRpWWtSV0pHaFF4TjFQbldBOXhYeHEtSjQ5VjR2RUUxR2dJWTRRaUxiczNaVTM1bGtKNU1zcU91OHhqVTVLQ2hhQlBaSjd2Ng?oc=5": "2026-12-18T18:42:13+09:00"
  }
 }
