@@ -12,9 +12,9 @@
   "away_en": "Villarreal",
   "odds": {
     "line": 2.5,
-    "home": 3.11,
-    "best_home": 3.35,
-    "draw": 3.54,
+    "home": 3.12,
+    "best_home": 3.3,
+    "draw": 3.53,
     "best_draw": 3.75,
     "away": 2.19,
     "best_away": 2.37,
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -13,7 +13,7 @@
   "odds": {
     "line": 2.5,
     "home": 2.3,
-    "best_home": 2.42,
+    "best_home": 2.44,
     "draw": 3.31,
     "best_draw": 3.47,
     "away": 3.12,
@@ -68,12 +68,12 @@
       "D. Ballard (Muscle Injury)",
       "A. Browne (Ankle Injury)",
       "W. Isidor (Muscle Injury)",
-      "E. Le Fee (Muscle Injury)",
       "R. Mundle (Knee Injury)",
       "C. Talbi (Muscle Injury)",
       "G. Xhaka (Calf Injury)"
     ],
     "home_doubtful": [
+      "E. Le Fee (Muscle Injury)",
       "C. Rigg (Injury)",
       "N. Sadiki (Calf Injury)"
     ],
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

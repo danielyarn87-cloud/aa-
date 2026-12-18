@@ -14,9 +14,9 @@
     "line": 2.5,
     "home": 1.58,
     "best_home": 1.65,
-    "draw": 4.21,
+    "draw": 4.22,
     "best_draw": 4.5,
-    "away": 5.34,
+    "away": 5.33,
     "best_away": 5.8,
     "over": 1.67,
     "best_over": 1.75,
@@ -88,7 +88,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Campo de Futbol de Vallecas",
+  "venue": "Estadio de Vallecas",
   "source_ids": {
     "api_football_fixture": 1570500,
     "home_team": 728,
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

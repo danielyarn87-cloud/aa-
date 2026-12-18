@@ -12,20 +12,20 @@
   "away_en": "Willem II",
   "odds": {
     "line": 2.5,
-    "home": 1.73,
-    "best_home": 1.8,
-    "draw": 3.88,
+    "home": 1.74,
+    "best_home": 1.84,
+    "draw": 3.84,
     "best_draw": 4.1,
-    "away": 4.21,
-    "best_away": 4.8,
-    "over": 1.59,
-    "best_over": 1.68,
-    "under": 2.26,
-    "best_under": 2.35,
+    "away": 4.17,
+    "best_away": 4.7,
+    "over": 1.6,
+    "best_over": 1.7,
+    "under": 2.24,
+    "best_under": 2.32,
     "totals": {
       "2.5": {
-        "over": 1.59,
-        "under": 2.26
+        "over": 1.6,
+        "under": 2.24
       },
       "3.5": {
         "over": 2.5,
@@ -115,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

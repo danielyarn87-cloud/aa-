@@ -12,7 +12,7 @@
   "away_en": "Ajax",
   "odds": {
     "line": 3.5,
-    "home": 4.55,
+    "home": 4.54,
     "best_home": 5.0,
     "draw": 4.4,
     "best_draw": 4.8,
@@ -107,14 +107,14 @@
   "schedule": {
     "home_prev": "2026-12-13 Eredivisie",
     "home_days_rest": 7,
-    "away_prev": "2026-12-14 Eredivisie",
-    "away_days_rest": 6
+    "away_prev": "2026-12-18 UEFA Europa Conference League",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

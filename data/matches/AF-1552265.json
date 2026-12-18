@@ -16,7 +16,7 @@
     "best_home": 1.51,
     "draw": 4.77,
     "best_draw": 5.2,
-    "away": 5.57,
+    "away": 5.6,
     "best_away": 6.2,
     "over": 1.9,
     "best_over": 1.99,
@@ -68,15 +68,13 @@
   },
   "lineup": {
     "home_absent": [
-      "D. Fonville (Groin Injury)",
       "B. Nuytinck (Ankle Injury)",
       "P. Sandler (Injury)",
       "P. Schuurs (Hamstring Injury)",
       "A. Thomas (Disciplinary Reasons)"
     ],
     "home_doubtful": [
-      "T. Chery (Leg Injury)",
-      "T. Storm (Injury)"
+      "T. Chery (Leg Injury)"
     ],
     "away_absent": [
       "D. Barany (Broken Arm)",
@@ -88,7 +86,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Goffertstadion",
+  "venue": "Stadion de Goffert",
   "source_ids": {
     "api_football_fixture": 1552265,
     "home_team": 413,
@@ -114,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

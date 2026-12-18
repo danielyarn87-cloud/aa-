@@ -12,11 +12,11 @@
   "away_en": "AZ Alkmaar",
   "odds": {
     "line": 3.5,
-    "home": 4.0,
+    "home": 3.99,
     "best_home": 4.5,
-    "draw": 3.91,
+    "draw": 3.9,
     "best_draw": 4.2,
-    "away": 1.74,
+    "away": 1.75,
     "best_away": 1.82,
     "over": 2.29,
     "best_over": 2.38,
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

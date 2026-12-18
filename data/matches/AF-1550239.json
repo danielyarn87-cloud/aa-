@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 2.54,
     "best_home": 2.7,
-    "draw": 3.81,
+    "draw": 3.8,
     "best_draw": 4.01,
-    "away": 2.46,
-    "best_away": 2.64,
+    "away": 2.47,
+    "best_away": 2.66,
     "over": 2.17,
     "best_over": 2.28,
     "under": 1.65,
@@ -67,13 +67,27 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Carnesecchi (Knee Injury)",
+      "I. Hien (Muscle Injury)",
+      "G. Raspadori (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "S. Beukema (Muscle Injury)",
+      "A. Buongiorno (Knee Injury)",
+      "David Neres (Muscle Injury)",
+      "Giovane (Muscle Injury)",
+      "A. Meret (Back Injury)",
+      "A. Vergara (Injury)"
+    ],
+    "away_doubtful": [
+      "F. Anguissa (Injury)",
+      "K. De Bruyne (Ankle Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "New Balance Arena",
@@ -102,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

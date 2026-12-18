@@ -14,7 +14,7 @@
     "line": 2.5,
     "home": 2.13,
     "best_home": 2.25,
-    "draw": 3.76,
+    "draw": 3.75,
     "best_draw": 4.0,
     "away": 3.07,
     "best_away": 3.25,
@@ -87,7 +87,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Veltins Arena",
+  "venue": "VELTINS-Arena",
   "source_ids": {
     "api_football_fixture": 1575263,
     "home_team": 174,
@@ -113,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

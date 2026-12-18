@@ -12,9 +12,9 @@
   "away_en": "Atletico Madrid",
   "odds": {
     "line": 2.5,
-    "home": 4.08,
-    "best_home": 4.3,
-    "draw": 3.53,
+    "home": 4.09,
+    "best_home": 4.4,
+    "draw": 3.52,
     "best_draw": 3.71,
     "away": 1.9,
     "best_away": 1.98,
@@ -86,7 +86,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Municipal de Balaídos",
   "source_ids": {
     "api_football_fixture": 1570496,
     "home_team": 538,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

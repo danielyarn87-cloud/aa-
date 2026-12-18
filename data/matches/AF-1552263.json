@@ -15,16 +15,16 @@
     "home": 2.1,
     "best_home": 2.25,
     "draw": 3.83,
-    "best_draw": 4.1,
+    "best_draw": 4.2,
     "away": 2.89,
     "best_away": 3.04,
-    "over": 2.01,
+    "over": 2.0,
     "best_over": 2.08,
     "under": 1.75,
     "best_under": 1.83,
     "totals": {
       "3.5": {
-        "over": 2.01,
+        "over": 2.0,
         "under": 1.75
       },
       "2.5": {
@@ -79,7 +79,6 @@
       "A. Adelgaard (Injury)",
       "M. Bruns (Injury)",
       "R. Nijstad (Knee Injury)",
-      "F. Thorvaldsen (Muscle Injury)",
       "L. Unnerstall (Back Injury)",
       "T. van den Belt (Injury)",
       "B. van Rooij (Groin Injury)",
@@ -91,7 +90,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "De Kuip",
+  "venue": "Stadion Feijenoord",
   "source_ids": {
     "api_football_fixture": 1552263,
     "home_team": 209,
@@ -110,14 +109,14 @@
   "schedule": {
     "home_prev": "2026-12-17 KNVB Beker",
     "home_days_rest": 3,
-    "away_prev": "2026-12-11 UEFA Europa Conference League",
-    "away_days_rest": 9
+    "away_prev": "2026-12-18 UEFA Europa Conference League",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

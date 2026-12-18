@@ -14,8 +14,8 @@
     "line": 3.5,
     "home": 3.91,
     "best_home": 4.07,
-    "draw": 4.25,
-    "best_draw": 4.54,
+    "draw": 4.24,
+    "best_draw": 4.5,
     "away": 1.78,
     "best_away": 1.84,
     "over": 2.14,
@@ -32,8 +32,8 @@
         "under": 1.72
       },
       "4.5": {
-        "over": 3.41,
-        "under": 1.29
+        "over": 3.47,
+        "under": 1.28
       }
     },
     "source": "API-Football 평균 배당 (승무패 6곳, 언더/오버 5곳 북메이커)",
@@ -70,7 +70,15 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "J. Juranovic (Illness)",
+      "R. Khedira (Injury)",
+      "D. Kohn (Red Card)",
+      "A. Markgraf (Knee Injury)",
+      "S. Nsoki (Muscle Injury)",
+      "R. Skov (Injury)",
+      "F. Uduokhai (Muscle Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
       "Bernardo (Muscle Injury)",
@@ -86,7 +94,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "An der Alten Försterei",
   "source_ids": {
     "api_football_fixture": 1575262,
     "home_team": 182,
@@ -112,7 +120,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

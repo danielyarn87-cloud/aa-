@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.31,
     "best_home": 1.35,
-    "draw": 5.53,
-    "best_draw": 6.0,
-    "away": 9.01,
+    "draw": 5.56,
+    "best_draw": 6.2,
+    "away": 9.04,
     "best_away": 10.5,
     "over": 2.32,
     "best_over": 2.46,
@@ -86,7 +86,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Amex Stadium",
+  "venue": "American Express Stadium",
   "source_ids": {
     "api_football_fixture": 1557520,
     "home_team": 51,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

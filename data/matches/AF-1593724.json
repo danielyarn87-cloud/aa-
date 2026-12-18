@@ -12,12 +12,12 @@
   "away_en": "Newcastle Jets",
   "odds": {
     "line": 3.5,
-    "home": 2.22,
+    "home": 2.23,
     "best_home": 2.34,
-    "draw": 3.8,
+    "draw": 3.81,
     "best_draw": 4.2,
-    "away": 2.67,
-    "best_away": 2.84,
+    "away": 2.69,
+    "best_away": 2.88,
     "over": 1.89,
     "best_over": 1.93,
     "under": 1.83,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:05 KST",
+  "collected_at": "2026-12-18 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

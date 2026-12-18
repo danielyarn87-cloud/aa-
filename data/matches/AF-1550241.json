@@ -12,20 +12,20 @@
   "away_en": "Lazio",
   "odds": {
     "line": 3.5,
-    "home": 3.11,
+    "home": 3.09,
     "best_home": 3.35,
     "draw": 3.9,
     "best_draw": 4.1,
-    "away": 2.07,
+    "away": 2.08,
     "best_away": 2.22,
-    "over": 1.82,
+    "over": 1.81,
     "best_over": 1.92,
-    "under": 1.96,
+    "under": 1.97,
     "best_under": 2.05,
     "totals": {
       "3.5": {
-        "over": 1.82,
-        "under": 1.96
+        "over": 1.81,
+        "under": 1.97
       },
       "2.5": {
         "over": 1.33,
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

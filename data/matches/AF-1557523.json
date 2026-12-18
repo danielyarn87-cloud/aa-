@@ -12,20 +12,20 @@
   "away_en": "Tottenham",
   "odds": {
     "line": 2.5,
-    "home": 1.84,
-    "best_home": 1.92,
-    "draw": 3.87,
+    "home": 1.83,
+    "best_home": 1.91,
+    "draw": 3.86,
     "best_draw": 4.08,
-    "away": 3.97,
-    "best_away": 4.3,
+    "away": 3.98,
+    "best_away": 4.23,
     "over": 1.63,
     "best_over": 1.69,
-    "under": 2.23,
+    "under": 2.24,
     "best_under": 2.36,
     "totals": {
       "2.5": {
         "over": 1.63,
-        "under": 2.23
+        "under": 2.24
       },
       "3.5": {
         "over": 2.6,
@@ -117,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-18 06:04 KST",
+  "collected_at": "2026-12-18 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
