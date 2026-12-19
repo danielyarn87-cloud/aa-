@@ -12,11 +12,11 @@
   "away_en": "Juventus",
   "odds": {
     "line": 2.5,
-    "home": 1.92,
+    "home": 1.94,
     "best_home": 2.04,
-    "draw": 3.56,
+    "draw": 3.57,
     "best_draw": 3.75,
-    "away": 3.88,
+    "away": 3.81,
     "best_away": 4.21,
     "over": 1.68,
     "best_over": 1.78,
@@ -67,7 +67,6 @@
       "G. Mancini (Ankle Injury)",
       "N. Molina (Muscle Injury)",
       "L. Pellegrini (Thigh Injury)",
-      "D. Rensch (Muscle Injury)",
       "Wesley Franca (Groin Injury)"
     ],
     "home_doubtful": [
@@ -81,7 +80,8 @@
       "K. Thuram (Knee Injury)"
     ],
     "away_doubtful": [
-      "J. Ekhator (Illness)"
+      "J. Ekhator (Illness)",
+      "K. Yildiz (Illness)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

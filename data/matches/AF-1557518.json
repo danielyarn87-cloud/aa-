@@ -12,11 +12,11 @@
   "away_en": "Coventry",
   "odds": {
     "line": 3.5,
-    "home": 1.38,
+    "home": 1.4,
     "best_home": 1.44,
-    "draw": 4.98,
+    "draw": 4.92,
     "best_draw": 5.2,
-    "away": 7.7,
+    "away": 7.49,
     "best_away": 8.5,
     "over": 2.35,
     "best_over": 2.45,
@@ -110,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

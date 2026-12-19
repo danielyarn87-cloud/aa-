@@ -12,12 +12,12 @@
   "away_en": "Wolves",
   "odds": {
     "line": 2.5,
-    "home": 3.05,
-    "best_home": 3.25,
-    "draw": 3.47,
-    "best_draw": 3.75,
-    "away": 2.19,
-    "best_away": 2.33,
+    "home": 3.08,
+    "best_home": 3.22,
+    "draw": 3.49,
+    "best_draw": 3.8,
+    "away": 2.16,
+    "best_away": 2.32,
     "over": 1.69,
     "best_over": 1.74,
     "under": 2.06,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.595,
-    "away_goals": 1.23
+    "home_goals": 1.597,
+    "away_goals": 1.225
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.676,
-      "xg_against": 1.438,
+      "xg_against": 1.437,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.5,
       "played": 10,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.361,
-      "xg_against": 1.214,
+      "xg_for": 1.36,
+      "xg_against": 1.215,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.1,
       "played": 10,
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

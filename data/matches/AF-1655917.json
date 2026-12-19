@@ -70,8 +70,8 @@
     "2025-05-11 감바 오사카 0-1 산프레체 히로시마"
   ],
   "schedule": {
-    "home_prev": "2026-12-13 J1 League",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-19 J1 League",
+    "home_days_rest": 4,
     "away_prev": "2026-12-16 J1 League",
     "away_days_rest": 6
   },
@@ -103,7 +103,7 @@
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)",

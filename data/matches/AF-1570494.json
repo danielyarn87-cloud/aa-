@@ -16,7 +16,7 @@
     "best_home": 2.09,
     "draw": 3.73,
     "best_draw": 4.0,
-    "away": 3.63,
+    "away": 3.64,
     "best_away": 3.9,
     "over": 1.68,
     "best_over": 1.78,
@@ -63,13 +63,23 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "Y. Alvarez (Calf Injury)",
+      "U. Egiluz (Knee Injury)",
+      "G. Guruzeta (Knee Injury - ACL)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "Antony (Muscle Injury)",
+      "D. Ceballos (Muscle Injury)",
+      "P. Fornals (Muscle Injury)",
+      "V. Gomez (Back Injury)",
+      "G. Lo Celso (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": null,
@@ -98,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

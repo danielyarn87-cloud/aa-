@@ -12,27 +12,27 @@
   "away_en": "Borussia Dortmund",
   "odds": {
     "line": 3.5,
-    "home": 1.92,
-    "best_home": 2.03,
-    "draw": 4.21,
-    "best_draw": 4.5,
-    "away": 3.29,
-    "best_away": 3.6,
-    "over": 1.82,
-    "best_over": 1.91,
-    "under": 1.96,
-    "best_under": 2.05,
+    "home": 1.76,
+    "best_home": 1.85,
+    "draw": 4.36,
+    "best_draw": 4.7,
+    "away": 3.79,
+    "best_away": 4.1,
+    "over": 1.77,
+    "best_over": 1.85,
+    "under": 2.02,
+    "best_under": 2.15,
     "totals": {
       "3.5": {
-        "over": 1.82,
-        "under": 1.96
+        "over": 1.77,
+        "under": 2.02
       },
       "2.5": {
-        "over": 1.31,
-        "under": 3.42
+        "over": 1.29,
+        "under": 3.63
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 11곳 북메이커)",
     "event_id": "97932228df42d4a81f22f3863058756c",
     "sport": "soccer_germany_bundesliga"
   },
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

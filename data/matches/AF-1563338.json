@@ -12,8 +12,8 @@
   "away_en": "Lincoln",
   "odds": {
     "line": 2.5,
-    "home": 2.35,
-    "best_home": 2.56,
+    "home": 2.36,
+    "best_home": 2.54,
     "draw": 3.25,
     "best_draw": 3.45,
     "away": 2.95,
@@ -21,7 +21,7 @@
     "over": 2.0,
     "best_over": 2.16,
     "under": 1.75,
-    "best_under": 1.8,
+    "best_under": 1.82,
     "totals": {
       "2.5": {
         "over": 2.0,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.595,
-    "away_goals": 1.23
+    "home_goals": 1.597,
+    "away_goals": 1.225
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.137,
-      "xg_against": 1.438,
+      "xg_for": 1.138,
+      "xg_against": 1.437,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 10,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.976,
+      "xg_for": 0.975,
       "xg_against": 1.676,
       "raw_goals_for": 0.9,
       "raw_goals_against": 1.7,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

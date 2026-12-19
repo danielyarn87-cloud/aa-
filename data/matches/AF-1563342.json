@@ -12,11 +12,11 @@
   "away_en": "Blackburn",
   "odds": {
     "line": 2.5,
-    "home": 1.58,
-    "best_home": 1.64,
-    "draw": 4.22,
-    "best_draw": 4.6,
-    "away": 4.96,
+    "home": 1.57,
+    "best_home": 1.66,
+    "draw": 4.23,
+    "best_draw": 4.5,
+    "away": 5.04,
     "best_away": 5.6,
     "over": 1.55,
     "best_over": 1.58,
@@ -28,7 +28,7 @@
         "under": 2.31
       },
       "3.5": {
-        "over": 2.36,
+        "over": 2.38,
         "under": 1.58
       }
     },
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.595,
-    "away_goals": 1.23
+    "home_goals": 1.597,
+    "away_goals": 1.225
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.291,
-      "xg_against": 0.745,
+      "xg_for": 2.292,
+      "xg_against": 0.744,
       "raw_goals_for": 2.5,
       "raw_goals_against": 0.6,
       "played": 10,
@@ -57,7 +57,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.207,
+      "xg_for": 1.206,
       "xg_against": 1.753,
       "raw_goals_for": 1.2,
       "raw_goals_against": 1.8,
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

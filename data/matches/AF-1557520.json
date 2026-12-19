@@ -16,15 +16,15 @@
     "best_home": 1.35,
     "draw": 5.56,
     "best_draw": 6.0,
-    "away": 9.09,
+    "away": 9.02,
     "best_away": 10.5,
-    "over": 2.31,
+    "over": 2.3,
     "best_over": 2.42,
     "under": 1.59,
     "best_under": 1.66,
     "totals": {
       "3.5": {
-        "over": 2.31,
+        "over": 2.3,
         "under": 1.59
       },
       "2.5": {
@@ -75,7 +75,9 @@
       "M. Yalcouye (Knee Injury)",
       "Z. Yohanna (Thigh Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "P. Struijk (Injury)"
+    ],
     "away_absent": [
       "D. Furlong (Knee Injury)",
       "E. Palacios (Hamstring Injury)"
@@ -112,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

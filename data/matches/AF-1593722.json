@@ -12,34 +12,34 @@
   "away_en": "Western Sydney Wanderers",
   "odds": {
     "line": 2.5,
-    "home": 2.8,
-    "best_home": 3.03,
-    "draw": 3.57,
-    "best_draw": 3.85,
-    "away": 2.26,
-    "best_away": 2.34,
-    "over": 1.53,
-    "best_over": 1.57,
-    "under": 2.28,
-    "best_under": 2.32,
+    "home": 2.71,
+    "best_home": 2.91,
+    "draw": 3.59,
+    "best_draw": 3.8,
+    "away": 2.31,
+    "best_away": 2.54,
+    "over": 1.55,
+    "best_over": 1.58,
+    "under": 2.27,
+    "best_under": 2.34,
     "totals": {
       "3.5": {
-        "over": 2.38,
-        "under": 1.54
+        "over": 2.35,
+        "under": 1.55
       },
       "2.5": {
-        "over": 1.53,
-        "under": 2.28
+        "over": 1.55,
+        "under": 2.27
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 8곳 북메이커)",
     "event_id": "3c3aaed2563a689287e6f1894eb8c46e",
     "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.475,
-    "away_goals": 1.175
+    "home_goals": 1.488,
+    "away_goals": 1.171
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.238,
-      "xg_against": 0.938,
+      "xg_for": 1.244,
+      "xg_against": 0.935,
       "raw_goals_for": 1.0,
       "raw_goals_against": 0.7,
       "played": 3,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.738,
-      "xg_against": 1.088,
+      "xg_for": 0.736,
+      "xg_against": 1.094,
       "raw_goals_for": 0.3,
       "raw_goals_against": 0.7,
       "played": 3,
@@ -89,7 +89,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "브리즈번 로어 3위 14점 (4승2무0패, 득실 +4) / 웨스턴 시드니 원더러스 5위 11점 (3승2무2패, 득실 +0)",
+  "table": "브리즈번 로어 4위 14점 (4승2무0패, 득실 +4) / 웨스턴 시드니 원더러스 5위 11점 (3승2무2패, 득실 +0)",
   "head_to_head": [
     "2026-03-13 브리즈번 로어 2-2 웨스턴 시드니 원더러스",
     "2025-12-13 웨스턴 시드니 원더러스 0-0 브리즈번 로어",
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

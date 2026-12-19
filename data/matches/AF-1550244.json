@@ -12,14 +12,14 @@
   "away_en": "Parma",
   "odds": {
     "line": 2.5,
-    "home": 1.83,
-    "best_home": 1.92,
+    "home": 1.8,
+    "best_home": 1.88,
     "draw": 3.65,
     "best_draw": 3.85,
-    "away": 4.2,
-    "best_away": 4.6,
+    "away": 4.41,
+    "best_away": 4.78,
     "over": 1.82,
-    "best_over": 1.94,
+    "best_over": 1.93,
     "under": 1.97,
     "best_under": 2.04,
     "totals": {
@@ -67,8 +67,7 @@
       "V. Adzic (Knee Injury)",
       "D. Boloca (Muscle Injury)",
       "I. Kone (Broken Leg)",
-      "F. Leysen (Knee Injury - ACL)",
-      "S. Turati (Head Injury)"
+      "F. Leysen (Knee Injury - ACL)"
     ],
     "home_doubtful": [],
     "away_absent": [
@@ -107,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

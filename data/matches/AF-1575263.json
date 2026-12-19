@@ -12,8 +12,8 @@
   "away_en": "Borussia Mönchengladbach",
   "odds": {
     "line": 2.5,
-    "home": 2.15,
-    "best_home": 2.28,
+    "home": 2.14,
+    "best_home": 2.26,
     "draw": 3.73,
     "best_draw": 3.95,
     "away": 3.06,
@@ -78,7 +78,6 @@
     "away_absent": [
       "D. Hashioka (Muscle Injury)",
       "E. Leopold (Knee Injury - ACL)",
-      "J. Leszczynski (Knee Injury)",
       "L. Ullrich (Broken Collarbone)"
     ],
     "away_doubtful": [],
@@ -113,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 06:52 KST",
+  "collected_at": "2026-12-19 14:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
