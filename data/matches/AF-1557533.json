@@ -1,0 +1,120 @@
+{
+  "id": "AF-1557533",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 17",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-27 00:00 KST",
+  "kickoff_iso": "2026-12-27T00:00:00+09:00",
+  "home": "입스위치",
+  "away": "브렌트퍼드",
+  "home_en": "Ipswich",
+  "away_en": "Brentford",
+  "odds": {
+    "line": 2.5,
+    "home": 4.05,
+    "best_home": 4.37,
+    "draw": 3.91,
+    "best_draw": 4.1,
+    "away": 1.78,
+    "best_away": 1.86,
+    "over": 1.63,
+    "best_over": 1.71,
+    "under": 2.25,
+    "best_under": 2.34,
+    "totals": {
+      "2.5": {
+        "over": 1.63,
+        "under": 2.25
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "event_id": "a9308d139486c3c9767c76add61aada4",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.561,
+    "away_goals": 1.245
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.238,
+      "xg_against": 1.564,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 1.7,
+      "played": 7,
+      "record": "2승 2무 3패",
+      "form": "LDLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.564,
+      "xg_against": 1.238,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.1,
+      "played": 7,
+      "record": "2승 4무 1패",
+      "form": "WDDWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Portman Road",
+  "source_ids": {
+    "api_football_fixture": 1557533,
+    "home_team": 57,
+    "away_team": 55,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "입스위치 18위 12점 (3승3무9패, 득실 -13) / 브렌트퍼드 6위 25점 (6승7무3패, 득실 +12)",
+  "head_to_head": [
+    "2025-05-10 입스위치 0-1 브렌트퍼드",
+    "2024-10-26 브렌트퍼드 4-3 입스위치",
+    "2019-04-10 브렌트퍼드 2-0 입스위치",
+    "2018-09-18 입스위치 1-1 브렌트퍼드",
+    "2018-04-07 브렌트퍼드 1-0 입스위치"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-13 Premier League",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-19 Premier League",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-20 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 4.05,
+    "draw": 3.91,
+    "away": 1.78,
+    "over": 1.63,
+    "under": 2.25,
+    "totals": {
+      "2.5": {
+        "over": 1.63,
+        "under": 2.25
+      }
+    },
+    "event_id": "a9308d139486c3c9767c76add61aada4",
+    "sport": "soccer_epl",
+    "at": "2026-12-20 06:04 KST"
+  }
+}

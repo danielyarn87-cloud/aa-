@@ -12,7 +12,25 @@
   "away_en": "Burnley",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 2.22,
+    "best_home": 2.48,
+    "draw": 3.46,
+    "best_draw": 3.68,
+    "away": 2.81,
+    "best_away": 3.07,
+    "over": 1.61,
+    "best_over": 1.65,
+    "under": 2.18,
+    "best_under": 2.25,
+    "totals": {
+      "2.5": {
+        "over": 1.61,
+        "under": 2.18
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 9곳 북메이커)",
+    "event_id": "a85c893b7b5227423127b9fdfaa08c8c",
+    "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -24,22 +42,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (11경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.414,
-      "xg_against": 1.691,
-      "raw_goals_for": 1.364,
-      "raw_goals_against": 1.818,
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.442,
+      "xg_against": 1.677,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.8,
       "played": 11,
-      "record": "4승 1무 6패"
+      "record": "4승 1무 6패",
+      "form": "WWWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (11경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.406,
-      "xg_against": 2.128,
-      "raw_goals_for": 1.455,
-      "raw_goals_against": 2.273,
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.441,
+      "xg_against": 2.149,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 2.3,
       "played": 11,
-      "record": "2승 3무 6패"
+      "record": "2승 3무 6패",
+      "form": "LWDDL"
     }
   },
   "lineup": {
@@ -48,10 +68,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Toughsheet Community Stadium",
   "source_ids": {
     "api_football_fixture": 1563348,
@@ -61,9 +81,40 @@
     "season": 2026
   },
   "table": "볼턴 11위 30점 (9승3무9패, 득실 -5) / 번리 23위 16점 (2승10무9패, 득실 -13)",
+  "head_to_head": [
+    "2016-02-27 볼턴 1-2 번리",
+    "2015-10-17 번리 2-0 볼턴",
+    "2014-02-11 볼턴 0-1 번리",
+    "2013-08-03 번리 1-1 볼턴",
+    "2013-02-09 볼턴 2-1 번리"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-19 Championship",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-13 Championship",
+    "away_days_rest": 13
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:05 KST"
+  "collected_at": "2026-12-20 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.22,
+    "draw": 3.46,
+    "away": 2.81,
+    "over": 1.61,
+    "under": 2.18,
+    "totals": {
+      "2.5": {
+        "over": 1.61,
+        "under": 2.18
+      }
+    },
+    "event_id": "a85c893b7b5227423127b9fdfaa08c8c",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-20 06:04 KST"
+  }
 }

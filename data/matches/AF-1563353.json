@@ -1,0 +1,124 @@
+{
+  "id": "AF-1563353",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 23",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-27 00:00 KST",
+  "kickoff_iso": "2026-12-27T00:00:00+09:00",
+  "home": "프레스턴",
+  "away": "더비",
+  "home_en": "Preston",
+  "away_en": "Derby",
+  "odds": {
+    "line": 2.5,
+    "home": 2.43,
+    "best_home": 2.55,
+    "draw": 3.28,
+    "best_draw": 3.45,
+    "away": 2.76,
+    "best_away": 2.95,
+    "over": 1.87,
+    "best_over": 1.92,
+    "under": 1.85,
+    "best_under": 1.92,
+    "totals": {
+      "2.5": {
+        "over": 1.87,
+        "under": 1.85
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 11곳 북메이커)",
+    "event_id": "79dcbbbd67ed17ef1ca23339107867dc",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.597,
+    "away_goals": 1.225
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.049,
+      "xg_against": 1.52,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.6,
+      "played": 11,
+      "record": "2승 2무 7패",
+      "form": "WDDLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.891,
+      "xg_against": 1.835,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 1.9,
+      "played": 11,
+      "record": "2승 3무 6패",
+      "form": "LDDWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "Pol Valentín (Hamstring Injury)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [
+      "D. Murkin (Hamstring Injury)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Deepdale",
+  "source_ids": {
+    "api_football_fixture": 1563353,
+    "home_team": 59,
+    "away_team": 69,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "프레스턴 24위 14점 (3승5무13패, 득실 -16) / 더비 21위 18점 (4승6무11패, 득실 -17)",
+  "head_to_head": [
+    "2026-01-17 프레스턴 0-1 더비",
+    "2025-09-20 더비 0-1 프레스턴",
+    "2025-04-02 더비 2-0 프레스턴",
+    "2024-11-23 프레스턴 1-1 더비",
+    "2022-04-02 더비 1-0 프레스턴"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-12 Championship",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-13 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-20 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.43,
+    "draw": 3.28,
+    "away": 2.76,
+    "over": 1.87,
+    "under": 1.85,
+    "totals": {
+      "2.5": {
+        "over": 1.87,
+        "under": 1.85
+      }
+    },
+    "event_id": "79dcbbbd67ed17ef1ca23339107867dc",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-20 06:04 KST"
+  }
+}

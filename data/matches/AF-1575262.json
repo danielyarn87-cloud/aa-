@@ -12,11 +12,11 @@
   "away_en": "1899 Hoffenheim",
   "odds": {
     "line": 3.5,
-    "home": 3.9,
+    "home": 3.87,
     "best_home": 4.07,
-    "draw": 4.24,
+    "draw": 4.22,
     "best_draw": 4.48,
-    "away": 1.78,
+    "away": 1.79,
     "best_away": 1.84,
     "over": 2.14,
     "best_over": 2.22,
@@ -41,8 +41,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 2.077,
-    "away_goals": 1.419
+    "home_goals": 2.089,
+    "away_goals": 1.398
   },
   "stats": {
     "basis": "venue",
@@ -50,8 +50,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.393,
-      "xg_against": 1.826,
+      "xg_for": 1.397,
+      "xg_against": 1.819,
       "raw_goals_for": 1.1,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -60,8 +60,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.14,
-      "xg_against": 1.892,
+      "xg_for": 1.133,
+      "xg_against": 1.896,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.8,
       "played": 6,
@@ -102,7 +102,7 @@
     "league": 78,
     "season": 2026
   },
-  "table": "우니온 베를린 17위 7점 (1승4무8패, 득실 -21) / 호펜하임 13위 16점 (5승1무7패, 득실 -4)",
+  "table": "우니온 베를린 17위 7점 (1승4무8패, 득실 -21) / 호펜하임 14위 16점 (5승1무7패, 득실 -4)",
   "head_to_head": [
     "2026-01-31 호펜하임 3-1 우니온 베를린",
     "2025-09-13 우니온 베를린 2-4 호펜하임",
@@ -120,7 +120,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:05 KST",
+  "collected_at": "2026-12-20 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

@@ -12,20 +12,20 @@
   "away_en": "Napoli",
   "odds": {
     "line": 3.5,
-    "home": 2.48,
-    "best_home": 2.64,
-    "draw": 3.81,
+    "home": 2.44,
+    "best_home": 2.58,
+    "draw": 3.82,
     "best_draw": 4.01,
-    "away": 2.53,
-    "best_away": 2.66,
-    "over": 2.19,
-    "best_over": 2.32,
-    "under": 1.65,
-    "best_under": 1.77,
+    "away": 2.58,
+    "best_away": 2.76,
+    "over": 2.17,
+    "best_over": 2.28,
+    "under": 1.66,
+    "best_under": 1.76,
     "totals": {
       "3.5": {
-        "over": 2.19,
-        "under": 1.65
+        "over": 2.17,
+        "under": 1.66
       },
       "2.5": {
         "over": 1.46,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.689,
-    "away_goals": 1.411
+    "home_goals": 1.695,
+    "away_goals": 1.429
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.133,
-      "xg_against": 1.767,
+      "xg_for": 2.135,
+      "xg_against": 1.772,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.9,
       "played": 8,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.333,
-      "xg_against": 1.277,
+      "xg_for": 1.339,
+      "xg_against": 1.278,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.1,
       "played": 7,
@@ -76,15 +76,14 @@
     "away_absent": [
       "S. Beukema (Muscle Injury)",
       "A. Buongiorno (Knee Injury)",
-      "David Neres (Muscle Injury)",
+      "K. De Bruyne (Ankle Injury)",
       "Giovane (Muscle Injury)",
+      "L. Lucca (Inactive)",
       "A. Meret (Back Injury)",
+      "A. Rrahmani (Inactive)",
       "A. Vergara (Injury)"
     ],
-    "away_doubtful": [
-      "F. Anguissa (Injury)",
-      "K. De Bruyne (Ankle Injury)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -116,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:05 KST",
+  "collected_at": "2026-12-20 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

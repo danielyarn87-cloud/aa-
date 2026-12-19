@@ -1,0 +1,122 @@
+{
+  "id": "AF-1563352",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 23",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-27 00:00 KST",
+  "kickoff_iso": "2026-12-27T00:00:00+09:00",
+  "home": "포츠머스",
+  "away": "왓퍼드",
+  "home_en": "Portsmouth",
+  "away_en": "Watford",
+  "odds": {
+    "line": 2.5,
+    "home": 1.82,
+    "best_home": 1.92,
+    "draw": 3.47,
+    "best_draw": 3.75,
+    "away": 4.03,
+    "best_away": 4.5,
+    "over": 1.89,
+    "best_over": 1.98,
+    "under": 1.82,
+    "best_under": 1.88,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.82
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "event_id": "d922f07d0e54f5fa9b184e49187b4d6d",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.597,
+    "away_goals": 1.225
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.442,
+      "xg_against": 1.441,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.5,
+      "played": 11,
+      "record": "5승 1무 5패",
+      "form": "WLLWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.891,
+      "xg_against": 2.071,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 2.2,
+      "played": 11,
+      "record": "0승 3무 8패",
+      "form": "LDLDL"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "C. Ogilvie (Jumpers Knee)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Fratton Park",
+  "source_ids": {
+    "api_football_fixture": 1563352,
+    "home_team": 1355,
+    "away_team": 38,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "포츠머스 14위 29점 (8승5무8패, 득실 +0) / 왓퍼드 22위 17점 (4승5무12패, 득실 -17)",
+  "head_to_head": [
+    "2026-01-21 왓퍼드 1-1 포츠머스",
+    "2025-10-01 포츠머스 2-2 왓퍼드",
+    "2025-04-21 포츠머스 1-0 왓퍼드",
+    "2024-12-26 왓퍼드 2-1 포츠머스",
+    "2012-01-02 포츠머스 2-0 왓퍼드"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-13 Championship",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-12 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-20 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.82,
+    "draw": 3.47,
+    "away": 4.03,
+    "over": 1.89,
+    "under": 1.82,
+    "totals": {
+      "2.5": {
+        "over": 1.89,
+        "under": 1.82
+      }
+    },
+    "event_id": "d922f07d0e54f5fa9b184e49187b4d6d",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-20 06:04 KST"
+  }
+}

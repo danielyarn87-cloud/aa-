@@ -1,0 +1,119 @@
+{
+  "id": "AF-1563358",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 23",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-27 00:00 KST",
+  "kickoff_iso": "2026-12-27T00:00:00+09:00",
+  "home": "울버햄프턴",
+  "away": "스완지",
+  "home_en": "Wolves",
+  "away_en": "Swansea",
+  "odds": {
+    "line": 2.5,
+    "home": 1.5,
+    "best_home": 1.57,
+    "draw": 4.08,
+    "best_draw": 4.44,
+    "away": 5.38,
+    "best_away": 6.4,
+    "over": 1.64,
+    "best_over": 1.68,
+    "under": 2.12,
+    "best_under": 2.19,
+    "totals": {
+      "2.5": {
+        "over": 1.64,
+        "under": 2.12
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
+    "event_id": "9f478edaec4fc063be0265735992857e",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.597,
+    "away_goals": 1.225
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.992,
+      "xg_against": 0.97,
+      "raw_goals_for": 2.1,
+      "raw_goals_against": 0.9,
+      "played": 11,
+      "record": "7승 3무 1패",
+      "form": "WDWWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.441,
+      "xg_against": 1.757,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.8,
+      "played": 11,
+      "record": "5승 1무 5패",
+      "form": "LWWLD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Molineux Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563358,
+    "home_team": 39,
+    "away_team": 76,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "울버햄프턴 2위 42점 (12승6무3패, 득실 +16) / 스완지 6위 34점 (10승4무7패, 득실 +7)",
+  "head_to_head": [
+    "2018-01-17 스완지 2-1 울버햄프턴",
+    "2018-01-06 울버햄프턴 0-0 스완지",
+    "2012-04-28 스완지 4-4 울버햄프턴",
+    "2011-10-22 울버햄프턴 2-2 스완지"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-13 Championship",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-13 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-20 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.5,
+    "draw": 4.08,
+    "away": 5.38,
+    "over": 1.64,
+    "under": 2.12,
+    "totals": {
+      "2.5": {
+        "over": 1.64,
+        "under": 2.12
+      }
+    },
+    "event_id": "9f478edaec4fc063be0265735992857e",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-20 06:04 KST"
+  }
+}

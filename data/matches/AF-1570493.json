@@ -12,14 +12,14 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 1.77,
-    "best_home": 1.85,
-    "draw": 3.67,
+    "home": 1.8,
+    "best_home": 1.88,
+    "draw": 3.63,
     "best_draw": 3.94,
-    "away": 4.58,
-    "best_away": 5.0,
+    "away": 4.42,
+    "best_away": 4.8,
     "over": 1.88,
-    "best_over": 1.94,
+    "best_over": 1.98,
     "under": 1.92,
     "best_under": 2.02,
     "totals": {
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.623,
-    "away_goals": 1.432
+    "home_goals": 1.624,
+    "away_goals": 1.436
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.897,
-      "xg_against": 1.191,
+      "xg_against": 1.192,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.1,
       "played": 8,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.409,
+      "xg_for": 1.41,
       "xg_against": 1.243,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.1,
@@ -94,7 +94,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "알라베스 9위 21점 (5승6무5패, 득실 +1) / 엘체 19위 12점 (2승6무8패, 득실 -9)",
+  "table": "알라베스 10위 21점 (5승6무5패, 득실 +1) / 엘체 19위 12점 (2승6무8패, 득실 -9)",
   "head_to_head": [
     "2026-05-09 엘체 1-1 알라베스",
     "2025-10-05 알라베스 3-1 엘체",
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:04 KST",
+  "collected_at": "2026-12-20 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

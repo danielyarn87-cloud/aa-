@@ -12,27 +12,27 @@
   "away_en": "PEC Zwolle",
   "odds": {
     "line": 4.5,
-    "home": 1.11,
-    "best_home": 1.15,
-    "draw": 9.61,
-    "best_draw": 11.5,
-    "away": 15.55,
-    "best_away": 19.0,
-    "over": 2.08,
-    "best_over": 2.25,
-    "under": 1.68,
-    "best_under": 1.74,
+    "home": 1.1,
+    "best_home": 1.14,
+    "draw": 10.1,
+    "best_draw": 12.0,
+    "away": 16.51,
+    "best_away": 20.0,
+    "over": 2.07,
+    "best_over": 2.2,
+    "under": 1.71,
+    "best_under": 1.75,
     "totals": {
       "4.5": {
-        "over": 2.08,
-        "under": 1.68
+        "over": 2.07,
+        "under": 1.71
       },
       "2.5": {
-        "over": 1.17,
-        "under": 4.61
+        "over": 1.15,
+        "under": 4.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
     "event_id": "64ebd69afb820c20cacf734c23e4325e",
     "sport": "soccer_netherlands_eredivisie"
   },
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:05 KST",
+  "collected_at": "2026-12-20 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 4.5,

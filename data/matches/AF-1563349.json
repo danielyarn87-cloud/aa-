@@ -1,0 +1,132 @@
+{
+  "id": "AF-1563349",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 23",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-27 00:00 KST",
+  "kickoff_iso": "2026-12-27T00:00:00+09:00",
+  "home": "카디프",
+  "away": "밀월",
+  "home_en": "Cardiff",
+  "away_en": "Millwall",
+  "odds": {
+    "line": 3.5,
+    "home": 1.96,
+    "best_home": 2.18,
+    "draw": 3.78,
+    "best_draw": 4.05,
+    "away": 3.16,
+    "best_away": 3.44,
+    "over": 2.08,
+    "best_over": 2.12,
+    "under": 1.67,
+    "best_under": 1.73,
+    "totals": {
+      "3.5": {
+        "over": 2.08,
+        "under": 1.67
+      },
+      "2.5": {
+        "over": 1.44,
+        "under": 2.76
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 8곳 북메이커)",
+    "event_id": "314e3c225a7fd237280c9630b2cec9f2",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.597,
+    "away_goals": 1.225
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.306,
+      "xg_against": 1.677,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 1.8,
+      "played": 11,
+      "record": "6승 4무 1패",
+      "form": "LLWDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.127,
+      "xg_against": 1.914,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 2.0,
+      "played": 11,
+      "record": "3승 2무 6패",
+      "form": "LLWDD"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "C. Chambers (Jumpers Knee)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [
+      "M. Luongo (Knee Injury)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Cardiff City Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563349,
+    "home_team": 43,
+    "away_team": 58,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "카디프 16위 25점 (6승7무8패, 득실 -4) / 밀월 18위 23점 (6승5무10패, 득실 -6)",
+  "head_to_head": [
+    "2025-01-21 밀월 2-2 카디프",
+    "2024-10-01 카디프 1-0 밀월",
+    "2024-04-13 밀월 3-1 카디프",
+    "2023-12-09 카디프 1-0 밀월",
+    "2023-01-21 카디프 0-1 밀월"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-13 Championship",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-13 Championship",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-20 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.96,
+    "draw": 3.78,
+    "away": 3.16,
+    "over": 2.08,
+    "under": 1.67,
+    "totals": {
+      "3.5": {
+        "over": 2.08,
+        "under": 1.67
+      },
+      "2.5": {
+        "over": 1.44,
+        "under": 2.76
+      }
+    },
+    "event_id": "314e3c225a7fd237280c9630b2cec9f2",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-20 06:04 KST"
+  }
+}

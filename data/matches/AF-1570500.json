@@ -12,30 +12,30 @@
   "away_en": "Malaga",
   "odds": {
     "line": 2.5,
-    "home": 1.58,
-    "best_home": 1.65,
-    "draw": 4.19,
-    "best_draw": 4.4,
-    "away": 5.34,
-    "best_away": 6.0,
-    "over": 1.68,
-    "best_over": 1.75,
-    "under": 2.16,
-    "best_under": 2.32,
+    "home": 1.56,
+    "best_home": 1.64,
+    "draw": 4.3,
+    "best_draw": 4.55,
+    "away": 5.56,
+    "best_away": 6.2,
+    "over": 1.64,
+    "best_over": 1.7,
+    "under": 2.24,
+    "best_under": 2.38,
     "totals": {
       "2.5": {
-        "over": 1.68,
-        "under": 2.16
+        "over": 1.64,
+        "under": 2.24
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
     "event_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
     "sport": "soccer_spain_la_liga"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.623,
-    "away_goals": 1.432
+    "home_goals": 1.624,
+    "away_goals": 1.436
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.461,
-      "xg_against": 1.7,
+      "xg_against": 1.701,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.8,
       "played": 8,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.754,
-      "xg_against": 2.115,
+      "xg_for": 0.755,
+      "xg_against": 2.116,
       "raw_goals_for": 0.5,
       "raw_goals_against": 2.3,
       "played": 8,
@@ -76,8 +76,10 @@
       "C. Dotor (Muscle Injury)",
       "R. Garrido (Hamstring Injury)",
       "J. Lobete (Knee Injury - ACL)",
+      "D. Lorenzo (Calf Injury)",
       "A. Ochoa (Knee Injury)",
-      "C. Puga (Yellow Cards)"
+      "C. Puga (Yellow Cards)",
+      "J. Salinas (Broken Nose)"
     ],
     "away_doubtful": [
       "D. Lorenzo (Calf Injury)",
@@ -114,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:04 KST",
+  "collected_at": "2026-12-20 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

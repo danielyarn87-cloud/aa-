@@ -12,12 +12,12 @@
   "away_en": "Real Betis",
   "odds": {
     "line": 2.5,
-    "home": 1.93,
+    "home": 1.92,
     "best_home": 2.09,
-    "draw": 3.73,
+    "draw": 3.74,
     "best_draw": 4.0,
-    "away": 3.64,
-    "best_away": 3.9,
+    "away": 3.68,
+    "best_away": 4.0,
     "over": 1.68,
     "best_over": 1.78,
     "under": 2.15,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.623,
-    "away_goals": 1.432
+    "home_goals": 1.624,
+    "away_goals": 1.436
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.534,
-      "xg_against": 1.045,
+      "xg_against": 1.046,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.9,
       "played": 8,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.772,
-      "xg_against": 1.606,
+      "xg_for": 1.773,
+      "xg_against": 1.607,
       "raw_goals_for": 1.9,
       "raw_goals_against": 1.6,
       "played": 8,
@@ -90,7 +90,7 @@
     "league": 140,
     "season": 2026
   },
-  "table": "아틀레틱 빌바오 7위 24점 (6승6무4패, 득실 +9) / 레알 베티스 4위 31점 (9승4무3패, 득실 +5)",
+  "table": "아틀레틱 빌바오 8위 24점 (6승6무4패, 득실 +9) / 레알 베티스 4위 31점 (9승4무3패, 득실 +5)",
   "head_to_head": [
     "2026-03-22 아틀레틱 빌바오 2-1 레알 베티스",
     "2025-08-31 레알 베티스 1-2 아틀레틱 빌바오",
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:04 KST",
+  "collected_at": "2026-12-20 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

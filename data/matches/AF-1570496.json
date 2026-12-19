@@ -12,16 +12,16 @@
   "away_en": "Atletico Madrid",
   "odds": {
     "line": 2.5,
-    "home": 3.81,
-    "best_home": 4.1,
-    "draw": 3.46,
-    "best_draw": 3.65,
-    "away": 1.98,
-    "best_away": 2.12,
+    "home": 3.65,
+    "best_home": 3.9,
+    "draw": 3.41,
+    "best_draw": 3.6,
+    "away": 2.06,
+    "best_away": 2.14,
     "over": 1.98,
-    "best_over": 2.08,
+    "best_over": 2.12,
     "under": 1.83,
-    "best_under": 1.93,
+    "best_under": 1.91,
     "totals": {
       "2.5": {
         "over": 1.98,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.623,
-    "away_goals": 1.432
+    "home_goals": 1.624,
+    "away_goals": 1.436
   },
   "stats": {
     "basis": "venue",
@@ -44,7 +44,7 @@
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.388,
-      "xg_against": 1.118,
+      "xg_against": 1.119,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.0,
       "played": 8,
@@ -53,7 +53,7 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.858,
+      "xg_for": 1.859,
       "xg_against": 1.156,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.0,
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-19 14:04 KST",
+  "collected_at": "2026-12-20 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
