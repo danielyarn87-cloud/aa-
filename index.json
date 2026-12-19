@@ -1,0 +1,1002 @@
+{
+ "made_at": "2026-12-19 14:06 KST",
+ "leagues": [
+  2,
+  3,
+  17,
+  18,
+  39,
+  40,
+  61,
+  78,
+  88,
+  98,
+  99,
+  135,
+  140,
+  188,
+  253,
+  292,
+  293,
+  848
+ ],
+ "items": [
+  {
+   "id": "AF-1556191",
+   "file": "AF-1556191-503f0ef219.mp4",
+   "home": "아비스파 후쿠오카",
+   "away": "시미즈 S펄스",
+   "league": "J1리그",
+   "league_id": 98,
+   "kickoff": "2026-12-19 14:30 KST",
+   "line": 2.5,
+   "bytes": 1699266,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1556191-503f0ef219-t5.jpg"
+  },
+  {
+   "id": "AF-1556200",
+   "file": "AF-1556200-a2d304b1ed.mp4",
+   "home": "V-바렌 나가사키",
+   "away": "우라와 레즈",
+   "league": "J1리그",
+   "league_id": 98,
+   "kickoff": "2026-12-19 14:30 KST",
+   "line": 2.5,
+   "bytes": 1609834,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1556200-a2d304b1ed-t5.jpg"
+  },
+  {
+   "id": "AF-1556194",
+   "file": "AF-1556194-ae4d4c2f76.mp4",
+   "home": "가시마 앤틀러스",
+   "away": "도쿄 베르디",
+   "league": "J1리그",
+   "league_id": 98,
+   "kickoff": "2026-12-19 15:00 KST",
+   "line": 2.5,
+   "bytes": 1590965,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1556194-ae4d4c2f76-t5.jpg"
+  },
+  {
+   "id": "AF-1556199",
+   "file": "AF-1556199-74c28a2082.mp4",
+   "home": "비셀 고베",
+   "away": "요코하마 F. 마리노스",
+   "league": "J1리그",
+   "league_id": 98,
+   "kickoff": "2026-12-19 15:00 KST",
+   "line": 2.5,
+   "bytes": 1593223,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1556199-74c28a2082-t5.jpg"
+  },
+  {
+   "id": "AF-1593722",
+   "file": "AF-1593722-487cfcfb8b.mp4",
+   "home": "브리즈번 로어",
+   "away": "웨스턴 시드니 원더러스",
+   "league": "A리그",
+   "league_id": 188,
+   "kickoff": "2026-12-19 15:00 KST",
+   "line": 2.5,
+   "bytes": 1613472,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1593722-487cfcfb8b-t5.jpg"
+  },
+  {
+   "id": "AF-1556193",
+   "file": "AF-1556193-c7ae4330da.mp4",
+   "home": "감바 오사카",
+   "away": "마치다 젤비아",
+   "league": "J1리그",
+   "league_id": 98,
+   "kickoff": "2026-12-19 16:00 KST",
+   "line": 2.5,
+   "bytes": 1625971,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1556193-c7ae4330da-t5.jpg"
+  },
+  {
+   "id": "AF-1556195",
+   "file": "AF-1556195-72a30ca6e5.mp4",
+   "home": "가와사키 프론탈레",
+   "away": "가시와 레이솔",
+   "league": "J1리그",
+   "league_id": 98,
+   "kickoff": "2026-12-19 16:00 KST",
+   "line": 3.5,
+   "bytes": 1603486,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1556195-72a30ca6e5-t5.jpg"
+  },
+  {
+   "id": "AF-1593723",
+   "file": "AF-1593723-45bb239c3d.mp4",
+   "home": "멜버른 시티",
+   "away": "멜버른 빅토리",
+   "league": "A리그",
+   "league_id": 188,
+   "kickoff": "2026-12-19 17:40 KST",
+   "line": 2.5,
+   "bytes": 1615040,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1593723-45bb239c3d-t5.jpg"
+  },
+  {
+   "id": "AF-1557519",
+   "file": "AF-1557519-ae19c336ed.mp4",
+   "home": "브렌트퍼드",
+   "away": "뉴캐슬",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-19 21:30 KST",
+   "line": 2.5,
+   "bytes": 1530790,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557519-ae19c336ed-t5.jpg"
+  },
+  {
+   "id": "AF-1563335",
+   "file": "AF-1563335-7f60d46c65.mp4",
+   "home": "버밍엄",
+   "away": "웨스트햄",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-19 21:30 KST",
+   "line": 2.5,
+   "bytes": 1561713,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563335-7f60d46c65-t5.jpg"
+  },
+  {
+   "id": "AF-1563336",
+   "file": "AF-1563336-6c796e7432.mp4",
+   "home": "브리스틀 시티",
+   "away": "카디프",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-19 21:30 KST",
+   "line": 3.5,
+   "bytes": 1559451,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563336-6c796e7432-t5.jpg"
+  },
+  {
+   "id": "AF-1563340",
+   "file": "AF-1563340-7e49fcb28b.mp4",
+   "home": "밀월",
+   "away": "찰턴",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-19 21:30 KST",
+   "line": 2.5,
+   "bytes": 1568898,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563340-7e49fcb28b-t5.jpg"
+  },
+  {
+   "id": "AF-1563343",
+   "file": "AF-1563343-b0e0a93cd0.mp4",
+   "home": "스완지",
+   "away": "프레스턴",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-19 21:30 KST",
+   "line": 2.5,
+   "bytes": 1521983,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563343-b0e0a93cd0-t5.jpg"
+  },
+  {
+   "id": "AF-1563344",
+   "file": "AF-1563344-db26aefd65.mp4",
+   "home": "왓퍼드",
+   "away": "볼턴",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-19 21:30 KST",
+   "line": 2.5,
+   "bytes": 1510505,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563344-db26aefd65-t5.jpg"
+  },
+  {
+   "id": "AF-1570501",
+   "file": "AF-1570501-80f92db1c9.mp4",
+   "home": "세비야",
+   "away": "라싱 산탄데르",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-19 22:00 KST",
+   "line": 3.5,
+   "bytes": 1519208,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570501-80f92db1c9-t5.jpg"
+  },
+  {
+   "id": "AF-1550244",
+   "file": "AF-1550244-589b049a01.mp4",
+   "home": "사수올로",
+   "away": "파르마",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-19 23:00 KST",
+   "line": 2.5,
+   "bytes": 1585426,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550244-589b049a01-t5.jpg"
+  },
+  {
+   "id": "AF-1575259",
+   "file": "AF-1575259-db5349bb01.mp4",
+   "home": "레버쿠젠",
+   "away": "프랑크푸르트",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-19 23:30 KST",
+   "line": 3.5,
+   "bytes": 1517748,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575259-db5349bb01-t5.jpg"
+  },
+  {
+   "id": "AF-1575261",
+   "file": "AF-1575261-a69b912633.mp4",
+   "home": "아우크스부르크",
+   "away": "파더보른",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-19 23:30 KST",
+   "line": 3.5,
+   "bytes": 1649265,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575261-a69b912633-t5.jpg"
+  },
+  {
+   "id": "AF-1575264",
+   "file": "AF-1575264-5daa06f89e.mp4",
+   "home": "엘버스베르크",
+   "away": "함부르크",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-19 23:30 KST",
+   "line": 3.5,
+   "bytes": 1615982,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575264-5daa06f89e-t5.jpg"
+  },
+  {
+   "id": "AF-1575265",
+   "file": "AF-1575265-d8c54dbb81.mp4",
+   "home": "마인츠",
+   "away": "쾰른",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-19 23:30 KST",
+   "line": 3.5,
+   "bytes": 1522594,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575265-d8c54dbb81-t5.jpg"
+  },
+  {
+   "id": "AF-1557518",
+   "file": "AF-1557518-5f0866e95f.mp4",
+   "home": "본머스",
+   "away": "코번트리",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 3.5,
+   "bytes": 1515852,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557518-5f0866e95f-t5.jpg"
+  },
+  {
+   "id": "AF-1557522",
+   "file": "AF-1557522-91ba35ecfc.mp4",
+   "home": "리즈",
+   "away": "풀럼",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 2.5,
+   "bytes": 1546725,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557522-91ba35ecfc-t5.jpg"
+  },
+  {
+   "id": "AF-1557524",
+   "file": "AF-1557524-c0fb057858.mp4",
+   "home": "맨체스터 시티",
+   "away": "헐 시티",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 3.5,
+   "bytes": 1612509,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557524-c0fb057858-t5.jpg"
+  },
+  {
+   "id": "AF-1563337",
+   "file": "AF-1563337-7165f13398.mp4",
+   "home": "번리",
+   "away": "스토크",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 2.5,
+   "bytes": 1556948,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563337-7165f13398-t5.jpg"
+  },
+  {
+   "id": "AF-1563338",
+   "file": "AF-1563338-9eae397275.mp4",
+   "home": "더비",
+   "away": "링컨 시티",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 2.5,
+   "bytes": 1534785,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563338-9eae397275-t5.jpg"
+  },
+  {
+   "id": "AF-1563339",
+   "file": "AF-1563339-2598417dd5.mp4",
+   "home": "미들즈브러",
+   "away": "포츠머스",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 2.5,
+   "bytes": 1566311,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563339-2598417dd5-t5.jpg"
+  },
+  {
+   "id": "AF-1563341",
+   "file": "AF-1563341-49d270c07d.mp4",
+   "home": "노리치",
+   "away": "울버햄프턴",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 2.5,
+   "bytes": 1581363,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563341-49d270c07d-t5.jpg"
+  },
+  {
+   "id": "AF-1563342",
+   "file": "AF-1563342-ebbd638937.mp4",
+   "home": "사우샘프턴",
+   "away": "블랙번",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 2.5,
+   "bytes": 1528162,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563342-ebbd638937-t5.jpg"
+  },
+  {
+   "id": "AF-1563346",
+   "file": "AF-1563346-cdfbbbcbba.mp4",
+   "home": "렉섬",
+   "away": "QPR",
+   "league": "챔피언십",
+   "league_id": 40,
+   "kickoff": "2026-12-20 00:00 KST",
+   "line": 2.5,
+   "bytes": 1492857,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1563346-cdfbbbcbba-t5.jpg"
+  },
+  {
+   "id": "AF-1570502",
+   "file": "AF-1570502-0950ac3b91.mp4",
+   "home": "발렌시아",
+   "away": "에스파뇰",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-20 00:15 KST",
+   "line": 2.5,
+   "bytes": 1547861,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570502-0950ac3b91-t5.jpg"
+  },
+  {
+   "id": "AF-1552262",
+   "file": "AF-1552262-2e2b48fad6.mp4",
+   "home": "엑셀시오르",
+   "away": "AZ 알크마르",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-20 00:30 KST",
+   "line": 3.5,
+   "bytes": 1575053,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552262-2e2b48fad6-t5.jpg"
+  },
+  {
+   "id": "AF-1550237",
+   "file": "AF-1550237-cb4074571b.mp4",
+   "home": "AC 밀란",
+   "away": "코모",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-20 02:00 KST",
+   "line": 2.5,
+   "bytes": 1562437,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550237-cb4074571b-t5.jpg"
+  },
+  {
+   "id": "AF-1557523",
+   "file": "AF-1557523-58531cefdc.mp4",
+   "home": "리버풀",
+   "away": "토트넘",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-20 02:30 KST",
+   "line": 2.5,
+   "bytes": 1533052,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557523-58531cefdc-t5.jpg"
+  },
+  {
+   "id": "AF-1570499",
+   "file": "AF-1570499-3ed93ebc4e.mp4",
+   "home": "오사수나",
+   "away": "비야레알",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-20 02:30 KST",
+   "line": 2.5,
+   "bytes": 1585606,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570499-3ed93ebc4e-t5.jpg"
+  },
+  {
+   "id": "AF-1575258",
+   "file": "AF-1575258-0ce0e83625.mp4",
+   "home": "라이프치히",
+   "away": "도르트문트",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-20 02:30 KST",
+   "line": 3.5,
+   "bytes": 1627933,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575258-0ce0e83625-t5.jpg"
+  },
+  {
+   "id": "AF-1552267",
+   "file": "AF-1552267-3e8fd08428.mp4",
+   "home": "포르튀나 시타르트",
+   "away": "스파르타 로테르담",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-20 02:45 KST",
+   "line": 2.5,
+   "bytes": 1648311,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552267-3e8fd08428-t5.jpg"
+  },
+  {
+   "id": "AF-1550238",
+   "file": "AF-1550238-8f03dd378c.mp4",
+   "home": "AS 로마",
+   "away": "유벤투스",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-20 04:45 KST",
+   "line": 2.5,
+   "bytes": 1566969,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550238-8f03dd378c-t5.jpg"
+  },
+  {
+   "id": "AF-1552269",
+   "file": "AF-1552269-1b3cd3f4c6.mp4",
+   "home": "위트레흐트",
+   "away": "헤이렌베인",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-20 05:00 KST",
+   "line": 3.5,
+   "bytes": 1677871,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552269-1b3cd3f4c6-t5.jpg"
+  },
+  {
+   "id": "AF-1570495",
+   "file": "AF-1570495-6ac162f87e.mp4",
+   "home": "바르셀로나",
+   "away": "레알 소시에다드",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-20 05:00 KST",
+   "line": 4.5,
+   "bytes": 1535436,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570495-6ac162f87e-t5.jpg"
+  },
+  {
+   "id": "AF-1593724",
+   "file": "AF-1593724-8408e289d7.mp4",
+   "home": "애들레이드 유나이티드",
+   "away": "뉴캐슬 제츠",
+   "league": "A리그",
+   "league_id": 188,
+   "kickoff": "2026-12-20 15:00 KST",
+   "line": 3.5,
+   "bytes": 1661742,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1593724-8408e289d7-t5.jpg"
+  },
+  {
+   "id": "AF-1552265",
+   "file": "AF-1552265-717a0403a6.mp4",
+   "home": "NEC 네이메헌",
+   "away": "ADO 덴하흐",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-20 20:15 KST",
+   "line": 3.5,
+   "bytes": 1617704,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552265-717a0403a6-t5.jpg"
+  },
+  {
+   "id": "AF-1550240",
+   "file": "AF-1550240-d7f159eab6.mp4",
+   "home": "피오렌티나",
+   "away": "볼로냐",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-20 20:30 KST",
+   "line": 2.5,
+   "bytes": 1564951,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550240-d7f159eab6-t5.jpg"
+  },
+  {
+   "id": "AF-1570500",
+   "file": "AF-1570500-9c02b7e077.mp4",
+   "home": "라요 바예카노",
+   "away": "말라가",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-20 22:00 KST",
+   "line": 2.5,
+   "bytes": 1606342,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570500-9c02b7e077-t5.jpg"
+  },
+  {
+   "id": "AF-1552261",
+   "file": "AF-1552261-cd452a914f.mp4",
+   "home": "캄뷔르",
+   "away": "흐로닝언",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-20 22:30 KST",
+   "line": 3.5,
+   "bytes": 1573935,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552261-cd452a914f-t5.jpg"
+  },
+  {
+   "id": "AF-1552263",
+   "file": "AF-1552263-2cca6a24a3.mp4",
+   "home": "페예노르트",
+   "away": "트벤테",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-20 22:30 KST",
+   "line": 3.5,
+   "bytes": 1652484,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552263-2cca6a24a3-t5.jpg"
+  },
+  {
+   "id": "AF-1550245",
+   "file": "AF-1550245-b34206d80f.mp4",
+   "home": "토리노",
+   "away": "칼리아리",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-20 23:00 KST",
+   "line": 2.5,
+   "bytes": 1568169,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550245-b34206d80f-t5.jpg"
+  },
+  {
+   "id": "AF-1550246",
+   "file": "AF-1550246-ee198f8099.mp4",
+   "home": "베네치아",
+   "away": "몬차",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-20 23:00 KST",
+   "line": 2.5,
+   "bytes": 1570603,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550246-ee198f8099-t5.jpg"
+  },
+  {
+   "id": "AF-1557520",
+   "file": "AF-1557520-2ef4258da0.mp4",
+   "home": "브라이턴",
+   "away": "입스위치",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-20 23:00 KST",
+   "line": 3.5,
+   "bytes": 1555813,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557520-2ef4258da0-t5.jpg"
+  },
+  {
+   "id": "AF-1557525",
+   "file": "AF-1557525-e79bee5f0d.mp4",
+   "home": "노팅엄 포리스트",
+   "away": "에버턴",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-20 23:00 KST",
+   "line": 2.5,
+   "bytes": 1624577,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557525-e79bee5f0d-t5.jpg"
+  },
+  {
+   "id": "AF-1557526",
+   "file": "AF-1557526-c2ebf79ee5.mp4",
+   "home": "선덜랜드",
+   "away": "크리스털 팰리스",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-20 23:00 KST",
+   "line": 2.5,
+   "bytes": 1594809,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557526-c2ebf79ee5-t5.jpg"
+  },
+  {
+   "id": "AF-1575260",
+   "file": "AF-1575260-be9d232a68.mp4",
+   "home": "프라이부르크",
+   "away": "슈투트가르트",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-20 23:30 KST",
+   "line": 3.5,
+   "bytes": 1613753,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575260-be9d232a68-t5.jpg"
+  },
+  {
+   "id": "AF-1570496",
+   "file": "AF-1570496-32d166511e.mp4",
+   "home": "셀타 비고",
+   "away": "아틀레티코 마드리드",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-21 00:15 KST",
+   "line": 2.5,
+   "bytes": 1188517,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570496-32d166511e-t5.jpg"
+  },
+  {
+   "id": "AF-1552264",
+   "file": "AF-1552264-63cbc7f6df.mp4",
+   "home": "고 어헤드 이글스",
+   "away": "아약스",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-21 00:45 KST",
+   "line": 3.5,
+   "bytes": 1101566,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552264-63cbc7f6df-t5.jpg"
+  },
+  {
+   "id": "AF-1557517",
+   "file": "AF-1557517-7089070476.mp4",
+   "home": "아스널",
+   "away": "맨체스터 유나이티드",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-21 01:30 KST",
+   "line": 3.5,
+   "bytes": 1123048,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1557517-7089070476-t5.jpg"
+  },
+  {
+   "id": "AF-1575262",
+   "file": "AF-1575262-9a66a31ce0.mp4",
+   "home": "우니온 베를린",
+   "away": "호펜하임",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-21 01:30 KST",
+   "line": 3.5,
+   "bytes": 1190674,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575262-9a66a31ce0-t5.jpg"
+  },
+  {
+   "id": "AF-1550242",
+   "file": "AF-1550242-93684724ff.mp4",
+   "home": "제노아",
+   "away": "우디네세",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-21 02:00 KST",
+   "line": 2.5,
+   "bytes": 1106401,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550242-93684724ff-t5.jpg"
+  },
+  {
+   "id": "AF-1570493",
+   "file": "AF-1570493-e108494356.mp4",
+   "home": "알라베스",
+   "away": "엘체",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-21 02:30 KST",
+   "line": 2.5,
+   "bytes": 1112861,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570493-e108494356-t5.jpg"
+  },
+  {
+   "id": "AF-1570498",
+   "file": "AF-1570498-50747e5ab1.mp4",
+   "home": "헤타페",
+   "away": "레반테",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-21 02:30 KST",
+   "line": 2.5,
+   "bytes": 1121279,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570498-50747e5ab1-t5.jpg"
+  },
+  {
+   "id": "AF-1575263",
+   "file": "AF-1575263-81cedfbb14.mp4",
+   "home": "샬케",
+   "away": "묀헨글라트바흐",
+   "league": "분데스리가",
+   "league_id": 78,
+   "kickoff": "2026-12-21 03:30 KST",
+   "line": 2.5,
+   "bytes": 1109294,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1575263-81cedfbb14-t5.jpg"
+  },
+  {
+   "id": "AF-1552266",
+   "file": "AF-1552266-a3b86aa2bc.mp4",
+   "home": "PSV 에인트호번",
+   "away": "즈볼러",
+   "league": "에레디비시",
+   "league_id": 88,
+   "kickoff": "2026-12-21 04:00 KST",
+   "line": 4.5,
+   "bytes": 1164137,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1552266-a3b86aa2bc-t5.jpg"
+  },
+  {
+   "id": "AF-1550239",
+   "file": "AF-1550239-1762568400.mp4",
+   "home": "아탈란타",
+   "away": "나폴리",
+   "league": "세리에A",
+   "league_id": 135,
+   "kickoff": "2026-12-21 04:45 KST",
+   "line": 3.5,
+   "bytes": 1123515,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1550239-1762568400-t5.jpg"
+  },
+  {
+   "id": "AF-1570497",
+   "file": "AF-1570497-6980c4b9c8.mp4",
+   "home": "데포르티보",
+   "away": "레알 마드리드",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-21 05:00 KST",
+   "line": 3.5,
+   "bytes": 1105511,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1570497-6980c4b9c8-t5.jpg"
+  },
+  {
+   "id": "AF-1593725",
+   "file": "AF-1593725-cbc09c77b8.mp4",
+   "home": "맥아서 FC",
+   "away": "센트럴코스트 매리너스",
+   "league": "A리그",
+   "league_id": 188,
+   "kickoff": "2026-12-21 17:00 KST",
+   "line": 2.5,
+   "bytes": 1137299,
+   "made_at": "2026-12-19 06:57 KST",
+   "thumb": "AF-1593725-cbc09c77b8-t5.jpg"
+  },
+  {
+   "id": "AF-1557521",
+   "file": "AF-1557521-c8876b1c46.mp4",
+   "home": "첼시",
+   "away": "애스턴 빌라",
+   "league": "프리미어리그",
+   "league_id": 39,
+   "kickoff": "2026-12-22 05:00 KST",
+   "line": 3.5,
+   "bytes": 1136795,
+   "made_at": "2026-12-19 07:07 KST",
+   "thumb": "AF-1557521-c8876b1c46-t5.jpg"
+  },
+  {
+   "id": "AF-1570494",
+   "file": "AF-1570494-16f1b6fc75.mp4",
+   "home": "아틀레틱 빌바오",
+   "away": "레알 베티스",
+   "league": "라리가",
+   "league_id": 140,
+   "kickoff": "2026-12-22 05:00 KST",
+   "line": 2.5,
+   "bytes": 1201921,
+   "made_at": "2026-12-19 07:07 KST",
+   "thumb": "AF-1570494-16f1b6fc75-t5.jpg"
+  }
+ ],
+ "yt_stats": {
+  "overall": 1.3,
+  "videos": 13,
+  "leagues": {
+   "분데스리가": [
+    0.3,
+    3
+   ],
+   "컨퍼런스리그 League Stage -": [
+    0.0,
+    2
+   ],
+   "A리그": [
+    3.0,
+    1
+   ],
+   "프리미어리그": [
+    1.5,
+    2
+   ],
+   "세리에A": [
+    2.0,
+    3
+   ],
+   "라리가": [
+    2.0,
+    2
+   ]
+  },
+  "teams": {
+   "레버쿠젠": [
+    0.0,
+    1
+   ],
+   "프랑크푸르트": [
+    0.0,
+    1
+   ],
+   "바이에른 뮌헨": [
+    0.5,
+    2
+   ],
+   "베르더 브레멘": [
+    0.0,
+    1
+   ],
+   "아약스": [
+    0.0,
+    1
+   ],
+   "헤타페": [
+    0.0,
+    1
+   ],
+   "인테르 클루브 데스칼데스": [
+    0.0,
+    1
+   ],
+   "오르후스": [
+    0.0,
+    1
+   ],
+   "애들레이드 유나이티드": [
+    3.0,
+    1
+   ],
+   "브리즈번 로어": [
+    3.0,
+    1
+   ],
+   "헐 시티": [
+    1.0,
+    1
+   ],
+   "토트넘": [
+    1.0,
+    1
+   ],
+   "유벤투스": [
+    3.0,
+    1
+   ],
+   "몬차": [
+    3.0,
+    1
+   ],
+   "크리스털 팰리스": [
+    2.0,
+    1
+   ],
+   "맨체스터 유나이티드": [
+    2.0,
+    1
+   ],
+   "파르마": [
+    0.0,
+    1
+   ],
+   "피오렌티나": [
+    0.0,
+    1
+   ],
+   "호펜하임": [
+    1.0,
+    1
+   ],
+   "나폴리": [
+    3.0,
+    1
+   ],
+   "AC 밀란": [
+    3.0,
+    1
+   ],
+   "아틀레티코 마드리드": [
+    3.0,
+    1
+   ],
+   "발렌시아": [
+    3.0,
+    1
+   ],
+   "말라가": [
+    1.0,
+    1
+   ],
+   "바르셀로나": [
+    1.0,
+    1
+   ]
+  }
+ }
+}
