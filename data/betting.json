@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 199650,
+      "bankroll": 375150,
       "deposited": 2000000,
       "busts": [
         {
@@ -18,7 +18,7 @@
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 981998,
+      "bankroll": 931998,
       "deposited": 3000000,
       "busts": [
         {
@@ -37,7 +37,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 354000,
+      "bankroll": 580500,
       "deposited": 1000000,
       "busts": [
         {
@@ -42205,11 +42205,12 @@
           "prob": 0.52,
           "ev": -0.0484,
           "reason": "보정 전 실제 득실 합계는 약 2.65골이고 모델은 2.44골입니다. 두 값 사이에서 2.5골 초과 가능성을 48%로 보았고, 이는 시장(48.3%)과 거의 같아 언더가 아주 근소하게 앞섭니다.",
-          "hit": null
+          "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "won",
+      "payout": 175500,
+      "settled_at": "2026-12-21 02:17 KST"
     },
     {
       "id": "202612200417-park_field-g5",
@@ -42576,7 +42577,7 @@
           "prob": 0.5,
           "ev": -0.02,
           "reason": "회사 기록상 골이 평균 2.9골 정도로 많이 나오는 편이라 오버 쪽으로 기울었습니다",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1570493",
@@ -42593,8 +42594,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-21 02:17 KST"
     },
     {
       "id": "202612200517-kim_data-g6",
@@ -42716,11 +42718,12 @@
           "prob": 0.5,
           "ev": -0.02,
           "reason": "총 득점은 2.5골 기준 거의 반반입니다. 올 시즌 리그 평균 득점이 약 3.05골이고 회사 기록도 평균 2.9골이라 오버를 아주 근소하게 앞세웁니다. 원시 득실 합산(약 2.65골)도 이 쪽입니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-21 02:17 KST"
     },
     {
       "id": "202612200517-lee_contra-g6",
@@ -42926,7 +42929,7 @@
           "prob": 0.52,
           "ev": -0.0484,
           "reason": "득점 모델 합계는 2.44골이고 맞대결 5경기가 모두 2골 이하였습니다. 다만 회사 기록상 골이 많이 나오는 편이라 언더는 근소한 우위입니다.",
-          "hit": null
+          "hit": true
         },
         {
           "match_id": "AF-1552261",
@@ -42957,8 +42960,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "won",
+      "payout": 226500,
+      "settled_at": "2026-12-21 02:17 KST"
     },
     {
       "id": "202612200717-hogu-g2",
@@ -43320,6 +43324,52 @@
           "ev": 0.2474,
           "reason": "묀헨글라트바흐는 원정 7경기에서 경기당 3.0골을 내줘 수비가 불안하지만, 샬케 쪽 득점이 약해 오버 근거는 약합니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612210217-park_field-g4",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 4,
+      "size": 2,
+      "days": [
+        "2026-12-22"
+      ],
+      "placed_at": "2026-12-21 02:17 KST",
+      "stake": 50000,
+      "combined_odds": 2.67,
+      "prob": 0.3135,
+      "expected": -8148,
+      "legs": [
+        {
+          "match_id": "AF-1570494",
+          "title": "아틀레틱 빌바오 vs 레알 베티스",
+          "kickoff": "2026-12-22 05:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.68,
+          "prob": 0.57,
+          "ev": -0.0424,
+          "reason": "최근 맞대결 5경기 중 4경기가 3골 이상(평균 3.2골)이었고, 아틀레틱 빌바오가 최근 2경기를 연속으로 이겼습니다. 다만 전체로는 2승 2무 1패라 큰 우위는 아닙니다."
+        },
+        {
+          "match_id": "AF-1557521",
+          "title": "첼시 vs 애스턴 빌라",
+          "kickoff": "2026-12-22 05:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.59,
+          "prob": 0.55,
+          "ev": -0.1255,
+          "reason": "양 팀 모두 골이 자주 나지만 표본이 작아 합계 4골 이상이 필요한 3.5골 기준은 한 끗 높다고 봅니다. 2.5골 기준 오버는 63%로 유력합니다."
         }
       ],
       "status": "open",
