@@ -12,14 +12,14 @@
   "away_en": "ADO Den Haag",
   "odds": {
     "line": 3.5,
-    "home": 1.44,
-    "best_home": 1.51,
-    "draw": 4.82,
+    "home": 1.45,
+    "best_home": 1.53,
+    "draw": 4.79,
     "best_draw": 5.3,
-    "away": 5.82,
+    "away": 5.77,
     "best_away": 6.75,
-    "over": 1.91,
-    "best_over": 2.04,
+    "over": 1.92,
+    "best_over": 2.08,
     "under": 1.84,
     "best_under": 1.88,
     "totals": {
@@ -28,7 +28,7 @@
         "under": 3.02
       },
       "3.5": {
-        "over": 1.91,
+        "over": 1.92,
         "under": 1.84
       }
     },
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.797,
-    "away_goals": 1.916
+    "home_goals": 1.774,
+    "away_goals": 1.911
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.436,
-      "xg_against": 2.05,
+      "xg_for": 1.429,
+      "xg_against": 2.048,
       "raw_goals_for": 1.3,
       "raw_goals_against": 2.1,
       "played": 8,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.959,
-      "xg_against": 1.872,
+      "xg_for": 0.958,
+      "xg_against": 1.866,
       "raw_goals_for": 0.6,
       "raw_goals_against": 1.9,
       "played": 8,
@@ -94,7 +94,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "NEC 네이메헌 10위 20점 (5승5무6패, 득실 -1) / ADO 덴하흐 17위 10점 (2승4무9패, 득실 -13)",
+  "table": "NEC 네이메헌 9위 20점 (5승5무6패, 득실 -1) / ADO 덴하흐 17위 10점 (2승4무9패, 득실 -13)",
   "head_to_head": [
     "2024-02-06 NEC 네이메헌 3-0 ADO 덴하흐",
     "2017-03-11 ADO 덴하흐 1-0 NEC 네이메헌",
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 06:04 KST",
+  "collected_at": "2026-12-20 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

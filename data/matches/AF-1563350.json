@@ -12,30 +12,30 @@
   "away_en": "Southampton",
   "odds": {
     "line": 2.5,
-    "home": 3.66,
+    "home": 3.62,
     "best_home": 4.3,
     "draw": 3.57,
     "best_draw": 3.8,
-    "away": 1.86,
+    "away": 1.88,
     "best_away": 1.98,
-    "over": 1.65,
+    "over": 1.66,
     "best_over": 1.7,
     "under": 2.11,
     "best_under": 2.15,
     "totals": {
       "2.5": {
-        "over": 1.65,
+        "over": 1.66,
         "under": 2.11
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "8e5dc78d8cc905482fadfab96edc31c3",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.597,
-    "away_goals": 1.225
+    "home_goals": 1.602,
+    "away_goals": 1.242
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.364,
-      "xg_against": 0.891,
+      "xg_for": 1.365,
+      "xg_against": 0.895,
       "raw_goals_for": 1.3,
       "raw_goals_against": 0.8,
       "played": 11,
       "record": "5승 4무 2패",
-      "form": "WLWLD"
+      "form": "LWLDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.127,
-      "xg_against": 1.678,
+      "xg_for": 1.13,
+      "xg_against": 1.679,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.7,
       "played": 11,
       "record": "2승 4무 5패",
-      "form": "DWLDL"
+      "form": "WLDLW"
     }
   },
   "lineup": {
@@ -80,22 +80,22 @@
     "league": 40,
     "season": 2026
   },
-  "table": "찰턴 17위 24점 (6승6무9패, 득실 -9) / 사우샘프턴 7위 32점 (10승6무5패, 득실 +12)",
+  "table": "찰턴 17위 25점 (6승7무9패, 득실 -9) / 사우샘프턴 6위 35점 (11승6무5패, 득실 +13)",
   "head_to_head": [
     "2026-02-21 사우샘프턴 1-1 찰턴",
     "2025-11-22 찰턴 1-5 사우샘프턴"
   ],
   "schedule": {
-    "home_prev": "2026-12-13 Championship",
-    "home_days_rest": 14,
-    "away_prev": "2026-12-13 Championship",
-    "away_days_rest": 14
+    "home_prev": "2026-12-19 Championship",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-20 Championship",
+    "away_days_rest": 7
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 06:04 KST",
+  "collected_at": "2026-12-20 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

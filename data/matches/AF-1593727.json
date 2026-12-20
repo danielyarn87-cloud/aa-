@@ -12,11 +12,11 @@
   "away_en": "Auckland",
   "odds": {
     "line": 2.5,
-    "home": 1.98,
+    "home": 1.99,
     "best_home": 2.09,
-    "draw": 3.42,
+    "draw": 3.35,
     "best_draw": 3.63,
-    "away": 3.23,
+    "away": 3.24,
     "best_away": 3.4,
     "over": 1.77,
     "best_over": 1.81,
@@ -28,36 +28,36 @@
         "under": 1.96
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 10곳, 언더/오버 3곳 북메이커)",
     "event_id": "d6960161dbdfe13d4b295d973309d569",
     "sport": "soccer_australia_aleague"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.488,
-    "away_goals": 1.171
+    "home_goals": 1.409,
+    "away_goals": 1.227
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (2경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.693,
-      "xg_against": 1.103,
-      "raw_goals_for": 2.0,
-      "raw_goals_against": 1.0,
-      "played": 2,
-      "record": "2승 0무 0패"
+      "설명": "홈 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.371,
+      "xg_against": 0.947,
+      "raw_goals_for": 1.333,
+      "raw_goals_against": 0.667,
+      "played": 3,
+      "record": "2승 1무 0패"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.585,
-      "xg_against": 2.078,
-      "raw_goals_for": 2.0,
-      "raw_goals_against": 2.667,
-      "played": 3,
-      "record": "1승 1무 1패"
+      "설명": "원정 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.812,
+      "xg_against": 1.89,
+      "raw_goals_for": 2.25,
+      "raw_goals_against": 2.25,
+      "played": 4,
+      "record": "2승 1무 1패"
     }
   },
   "lineup": {
@@ -78,12 +78,12 @@
     "league": 188,
     "season": 2026
   },
-  "table": "멜버른 시티 6위 10점 (3승1무2패, 득실 -1) / 오클랜드 FC 7위 9점 (2승3무2패, 득실 -1)",
+  "table": "멜버른 시티 7위 11점 (3승2무2패, 득실 -1) / 오클랜드 FC 6위 12점 (3승3무2패, 득실 +1)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 06:05 KST",
+  "collected_at": "2026-12-20 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.98,

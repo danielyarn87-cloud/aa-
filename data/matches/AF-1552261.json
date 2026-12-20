@@ -12,20 +12,20 @@
   "away_en": "Groningen",
   "odds": {
     "line": 3.5,
-    "home": 2.56,
-    "best_home": 2.76,
-    "draw": 3.69,
+    "home": 2.63,
+    "best_home": 2.78,
+    "draw": 3.7,
     "best_draw": 4.0,
-    "away": 2.4,
+    "away": 2.36,
     "best_away": 2.55,
-    "over": 2.01,
+    "over": 2.0,
     "best_over": 2.1,
-    "under": 1.75,
-    "best_under": 1.85,
+    "under": 1.76,
+    "best_under": 1.87,
     "totals": {
       "3.5": {
-        "over": 2.01,
-        "under": 1.75
+        "over": 2.0,
+        "under": 1.76
       },
       "2.5": {
         "over": 1.4,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.797,
-    "away_goals": 1.916
+    "home_goals": 1.774,
+    "away_goals": 1.911
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.945,
-      "xg_against": 2.559,
+      "xg_for": 1.938,
+      "xg_against": 2.558,
       "raw_goals_for": 2.0,
       "raw_goals_against": 2.8,
       "played": 8,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.255,
-      "xg_against": 2.009,
+      "xg_for": 2.253,
+      "xg_against": 2.002,
       "raw_goals_for": 2.4,
       "raw_goals_against": 2.1,
       "played": 7,
@@ -98,7 +98,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "캄뷔르 12위 19점 (5승4무7패, 득실 -3) / 흐로닝언 9위 20점 (5승5무6패, 득실 +0)",
+  "table": "캄뷔르 12위 19점 (5승4무7패, 득실 -3) / 흐로닝언 8위 20점 (5승5무6패, 득실 +0)",
   "head_to_head": [
     "2024-04-20 흐로닝언 3-0 캄뷔르",
     "2023-10-29 캄뷔르 2-1 흐로닝언",
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 06:04 KST",
+  "collected_at": "2026-12-20 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

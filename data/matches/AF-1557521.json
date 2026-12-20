@@ -12,9 +12,9 @@
   "away_en": "Aston Villa",
   "odds": {
     "line": 3.5,
-    "home": 2.01,
-    "best_home": 2.12,
-    "draw": 3.81,
+    "home": 2.02,
+    "best_home": 2.14,
+    "draw": 3.8,
     "best_draw": 4.03,
     "away": 3.36,
     "best_away": 3.65,
@@ -114,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 06:04 KST",
+  "collected_at": "2026-12-20 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

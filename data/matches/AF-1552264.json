@@ -12,20 +12,20 @@
   "away_en": "Ajax",
   "odds": {
     "line": 3.5,
-    "home": 4.76,
-    "best_home": 5.3,
-    "draw": 4.47,
-    "best_draw": 4.9,
-    "away": 1.56,
+    "home": 4.84,
+    "best_home": 5.5,
+    "draw": 4.49,
+    "best_draw": 4.8,
+    "away": 1.55,
     "best_away": 1.63,
     "over": 1.87,
-    "best_over": 1.97,
-    "under": 1.87,
-    "best_under": 1.93,
+    "best_over": 1.94,
+    "under": 1.89,
+    "best_under": 1.97,
     "totals": {
       "3.5": {
         "over": 1.87,
-        "under": 1.87
+        "under": 1.89
       },
       "2.5": {
         "over": 1.33,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.797,
-    "away_goals": 1.916
+    "home_goals": 1.774,
+    "away_goals": 1.911
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.219,
-      "xg_against": 1.695,
+      "xg_for": 2.212,
+      "xg_against": 1.693,
       "raw_goals_for": 2.4,
       "raw_goals_against": 1.6,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.675,
-      "xg_against": 1.239,
+      "xg_for": 2.673,
+      "xg_against": 1.232,
       "raw_goals_for": 3.0,
       "raw_goals_against": 1.0,
       "played": 7,
@@ -98,7 +98,7 @@
     "league": 88,
     "season": 2026
   },
-  "table": "고 어헤드 이글스 11위 20점 (5승5무6패, 득실 -10) / 아약스 2위 35점 (10승5무1패, 득실 +25)",
+  "table": "고 어헤드 이글스 10위 20점 (5승5무6패, 득실 -10) / 아약스 2위 35점 (10승5무1패, 득실 +25)",
   "head_to_head": [
     "2026-01-17 아약스 2-2 고 어헤드 이글스",
     "2025-08-17 고 어헤드 이글스 2-2 아약스",
@@ -116,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 06:04 KST",
+  "collected_at": "2026-12-20 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

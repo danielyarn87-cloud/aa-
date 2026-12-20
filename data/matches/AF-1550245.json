@@ -12,14 +12,14 @@
   "away_en": "Cagliari",
   "odds": {
     "line": 2.5,
-    "home": 2.03,
-    "best_home": 2.11,
-    "draw": 3.21,
+    "home": 2.04,
+    "best_home": 2.12,
+    "draw": 3.22,
     "best_draw": 3.35,
-    "away": 3.96,
-    "best_away": 4.31,
+    "away": 3.93,
+    "best_away": 4.3,
     "over": 2.08,
-    "best_over": 2.2,
+    "best_over": 2.22,
     "under": 1.73,
     "best_under": 1.81,
     "totals": {
@@ -67,10 +67,12 @@
       "R. Belghali (Shoulder Injury)",
       "P. Comuzzo (Red Card)",
       "F. Israel (Shoulder Injury)",
-      "R. Rodriguez (Inactive)"
+      "R. Rodriguez (Inactive)",
+      "D. Zapata (Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
+      "K. Carlos (Thigh Injury)",
       "M. Felici (Knee Injury - ACL)",
       "R. Kofler (Knee Injury)",
       "J. Liteta (Knee Injury)",
@@ -108,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 06:04 KST",
+  "collected_at": "2026-12-20 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
