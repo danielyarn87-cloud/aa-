@@ -12,29 +12,29 @@
   "away_en": "Sunderland",
   "odds": {
     "line": 2.5,
-    "home": 1.83,
-    "best_home": 1.94,
-    "draw": 3.49,
+    "home": 1.79,
+    "best_home": 1.88,
+    "draw": 3.54,
     "best_draw": 3.7,
-    "away": 4.39,
-    "best_away": 4.8,
-    "over": 2.08,
-    "best_over": 2.19,
-    "under": 1.73,
-    "best_under": 1.79,
+    "away": 4.57,
+    "best_away": 5.2,
+    "over": 2.07,
+    "best_over": 2.18,
+    "under": 1.74,
+    "best_under": 1.81,
     "totals": {
       "2.5": {
-        "over": 2.08,
-        "under": 1.73
+        "over": 2.07,
+        "under": 1.74
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 14곳 북메이커)",
     "event_id": "7064340b123ba9c9621fc6e531258efa",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.561,
+    "home_goals": 1.591,
     "away_goals": 1.245
   },
   "stats": {
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.588,
+      "xg_for": 1.597,
       "xg_against": 1.144,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.1,
       "played": 7,
       "record": "3승 3무 1패",
-      "form": "LDLDL"
+      "form": "DLDLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.067,
-      "xg_against": 1.808,
+      "xg_against": 1.816,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.9,
       "played": 8,
       "record": "1승 2무 5패",
-      "form": "DLLWD"
+      "form": "LLWDD"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "에버턴 13위 18점 (4승6무5패, 득실 -4) / 선덜랜드 17위 13점 (3승4무8패, 득실 -11)",
+  "table": "에버턴 14위 18점 (4승6무6패, 득실 -5) / 선덜랜드 16위 14점 (3승5무8패, 득실 -11)",
   "head_to_head": [
     "2026-05-17 에버턴 1-3 선덜랜드",
     "2026-01-10 에버턴 1-1 선덜랜드",
@@ -89,16 +89,16 @@
     "2017-02-25 에버턴 2-0 선덜랜드"
   ],
   "schedule": {
-    "home_prev": "2026-12-18 League Cup",
-    "home_days_rest": 8,
-    "away_prev": "2026-12-17 League Cup",
-    "away_days_rest": 9
+    "home_prev": "2026-12-20 Premier League",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-20 Premier League",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 14:04 KST",
+  "collected_at": "2026-12-21 05:59 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -1,0 +1,130 @@
+{
+  "id": "AF-1557529",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 17",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2026-12-28 04:00 KST",
+  "kickoff_iso": "2026-12-28T04:00:00+09:00",
+  "home": "크리스털 팰리스",
+  "away": "아스널",
+  "home_en": "Crystal Palace",
+  "away_en": "Arsenal",
+  "odds": {
+    "line": 2.5,
+    "home": 6.52,
+    "best_home": 7.4,
+    "draw": 4.62,
+    "best_draw": 4.9,
+    "away": 1.45,
+    "best_away": 1.49,
+    "over": 1.57,
+    "best_over": 1.66,
+    "under": 2.35,
+    "best_under": 2.48,
+    "totals": {
+      "2.5": {
+        "over": 1.57,
+        "under": 2.35
+      },
+      "3.5": {
+        "over": 2.43,
+        "under": 1.54
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
+    "event_id": "66cb0f1b125af7ca4659af3183762b24",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.591,
+    "away_goals": 1.245
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.597,
+      "xg_against": 2.054,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 2.4,
+      "played": 7,
+      "record": "2승 0무 5패",
+      "form": "LLDWD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.14,
+      "xg_against": 1.088,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 0.9,
+      "played": 8,
+      "record": "4승 3무 1패",
+      "form": "DDDDW"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "C. Riad (Jumpers Knee)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Selhurst Park",
+  "source_ids": {
+    "api_football_fixture": 1557529,
+    "home_team": 52,
+    "away_team": 42,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "크리스털 팰리스 18위 12점 (3승3무10패, 득실 -16) / 아스널 1위 37점 (11승4무1패, 득실 +14)",
+  "head_to_head": [
+    "2026-05-24 크리스털 팰리스 1-2 아스널",
+    "2025-12-23 아스널 1-1 크리스털 팰리스",
+    "2025-10-26 아스널 1-0 크리스털 팰리스",
+    "2025-04-23 아스널 2-2 크리스털 팰리스",
+    "2024-12-21 크리스털 팰리스 1-5 아스널"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-21 Premier League",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-21 05:59 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 6.52,
+    "draw": 4.62,
+    "away": 1.45,
+    "over": 1.57,
+    "under": 2.35,
+    "totals": {
+      "2.5": {
+        "over": 1.57,
+        "under": 2.35
+      },
+      "3.5": {
+        "over": 2.43,
+        "under": 1.54
+      }
+    },
+    "event_id": "66cb0f1b125af7ca4659af3183762b24",
+    "sport": "soccer_epl",
+    "at": "2026-12-21 05:59 KST"
+  }
+}

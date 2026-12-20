@@ -12,23 +12,27 @@
   "away_en": "Central Coast Mariners",
   "odds": {
     "line": 2.5,
-    "home": 1.72,
-    "best_home": 1.81,
-    "draw": 3.81,
+    "home": 1.75,
+    "best_home": 1.87,
+    "draw": 3.83,
     "best_draw": 4.1,
-    "away": 4.18,
+    "away": 4.08,
     "best_away": 4.47,
-    "over": 1.56,
+    "over": 1.61,
     "best_over": 1.63,
-    "under": 2.27,
-    "best_under": 2.38,
+    "under": 2.21,
+    "best_under": 2.23,
     "totals": {
       "2.5": {
-        "over": 1.56,
-        "under": 2.27
+        "over": 1.61,
+        "under": 2.21
+      },
+      "3.5": {
+        "over": 2.25,
+        "under": 1.52
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 5곳 북메이커)",
     "event_id": "ffb15b17f355aa995e3429023e9f8a4e",
     "sport": "soccer_australia_aleague"
   },
@@ -107,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-20 14:04 KST",
+  "collected_at": "2026-12-21 05:59 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
