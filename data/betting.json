@@ -48,7 +48,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 1576499,
+      "bankroll": 1811999,
       "deposited": 2000000,
       "busts": [
         {
@@ -40372,7 +40372,7 @@
           "prob": 0.58,
           "ev": -0.043,
           "reason": "3.5골 기준 오버는 시장(약 43%)과 큰 차이가 없습니다. 2.5골 오버는 64% 정도로 높게 보지만, 최근 맞대결에서 4골 이상은 5경기 중 2번뿐이었습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1570500",
@@ -40389,8 +40389,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-21 06:47 KST"
     },
     {
       "id": "202612191517-lee_contra-g10",
@@ -40683,7 +40684,7 @@
           "prob": 0.56,
           "ev": -0.076,
           "reason": "아탈란타 홈 합계 득실은 높지만 나폴리 원정 득실은 낮아서 3골 초반대가 가장 자연스럽고, 3.5골 오버는 절반에 못 미칩니다. 다만 우리 기록상 골이 예상보다 많이 나오는 경향이 있어 오버를 44%까지 올렸고, 4골 이상이 가능한 점은 남겨 두었습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1575258",
@@ -40728,8 +40729,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-21 06:47 KST"
     },
     {
       "id": "202612191817-hogu-g6",
@@ -43262,7 +43264,7 @@
           "prob": 0.6,
           "ev": 0.308,
           "reason": "시장 배당은 3.5 오버를 43.1%로 보지만, 저는 골이 많이 나는 경기 흐름을 더 무겁게 봤습니다.",
-          "hit": null
+          "hit": true
         },
         {
           "match_id": "AF-1557517",
@@ -43279,8 +43281,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "won",
+      "payout": 235500,
+      "settled_at": "2026-12-21 06:47 KST"
     },
     {
       "id": "202612210117-hogu-g5",
@@ -43469,7 +43472,7 @@
           "prob": 0.6,
           "ev": -0.01,
           "reason": "3.5골 오버(4골 이상)는 득점 모델상 약 42%이고, 회사 기록의 평균 득점(약 2.9골)을 반영하면 40% 안팎입니다. 2.5골 오버는 62%로 더 높게 봅니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1593725",
@@ -43486,8 +43489,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-21 06:47 KST"
     }
   ],
   "applied_topups": [],
