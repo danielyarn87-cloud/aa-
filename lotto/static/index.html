@@ -170,6 +170,36 @@ section{scroll-margin-top:48px;padding-top:18px}
 .hb .fill{height:100%;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
 .hb.cur .fill{background:var(--bar-hi)}
 .hb .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+.my-latest{display:block;margin-top:10px;text-align:center;font-size:14px;font-weight:700;color:var(--ink);background:var(--gold-soft);border:1px solid var(--gold);border-radius:12px;padding:10px;text-decoration:none}
+.my-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.my-sum .big{grid-column:1/-1;background:var(--gold-soft);border-radius:12px;padding:14px;text-align:center}
+.my-sum .big div{font-size:12px;color:var(--ink2)}
+.my-sum .big b{font-size:26px;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.my-sum .s{background:var(--chip);border-radius:10px;padding:8px 4px;text-align:center}
+.my-sum .s div{font-size:11px;color:var(--ink3)}
+.my-sum .s b{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.my-sum .ranks-line{grid-column:1/-1;font-size:12px;color:var(--ink2);text-align:center}
+.my-empty{font-size:14px;color:var(--ink2);text-align:center;padding:18px 8px;background:var(--chip);border-radius:12px}
+.my-list{display:flex;flex-direction:column;gap:8px}
+.my-b{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.my-b summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:10px 12px;font-size:13px}
+.my-b summary::-webkit-details-marker{display:none}
+.my-b summary .w{flex:1;min-width:0}
+.my-b summary .w b{display:block;font-size:14px}
+.my-b summary .w small{color:var(--ink3);font-size:12px}
+.my-b .chip{flex:none;font-size:12px;font-weight:800;border-radius:99px;padding:3px 9px;background:var(--chip);color:var(--ink2);white-space:nowrap}
+.my-b .chip.win{background:var(--gold);color:#1b2133}
+.my-b .chip.wait{background:transparent;border:1px solid var(--line)}
+.my-b .body{padding:4px 10px 10px;display:flex;flex-direction:column;gap:6px}
+.my-g{display:flex;align-items:center;gap:6px}
+.my-g .balls{gap:3px;flex:1}
+.my-g .rk{flex:none;width:40px;text-align:right;font-size:12px;font-weight:800;color:var(--ink3)}
+.my-g .rk.win{color:var(--gold)}
+.ball.miss{opacity:.28}
+.ball.bon{box-shadow:inset 0 -3px 0 rgba(0,0,0,.12),0 0 0 2px var(--card),0 0 0 4px var(--ink3);margin:0 2px}
+.my-draw{font-size:12px;color:var(--ink2);display:flex;align-items:center;gap:4px;flex-wrap:wrap;padding:4px 0 2px}
+.my-del{align-self:flex-end;font-size:12px;color:var(--ink3);text-decoration:underline;padding:4px}
+.my-clear{display:block;margin:12px auto 0;color:var(--ink3);text-decoration:underline}
 .hb .tag{font-size:10px;color:var(--gold);font-weight:800;margin-left:4px}
 .tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;font-weight:700;padding:4px 8px;border-radius:6px;transform:translate(-50%,-120%);opacity:0;transition:opacity .1s;z-index:20;white-space:nowrap}
 .hist{display:flex;flex-direction:column}
@@ -226,6 +256,7 @@ html:not(.cp-on) .cp-sec{display:none}
   <a href="#latest" class="on">당첨번호</a>
   <a href="#lucky">오늘의 행운</a>
   <a href="#gen">번호 생성</a>
+  <a href="#my">내 번호</a>
   <a href="#stats">통계</a>
 </div></nav>
 
@@ -258,6 +289,7 @@ html:not(.cp-on) .cp-sec{display:none}
       </div>
       <div class="next"><span id="n-label">다음 추첨</span><b id="n-dday">-</b></div>
       <div class="stale" id="l-stale" hidden></div>
+      <a class="my-latest" id="l-my" href="#my" hidden></a>
     </div>
   </section>
 
@@ -270,7 +302,8 @@ html:not(.cp-on) .cp-sec{display:none}
       <div class="fortune" id="fortune"></div>
       <div class="row-btns">
         <button class="btn ghost" id="copy-lucky">번호 복사</button>
-        <button class="btn" id="share-lucky">친구에게 공유</button>
+        <button class="btn ghost" id="save-lucky">저장하기</button>
+        <button class="btn" id="share-lucky">공유</button>
       </div>
       <p class="disc">띠는 출생연도 기준 · <span class="disclaimer-text">재미용 · 통계 참고, 당첨 확률을 높이지 않습니다</span></p>
     </div>
@@ -303,6 +336,17 @@ html:not(.cp-on) .cp-sec{display:none}
       <div class="status" id="gen-status"></div>
       <button class="btn ghost" id="copy-games" hidden style="width:100%;margin-top:6px">전체 복사</button>
       <p class="disc">무작위로 뽑습니다 · <span class="disclaimer-text">재미용 · 통계 참고, 당첨 확률을 높이지 않습니다</span></p>
+    </div>
+  </section>
+
+  <!-- 3-1. 내 번호 · 당첨 확인 (이 기기 localStorage 에만 저장) -->
+  <section id="my">
+    <div class="sec-title"><h2>내 번호 · 당첨 확인</h2><small>이 기기에만 저장</small></div>
+    <div class="card">
+      <div class="my-sum" id="my-sum"></div>
+      <div class="my-list" id="my-list"></div>
+      <button class="tiny my-clear" id="my-clear" hidden>전체 기록 삭제</button>
+      <p class="disc">뽑은 번호는 자동으로 저장되고, 추첨 결과가 들어오면 등수와 당첨금을 보여 줘요. 실제로 산 번호가 아니면 당첨금도 실제가 아니에요 · <span class="disclaimer-text">재미용 · 통계 참고, 당첨 확률을 높이지 않습니다</span></p>
     </div>
   </section>
 
@@ -640,7 +684,115 @@ function generate(count) {
     `<div class="game"><span class="lbl">${i + 1}</span><div class="balls">${g.map(n => ball(n, 'sm' + (lastCarry[i].has(n) ? ' carry-hit' : ''))).join('')}</div></div>`).join('');
   $('copy-games').hidden = false;
   $('carry-legend').hidden = !P;
-  status(`${count}게임 · ${new Date().toLocaleTimeString('ko-KR', {hour:'2-digit', minute:'2-digit'})}에 뽑았어요${P ? ` · ${P.no}회 번호 1~2개 포함` : ''}${fixed.size ? ` · 고정 ${fixed.size}개` : ''}${excluded.size ? ` · 제외 ${excluded.size}개` : ''}`);
+  const savedTo = saveBatch('gen', `번호 생성 ${count}게임${P ? ' · 전회차 포함' : ''}`, lastGames);
+  status(`${count}게임 · ${new Date().toLocaleTimeString('ko-KR', {hour:'2-digit', minute:'2-digit'})}에 뽑았어요${P ? ` · ${P.no}회 번호 1~2개 포함` : ''}${fixed.size ? ` · 고정 ${fixed.size}개` : ''}${excluded.size ? ` · 제외 ${excluded.size}개` : ''} · ${savedTo}회 추첨용으로 내 번호에 저장했어요`);
+}
+
+/* ---------- 3-1. 내 번호 · 당첨 확인 ---------- */
+// 저장 형식 (localStorage 'lotto_my'): [{id, t, draw, src, label, games:[[6개]...]}] 최신이 앞, 최대 40묶음
+const MY_KEY = 'lotto_my', MY_MAX = 40, GAME_PRICE = 1000;
+function nextDrawNo() {
+  const t = Date.now(), base = Date.UTC(now.y, now.m - 1, now.d);
+  let add = (6 - now.dow + 7) % 7;
+  if (base + add * DAY + (20 * 60 + 35) * 6e4 - 9 * 36e5 <= t) add += 7;
+  return drawNoOn(base + add * DAY);
+}
+function myLoad() {
+  try {
+    const a = JSON.parse(store.get(MY_KEY) || '[]');
+    return Array.isArray(a) ? a.filter(b => b && Array.isArray(b.games) && Number.isInteger(b.draw)) : [];
+  } catch (e) { return []; }
+}
+function mySave(list) { store.set(MY_KEY, JSON.stringify(list.slice(0, MY_MAX))); }
+function saveBatch(src, label, games) {
+  const draw = nextDrawNo();
+  const list = myLoad();
+  list.unshift({id: Date.now().toString(36) + randInt(1e6).toString(36), t: Date.now(), draw, src, label,
+    games: games.map(g => g.map(Number).filter(n => n >= 1 && n <= 45).slice(0, 6))});
+  mySave(list); renderMy();
+  return draw;
+}
+function rankOf(game, D) {
+  const hit = game.filter(n => D.nums.includes(n)).length, bon = game.includes(D.bonus);
+  return hit === 6 ? 1 : hit === 5 && bon ? 2 : hit === 5 ? 3 : hit === 4 ? 4 : hit === 3 ? 5 : 0;
+}
+function prizeOf(rank, D) {
+  if (!rank) return 0;
+  if (Array.isArray(D.ranks) && D.ranks[rank - 1]) return +D.ranks[rank - 1][1] || 0;
+  return rank === 4 ? 50000 : rank === 5 ? 5000 : 0; // 4·5등은 고정 금액
+}
+function renderMy() {
+  if (!$('my-list')) return;
+  const list = myLoad().sort((x, y) => y.t - x.t);
+  const byNo = new Map(DRAWS.map(d => [d.no, d]));
+  const latestNo = DRAWS.length ? DRAWS[DRAWS.length - 1].no : 0;
+  const nextNo = nextDrawNo();
+  let checked = 0, total = 0;
+  const rankCnt = [0, 0, 0, 0, 0, 0];
+  const latestWins = {games: 0, wins: 0, prize: 0, best: 0};
+  const rows = list.map(b => {
+    const D = byNo.get(b.draw);
+    let chip, chipCls = '', body = '';
+    const when = kst(b.t);
+    if (D) {
+      let bPrize = 0, best = 0, wins = 0;
+      const lines = b.games.map(g => {
+        const r = rankOf(g, D), pz = prizeOf(r, D);
+        checked++; rankCnt[r]++; bPrize += pz; if (r) { wins++; if (!best || r < best) best = r; }
+        const balls = g.map(n => ball(n, 'xs' + (D.nums.includes(n) ? '' : n === D.bonus ? ' bon' : ' miss'))).join('');
+        return `<div class="my-g"><div class="balls">${balls}</div><span class="rk${r ? ' win' : ''}">${r ? r + '등' : '-'}</span></div>`;
+      }).join('');
+      total += bPrize;
+      if (b.draw === latestNo) { latestWins.games += b.games.length; latestWins.wins += wins; latestWins.prize += bPrize; if (best && (!latestWins.best || best < latestWins.best)) latestWins.best = best; }
+      chip = wins ? `${best}등${wins > 1 ? ` 외 ${wins - 1}` : ''} · ${won(bPrize) || '당첨'}` : '낙첨';
+      chipCls = wins ? ' win' : '';
+      body = `<div class="my-draw">${b.draw}회 당첨번호 ${D.nums.map(n => ball(n, 'xs')).join('')}<span class="plus">+</span>${ball(D.bonus, 'xs')}</div>` + lines;
+    } else {
+      const waiting = b.draw > latestNo && b.draw === nextNo;
+      chip = waiting ? '추첨 전' : b.draw <= latestNo + 1 ? '결과 집계 중' : '추첨 전';
+      chipCls = ' wait';
+      body = b.games.map(g => `<div class="my-g"><div class="balls">${g.map(n => ball(n, 'xs')).join('')}</div><span class="rk"></span></div>`).join('');
+    }
+    return `<details class="my-b"><summary><span class="w"><b>${b.draw}회 · ${escapeHtml(b.label || '')}</b><small>${when.m}/${when.d} ${pad(when.h)}:${pad(when.mi)} 저장 · ${b.games.length}게임</small></span><span class="chip${chipCls}">${chip}</span></summary>
+      <div class="body">${body}<button class="my-del" data-del="${escapeHtml(b.id)}">이 기록 삭제</button></div></details>`;
+  });
+
+  const cost = checked * GAME_PRICE;
+  const rankText = [1, 2, 3, 4, 5].filter(r => rankCnt[r]).map(r => `${r}등 ${rankCnt[r]}번`).join(' · ');
+  $('my-sum').innerHTML = list.length ? `
+    <div class="big"><div>누적 당첨금</div><b>${total ? comma(total) + '원' : '0원'}</b></div>
+    <div class="s"><div>확인한 게임</div><b>${comma(checked)}게임</b></div>
+    <div class="s"><div>당첨 게임</div><b>${comma(checked - rankCnt[0])}게임</b></div>
+    <div class="s"><div>샀다면 구매액</div><b>${comma(cost)}원</b></div>
+    <div class="ranks-line">${checked ? (rankText || '아직 당첨된 게임이 없어요') + ` · 1게임 ${comma(GAME_PRICE)}원 기준` : '추첨이 끝나면 여기서 누적 결과를 보여 줘요'}</div>` : '';
+  $('my-list').innerHTML = list.length ? rows.join('')
+    : '<div class="my-empty">아직 저장한 번호가 없어요.<br>번호 생성기에서 뽑거나, 띠별 행운 번호에서 "저장하기"를 누르면 여기 모여요.</div>';
+  $('my-clear').hidden = !list.length;
+  $('my-clear').textContent = '전체 기록 삭제'; $('my-clear').dataset.arm = '';
+
+  const L = $('l-my');
+  if (latestWins.games) {
+    L.hidden = false;
+    L.textContent = latestWins.wins
+      ? `🎉 내 번호 ${latestNo}회 결과: ${latestWins.best}등 포함 ${latestWins.wins}게임 당첨 · ${won(latestWins.prize)}`
+      : `내 번호 ${latestNo}회 결과: ${latestWins.games}게임 모두 낙첨 · 자세히 보기`;
+  } else L.hidden = true;
+}
+function bindMy() {
+  $('my-list').addEventListener('click', e => {
+    const b = e.target.closest('[data-del]'); if (!b) return;
+    mySave(myLoad().filter(x => x.id !== b.dataset.del)); renderMy(); toast('삭제했어요');
+  });
+  $('my-clear').addEventListener('click', () => {
+    const c = $('my-clear');
+    if (c.dataset.arm !== '1') { c.dataset.arm = '1'; c.textContent = '한 번 더 누르면 전부 지워져요'; return; }
+    mySave([]); renderMy(); toast('전체 기록을 지웠어요');
+  });
+  $('save-lucky').addEventListener('click', () => {
+    const z = ZODIAC.find(z => z.k === selected);
+    const no = saveBatch('lucky', `${z ? z.n + '띠' : '공통'} 행운 번호 (${now.m}/${now.d})`, [luckyFor(selected || 'all').nums]);
+    toast(`${no}회 추첨용으로 저장했어요`);
+  });
 }
 
 /* ---------- 4. 통계 ---------- */
@@ -742,6 +894,7 @@ async function init() {
     if (navigator.share) { try { await navigator.share({title: '오늘의 행운 번호', text}); return; } catch (e) { if (e.name === 'AbortError') return; } }
     copyText(text);
   });
+  bindMy(); renderMy();
   carryOn = store.get('lotto_carry') === '1';
   $('carry').addEventListener('click', () => {
     carryOn = !carryOn; store.set('lotto_carry', carryOn ? '1' : '0'); renderCarry();
@@ -759,6 +912,7 @@ async function init() {
   DRAWS = dj.draws.slice().sort((a, b) => a.no - b.no);
   renderLatest(DRAWS, dj.updated);
   renderCarry();
+  renderMy();
   range = DRAWS.length >= 100 ? 100 : 10;
   $('seg').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
