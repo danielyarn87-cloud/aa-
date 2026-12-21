@@ -12,27 +12,27 @@
   "away_en": "Millwall",
   "odds": {
     "line": 3.5,
-    "home": 2.0,
-    "best_home": 2.1,
-    "draw": 3.82,
+    "home": 2.02,
+    "best_home": 2.16,
+    "draw": 3.83,
     "best_draw": 4.1,
-    "away": 3.11,
-    "best_away": 3.31,
-    "over": 2.07,
+    "away": 3.08,
+    "best_away": 3.3,
+    "over": 2.08,
     "best_over": 2.12,
-    "under": 1.67,
-    "best_under": 1.73,
+    "under": 1.68,
+    "best_under": 1.72,
     "totals": {
       "3.5": {
-        "over": 2.07,
-        "under": 1.67
+        "over": 2.08,
+        "under": 1.68
       },
       "2.5": {
         "over": 1.44,
         "under": 2.76
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
     "event_id": "314e3c225a7fd237280c9630b2cec9f2",
     "sport": "soccer_efl_champ"
   },
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-21 14:04 KST",
+  "collected_at": "2026-12-22 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
