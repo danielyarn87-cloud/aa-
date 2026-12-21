@@ -12,20 +12,20 @@
   "away_en": "Real Betis",
   "odds": {
     "line": 2.5,
-    "home": 1.91,
+    "home": 1.9,
     "best_home": 2.01,
-    "draw": 3.78,
-    "best_draw": 4.01,
-    "away": 3.72,
-    "best_away": 4.0,
-    "over": 1.66,
+    "draw": 3.8,
+    "best_draw": 4.0,
+    "away": 3.75,
+    "best_away": 3.95,
+    "over": 1.65,
     "best_over": 1.77,
-    "under": 2.17,
+    "under": 2.2,
     "best_under": 2.25,
     "totals": {
       "2.5": {
-        "over": 1.66,
-        "under": 2.17
+        "over": 1.65,
+        "under": 2.2
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-21 06:04 KST",
+  "collected_at": "2026-12-21 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

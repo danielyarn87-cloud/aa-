@@ -12,20 +12,20 @@
   "away_en": "Aston Villa",
   "odds": {
     "line": 3.5,
-    "home": 2.04,
-    "best_home": 2.14,
-    "draw": 3.78,
+    "home": 2.06,
+    "best_home": 2.16,
+    "draw": 3.77,
     "best_draw": 3.96,
-    "away": 3.36,
-    "best_away": 3.65,
-    "over": 2.3,
-    "best_over": 2.45,
-    "under": 1.59,
-    "best_under": 1.65,
+    "away": 3.29,
+    "best_away": 3.45,
+    "over": 2.27,
+    "best_over": 2.36,
+    "under": 1.61,
+    "best_under": 1.69,
     "totals": {
       "3.5": {
-        "over": 2.3,
-        "under": 1.59
+        "over": 2.27,
+        "under": 1.61
       },
       "2.5": {
         "over": 1.5,
@@ -73,9 +73,7 @@
       "J. Hato (Back Injury)",
       "R. James (Knee Injury)"
     ],
-    "home_doubtful": [
-      "M. Nicoll-Jazuli (Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "A. Garnacho (Loan Agreement)",
       "L. Goretzka (Muscle Injury)",
@@ -114,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-21 06:04 KST",
+  "collected_at": "2026-12-21 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
