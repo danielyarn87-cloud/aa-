@@ -1,0 +1,87 @@
+{
+  "id": "AF-1563367",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 24",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-30 04:45 KST",
+  "kickoff_iso": "2026-12-30T04:45:00+09:00",
+  "home": "스완지",
+  "away": "QPR",
+  "home_en": "Swansea",
+  "away_en": "QPR",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.242
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.6,
+      "xg_against": 0.816,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 0.7,
+      "played": 11,
+      "record": "5승 4무 2패",
+      "form": "WWLDD"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.052,
+      "xg_against": 1.443,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.4,
+      "played": 11,
+      "record": "3승 4무 4패",
+      "form": "DLLWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Swansea.com Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563367,
+    "home_team": 76,
+    "away_team": 72,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "스완지 7위 35점 (10승5무7패, 득실 +7) / QPR 11위 32점 (8승8무6패, 득실 +5)",
+  "head_to_head": [
+    "2026-10-24 QPR 5-0 스완지",
+    "2026-04-21 QPR 1-2 스완지",
+    "2025-10-22 스완지 0-1 QPR",
+    "2025-04-21 QPR 1-2 스완지",
+    "2024-12-26 스완지 3-0 QPR"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-19 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-20 Championship",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-23 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ]
+}

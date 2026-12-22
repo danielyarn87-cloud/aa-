@@ -12,7 +12,32 @@
   "away_en": "Kashima",
   "odds": {
     "line": 2.5,
-    "note": "API-Football 에 이 경기 배당이 아직 없음"
+    "home": 4.54,
+    "best_home": 4.75,
+    "draw": 3.66,
+    "best_draw": 3.85,
+    "away": 1.68,
+    "best_away": 1.74,
+    "over": 1.85,
+    "best_over": 1.92,
+    "under": 1.9,
+    "best_under": 1.95,
+    "totals": {
+      "2.5": {
+        "over": 1.85,
+        "under": 1.9
+      },
+      "3.5": {
+        "over": 3.08,
+        "under": 1.32
+      },
+      "4.5": {
+        "over": 5.98,
+        "under": 1.1
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -101,13 +126,37 @@
     }
   },
   "sources": [
-    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "API-Football (배당)"
   ],
-  "collected_at": "2026-12-22 14:04 KST",
+  "collected_at": "2026-12-23 06:04 KST",
   "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)",
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 시미즈 S펄스 홈 2경기, 가시마 앤틀러스 원정 0경기",
     "순위표"
-  ]
+  ],
+  "odds_first": {
+    "line": 2.5,
+    "home": 4.54,
+    "draw": 3.66,
+    "away": 1.68,
+    "over": 1.85,
+    "under": 1.9,
+    "totals": {
+      "2.5": {
+        "over": 1.85,
+        "under": 1.9
+      },
+      "3.5": {
+        "over": 3.08,
+        "under": 1.32
+      },
+      "4.5": {
+        "over": 5.98,
+        "under": 1.1
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-23 06:04 KST"
+  }
 }

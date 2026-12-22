@@ -12,19 +12,19 @@
   "away_en": "Birmingham",
   "odds": {
     "line": 2.5,
-    "home": 3.35,
+    "home": 3.33,
     "best_home": 3.6,
-    "draw": 3.45,
-    "best_draw": 3.7,
-    "away": 2.03,
+    "draw": 3.46,
+    "best_draw": 3.65,
+    "away": 2.05,
     "best_away": 2.18,
-    "over": 1.78,
+    "over": 1.79,
     "best_over": 1.83,
     "under": 1.94,
     "best_under": 2.04,
     "totals": {
       "2.5": {
-        "over": 1.78,
+        "over": 1.79,
         "under": 1.94
       }
     },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-22 14:04 KST",
+  "collected_at": "2026-12-23 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

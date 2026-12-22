@@ -1,0 +1,120 @@
+{
+  "id": "AF-1563360",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 24",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-30 04:45 KST",
+  "kickoff_iso": "2026-12-30T04:45:00+09:00",
+  "home": "브리스틀 시티",
+  "away": "스토크",
+  "home_en": "Bristol City",
+  "away_en": "Stoke City",
+  "odds": {
+    "line": 2.5,
+    "home": 2.41,
+    "best_home": 2.6,
+    "draw": 3.13,
+    "best_draw": 3.35,
+    "away": 2.69,
+    "best_away": 2.88,
+    "over": 1.95,
+    "best_over": 1.97,
+    "under": 1.73,
+    "best_under": 1.75,
+    "totals": {
+      "2.5": {
+        "over": 1.95,
+        "under": 1.73
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "event_id": "d81204c5ccbb5c398f828485430bd212",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.242
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.893,
+      "xg_against": 1.838,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 2.0,
+      "played": 11,
+      "record": "2승 1무 8패",
+      "form": "LLLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.366,
+      "xg_against": 1.6,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.6,
+      "played": 11,
+      "record": "5승 2무 4패",
+      "form": "LWLWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Ashton Gate Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563360,
+    "home_team": 56,
+    "away_team": 75,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "브리스틀 시티 22위 19점 (5승4무13패, 득실 -21) / 스토크 4위 42점 (13승3무6패, 득실 +7)",
+  "head_to_head": [
+    "2026-10-24 스토크 0-0 브리스틀 시티",
+    "2026-05-02 브리스틀 시티 2-0 스토크",
+    "2025-11-01 스토크 5-1 브리스틀 시티",
+    "2025-02-12 브리스틀 시티 2-0 스토크",
+    "2024-10-22 스토크 2-2 브리스틀 시티"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-19 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-20 Championship",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-23 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.41,
+    "draw": 3.13,
+    "away": 2.69,
+    "over": 1.95,
+    "under": 1.73,
+    "totals": {
+      "2.5": {
+        "over": 1.95,
+        "under": 1.73
+      }
+    },
+    "event_id": "d81204c5ccbb5c398f828485430bd212",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-23 06:04 KST"
+  }
+}

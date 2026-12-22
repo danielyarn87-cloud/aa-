@@ -1,0 +1,120 @@
+{
+  "id": "AF-1563365",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 24",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-30 04:45 KST",
+  "kickoff_iso": "2026-12-30T04:45:00+09:00",
+  "home": "노리치",
+  "away": "찰턴",
+  "home_en": "Norwich",
+  "away_en": "Charlton",
+  "odds": {
+    "line": 2.5,
+    "home": 1.42,
+    "best_home": 1.49,
+    "draw": 4.26,
+    "best_draw": 4.7,
+    "away": 6.08,
+    "best_away": 7.0,
+    "over": 1.52,
+    "best_over": 1.54,
+    "under": 2.32,
+    "best_under": 2.35,
+    "totals": {
+      "2.5": {
+        "over": 1.52,
+        "under": 2.32
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "event_id": "329f6584171248cf65e86ad42b7934fb",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.242
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.758,
+      "xg_against": 1.445,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 1.5,
+      "played": 11,
+      "record": "5승 2무 4패",
+      "form": "DDDDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.816,
+      "xg_against": 1.915,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 2.0,
+      "played": 11,
+      "record": "1승 3무 7패",
+      "form": "LWLDD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Carrow Road",
+  "source_ids": {
+    "api_football_fixture": 1563365,
+    "home_team": 71,
+    "away_team": 1335,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "노리치 9위 32점 (9승5무8패, 득실 +11) / 찰턴 17위 25점 (6승7무9패, 득실 -9)",
+  "head_to_head": [
+    "2026-10-24 찰턴 1-3 노리치",
+    "2026-03-21 찰턴 0-1 노리치",
+    "2025-12-26 노리치 1-0 찰턴",
+    "2022-01-09 찰턴 0-1 노리치",
+    "2017-08-22 노리치 4-1 찰턴"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-19 Championship",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-23 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.42,
+    "draw": 4.26,
+    "away": 6.08,
+    "over": 1.52,
+    "under": 2.32,
+    "totals": {
+      "2.5": {
+        "over": 1.52,
+        "under": 2.32
+      }
+    },
+    "event_id": "329f6584171248cf65e86ad42b7934fb",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-23 06:04 KST"
+  }
+}

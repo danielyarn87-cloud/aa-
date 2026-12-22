@@ -1,0 +1,120 @@
+{
+  "id": "AF-1563366",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 24",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2026-12-30 05:15 KST",
+  "kickoff_iso": "2026-12-30T05:15:00+09:00",
+  "home": "사우샘프턴",
+  "away": "웨스트햄",
+  "home_en": "Southampton",
+  "away_en": "West Ham",
+  "odds": {
+    "line": 2.5,
+    "home": 2.48,
+    "best_home": 2.65,
+    "draw": 3.5,
+    "best_draw": 3.75,
+    "away": 2.38,
+    "best_away": 2.55,
+    "over": 1.54,
+    "best_over": 1.56,
+    "under": 2.27,
+    "best_under": 2.3,
+    "totals": {
+      "2.5": {
+        "over": 1.54,
+        "under": 2.27
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "event_id": "3cbc4bf7f4501bec1088b15aa1fd19e7",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.242
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.308,
+      "xg_against": 0.816,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.7,
+      "played": 11,
+      "record": "9승 2무 0패",
+      "form": "WLDLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.838,
+      "xg_against": 1.365,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.3,
+      "played": 11,
+      "record": "4승 5무 2패",
+      "form": "WDLWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "St. Mary's Stadium",
+  "source_ids": {
+    "api_football_fixture": 1563366,
+    "home_team": 41,
+    "away_team": 48,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "사우샘프턴 6위 35점 (11승6무5패, 득실 +13) / 웨스트햄 8위 34점 (9승7무6패, 득실 +16)",
+  "head_to_head": [
+    "2026-10-24 웨스트햄 2-3 사우샘프턴",
+    "2026-08-25 사우샘프턴 1-4 웨스트햄",
+    "2025-04-19 웨스트햄 1-1 사우샘프턴",
+    "2024-12-26 사우샘프턴 0-1 웨스트햄",
+    "2023-04-02 웨스트햄 1-0 사우샘프턴"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Championship",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-19 Championship",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-23 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.48,
+    "draw": 3.5,
+    "away": 2.38,
+    "over": 1.54,
+    "under": 2.27,
+    "totals": {
+      "2.5": {
+        "over": 1.54,
+        "under": 2.27
+      }
+    },
+    "event_id": "3cbc4bf7f4501bec1088b15aa1fd19e7",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-23 06:04 KST"
+  }
+}
