@@ -12,20 +12,20 @@
   "away_en": "Wellington Phoenix",
   "odds": {
     "line": 2.5,
-    "home": 2.16,
-    "best_home": 2.3,
-    "draw": 3.54,
-    "best_draw": 3.8,
-    "away": 2.82,
-    "best_away": 3.0,
-    "over": 1.7,
-    "best_over": 1.7,
-    "under": 2.06,
-    "best_under": 2.08,
+    "home": 2.14,
+    "best_home": 2.28,
+    "draw": 3.49,
+    "best_draw": 3.81,
+    "away": 2.84,
+    "best_away": 3.05,
+    "over": 1.71,
+    "best_over": 1.72,
+    "under": 2.02,
+    "best_under": 2.02,
     "totals": {
       "2.5": {
-        "over": 1.7,
-        "under": 2.06
+        "over": 1.71,
+        "under": 2.02
       },
       "3.5": {
         "over": 2.73,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.4,
-    "away_goals": 1.222
+    "home_goals": 1.413,
+    "away_goals": 1.261
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.366,
-      "xg_against": 1.111,
+      "xg_for": 1.373,
+      "xg_against": 1.13,
       "raw_goals_for": 1.333,
       "raw_goals_against": 1.0,
       "played": 3,
@@ -56,8 +56,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.111,
-      "xg_against": 0.866,
+      "xg_for": 2.131,
+      "xg_against": 0.873,
       "raw_goals_for": 3.0,
       "raw_goals_against": 0.333,
       "played": 3,
@@ -87,7 +87,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-22 06:04 KST",
+  "collected_at": "2026-12-22 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 2.16,
