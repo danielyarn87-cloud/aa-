@@ -12,16 +12,16 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 3.94,
+    "home": 3.97,
     "best_home": 4.3,
     "draw": 3.65,
     "best_draw": 3.85,
-    "away": 1.89,
+    "away": 1.88,
     "best_away": 1.97,
     "over": 1.78,
-    "best_over": 1.87,
+    "best_over": 1.89,
     "under": 2.03,
-    "best_under": 2.12,
+    "best_under": 2.11,
     "totals": {
       "2.5": {
         "over": 1.78,
@@ -103,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-23 14:04 KST",
+  "collected_at": "2026-12-24 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -1,0 +1,113 @@
+{
+  "id": "AF-1629946",
+  "sport": "soccer",
+  "league": "AFC챔피언스리그 엘리트 League Phase - 3",
+  "league_id": 17,
+  "league_name": "AFC챔피언스리그 엘리트",
+  "kickoff": "2026-12-28 01:00 KST",
+  "kickoff_iso": "2026-12-28T01:00:00+09:00",
+  "home": "알나스르",
+  "away": "알와슬",
+  "home_en": "Al-Nassr",
+  "away_en": "Al-Wasl FC",
+  "odds": {
+    "line": 2.5,
+    "note": "API-Football 에 이 경기 배당이 아직 없음"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.926,
+    "away_goals": 1.347
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.156,
+      "xg_against": 1.208,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 1.0,
+      "played": 2,
+      "record": "2승 0무 0패",
+      "form": "LWWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (2경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.008,
+      "xg_against": 1.756,
+      "raw_goals_for": 3.0,
+      "raw_goals_against": 1.5,
+      "played": 2,
+      "record": "1승 0무 1패",
+      "form": "LLWWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "unsupported",
+    "설명": "API-Football 이 이 리그의 결장자 자료를 제공하지 않음 (결장자가 없다는 뜻이 아님), 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "King Saud University Stadium",
+  "source_ids": {
+    "api_football_fixture": 1629946,
+    "home_team": 2939,
+    "away_team": 2872,
+    "league": 17,
+    "season": 2026
+  },
+  "table": "알나스르 서아시아 4위 12점 (4승0무1패, 득실 +5) / 알와슬 서아시아 7위 9점 (3승0무2패, 득실 +4)",
+  "head_to_head": [
+    "2026-04-19 알와슬 0-4 알나스르",
+    "2026-03-11 알나스르 None-None 알와슬",
+    "2025-02-03 알나스르 4-0 알와슬",
+    "2019-05-07 알나스르 3-1 알와슬",
+    "2019-03-04 알와슬 1-0 알나스르"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-24 Super Cup",
+    "home_days_rest": 4,
+    "away_prev": "2026-12-24 Pro League",
+    "away_days_rest": 4
+  },
+  "자국 리그 기록 (대륙 대회 참고)": {
+    "설명": "이번 대회 기록은 경기 수가 적어 팀 수준이 잘 안 드러남. 각 팀 자국 리그의 이번 시즌 기록 (리그가 다르면 수준이 다르니 그대로 비교하지 말 것. 컵 대회는 1부·2부 팀이 섞여 있음)",
+    "알나스르": {
+      "리그": "Saudi-Arabia Pro League",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 40,
+      "경기": 16,
+      "승무패": "13승 1무 2패",
+      "경기당 득점": 2.31,
+      "경기당 실점": 1.06,
+      "최근 흐름": "WWWWL"
+    },
+    "알와슬": {
+      "리그": "United-Arab-Emirates Pro League",
+      "시즌": 2026,
+      "순위": 2,
+      "승점": 24,
+      "경기": 12,
+      "승무패": "7승 3무 2패",
+      "경기당 득점": 2.42,
+      "경기당 실점": 1.25,
+      "최근 흐름": "DDWWW"
+    }
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)"
+  ],
+  "collected_at": "2026-12-24 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)",
+    "결장자 (이 리그는 자료 제공 안 됨)",
+    "홈·원정 기록 3경기 미만: 알나스르 홈 2경기, 알와슬 원정 2경기"
+  ]
+}
