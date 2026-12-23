@@ -7,15 +7,15 @@
     "home": "요코하마 FC",
     "away": "요코하마 F. 마리노스",
     "odds": {
-      "line": 3.5,
+      "line": 2.5,
       "home": 3.06,
       "best_home": 3.19,
       "draw": 3.35,
       "best_draw": 3.5,
       "away": 2.15,
       "best_away": 2.24,
-      "over": 2.88,
-      "under": 1.36,
+      "over": 1.77,
+      "under": 1.98,
       "totals": {
         "2.5": {
           "over": 1.77,
@@ -190,28 +190,26 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "under",
+      "pick": "over",
       "share": 1.0,
-      "tally": "0:3",
+      "tally": "3:0",
       "probs": {
-        "over": 0.4013217694464768,
-        "under": 0.5986782305535232
+        "over": 0.5506782305535232,
+        "under": 0.44932176944647684
       },
       "market_probs": {
-        "over": 0.32075471698113206,
-        "under": 0.6792452830188679
+        "over": 0.528,
+        "under": 0.47200000000000003
       },
       "edges": {
-        "over": 0.15580669600585306,
-        "under": -0.18579760644720833
+        "over": -0.025299531920264018,
+        "under": -0.11034289649597584
       },
       "value_pick": false,
-      "value_alerts": [
-        "over"
-      ],
+      "value_alerts": [],
       "dissent": []
     },
-    "line": 3.5,
+    "line": 2.5,
     "weights": {
       "kim_data": 0.9926751953970182,
       "park_field": 1.0030430564330859,
@@ -231,8 +229,8 @@
         "away": 0.47
       },
       "pick_1x2": "away",
-      "over_prob": 0.4,
-      "pick_ou": "under",
+      "over_prob": 0.57,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "기초 득점 모델은 요코하마 F. 마리노스 승리 가능성을 52.9%로 봅니다. 다만 이 모델의 입력은 요코하마 FC 홈 2경기, 마리노스 원정 1경기뿐이라 표본이 매우 작습니다. 그래서 모델 수치를 그대로 쓰지 않고 요코하마 FC 쪽으로 조금 보정해 47%로 낮췄습니다.",
@@ -267,7 +265,7 @@
         "away": 0.44
       },
       "pick_1x2": "away",
-      "over_prob": 0.36,
+      "over_prob": 0.55,
       "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
@@ -302,8 +300,8 @@
         "away": 0.44
       },
       "pick_1x2": "away",
-      "over_prob": 0.38,
-      "pick_ou": "under",
+      "over_prob": 0.56,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "요코하마 F. 마리노스의 승리가 가장 유력하지만 시장은 약 43%, 우리 득점 모델은 약 53%로 60%에 못 미칩니다. 그래서 비기거나 지는 경로를 따로 따졌고, 마리노스가 못 이길 가능성은 약 56%로 봤습니다.",
@@ -338,7 +336,7 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
+      "over_prob": 0.68,
       "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
@@ -377,8 +375,8 @@
         "away": 0.45
       },
       "pick_1x2": "away",
-      "over_prob": 0.38,
-      "pick_ou": "under",
+      "over_prob": 0.56,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "득점 모델은 마리노스 승리를 52.9%로 보지만, 입력 표본이 요코하마 FC 홈 2경기와 마리노스 원정 1경기뿐이라 자국 리그 기록으로 보정해 45%로 낮췄습니다.",
@@ -410,8 +408,8 @@
         "away": 0.44
       },
       "pick_1x2": "away",
-      "over_prob": 0.38,
-      "pick_ou": "under",
+      "over_prob": 0.56,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "마리노스는 1부 7위, 요코하마 FC는 2부 4위라 선수층과 개인 기량은 마리노스가 앞섭니다. 컵대회에서 1부 팀이 2부 팀을 만나는 전형적인 구도입니다.",
@@ -445,8 +443,8 @@
         "away": 0.44
       },
       "pick_1x2": "away",
-      "over_prob": 0.37,
-      "pick_ou": "under",
+      "over_prob": 0.57,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "마리노스가 1부 팀이라 전력은 앞서지만, 시장도 우리도 승리 가능성을 44% 안팎으로만 봅니다. 이 배당(2.15)으로 이기려면 마리노스가 56%의 비기거나 지는 경우를 이겨내야 합니다.",
@@ -478,8 +476,8 @@
         "away": 0.41
       },
       "pick_1x2": "away",
-      "over_prob": 0.42,
-      "pick_ou": "under",
+      "over_prob": 0.56,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "마리노스는 J1 7위이고 경기당 실점 1.05로 수비가 단단해 전력 차가 있습니다",
@@ -511,7 +509,7 @@
       "draw": 0.2107288614967935,
       "away": 0.5286718231264206
     },
-    "over_prob": 0.46660043627335324,
+    "over_prob": 0.6819181613108475,
     "lambdas": [
       1.4249999999999998,
       2.0900000000000003
@@ -525,12 +523,18 @@
       "away": 0.42654738375117024
     },
     "ou": {
-      "over": 0.32075471698113206,
-      "under": 0.6792452830188679
+      "over": 0.528,
+      "under": 0.47200000000000003
     },
     "margin_1x2": 0.09042112737724972
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-23 06:07 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 3.5,
+      "to": 2.5
+    }
+  ]
 }
