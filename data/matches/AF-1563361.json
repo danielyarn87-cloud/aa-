@@ -12,11 +12,11 @@
   "away_en": "Lincoln",
   "odds": {
     "line": 2.5,
-    "home": 1.79,
+    "home": 1.8,
     "best_home": 1.91,
-    "draw": 3.51,
+    "draw": 3.53,
     "best_draw": 3.75,
-    "away": 3.8,
+    "away": 3.81,
     "best_away": 4.1,
     "over": 1.72,
     "best_over": 1.74,
@@ -28,7 +28,7 @@
         "under": 1.97
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 10곳, 언더/오버 4곳 북메이커)",
     "event_id": "99af2e7079e930122d2be1d425da4bb7",
     "sport": "soccer_efl_champ"
   },
@@ -95,7 +95,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-23 06:04 KST",
+  "collected_at": "2026-12-23 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

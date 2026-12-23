@@ -12,11 +12,11 @@
   "away_en": "West Ham",
   "odds": {
     "line": 2.5,
-    "home": 2.48,
+    "home": 2.49,
     "best_home": 2.65,
-    "draw": 3.5,
+    "draw": 3.51,
     "best_draw": 3.75,
-    "away": 2.38,
+    "away": 2.4,
     "best_away": 2.55,
     "over": 1.54,
     "best_over": 1.56,
@@ -28,7 +28,7 @@
         "under": 2.27
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 10곳, 언더/오버 4곳 북메이커)",
     "event_id": "3cbc4bf7f4501bec1088b15aa1fd19e7",
     "sport": "soccer_efl_champ"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-23 06:04 KST",
+  "collected_at": "2026-12-23 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

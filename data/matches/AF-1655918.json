@@ -12,9 +12,9 @@
   "away_en": "Kashima",
   "odds": {
     "line": 2.5,
-    "home": 4.54,
-    "best_home": 4.75,
-    "draw": 3.66,
+    "home": 4.5,
+    "best_home": 4.7,
+    "draw": 3.67,
     "best_draw": 3.85,
     "away": 1.68,
     "best_away": 1.74,
@@ -32,7 +32,7 @@
         "under": 1.32
       },
       "4.5": {
-        "over": 5.98,
+        "over": 5.96,
         "under": 1.1
       }
     },
@@ -129,7 +129,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-23 06:04 KST",
+  "collected_at": "2026-12-23 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 시미즈 S펄스 홈 2경기, 가시마 앤틀러스 원정 0경기",

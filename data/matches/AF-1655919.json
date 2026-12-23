@@ -12,28 +12,28 @@
   "away_en": "Yokohama F. Marinos",
   "odds": {
     "line": 2.5,
-    "home": 3.06,
+    "home": 3.04,
     "best_home": 3.19,
     "draw": 3.35,
     "best_draw": 3.5,
-    "away": 2.15,
-    "best_away": 2.24,
-    "over": 1.77,
+    "away": 2.16,
+    "best_away": 2.29,
+    "over": 1.76,
     "best_over": 1.8,
-    "under": 1.98,
-    "best_under": 2.02,
+    "under": 1.99,
+    "best_under": 2.05,
     "totals": {
       "2.5": {
-        "over": 1.77,
-        "under": 1.98
+        "over": 1.76,
+        "under": 1.99
       },
       "3.5": {
-        "over": 2.88,
-        "under": 1.36
+        "over": 2.81,
+        "under": 1.38
       },
       "4.5": {
-        "over": 5.26,
-        "under": 1.12
+        "over": 5.18,
+        "under": 1.13
       }
     },
     "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
@@ -129,7 +129,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-23 06:04 KST",
+  "collected_at": "2026-12-23 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 요코하마 FC 홈 2경기, 요코하마 F. 마리노스 원정 1경기",
