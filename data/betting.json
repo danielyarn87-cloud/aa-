@@ -43625,7 +43625,7 @@
           "prob": 0.6,
           "ev": 0.026,
           "reason": "산프레체 히로시마의 J1 20경기 기록(경기당 2.2득점·0.95실점)이 감바 오사카(1.05득점·1.3실점)보다 크게 앞서, 홈 2경기 표본을 빼도 우세가 유지됩니다. 예상 득점은 약 1.95 대 0.85이고 이 수준의 포아송 계산으로 승리 약 60%, 무승부 약 24%, 패배 약 16%를 봅니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1655918",
@@ -43642,8 +43642,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-23 20:47 KST"
     },
     {
       "id": "202612230604-kim_data-g2",
@@ -43673,7 +43674,7 @@
           "prob": 0.46,
           "ev": 0.0764,
           "reason": "리그 경기당 득실 차이는 마치다 젤비아가 +1.10골, 가시와 레이솔이 +0.40골입니다. 시장보다 마치다 젤비아의 승리 가능성을 높게 보는 이유입니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1655919",
@@ -43690,8 +43691,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-23 20:47 KST"
     },
     {
       "id": "202612230604-park_field-g1",
@@ -43735,11 +43737,12 @@
           "prob": 0.5,
           "ev": -0.145,
           "reason": "감바 오사카는 리그 최근 5경기 WWWDW로 흐름이 좋고, 산프레체는 WWLLD라서 완승보다 한 골 승부를 예상합니다. 그래서 무승부 가능성을 시장보다 조금 높게 둡니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-23 20:47 KST"
     },
     {
       "id": "202612230604-lee_contra-g1",
@@ -43783,11 +43786,12 @@
           "prob": 0.54,
           "ev": -0.0766,
           "reason": "히로시마의 리그 기록(2위, 경기당 2.2득점 0.95실점)은 감바(11위, 1.05득점 1.3실점)보다 분명히 앞서 히로시마 승리를 가장 유력하게 봅니다. 다만 홈 2경기 표본과 미발표 라인업 때문에 시장 수준인 54%에서 멈춥니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-23 20:47 KST"
     },
     {
       "id": "202612230604-hogu-g1",
@@ -43817,7 +43821,7 @@
           "prob": 0.53,
           "ev": -0.0937,
           "reason": "산프레체 히로시마는 J1 2위(승점 38)이고 경기당 득점 2.2, 실점 0.95로 리그 전체 흐름이 좋습니다",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1655918",
@@ -43834,8 +43838,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-23 20:47 KST"
     },
     {
       "id": "202612231317-hogu-g2",
@@ -43879,11 +43884,12 @@
           "prob": 0.45,
           "ev": 0.053,
           "reason": "마치다 젤비아는 홈 3경기 3승이고 실점이 적은 편입니다",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-23 20:47 KST"
     }
   ],
   "applied_topups": [],
