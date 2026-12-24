@@ -3529,7 +3529,7 @@ function vsDetail(v) {
   const n7 = (v.src7 || []).reduce((a, x) => a + x.n, 0), nA = (v.src_all || []).reduce((a, x) => a + x.n, 0);
   return `<details class="vsd" id="vsd"${vsOpen ? ' open' : ''}><summary><span class="op">자세히 보기 ▾</span><span class="cl">접기 ▴</span></summary><div class="vsd-g">
     <div class="vsd-s full"><div class="vs-srch"><b>📅 날짜별 방문자</b><span class="nw">최근 ${last.length}일 · 노랑 = 주말</span></div><div class="vsd-cols">${cols}</div>
-      <p class="vsd-n">가장 많은 날 ${+top.d.slice(5, 7)}/${+top.d.slice(8)}(${WK[top.w]}) ${top.n}명${wow != null ? ` · 지난 7일보다 <span class="${wow > 0 ? 'vsd-up' : wow < 0 ? 'vsd-dn' : ''}">${wow > 0 ? '▲' : wow < 0 ? '▼' : '―'} ${Math.abs(wow)}%</span>` : ''}</p></div>
+      <p class="vsd-n"><span class="nw">가장 많은 날 ${+top.d.slice(5, 7)}/${+top.d.slice(8)}(${WK[top.w]}) ${top.n}명</span>${wow != null ? ` · <span class="nw">지난 7일보다 <span class="${wow > 0 ? 'vsd-up' : wow < 0 ? 'vsd-dn' : ''}">${wow > 0 ? '▲' : wow < 0 ? '▼' : '―'} ${Math.abs(wow)}%</span></span>` : ''}</p></div>
     <div class="vsd-s"><div class="vs-srch"><b>🕒 몇 시에 오나</b><span class="nw">최근 7일 · 처음 들어온 시각</span></div><div class="vsd-hrs">${hrs}</div>
       <p class="vsd-n">${Math.max(...H) ? `가장 많은 시간 ${ph}~${ph + 1}시 (${H[ph]}명)` : '아직 기록이 없어요.'}</p></div>
     <div class="vsd-s" data-n7="${n7}" data-na="${nA}"><div class="vs-srch"><b>📍 어디서 왔나</b><span class="nw">${vsSrcAll ? nA : n7}명</span></div>

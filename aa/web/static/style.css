@@ -1734,3 +1734,4 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .vsd-tabs{display:flex;gap:6px}.vsd-tabs button{flex:1;font:inherit;font-weight:800;font-size:13px;padding:6px;border-radius:8px;border:1.5px solid var(--line);background:light-dark(#fff,#1b1f1c);color:inherit;cursor:pointer}
 .vsd-tabs .on{border-color:#0d5c35;background:light-dark(#e7f3ec,#1d3326);color:light-dark(#0d5c35,#8fd6ad)}
 .vs-row.y i b{background:#f5c518}
+.vsd-n .nw{white-space:nowrap;display:inline-block}
