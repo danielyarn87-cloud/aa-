@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 548149,
+      "bankroll": 498149,
       "deposited": 2000000,
       "busts": [
         {
@@ -18,7 +18,7 @@
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 1015498,
+      "bankroll": 965498,
       "deposited": 3000000,
       "busts": [
         {
@@ -37,7 +37,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 768000,
+      "bankroll": 718000,
       "deposited": 1000000,
       "busts": [
         {
@@ -48,7 +48,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 1661999,
+      "bankroll": 1611999,
       "deposited": 2000000,
       "busts": [
         {
@@ -43890,6 +43890,190 @@
       "status": "lost",
       "payout": 0,
       "settled_at": "2026-12-23 20:47 KST"
+    },
+    {
+      "id": "202612242147-kim_data-g1",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-26"
+      ],
+      "placed_at": "2026-12-24 21:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.76,
+      "prob": 0.285,
+      "expected": 3580,
+      "legs": [
+        {
+          "match_id": "AF-1557527",
+          "title": "애스턴 빌라 vs 리즈",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.92,
+          "prob": 0.57,
+          "ev": 0.0944,
+          "reason": "두 팀의 득점 모델 수치가 거의 같아서 애스턴 빌라 36%, 무승부 29%, 리즈 35%로 사실상 3파전이며, 빌라를 아주 조금 앞에 둔 것은 의미 있는 우위가 아닙니다. 2.5골 초과 가능성은 43%로 보아 언더를 유지하지만 시장(51%)보다 낮은 만큼 결장 영향이 확인되면 수정하겠습니다. 신뢰도는 낮습니다."
+        },
+        {
+          "match_id": "AF-1563355",
+          "title": "셰필드 유나이티드 vs 미들즈브러",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.96,
+          "prob": 0.5,
+          "ev": -0.02,
+          "reason": "모델상 오버는 43~46%지만 회사 기록(평균 약 2.9골, 2.5골 초과 약 60%)을 반영해 50%로 보정했습니다. 맞대결 5경기 중 3경기가 3골 이상이었다는 점도 언더 근거를 약하게 만듭니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612242147-park_field-g1",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-26"
+      ],
+      "placed_at": "2026-12-24 21:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.49,
+      "prob": 0.26,
+      "expected": -4630,
+      "legs": [
+        {
+          "match_id": "AF-1563355",
+          "title": "셰필드 유나이티드 vs 미들즈브러",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.82,
+          "prob": 0.52,
+          "ev": -0.0536,
+          "reason": "1위 미들즈브러가 원정에서도 꾸준히 골을 넣고 있어서 근소하게 앞서 있다고 봅니다. 하지만 셰필드 유나이티드의 Bramall Lane 수비가 단단해서 무승부도 충분히 나올 수 있는 경기입니다. 맞대결 5경기 중 3경기가 3골 이상이어서 2.5골 오버를 약하게 지키지만, 라인업이 나오기 전이라 확신은 낮습니다."
+        },
+        {
+          "match_id": "AF-1557527",
+          "title": "애스턴 빌라 vs 리즈",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.92,
+          "prob": 0.5,
+          "ev": -0.04,
+          "reason": "득점 모델은 합계 2.1골이지만 회사 기록상 골이 더 많이 나오는 경향이 있고 빌라 수비 결장 변수가 있어, 오버와 언더를 사실상 반반으로 보고 오버를 아주 살짝 앞에 둡니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612242147-lee_contra-g1",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-26"
+      ],
+      "placed_at": "2026-12-24 21:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.76,
+      "prob": 0.2756,
+      "expected": 1813,
+      "legs": [
+        {
+          "match_id": "AF-1557527",
+          "title": "애스턴 빌라 vs 리즈",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.92,
+          "prob": 0.53,
+          "ev": 0.0176,
+          "reason": "예상 득점은 1.06 대 1.05로 합계 2.1골 수준입니다. 리즈의 원정 득점이 0.875골로 낮아 2.5골 이하가 근소하게 앞섭니다."
+        },
+        {
+          "match_id": "AF-1563355",
+          "title": "셰필드 유나이티드 vs 미들즈브러",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.96,
+          "prob": 0.52,
+          "ev": 0.0192,
+          "reason": "골 수는 셰필드의 낮은 홈 실점과 모델 결과(오버 43~46%) 때문에 언더가 근소하게 앞서지만, 회사의 평균 골 수 기록을 반영해 오버를 48%까지 올렸습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612242147-hogu-g1",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2026-12-26"
+      ],
+      "placed_at": "2026-12-24 21:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.63,
+      "prob": 0.26,
+      "expected": -2810,
+      "legs": [
+        {
+          "match_id": "AF-1557527",
+          "title": "애스턴 빌라 vs 리즈",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.85,
+          "prob": 0.52,
+          "ev": -0.038,
+          "reason": "순위와 홈 이점을 보면 애스턴 빌라가 근소하게 앞선다고 봅니다. 다만 리즈 쪽 무승부와 리즈 승리 가능성도 충분하고, 빌라의 결장 변수 때문에 확신은 낮습니다. 골은 회사 기록을 감안해 오버를 아주 살짝 앞에 두었습니다."
+        },
+        {
+          "match_id": "AF-1563355",
+          "title": "셰필드 유나이티드 vs 미들즈브러",
+          "kickoff": "2026-12-26 21:30 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.96,
+          "prob": 0.5,
+          "ev": -0.02,
+          "reason": "두 팀 합계 득점이 약 2.5골 안팎이라 2.5골 기준 오버와 언더가 거의 비슷합니다"
+        }
+      ],
+      "status": "open",
+      "payout": null
     }
   ],
   "applied_topups": [],
