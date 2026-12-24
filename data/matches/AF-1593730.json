@@ -12,20 +12,20 @@
   "away_en": "Wellington Phoenix",
   "odds": {
     "line": 2.5,
-    "home": 2.18,
-    "best_home": 2.34,
-    "draw": 3.46,
-    "best_draw": 3.7,
-    "away": 2.94,
+    "home": 2.19,
+    "best_home": 2.36,
+    "draw": 3.45,
+    "best_draw": 3.62,
+    "away": 2.93,
     "best_away": 3.1,
-    "over": 1.69,
+    "over": 1.7,
     "best_over": 1.76,
-    "under": 2.04,
+    "under": 2.03,
     "best_under": 2.08,
     "totals": {
       "2.5": {
-        "over": 1.69,
-        "under": 2.04
+        "over": 1.7,
+        "under": 2.03
       },
       "3.5": {
         "over": 2.73,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 14:04 KST",
+  "collected_at": "2026-12-25 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

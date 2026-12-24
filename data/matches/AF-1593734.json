@@ -1,0 +1,104 @@
+{
+  "id": "AF-1593734",
+  "sport": "soccer",
+  "league": "A리그 Regular Season - 11",
+  "league_id": 188,
+  "league_name": "A리그",
+  "kickoff": "2027-01-01 17:00 KST",
+  "kickoff_iso": "2027-01-01T17:00:00+09:00",
+  "home": "웨스턴 시드니 원더러스",
+  "away": "맥아서 FC",
+  "home_en": "Western Sydney Wanderers",
+  "away_en": "Macarthur",
+  "odds": {
+    "line": 2.5,
+    "home": 1.84,
+    "best_home": 1.94,
+    "draw": 3.61,
+    "best_draw": 3.85,
+    "away": 3.75,
+    "best_away": 4.1,
+    "over": 1.68,
+    "best_over": 1.75,
+    "under": 2.06,
+    "best_under": 2.12,
+    "totals": {
+      "2.5": {
+        "over": 1.68,
+        "under": 2.06
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
+    "event_id": "0cf89bc44a5e92c98b186ef3bac0ef10",
+    "sport": "soccer_australia_aleague"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.413,
+    "away_goals": 1.261
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.177,
+      "xg_against": 1.969,
+      "raw_goals_for": 2.75,
+      "raw_goals_against": 2.5,
+      "played": 4,
+      "record": "3승 0무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.297,
+      "xg_against": 1.04,
+      "raw_goals_for": 1.333,
+      "raw_goals_against": 0.667,
+      "played": 3,
+      "record": "2승 1무 0패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "CommBank Stadium",
+  "source_ids": {
+    "api_football_fixture": 1593734,
+    "home_team": 939,
+    "away_team": 15550,
+    "league": 188,
+    "season": 2026
+  },
+  "table": "웨스턴 시드니 원더러스 3위 14점 (4승2무2패, 득실 +3) / 맥아서 FC 4위 14점 (4승2무2패, 득실 +3)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-25 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.84,
+    "draw": 3.61,
+    "away": 3.75,
+    "over": 1.68,
+    "under": 2.06,
+    "totals": {
+      "2.5": {
+        "over": 1.68,
+        "under": 2.06
+      }
+    },
+    "event_id": "0cf89bc44a5e92c98b186ef3bac0ef10",
+    "sport": "soccer_australia_aleague",
+    "at": "2026-12-25 06:04 KST"
+  }
+}

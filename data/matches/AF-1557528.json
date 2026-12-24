@@ -14,22 +14,22 @@
     "line": 3.5,
     "home": 4.7,
     "best_home": 5.1,
-    "draw": 4.34,
-    "best_draw": 4.7,
-    "away": 1.63,
+    "draw": 4.31,
+    "best_draw": 4.6,
+    "away": 1.64,
     "best_away": 1.72,
-    "over": 2.27,
-    "best_over": 2.41,
-    "under": 1.6,
+    "over": 2.29,
+    "best_over": 2.48,
+    "under": 1.61,
     "best_under": 1.67,
     "totals": {
       "3.5": {
-        "over": 2.27,
-        "under": 1.6
+        "over": 2.29,
+        "under": 1.61
       },
       "2.5": {
-        "over": 1.51,
-        "under": 2.56
+        "over": 1.54,
+        "under": 2.5
       }
     },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 11곳 북메이커)",
@@ -67,13 +67,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "T. Awoniyi (Ankle Injury)",
+      "J. Eccles (Ankle Injury)",
+      "H. Wright (Muscle Injury)"
+    ],
+    "home_doubtful": [
+      "J. Rudoni (Shoulder Injury)"
+    ],
+    "away_absent": [
+      "A. Anselmino (Thigh Injury)",
+      "L. Colwill (Yellow Cards)",
+      "E. Emegha (Hamstring Injury)",
+      "J. Gittens (Ankle Injury)",
+      "J. Hato (Back Injury)",
+      "R. James (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Coventry Building Society Arena",
@@ -96,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 14:04 KST",
+  "collected_at": "2026-12-25 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

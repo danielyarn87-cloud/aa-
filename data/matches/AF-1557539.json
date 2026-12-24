@@ -12,11 +12,11 @@
   "away_en": "Bournemouth",
   "odds": {
     "line": 2.5,
-    "home": 3.57,
+    "home": 3.56,
     "best_home": 3.8,
-    "draw": 3.73,
+    "draw": 3.74,
     "best_draw": 3.96,
-    "away": 1.92,
+    "away": 1.93,
     "best_away": 2.0,
     "over": 1.66,
     "best_over": 1.72,
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 14:04 KST",
+  "collected_at": "2026-12-25 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

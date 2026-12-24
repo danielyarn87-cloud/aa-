@@ -12,19 +12,19 @@
   "away_en": "Liverpool",
   "odds": {
     "line": 2.5,
-    "home": 5.67,
-    "best_home": 6.25,
-    "draw": 4.47,
+    "home": 5.72,
+    "best_home": 6.4,
+    "draw": 4.49,
     "best_draw": 4.72,
     "away": 1.52,
-    "best_away": 1.6,
-    "over": 1.6,
+    "best_away": 1.58,
+    "over": 1.59,
     "best_over": 1.65,
     "under": 2.34,
     "best_under": 2.52,
     "totals": {
       "2.5": {
-        "over": 1.6,
+        "over": 1.59,
         "under": 2.34
       },
       "3.5": {
@@ -87,9 +87,7 @@
       "A. Nallo (Leg Injury)",
       "V. van Dijk (Knee Injury)"
     ],
-    "away_doubtful": [
-      "V. Munoz (Illness)"
-    ],
+    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -121,7 +119,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 14:04 KST",
+  "collected_at": "2026-12-25 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
