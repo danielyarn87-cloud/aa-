@@ -3495,13 +3495,55 @@ function visitHtml(v) {
   const card = (t, n, badge, sub) => `<div class="vs-k"><span>${t}</span><b class="num nw">${n}${badge}</b><small>${sub}</small></div>`;
   const tot = Math.max(1, ...(v.sources || []).map(x => x.n));
   const avg = v.days ? Math.round(v.week / v.days) : 0;
-  return `<div class="vs-box"><h2>회원 사이트 방문 <small class="mute"><span class="nw">운영자·내 방문(?notrack=1)·검색로봇 뺌</span> · <span class="nw">${esc(String(v.since).slice(5).replace('-', '/'))}부터 셈</span></small></h2>
+  return `<div class="vs-box" id="vsbox"><h2>회원 사이트 방문 <small class="mute"><span class="nw">운영자·내 방문(?notrack=1)·검색로봇 뺌</span> · <span class="nw">${esc(String(v.since).slice(5).replace('-', '/'))}부터 셈</span></small></h2>
     <div class="vs-grid">${card('오늘 방문자', `${v.today}명`, dn(v.today, v.yday_same), `어제 이 시각 ${v.yday_same}명`)}
       ${card('오늘 본 페이지', v.pv, dn(v.pv, v.yday_pv_same), v.today ? `1명당 ${(v.pv / v.today).toFixed(1)}쪽` : '아직 없음')}
       ${card('최근 7일 방문자', `${v.week}명`, '', v.days ? `하루 평균 ${avg}명 (${v.days}일)` : '아직 없음')}
       ${v.total != null ? card('누적 방문자', `${Number(v.total).toLocaleString()}명`, '', `${esc(String(v.since).replace(/-/g, '.'))}부터`) : ''}</div>
-    ${(v.sources || []).length ? `<div class="vs-src"><div class="vs-srch"><b>📍 오늘 어디서 왔나</b><span class="nw">${v.sources.reduce((a, x) => a + x.n, 0)}명 · ${v.sources.length}곳</span></div>${v.sources.map(x => `<div class="vs-row"><span>${VSRC[x.src] || esc(x.src)}</span><i><b style="width:${Math.round(x.n / tot * 100)}%"></b></i><span class="num">${x.n}명</span></div>`).join('')}</div>` : '<p class="small mute">오늘은 아직 방문 기록이 없어요.</p>'}</div>`;
+    ${(v.sources || []).length ? `<div class="vs-src"><div class="vs-srch"><b>📍 오늘 어디서 왔나</b><span class="nw">${v.sources.reduce((a, x) => a + x.n, 0)}명 · ${v.sources.length}곳</span></div>${v.sources.map(x => `<div class="vs-row"><span>${VSRC[x.src] || esc(x.src)}</span><i><b style="width:${Math.round(x.n / tot * 100)}%"></b></i><span class="num">${x.n}명</span></div>`).join('')}</div>` : '<p class="small mute">오늘은 아직 방문 기록이 없어요.</p>'}${vsDetail(v)}</div>`;
 }
+/* 방문 자세히 보기 (12/25): 날짜별 14일 · 몇 시에 오나 · 어디서 왔나(7일/누적) · 몇 쪽 보고 갔나 · 요일별 평균 */
+let vsOpen = false, vsSrcAll = false;
+function vsDetail(v) {
+  if (!v.all_days) return '';
+  const DAY = 864e5, kday = t => new Date(t + 9 * 36e5).toISOString().slice(0, 10);
+  const map = Object.fromEntries(v.all_days.map(r => [r.day, r]));
+  const now = Date.now(), WK = '일월화수목금토';
+  const last = Array.from({length: 14}, (_, i) => kday(now - (13 - i) * DAY)).filter(d => d >= v.since).map(d => ({d, n: map[d]?.n || 0, w: new Date(d + 'T00:00:00Z').getUTCDay()}));
+  const mx = Math.max(1, ...last.map(x => x.n)), top = last.reduce((a, x) => x.n > a.n ? x : a, last[0] || {n: 0});
+  const sum = k => Array.from({length: 7}, (_, i) => map[kday(now - (i + k) * DAY)]?.n || 0).reduce((a, b) => a + b, 0);
+  const tw = sum(0), lw = sum(7), wow = lw ? Math.round((tw - lw) / lw * 100) : null;
+  const cols = last.map(x => `<div class="vsd-cb${x.w === 0 || x.w === 6 ? ' we' : ''}"><em>${x.n}</em><b style="height:${Math.round(x.n / mx * 100)}%"></b><small>${+x.d.slice(8)}<br>${WK[x.w]}</small></div>`).join('');
+  const H = Array(24).fill(0); (v.hours || []).forEach(r => { H[r.h] = r.n; });
+  const hm = Math.max(1, ...H), ph = H.indexOf(Math.max(...H));
+  const hrs = H.map((n, i) => `<div class="vsd-hb" title="${i}시 ${n}명"><b style="height:${Math.round(n / hm * 100)}%"></b><small>${i % 6 ? '' : i}</small></div>`).join('');
+  const rows = (list, cls = '') => { const t = list.reduce((a, x) => a + x.n, 0) || 1; const m = Math.max(1, ...list.map(x => x.n));
+    return list.map(x => `<div class="vs-row${cls}"><span>${x.t}</span><i><b style="width:${Math.round(x.n / m * 100)}%"></b></i><span class="num">${Math.round(x.n / t * 100)}%</span></div>`).join(''); };
+  const src = list => rows((list || []).map(x => ({t: VSRC[x.src] || esc(x.src), n: x.n})));
+  const DP = {1: '1쪽만 보고 나감', 2: '2~3쪽', 3: '4쪽 이상'};
+  const dp = [1, 2, 3].map(b => ({t: DP[b], n: (v.depth || []).find(r => r.b === b)?.n || 0}));
+  const dpN = (v.depth || []).reduce((a, r) => a + r.n, 0), dpP = (v.depth || []).reduce((a, r) => a + r.pv, 0);
+  const dw = Array.from({length: 7}, () => [0, 0]); v.all_days.forEach(r => { const w = new Date(r.day + 'T00:00:00Z').getUTCDay(); dw[w][0] += r.n; dw[w][1]++; });
+  const dow = [1, 2, 3, 4, 5, 6, 0].map(w => ({t: WK[w] + '요일', n: dw[w][1] ? Math.round(dw[w][0] / dw[w][1]) : 0}));
+  const dm = Math.max(1, ...dow.map(x => x.n));
+  const n7 = (v.src7 || []).reduce((a, x) => a + x.n, 0), nA = (v.src_all || []).reduce((a, x) => a + x.n, 0);
+  return `<details class="vsd" id="vsd"${vsOpen ? ' open' : ''}><summary><span class="op">자세히 보기 ▾</span><span class="cl">접기 ▴</span></summary><div class="vsd-g">
+    <div class="vsd-s full"><div class="vs-srch"><b>📅 날짜별 방문자</b><span class="nw">최근 ${last.length}일 · 노랑 = 주말</span></div><div class="vsd-cols">${cols}</div>
+      <p class="vsd-n">가장 많은 날 ${+top.d.slice(5, 7)}/${+top.d.slice(8)}(${WK[top.w]}) ${top.n}명${wow != null ? ` · 지난 7일보다 <span class="${wow > 0 ? 'vsd-up' : wow < 0 ? 'vsd-dn' : ''}">${wow > 0 ? '▲' : wow < 0 ? '▼' : '―'} ${Math.abs(wow)}%</span>` : ''}</p></div>
+    <div class="vsd-s"><div class="vs-srch"><b>🕒 몇 시에 오나</b><span class="nw">최근 7일 · 처음 들어온 시각</span></div><div class="vsd-hrs">${hrs}</div>
+      <p class="vsd-n">${Math.max(...H) ? `가장 많은 시간 ${ph}~${ph + 1}시 (${H[ph]}명)` : '아직 기록이 없어요.'}</p></div>
+    <div class="vsd-s" data-n7="${n7}" data-na="${nA}"><div class="vs-srch"><b>📍 어디서 왔나</b><span class="nw">${vsSrcAll ? nA : n7}명</span></div>
+      <div class="vsd-tabs"><button type="button" data-vsrc="7" class="${vsSrcAll ? '' : 'on'}">최근 7일</button><button type="button" data-vsrc="all" class="${vsSrcAll ? 'on' : ''}">누적</button></div>
+      <div data-vsl="7"${vsSrcAll ? ' hidden' : ''}>${src(v.src7) || '<p class="vsd-n">아직 기록이 없어요.</p>'}</div><div data-vsl="all"${vsSrcAll ? '' : ' hidden'}>${src(v.src_all)}</div></div>
+    <div class="vsd-s"><div class="vs-srch"><b>📖 몇 쪽 보고 갔나</b><span class="nw">최근 7일</span></div>${rows(dp, ' y')}
+      <p class="vsd-n">${dpN ? `1명당 평균 ${(dpP / dpN).toFixed(1)}쪽` : '아직 기록이 없어요.'}</p></div>
+    <div class="vsd-s"><div class="vs-srch"><b>📆 요일별 평균</b><span class="nw">${esc(String(v.since).slice(5).replace('-', '/'))}부터</span></div>${dow.map(x => `<div class="vs-row"><span>${x.t}</span><i><b style="width:${Math.round(x.n / dm * 100)}%"></b></i><span class="num">${x.n}명</span></div>`).join('')}</div>
+  </div></details>`;
+}
+document.addEventListener('toggle', e => { if (e.target.id === 'vsd') vsOpen = e.target.open; }, true);
+document.addEventListener('click', e => { const b = e.target.closest('[data-vsrc]'); if (!b) return; const box = b.closest('.vsd-s'); vsSrcAll = b.dataset.vsrc === 'all';
+  box.querySelectorAll('[data-vsrc]').forEach(x => x.classList.toggle('on', x === b)); box.querySelectorAll('[data-vsl]').forEach(x => { x.hidden = x.dataset.vsl !== b.dataset.vsrc; });
+  box.querySelector('.vs-srch span').textContent = (b.dataset.vsrc === 'all' ? box.dataset.na : box.dataset.n7) + '명'; });
 let memTab = 'list', memQ = '', memArm = '', memInqDone = false, memEdit = null;   // memEdit: 고치는 중인 공지   // memArm: 강제 탈퇴 확인 대기 중인 회원 번호
 const mapi = async (path, body) => {
   const r = await fetch(path, body ? {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(body)} : {cache: 'no-store'});
