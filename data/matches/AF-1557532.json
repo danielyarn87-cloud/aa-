@@ -12,19 +12,19 @@
   "away_en": "Liverpool",
   "odds": {
     "line": 2.5,
-    "home": 5.74,
-    "best_home": 6.5,
-    "draw": 4.48,
-    "best_draw": 4.8,
+    "home": 5.67,
+    "best_home": 6.25,
+    "draw": 4.47,
+    "best_draw": 4.72,
     "away": 1.52,
-    "best_away": 1.59,
-    "over": 1.59,
+    "best_away": 1.6,
+    "over": 1.6,
     "best_over": 1.65,
     "under": 2.34,
     "best_under": 2.52,
     "totals": {
       "2.5": {
-        "over": 1.59,
+        "over": 1.6,
         "under": 2.34
       },
       "3.5": {
@@ -68,14 +68,28 @@
   },
   "lineup": {
     "home_absent": [
-      "C. Hughes (Groin Injury)"
+      "L. Coyle (Head Injury)",
+      "R. Giles (Calf Injury)",
+      "T. Iroegbunam (Hamstring Injury)",
+      "E. Matazo (Knee Injury)",
+      "O. McBurnie (Leg Injury)",
+      "H. Morita (Muscle Injury)",
+      "E. Stroud (Calf Injury)",
+      "M. Targett (Ankle Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
-      "G. Leoni (Jumpers Knee)",
-      "C. Bradley (Jumpers Knee)"
+      "R. Araujo (Yellow Cards)",
+      "C. Bradley (Knee Injury)",
+      "H. Ekitike (Achilles Tendon Injury)",
+      "W. Endo (Calf Injury)",
+      "R. Gravenberch (Heel Injury)",
+      "A. Nallo (Leg Injury)",
+      "V. van Dijk (Knee Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "V. Munoz (Illness)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -107,7 +121,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 08:22 KST",
+  "collected_at": "2026-12-24 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

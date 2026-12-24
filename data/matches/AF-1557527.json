@@ -12,12 +12,12 @@
   "away_en": "Leeds",
   "odds": {
     "line": 2.5,
-    "home": 2.19,
+    "home": 2.18,
     "best_home": 2.31,
     "draw": 3.43,
-    "best_draw": 3.57,
-    "away": 3.24,
-    "best_away": 3.5,
+    "best_draw": 3.6,
+    "away": 3.26,
+    "best_away": 3.55,
     "over": 1.88,
     "best_over": 1.95,
     "under": 1.92,
@@ -64,11 +64,22 @@
   },
   "lineup": {
     "home_absent": [
-      "A. Onana (Jumpers Knee)"
+      "L. Goretzka (Muscle Injury)",
+      "Joao Gomes (Red Card)",
+      "V. Lindelof (Muscle Injury)",
+      "A. Onana (Knee Injury - ACL)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "B. Aaronson (Foot Injury)",
+      "E. Ampadu (Yellow Cards)",
+      "M. Joseph (Knee Injury - ACL)"
+    ],
+    "away_doubtful": [
+      "J. Bahoya (Groin Injury)",
+      "G. Gudmundsson (Groin Injury)",
+      "A. Stach (Rib Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -100,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 08:22 KST",
+  "collected_at": "2026-12-24 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

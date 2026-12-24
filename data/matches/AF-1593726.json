@@ -14,18 +14,18 @@
     "line": 3.5,
     "home": 1.64,
     "best_home": 1.71,
-    "draw": 4.31,
-    "best_draw": 4.75,
-    "away": 4.11,
+    "draw": 4.28,
+    "best_draw": 4.7,
+    "away": 4.12,
     "best_away": 4.6,
-    "over": 1.82,
-    "best_over": 1.85,
-    "under": 1.91,
+    "over": 1.81,
+    "best_over": 1.83,
+    "under": 1.92,
     "best_under": 2.02,
     "totals": {
       "3.5": {
-        "over": 1.82,
-        "under": 1.91
+        "over": 1.81,
+        "under": 1.92
       },
       "2.5": {
         "over": 1.32,
@@ -67,13 +67,21 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Pantazopoulos (Hamstring Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "O. Cockle (Inactive)",
+      "A. Grant (Red Card)",
+      "W. Kennedy (Foot Injury)",
+      "A. Nassiep (Inactive)",
+      "K. Walshe (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "CommBank Stadium",
@@ -102,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 08:22 KST",
+  "collected_at": "2026-12-24 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

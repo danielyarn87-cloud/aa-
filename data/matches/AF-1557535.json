@@ -12,19 +12,19 @@
   "away_en": "Manchester City",
   "odds": {
     "line": 3.5,
-    "home": 3.82,
+    "home": 3.81,
     "best_home": 4.1,
-    "draw": 4.03,
+    "draw": 4.02,
     "best_draw": 4.3,
     "away": 1.84,
     "best_away": 1.92,
-    "over": 2.29,
+    "over": 2.3,
     "best_over": 2.4,
     "under": 1.6,
     "best_under": 1.69,
     "totals": {
       "3.5": {
-        "over": 2.29,
+        "over": 2.3,
         "under": 1.6
       },
       "2.5": {
@@ -67,13 +67,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "E. Jaouen (Muscle Injury)",
+      "V. Livramento (Hamstring Injury)",
+      "Y. Wissa (Yellow Cards)"
+    ],
+    "home_doubtful": [
+      "D. Burn (Ankle Injury)",
+      "A. Dedic (Muscle Injury)"
+    ],
+    "away_absent": [
+      "M. Kovacic (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "St. James' Park",
@@ -102,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-24 08:22 KST",
+  "collected_at": "2026-12-24 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
