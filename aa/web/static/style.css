@@ -1715,3 +1715,6 @@ body.sport-bb .nav a.on{background:transparent;color:inherit}
 .fold-best td:last-child,.fold-best thead th:last-child{text-align:right}.fold-best .pf{color:#c8102e;font-weight:800}.fold-best .ls{color:#1d4ed8;font-weight:800}
 .fb-who{display:inline-flex;align-items:center;gap:5px;font-weight:800}.fb-who .dot{width:9px;height:9px;border-radius:50%;background:var(--mc)}
 @media(max-width:420px){.fold-best table{font-size:13px}.fold-best th,.fold-best td{padding:6px 3px}.fold-best td small{display:block}}
+/* 12/24 이득 자세히: + 빨강 · − 파랑 (돈) */
+.kd-money .kd-ok{color:#c8102e!important}.kd-money .kd-no{color:#1d4ed8!important}
+.kd-money .kd-bar.good .kd-v{color:#c8102e!important}.kd-money .kd-bar.good .kd-t i{background:#c8102e!important}.kd-money .kd-bar.good .kd-k{color:#c8102e}

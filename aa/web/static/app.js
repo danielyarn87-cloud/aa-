@@ -763,7 +763,7 @@ function nineChart(kind) {
   let g = ticks.map(t => `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" class="${t === 0 && isV ? 'z0' : 'gl'}"/><text x="${L - 8}" y="${y(t) + 4}" class="ax" text-anchor="end">${lab(t)}</text>`).join('');
   S.forEach((r, i) => {
     const x = L + cw * i + cw * .3, w = Math.max(4, cw * .4), v = day[i];
-    if (v != null) { const top = Math.min(y(v), y(base)), h = Math.abs(y(v) - y(base)); g += `<rect x="${x.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="${isV ? (v >= 0 ? '#1D9E75' : '#E24B4A') : color}" opacity=".28"/>`; }
+    if (v != null) { const top = Math.min(y(v), y(base)), h = Math.abs(y(v) - y(base)); g += `<rect x="${x.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" rx="3" fill="${isV ? (v >= 0 ? '#c8102e' : '#1d4ed8') : color}" opacity=".28"/>`; }
     g += `<text x="${(x + w / 2).toFixed(1)}" y="${H - 8}" class="ax" text-anchor="middle">${r.lab}</text>`;
   });
   const pts = cum.map((v, i) => v == null ? null : [L + cw * i + cw * .5, y(v)]).filter(Boolean);
@@ -774,6 +774,21 @@ function nineChart(kind) {
   const table = `<table class="kd-tt"><thead><tr><th>날짜 (아침 9시)</th><th>누적 <small>처음부터</small></th><th>하루 <small>전날 9시부터</small></th></tr></thead><tbody>${[...S].reverse().slice(0, 7).map(r => `<tr><td>${r.lab}</td><td class="num">${fmt(r.ch, isV ? r.cum : null)}</td><td class="num">${fmt(r.dh, isV ? r.day : null)}</td></tr>`).join('')}</tbody></table>`;
   return `<div class="kd-trend"><p class="kd-note">매일 아침 9시 갱신 · 최근 7일 · 선은 처음부터 누적${isV ? ' 손익' : ' 적중률'}, 막대는 하루(전날 9시~그날 9시)${isV ? ' 손익 (5,000원씩)' : ' 적중률'}</p>
     <svg class="kd-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="아침 9시 기준 추이">${g}</svg>${table}</div>`;
+}
+/* 12/24 이득 종류별 세분화: 종류·기준점 / 배당 구간 / 리그 (적중·손익·수익률) */
+function valueSplit(V) {
+  const sum = (arr, key) => { const g = {}; arr.forEach(v => { const k = key(v); if (k == null) return; const a = (g[k] = g[k] || {h: 0, n: 0, pl: 0}); a.n++; if (v.w) a.h++; a.pl += v.pl; }); return Object.entries(g); };
+  const roi = a => a.n ? Math.round(a.pl / (a.n * UNIT) * 100) : 0;
+  const bar = ([k, a]) => `<div class="kd-bar${a.pl > 0 ? ' good' : ''}"><span class="kd-k">${esc(k)}</span><span class="kd-t"><i style="width:${a.n ? a.h / a.n * 100 : 0}%"></i></span><span class="kd-v num">${a.h}/${a.n} · <b class="${a.pl >= 0 ? 'kd-ok' : 'kd-no'}">${wonTxt(Math.round(a.pl))}</b> <small class="${roi(a) >= 0 ? 'kd-ok' : 'kd-no'}">${roi(a) > 0 ? '+' : roi(a) < 0 ? '−' : ''}${Math.abs(roi(a))}%</small></span></div>`;
+  const ORD = ['home', 'away', 'under', 'over'], kk = v => v.k === 'over' || v.k === 'under' ? `${v.k}|${(parseFloat(v.m.line) || 2.5).toFixed(1)}` : v.k;
+  const kind = sum(V, kk).sort((a, b) => { const [x, lx = ''] = a[0].split('|'), [y, ly = ''] = b[0].split('|'); return (ORD.indexOf(x) - ORD.indexOf(y)) || (lx > ly ? 1 : -1); })
+    .map(([k, a]) => { const [t, l] = k.split('|'); return [(PK[t] || t) + (l ? ' ' + l : ''), a]; });
+  const BAND = [[0, 1.8, '1.79 이하'], [1.8, 2.2, '1.80~2.19'], [2.2, 2.8, '2.20~2.79'], [2.8, 99, '2.80 이상']];
+  const odds = sum(V, v => (BAND.find(b => v.o >= b[0] && v.o < b[1]) || [])[2]).sort((a, b) => BAND.findIndex(x => x[2] === a[0]) - BAND.findIndex(x => x[2] === b[0]));
+  const lg = sum(V, v => lgName(v.m)).sort((a, b) => b[1].n - a[1].n).slice(0, 10);
+  return `<h3>종류 · 기준점별 <small class="mute">적중 · 손익 · 수익률</small></h3><div class="kd-bars">${kind.map(bar).join('')}</div>
+    <h3>배당 구간별</h3><div class="kd-bars">${odds.map(bar).join('')}</div>
+    <h3>리그별 <small class="mute">많은 순 10개</small></h3><div class="kd-bars">${lg.map(bar).join('')}</div>`;
 }
 function kpiDetail() {
   if (!kpiOpen) return '';
@@ -807,12 +822,13 @@ function kpiDetail() {
     const V = valueTickets(byNew), chart = nineChart('value');
     const byK = group(V, v => v.k, v => v.w).map(([k, hn]) => [k, hn, V.filter(v => v.k === k).reduce((a, v) => a + v.pl, 0)]);
     body = `${chart}<h3>종류별</h3><div class="kd-bars">${byK.map(([k, [h, n], pl]) => `<div class="kd-bar"><span class="kd-k">${esc(PK[k] || k)}</span><span class="kd-t"><i style="width:${n ? h / n * 100 : 0}%"></i></span><span class="kd-v num">${h}/${n} · <b class="${pl >= 0 ? 'kd-ok' : 'kd-no'}">${wonTxt(pl)}</b></span></div>`).join('')}</div>
+      ${valueSplit(V)}
       <h3>한 장씩 (최근 순)</h3>${rows(V, v => `<div class="kd-row">${head(v.m)} · ${esc(PK[v.k])} @ ${esc(v.o)} · 결과 ${esc(v.m.result.score)}</small></a><span class="kd-r num ${v.w ? 'kd-ok' : 'kd-no'}">${wonTxt(v.pl)}</span></div>`)}`;
   } else {
     body = `${lgHead('리그별 경기 수 · 승무패 적중')}${bars(lgSort(group(byNew, lgName, m => m.result.hit_1x2)))}
       <h3>경기 (최근 순 · 누르면 분석 페이지)</h3>${rows(byNew, m => `<div class="kd-row">${head(m)} · ${esc(m.result.score)}</small></a><span class="kd-r">승무패 ${ok(m.result.hit_1x2)} · U/O ${ok(m.result.hit_ou)}</span></div>`)}`;
   }
-  return `<section class="kd" aria-label="자세한 기록">${body}</section>`;
+  return `<section class="kd${kpiOpen === 'value' ? ' kd-money' : ''}" aria-label="자세한 기록">${body}</section>`;
 }
 function wireKpi() {
   const box = document.getElementById('kpiDetail'); if (!box) return;
