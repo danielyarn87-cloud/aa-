@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-26T00:41:55+09:00",
+ "updated": "2026-12-26T03:41:56+09:00",
  "items": [
+  {
+   "id": "e908db18e6e8",
+   "category": "injury",
+   "impact": "high",
+   "summary": "크리스털 팰리스전을 앞두고 아스날에서 2명이 결장하며 사카의 상태도 주목된다.",
+   "title": "Crystal Palace vs Arsenal injury news – 2 out, Saka latest",
+   "source": "Dave.Sport",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CT1UyZWNxV2xydVNuSkFoRkRub1YtdGlmcWdPdWVGR04yZUp3Z3hOWkVmMDdLLXZubkFXcHFKRFFjOGEwU29YbWNJN1pUTEVQYmEyaVhzZlR5QXctV2dEWUR5aFNJUlZhTm4wN1dPRQ?oc=5",
+   "published": "2026-12-26T03:07:00+09:00",
+   "found": "2026-12-26T03:41:56+09:00",
+   "team": "아스널",
+   "team_en": "Arsenal",
+   "match_ids": [
+    "AF-1557529"
+   ]
+  },
+  {
+   "id": "5eee5164aaf6",
+   "category": "injury",
+   "impact": "high",
+   "summary": "주장 코일이 결장하고 맥번리도 출전이 어려워 리버풀전에 큰 공백이 생겼다.",
+   "title": "Jakirović's Hull City face Liverpool with captain Coyle out and McBurnie sidelined",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1MmN1NUkwZG5tcG03X1ZITldFd2hqMmdQdnk4Z0NvSVBmV1c3ME0xSEl0Yk9FVmUtX2hCYkV0R211U3QzQkZLMHd0Q2N3TDQ?oc=5",
+   "published": "2026-12-26T02:48:00+09:00",
+   "found": "2026-12-26T03:41:56+09:00",
+   "team": "헐 시티",
+   "team_en": "Hull City",
+   "match_ids": [
+    "AF-1557532"
+   ]
+  },
+  {
+   "id": "3ad50636c388",
+   "category": "injury",
+   "impact": "mid",
+   "summary": "노팅엄 포레스트의 부상자 2명이 훈련에 복귀해 맨유전 출전 가능성이 열렸다.",
+   "title": "Nottingham Forest injury news – 2 back in training for Man Utd",
+   "source": "Dave.Sport",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rd1pHdmJtckJxVXpTQ1IwMWdzUGdGQ3ZiakpZUDk3U1VZOFh1WURGZnNDdXdlajlYZTgtdlhMOTZvenhtU0RCX0hjamtrS2FpRXNwY2Q1YTRCbGw2bFlCajR1OWFqYWNxWnU5WUZkSQ?oc=5",
+   "published": "2026-12-26T01:07:00+09:00",
+   "found": "2026-12-26T03:41:56+09:00",
+   "team": "노팅엄 포리스트",
+   "team_en": "Nottingham Forest",
+   "match_ids": [
+    "AF-1557534"
+   ]
+  },
   {
    "id": "794434afb1a9",
    "category": "injury",
@@ -1710,6 +1758,22 @@
    ]
   },
   {
+   "id": "a9d6e9f54f0f",
+   "category": "injury",
+   "impact": "low",
+   "summary": "유망주 패트릭 도르구가 수개월간 결장할 것으로 전해졌다.",
+   "title": "Manchester United youngster Patrick Dorgu ruled out for months",
+   "source": "GhanaWeb",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWUJ1Tm5XS29HOXJOOVVrOXFIQlctYXJNcTZMdFkzU1lXNFFUeHZTelViNzJyenVjOTA4UXRJc3NWSVRQSjZVMndMZ1FOVnRPSEdmNzdCUmpPV3ZjTjZCSEtLS1MwR0paU3d1eWhNOTN6Sk1vYlQxSmozTXhRNExjSHl0MFg0WXZscThMZnFhV0ZoNUNla1h3YmMySWE0SVhRY1pIVDJyaS1wcHJIVVN0bDJMZ3M3d0NRT1JCM0RTMFpWSTVHRl9pQ3lnOHdSdw?oc=5",
+   "published": "2026-12-19T19:21:46+09:00",
+   "found": "2026-12-26T03:41:56+09:00",
+   "team": "맨체스터 유나이티드",
+   "team_en": "Manchester United",
+   "match_ids": [
+    "AF-1557534"
+   ]
+  },
+  {
    "id": "c0b229e624f0",
    "category": "injury",
    "impact": "mid",
@@ -1876,160 +1940,9 @@
     "AF-1557523",
     "AF-1557536"
    ]
-  },
-  {
-   "id": "0ba9cdb1be74",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "빅토르 옌센이 약 1년 만에 위트레흐트 명단에 복귀했다.",
-   "title": "Victor Jensen back in Utrecht squad after nearly a year out",
-   "source": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjRiUjA5QTlxYWxERXgtcFZUc21URlNuUk1abVc5REg5Zk5CMDJkM2pwOWxVZ25xRjhaTnc1ZGd4c3RIQ19NSFlERm1rS1dUVzR6M1BPa3FVY0RnUG1RS2VxVjIwSktRSF81Vm1EbXlvU1hDUVhDTk1FeW94OG92dy16MUc3UHlyN3lHemlRcW9BdEdtUzh0SzY2U1hfakxPQjR0dQ?oc=5",
-   "published": "2026-12-19T03:17:08+09:00",
-   "found": "2026-12-19T03:41:55+09:00",
-   "team": "위트레흐트",
-   "team_en": "Utrecht",
-   "match_ids": [
-    "AF-1552269"
-   ]
-  },
-  {
-   "id": "4b22cee413f3",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "본머스는 코번트리전을 앞두고 큰 복귀 소식과 함께 점검할 선수 3명이 있다.",
-   "title": "Bournemouth v Coventry injury news: huge boost and 3 key checks",
-   "source": "Dave.Sport",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSaXVzVnJQTjVISlh1ZWU5Vm1OdFc1WDVnZnpsX3EtX1ZxaktxcF80Tk42UGZCTkl6cTR5RHVpSFZZdkRSS2VhMXg0ME9iTmFZNTlhYVRLV1k1T0JrNHFRdzZaWWszc2Vlakxz?oc=5",
-   "published": "2026-12-19T03:14:11+09:00",
-   "found": "2026-12-19T03:41:55+09:00",
-   "team": "본머스",
-   "team_en": "Bournemouth",
-   "match_ids": [
-    "AF-1557518",
-    "AF-1557536"
-   ]
-  },
-  {
-   "id": "cc8749b50e87",
-   "category": "injury",
-   "impact": "high",
-   "summary": "크리스털 팰리스는 3명의 부상 악재가 확인되었고 2명은 회복 소식이다.",
-   "title": "Crystal Palace injury news: Thomas Frank confirms triple blow and two positive updates ahead of Sunderland clash",
-   "source": "Sports Mole",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMkp0TzVQOW5KS3JQM1J5TThQVENFX3dJX1Q0X1lsZ3lVeGpFbTZfdmRpTDZlTnFoX3U1MHJPSndfeS1rV09GclFJQU1WMXowTll5Mzl1bEFKMEFDTTlEbjhqbUtmbnhFZTFrUHcyM2RVZTh1WXpIVzVhWUFFX1VVdjNIYkE3TjlxUzdWS1d2LWhLdVVtMFRYYjZvb3FvZ1pUQ0hLTE05WlRnT0NlbEt2TmpCX2dUNGR4YjZzODRfTHVJd2EtWktCLWZQZV9iUFh1eEttSWl1S0JLQy1zZDIyZ3FoUllmcVIwLWtsbXlkUWYyVWJDSEE?oc=5",
-   "published": "2026-12-19T03:10:00+09:00",
-   "found": "2026-12-19T03:41:55+09:00",
-   "team": "크리스털 팰리스",
-   "team_en": "Crystal Palace",
-   "match_ids": [
-    "AF-1557526",
-    "AF-1557529"
-   ]
-  },
-  {
-   "id": "6be47eb063ef",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "매트 클라크와 오스카 프라울로가 링컨시티전 출전이 불투명하다.",
-   "title": "Derby County: Matt Clarke and Oscar Fraulo in doubt for Lincoln City game",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZ1FDUkM1ZTBKVlhJcG4ySHRDNmtCZDZCQ1VqSEFvbDYwU2wzTmRLaWFJT01ibW9wbHBmUnZjMmVwS2N5cTZxUUVSdHZrUThYS2NWSG9EdDNDT3h3Y1JULVBNWUt0UndI?oc=5",
-   "published": "2026-12-19T02:37:57+09:00",
-   "found": "2026-12-19T09:41:57+09:00",
-   "team": "더비",
-   "team_en": "Derby",
-   "match_ids": [
-    "AF-1563338",
-    "AF-1563353"
-   ]
-  },
-  {
-   "id": "f9ec33cafe26",
-   "category": "injury",
-   "impact": "high",
-   "summary": "에메리 감독이 첼시전을 앞두고 두 건의 부상 소식을 공개했다.",
-   "title": "Aston Villa team news: Unai Emery reveals double injury blow ahead of Chelsea showdown",
-   "source": "Sports Mole",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUmhKOGlUaGpOZ0FkMmdVT1c0Z3Fmanpza2N5X2NlQmF4alZHdmNkd212ckhNXzZaWnEwVUJGdC1vbk1uc1VUTnRWTFNCUzg4UkR2V2NoampTSWNQRTdjZ2FvbW4yQkMzcUZBUXFWSnpSVnpTUEFTNWJTT3VuWGMyeVlVcDV4Y2RyS0Q3eFJQTF9xUzB3bXk3b25RVUhQWnQ3SkpOdm5XUEFkZS1qbTNJcnVzZlBCZ3QxWlR5VFp2RG9tX0I3N1BWQXJZZGV0anQ4MDZLaGZ6QjBtTUJDREswS293?oc=5",
-   "published": "2026-12-19T01:40:57+09:00",
-   "found": "2026-12-23T21:41:59+09:00",
-   "team": "애스턴 빌라",
-   "team_en": "Aston Villa",
-   "match_ids": [
-    "AF-1557527"
-   ]
-  },
-  {
-   "id": "885487ce87a2",
-   "category": "injury",
-   "impact": "high",
-   "summary": "스완지 시티는 알렉산데르손 감독이 주전 6명의 부상 소식을 전했다.",
-   "title": "Alexandersson gives transfer update and reveals injury news on six Swansea City stars",
-   "source": "Wales Online",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTTQ2R04xVWRpd3U1TEZjR0kxNk1KNmtIU0VzSVNzZXRvZmw2dDNaalhEbmJKNU94RVh3eU9qR1Zwa0piNmpMM1k2ajl5NHNoTmllZXN0RzBvTFk4c1VmLTJQb1NYazZsR2dPOWdfaGY2TUhZekhLLWFud3lSLWltaThaOWZxWFMtSV9BMWJIYzNLWFBfbjNrUW14NTdyNlNsTmdfaGNFR01fbXk1cGZOUtIBtgFBVV95cUxQQkxJMExTLVVLcDJtZGh1SFNKMnRoTTVXUXZ4dmlwcmtPX3AxeUpSZVVQX1hHd3BJckY3SGVGNnpkSk9rXzlNOU9EcWU3RFh0cTdEUi1xVTMyVUQtVk5ZaGxUYmY2aHJtX0NEMURvSzZpdE9LYWs4dEd1UkkyZHg5UlBPc2ItdG9TRjhYMlFoRTdPY0xraGNGaEFsOTNwVUZNbklOVnluTFdIUTY5YTZXUl9xWmRzZw?oc=5",
-   "published": "2026-12-19T01:40:00+09:00",
-   "found": "2026-12-19T03:41:55+09:00",
-   "team": "스완지",
-   "team_en": "Swansea",
-   "match_ids": [
-    "AF-1563343",
-    "AF-1563358"
-   ]
-  },
-  {
-   "id": "c588327bef3a",
-   "category": "injury",
-   "impact": "low",
-   "summary": "링컨 시티의 최신 부상 상황과 임대 선수 결장 이유가 정리되었다.",
-   "title": "Lincoln City Injury Latest: Latest Updates And Explained Loan Absences",
-   "source": "The Stacey West",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEdEZWN3S2dKTjRIM2hXbUlac2pSeU90OTk0R2VaZVBuZGJjdmgtcVhzMTV6OS1pQ2Z1WEJQejg2d0prOVFTRW9UdUtycm9TZllrM0h2OFZZbmlCeGlaeGNRanpNSnZNNXJhYXM2MDVTOFB6NzBzNUoyNGV5NC1vTXB2ak1xaXZXLTdMREVtY0dLOFQ0OTgyN29zZXlLdThSdzhETGV1QQ?oc=5",
-   "published": "2026-12-19T01:13:15+09:00",
-   "found": "2026-12-19T09:41:57+09:00",
-   "team": "링컨 시티",
-   "team_en": "Lincoln",
-   "match_ids": [
-    "AF-1563338",
-    "AF-1563351"
-   ]
-  },
-  {
-   "id": "1e698137fca5",
-   "category": "injury",
-   "impact": "mid",
-   "summary": "리버풀은 반 다이크와 그라벤베르흐의 부상 상태가 엇갈린 업데이트를 받았다.",
-   "title": "Andoni Iraola delivers mixed Liverpool injury update on Virgil van Dijk and Ryan Gravenberch ahead of Tottenham clash",
-   "source": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQazVWblhGbkFvOWRWWDl3bnc2b2Z6c2V1NU55TE1RWkpZaERkbUhtc1FQRTZxdnRWVzUtQXlMT3JtQlVoTTFmYzc3UHgtMks5OFY0cHM1RC1Kdl9mTGR6RURteGxJVm50OFBVZnBsTVZHU1o3QzRjRHd6UnZDakJ1MFJUdTdrTnVMd3RVM1RnLXl0X2VsaURBZ2U1czRZbFhoUGhUbWEyc2ZyVlNwNV9TYy1RSWowLVFYOW5yVmItZkhhZUk?oc=5",
-   "published": "2026-12-19T00:44:09+09:00",
-   "found": "2026-12-19T03:41:55+09:00",
-   "team": "리버풀",
-   "team_en": "Liverpool",
-   "match_ids": [
-    "AF-1557523",
-    "AF-1557532"
-   ]
-  },
-  {
-   "id": "5eadfe65d34a",
-   "category": "injury",
-   "impact": "high",
-   "summary": "에메리 감독이 두 선수의 결장을 발표하며 부상 악재가 겹쳤다.",
-   "title": "Aston Villa news: 2 injury blows as Emery rules duo out",
-   "source": "Dave.Sport",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5waXRXSURELTI5SWNZVVpLQVpaSzdJR19NX0Nfa1JYc094cDRiNWhBdEFSakRTR1U5OXpiN0RHWm03LWJjcnM1LUlIX1JyeEY4MEpObjBFbkwtQlBBMUFXckRWYWExNTFFQXkw?oc=5",
-   "published": "2026-12-19T00:42:55+09:00",
-   "found": "2026-12-23T21:41:59+09:00",
-   "team": "애스턴 빌라",
-   "team_en": "Aston Villa",
-   "match_ids": [
-    "AF-1557527"
-   ]
   }
  ],
  "seen": {
-  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU0V4WFZvNmwtdC1YbFdwbDEzNk81TlVFQzktdF9Sb1RmS0diMmVyMjUxWE5qc1UyZjhwUzRYdTdoMWxQZE00VlJOenZfbHlScHBIaE9ZZG9WRkhOVnNZRW1tX0N6OE5yRFZTelE0SnUzNDRQMERILVA1X1hadE5FM0RZWl8yZGh0MGNPMXJxNDZ2ZEU0X2hDSXNNWHNxZlNrTkdjZGltbEl6UjEyanFQclR0c0RrbENBdlhFVU1mUkdjdkZlSFl3bVBrZXVXR3BaWVo5ZW9KUnA?oc=5": "2026-12-22T00:41:56+09:00",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FTHE5TVNEMnotbkIyZDdLNDRUc29rU0N5bnVjTG5nYzh5WjNhZ0tteU9Da3FoaXNvdW5kSE9iMnZSWkF3V3FqTVpzT3VSby1DYnRXUjduWDNUMGd4SFU5Q1ViYVhlRk9ramt2dDRaaEMyRTgtRlNGcHlsYw?oc=5": "2026-12-22T03:42:16+09:00",
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa1lVNzdVVWw5R3Jmb1dTZWYxVVJzc0JZMkFuQXdzVWV2OF9FallrSkVlZ2VXLXJCZ2JhZ0RxNk9XM0VfVFFpQ0Z0elgxSUNGOWx5NFpPNng1MXFZcnBtT0JxYlJneTdnb2VLUGN0WGVzdTdRRVhrakNveHlIS050cHZVN05jVHNKanRCQ0YySGdPQ0RxY21kbHFtc2FndEllZzBxT3RkUWNGRjdMUFl4TkZJV04tdmhwOTEzTDZOY2tOQUczZi05UDdGRGhxSXBsQjdUa2h6TF9uOFE?oc=5": "2026-12-22T03:42:16+09:00",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WdjY5ZjljazBtb1ZaTmtNMjU3ZEF0dGZlbWdBSGYxR1M3MEQ5ZEVZMEFLaC1YZDF6Z0U1RFRxM1RnSXE5WFN1d3VVTGxDWGR1cXVJX01MTVY4UnVwQ0Z2aFlmU2ZOcjlsS01ZQ1RTZy1rc0UzS3JrTnFPeUc?oc=5": "2026-12-22T03:42:16+09:00",
@@ -3618,6 +3531,18 @@
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenNxTlExd1dRaDdBQzgxNU90QjdVZmdkZm15alduRHBXLXJ4clZheG1rMUhjNTIyMlM5NU1qRlRtRkJTQ2RpZ2NXNjBLUmpqN2lHNy1pcC1DM2ZDbS1QNXVWUEMwU0Fpb0JSY0N0ckdnaFFwc0JPdDhhMjhxbjRqVkdBN3JiVGZYWUhv0gGQAUFVX3lxTE9kbktQMmFNYW16Mm4xZ0ZPZ1gwTHdxUzUxbFJ5cnZVQ3h6aUZsNmR2a2ZETGZJMTNMNkJnR0xyTVBRbzQtY0JHSUlPODJLQ09mdkFQOExlcU1aT2hmSU5YdGQycVM1X3ZTT29RUTFGcUZ2cG51TnVBTFFKV3ROYlFjd1VDSUVFS0tERzMxTDNNaA?oc=5": "2026-12-26T00:41:55+09:00",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXdPdnk0bFJiSEZmOGM5NVlCMHE1RTFPOVhDUEZzemUwOHZZQjJ0QXBDdUFJaWlvR2FPZWRPN0dmTXd0Q2RJd1Z4LUZtLTFuVWdPZUt1Q1ZHZVV2X1p0OXB1Nm9aMWVkd2VCQWNwVTNEUzY1ZTA2ZlhfUXlyTmtNOElFRV9DUDk3Q3k0NVdHSm8zb3BoOU9sbzRWOWdGSnQ5MGtRdU40TlJibG1uSmtGOEVkZFVpOUVhOUtNV1UtVVNRc3laa0NBamFxSjlKdDJGQlF4SW5EUHEzUQ?oc=5": "2026-12-26T00:41:55+09:00",
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNU0zcDNBQnhleVhmcEhIellmWnNxM2hwS1dVbzFmdEMyQnhFcllUalZpZXRac0hBa01pUlQyelI2enRQTXJ0a19ScDZMaHFRQWNlRU8tOVEwR2hnRFJhWFlWMWlIR2tfWldfTmxERFNEVkhfN3FqQ09NbGFSZk1jWDFTWUhLTlJIazdObzNnS3Q3bk9zXzNGWWlLQ2swQkdMY3VVUkNqX0ZPcWlNUW1lTnpXdUp3bmdpTHMxa3owM2pFN1ZnS2xTbnZVeVREZlpS?oc=5": "2026-12-26T00:41:55+09:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTW9LaDJ6d1AyZVpZemY5dnFqci0tYTQ3ZGdTaEg1LUJsY2JNSVRIc3gxU0JsQzZjd2hTNUVqX2FWMHpxQ0tIYUdhSnNBWEV1azFYRzJBNjhhOWg0blI4cXJNdHhnSlVtNXY3S3lsaTdsYWZOeUJ3WDRrSkFqSkI0dV9VY2Y3N0JaYUtIaXpMcmNJalU?oc=5": "2026-12-26T00:41:55+09:00"
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTW9LaDJ6d1AyZVpZemY5dnFqci0tYTQ3ZGdTaEg1LUJsY2JNSVRIc3gxU0JsQzZjd2hTNUVqX2FWMHpxQ0tIYUdhSnNBWEV1azFYRzJBNjhhOWg0blI4cXJNdHhnSlVtNXY3S3lsaTdsYWZOeUJ3WDRrSkFqSkI0dV9VY2Y3N0JaYUtIaXpMcmNJalU?oc=5": "2026-12-26T00:41:55+09:00",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CT1UyZWNxV2xydVNuSkFoRkRub1YtdGlmcWdPdWVGR04yZUp3Z3hOWkVmMDdLLXZubkFXcHFKRFFjOGEwU29YbWNJN1pUTEVQYmEyaVhzZlR5QXctV2dEWUR5aFNJUlZhTm4wN1dPRQ?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KTHY0TkZ0Yk9nQzhfX0xaeHVyRHRrTE5ZMm93ejI5TkJDN1I0eGlwX1NKOFNtN1hmRzVVcGZqZmh3bmNHNndrOXFPbTNONnlhakhDLUpuemxIWEJLWkFiRi1YMFJ3MVRkTzN0WUc3NDFfVFhY?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1MmN1NUkwZG5tcG03X1ZITldFd2hqMmdQdnk4Z0NvSVBmV1c3ME0xSEl0Yk9FVmUtX2hCYkV0R211U3QzQkZLMHd0Q2N3TDQ?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNyYldZWnlVRko5RjFCYS1NV3BUeWFlMUVvMV94WmFnOHJ4NnRtbFpaM3FCUDVCOWtyNDNOd0hQcDE1RTdsamZ5aHYzbWNvV1dnMmk2QzV4WUR5MjZoNlFIMU1PQ0xIR2hfbUJ2YXplLXdaRDA3NENUSjNIcy1DaWhIQ2dnX1lseklnMXVBRmtDcUYxcEFUbURQUl84NkZ1OVUwMHFPSkxZUm13QlZXa3NXa0d3aGM?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rd1pHdmJtckJxVXpTQ1IwMWdzUGdGQ3ZiakpZUDk3U1VZOFh1WURGZnNDdXdlajlYZTgtdlhMOTZvenhtU0RCX0hjamtrS2FpRXNwY2Q1YTRCbGw2bFlCajR1OWFqYWNxWnU5WUZkSQ?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdE52Y3lpZFdRZ0dwQ0d5TVRMUXBoaVFaZmludmJ5T3JzeHUyS2x6SFZBbVZSVV9LYXRtWU9PTFpHR1pkZDkycDhhN0xVcEtfbHJCTHlZV1ZwR2Uwc1l2OUFqWFU0ekR6ZHk4eVFEV3VMVS1LVGxYQU9uLXBMOTQtY2Zzbw?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWUJ1Tm5XS29HOXJOOVVrOXFIQlctYXJNcTZMdFkzU1lXNFFUeHZTelViNzJyenVjOTA4UXRJc3NWSVRQSjZVMndMZ1FOVnRPSEdmNzdCUmpPV3ZjTjZCSEtLS1MwR0paU3d1eWhNOTN6Sk1vYlQxSmozTXhRNExjSHl0MFg0WXZscThMZnFhV0ZoNUNla1h3YmMySWE0SVhRY1pIVDJyaS1wcHJIVVN0bDJMZ3M3d0NRT1JCM0RTMFpWSTVHRl9pQ3lnOHdSdw?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE40NUtEb2N5enF4MnBZVlRNelJWdENCTFZ3VnVZclp0eXVXYng5Z05qNVJaalBSd3dMZU5ndF9IZ05GUDdvQVppMEl0LXA4amNsZGFFS1F4eWxjVVZ2bmk5UWNma1U5Q3ZpaWNjMTc0UnlKdjB4U0xJ?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tTTNMYjhjTnk2WkJMQ3JXdWMwSHczWmxlSzB0ZG56anoyRVc3V1pMUDRNV3dQMDV0TndxdHlZRFFpOGh6aFJzamNLbVlmQQ?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuRW1PX0MzU0wwcmZlMUJyRm1lNlEyUXdDbDNXbmV0Sm93OFRvLVpzNjAyNUtPT0JreUdwU3VDWmZyRmJpY0tKNmdqVWZ4YVdaX0p5RDVfbkJaLUZDcW5xZnlHLTBEQk9OYnFKb0dxYW1WcVMt?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS044TENUNmZWREJuMER4NW9zWElkWFRvajctSnhmUmxtYVZ6U1A3TU1JSHY4N0xCc2EzNmRIck9Kd2xueTdtSjhKZC1TNThXRm9UU2R0UEhZUVdMZWVUQmJtQzFVRDhESWtZMVhVcDdLTWYyU3hJTk9ocG51eGJLSU9abUJjSnc?oc=5": "2026-12-26T03:41:56+09:00",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd3h2VURpT2FwZWFXWEdpNVdPalo1NUQ0MXNzaW5Fa2NGa3FvYS1iOU9CckJ0NERFN1VfOHN6SENaNTVndXFrNDJZWmdiR2I5aVU1NTZfVTc1LTBnODk3NDA1SGlTOENRRjlLM0p5NkFmUllyLVBGQy1lWnNSYmtLSnJYTjl3UTBBM2Nlc3gzTzVEUEIycXpPdnoxUjJpN29QZ2YwRWEwaHZlYW9Gc3R6NU4xMDZaWDJBSmdZUllmZnNFT1JVeG1GNlVEOA?oc=5": "2026-12-26T03:41:56+09:00"
  }
 }
