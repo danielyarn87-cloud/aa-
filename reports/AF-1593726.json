@@ -7,7 +7,7 @@
     "home": "웨스턴 시드니 원더러스",
     "away": "뉴캐슬 제츠",
     "odds": {
-      "line": 4.5,
+      "line": 3.5,
       "home": 1.76,
       "best_home": 1.82,
       "draw": 3.89,
@@ -26,7 +26,9 @@
       },
       "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 5곳 북메이커)",
       "event_id": "00a26024510b60969c1f884fe304715a",
-      "sport": "soccer_australia_aleague"
+      "sport": "soccer_australia_aleague",
+      "over": 1.85,
+      "under": 1.81
     },
     "data": {
       "league_id": 188,
@@ -158,16 +160,22 @@
       "share": 1.0,
       "tally": "0:3",
       "probs": {
-        "over": 0.30794296384955516,
-        "under": 0.6920570361504448
+        "over": 0.462619136541296,
+        "under": 0.5373808634587041
       },
-      "market_probs": {},
-      "edges": {},
+      "market_probs": {
+        "over": 0.494535519125683,
+        "under": 0.505464480874317
+      },
+      "edges": {
+        "over": -0.14415459739860237,
+        "under": -0.02734063713974566
+      },
       "value_pick": false,
       "value_alerts": [],
       "dissent": []
     },
-    "line": 4.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9921977114323244,
       "park_field": 1.0035957499281372,
@@ -187,7 +195,7 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.3,
+      "over_prob": 0.46,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -221,7 +229,7 @@
         "away": 0.29
       },
       "pick_1x2": "home",
-      "over_prob": 0.13,
+      "over_prob": 0.31,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -257,7 +265,7 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.3,
+      "over_prob": 0.43,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -294,7 +302,7 @@
       },
       "pick_1x2": "home",
       "over_prob": 0.5,
-      "pick_ou": "under",
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "웨스턴 시드니 원더러스는 순위 5위(11점)로 뉴캐슬 제츠 11위(2점)보다 위에 있고, 홈 4경기 3승 1패로 홈에서 강한 편입니다.",
@@ -330,7 +338,7 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.28,
+      "over_prob": 0.47,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -363,7 +371,7 @@
         "away": 0.29
       },
       "pick_1x2": "home",
-      "over_prob": 0.22,
+      "over_prob": 0.42,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -397,7 +405,7 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.28,
+      "over_prob": 0.47,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -430,7 +438,7 @@
         "away": 0.28
       },
       "pick_1x2": "home",
-      "over_prob": 0.28,
+      "over_prob": 0.46,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -463,7 +471,7 @@
       "draw": 0.18445082672745952,
       "away": 0.3035669182143167
     },
-    "over_prob": 0.49800066606252014,
+    "over_prob": 0.684000242646915,
     "lambdas": [
       2.6230322580645162,
       2.037130657557643
@@ -476,10 +484,19 @@
       "draw": 0.23053354544039423,
       "away": 0.2599349251487344
     },
-    "ou": {},
+    "ou": {
+      "over": 0.494535519125683,
+      "under": 0.505464480874317
+    },
     "margin_1x2": 0.11510629938594619
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-20 06:05 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 4.5,
+      "to": 3.5
+    }
+  ]
 }
