@@ -16,7 +16,7 @@
     "best_home": 1.91,
     "draw": 3.38,
     "best_draw": 3.7,
-    "away": 3.94,
+    "away": 3.95,
     "best_away": 4.2,
     "over": 1.89,
     "best_over": 1.92,
@@ -64,7 +64,8 @@
   },
   "lineup": {
     "home_absent": [
-      "S. Revan (Hamstring Injury)"
+      "S. Revan (Hamstring Injury)",
+      "C. O&apos;Hare (Sprained Ankle)"
     ],
     "home_doubtful": [],
     "away_absent": [
@@ -101,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

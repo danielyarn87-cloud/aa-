@@ -12,31 +12,31 @@
   "away_en": "Bristol City",
   "odds": {
     "line": 2.5,
-    "home": 1.65,
-    "best_home": 1.67,
-    "draw": 3.97,
+    "home": 1.63,
+    "best_home": 1.7,
+    "draw": 3.96,
     "best_draw": 4.2,
     "away": 4.87,
-    "best_away": 5.0,
-    "over": 1.69,
-    "best_over": 1.73,
+    "best_away": 5.25,
+    "over": 1.7,
+    "best_over": 1.75,
     "under": 2.12,
-    "best_under": 2.18,
+    "best_under": 2.16,
     "totals": {
       "2.5": {
-        "over": 1.69,
+        "over": 1.7,
         "under": 2.12
       },
       "3.5": {
-        "over": 2.69,
-        "under": 1.42
+        "over": 2.7,
+        "under": 1.43
       },
       "4.5": {
-        "over": 4.88,
-        "under": 1.15
+        "over": 4.84,
+        "under": 1.16
       }
     },
-    "source": "API-Football 평균 배당 (승무패 8곳, 언더/오버 7곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -70,13 +70,17 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Mbengue (Jumpers Knee)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "L. Tolaj (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Loftus Road",
@@ -105,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

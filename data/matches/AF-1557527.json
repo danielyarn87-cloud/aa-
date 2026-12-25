@@ -12,20 +12,20 @@
   "away_en": "Leeds",
   "odds": {
     "line": 2.5,
-    "home": 2.14,
+    "home": 2.13,
     "best_home": 2.22,
-    "draw": 3.47,
-    "best_draw": 3.62,
-    "away": 3.35,
-    "best_away": 3.7,
-    "over": 1.85,
-    "best_over": 1.93,
-    "under": 1.95,
-    "best_under": 2.04,
+    "draw": 3.5,
+    "best_draw": 3.7,
+    "away": 3.34,
+    "best_away": 3.6,
+    "over": 1.83,
+    "best_over": 1.92,
+    "under": 1.98,
+    "best_under": 2.06,
     "totals": {
       "2.5": {
-        "over": 1.85,
-        "under": 1.95
+        "over": 1.83,
+        "under": 1.98
       }
     },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 17곳 북메이커)",
@@ -66,7 +66,7 @@
     "home_absent": [
       "L. Goretzka (Muscle Injury)",
       "Joao Gomes (Red Card)",
-      "V. Lindelof (Muscle Injury)",
+      "V. Lindelof (Hamstring Injury)",
       "A. Onana (Knee Injury - ACL)"
     ],
     "home_doubtful": [],
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

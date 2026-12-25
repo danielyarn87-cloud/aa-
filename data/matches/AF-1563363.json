@@ -14,17 +14,17 @@
     "line": 3.5,
     "home": 1.23,
     "best_home": 1.28,
-    "draw": 5.77,
+    "draw": 5.8,
     "best_draw": 6.5,
-    "away": 9.18,
-    "best_away": 11.0,
-    "over": 1.85,
+    "away": 9.32,
+    "best_away": 11.5,
+    "over": 1.86,
     "best_over": 1.88,
     "under": 1.81,
     "best_under": 1.83,
     "totals": {
       "3.5": {
-        "over": 1.85,
+        "over": 1.86,
         "under": 1.81
       }
     },
@@ -63,13 +63,15 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "W. Lankshear (Wound)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Riverside Stadium",
@@ -98,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

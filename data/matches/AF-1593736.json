@@ -1,0 +1,104 @@
+{
+  "id": "AF-1593736",
+  "sport": "soccer",
+  "league": "A리그 Regular Season - 11",
+  "league_id": 188,
+  "league_name": "A리그",
+  "kickoff": "2027-01-02 17:40 KST",
+  "kickoff_iso": "2027-01-02T17:40:00+09:00",
+  "home": "시드니 FC",
+  "away": "브리즈번 로어",
+  "home_en": "Sydney",
+  "away_en": "Brisbane Roar",
+  "odds": {
+    "line": 2.5,
+    "home": 1.72,
+    "best_home": 1.8,
+    "draw": 3.58,
+    "best_draw": 3.72,
+    "away": 3.94,
+    "best_away": 4.4,
+    "over": 1.79,
+    "best_over": 1.8,
+    "under": 1.97,
+    "best_under": 1.98,
+    "totals": {
+      "2.5": {
+        "over": 1.79,
+        "under": 1.97
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 3곳 북메이커)",
+    "event_id": "bc358fc4a24695acc16dd56d85461328",
+    "sport": "soccer_australia_aleague"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.413,
+    "away_goals": 1.261
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.78,
+      "xg_against": 1.098,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.0,
+      "played": 5,
+      "record": "3승 2무 0패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (3경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.297,
+      "xg_against": 0.873,
+      "raw_goals_for": 1.333,
+      "raw_goals_against": 0.333,
+      "played": 3,
+      "record": "3승 0무 0패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Sydney Football Stadium",
+  "source_ids": {
+    "api_football_fixture": 1593736,
+    "home_team": 943,
+    "away_team": 947,
+    "league": 188,
+    "season": 2026
+  },
+  "table": "시드니 FC 2위 15점 (4승3무1패, 득실 +5) / 브리즈번 로어 5위 14점 (4승2무1패, 득실 +1)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-26 06:04 KST",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.72,
+    "draw": 3.58,
+    "away": 3.94,
+    "over": 1.79,
+    "under": 1.97,
+    "totals": {
+      "2.5": {
+        "over": 1.79,
+        "under": 1.97
+      }
+    },
+    "event_id": "bc358fc4a24695acc16dd56d85461328",
+    "sport": "soccer_australia_aleague",
+    "at": "2026-12-26 06:04 KST"
+  }
+}

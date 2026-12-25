@@ -12,7 +12,25 @@
   "away_en": "Wolves",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 3.58,
+    "best_home": 3.75,
+    "draw": 3.5,
+    "best_draw": 3.65,
+    "away": 1.81,
+    "best_away": 1.89,
+    "over": 1.69,
+    "best_over": 1.72,
+    "under": 1.99,
+    "best_under": 2.02,
+    "totals": {
+      "2.5": {
+        "over": 1.69,
+        "under": 1.99
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 3곳 북메이커)",
+    "event_id": "3db4d9ab526996b32653b5a59ab623f0",
+    "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -24,34 +42,38 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (11경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.629,
-      "xg_against": 1.266,
-      "raw_goals_for": 1.636,
-      "raw_goals_against": 1.273,
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.6,
+      "xg_against": 1.288,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.3,
       "played": 11,
-      "record": "3승 4무 4패"
+      "record": "3승 4무 4패",
+      "form": "LWDDD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (11경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.338,
-      "xg_against": 1.343,
-      "raw_goals_for": 1.364,
-      "raw_goals_against": 1.273,
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.366,
+      "xg_against": 1.365,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.3,
       "played": 11,
-      "record": "5승 3무 3패"
+      "record": "5승 3무 3패",
+      "form": "DWWDL"
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Luongo (Jumpers Knee)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "The Den",
   "source_ids": {
     "api_football_fixture": 1563376,
@@ -61,9 +83,40 @@
     "season": 2026
   },
   "table": "밀월 18위 24점 (6승6무10패, 득실 -6) / 울버햄프턴 2위 42점 (12승6무4패, 득실 +14)",
+  "head_to_head": [
+    "2026-12-12 울버햄프턴 1-1 밀월",
+    "2017-12-26 밀월 2-2 울버햄프턴",
+    "2017-09-09 울버햄프턴 1-0 밀월",
+    "2015-05-02 울버햄프턴 4-2 밀월",
+    "2014-10-18 밀월 3-3 울버햄프턴"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-19 Championship",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-20 Championship",
+    "away_days_rest": 12
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST"
+  "collected_at": "2026-12-26 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.58,
+    "draw": 3.5,
+    "away": 1.81,
+    "over": 1.69,
+    "under": 1.99,
+    "totals": {
+      "2.5": {
+        "over": 1.69,
+        "under": 1.99
+      }
+    },
+    "event_id": "3db4d9ab526996b32653b5a59ab623f0",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-26 06:04 KST"
+  }
 }

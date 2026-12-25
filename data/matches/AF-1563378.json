@@ -1,0 +1,120 @@
+{
+  "id": "AF-1563378",
+  "sport": "soccer",
+  "league": "챔피언십 Regular Season - 25",
+  "league_id": 40,
+  "league_name": "챔피언십",
+  "kickoff": "2027-01-02 00:00 KST",
+  "kickoff_iso": "2027-01-02T00:00:00+09:00",
+  "home": "사우샘프턴",
+  "away": "카디프",
+  "home_en": "Southampton",
+  "away_en": "Cardiff",
+  "odds": {
+    "line": 3.5,
+    "home": 1.57,
+    "best_home": 1.64,
+    "draw": 4.18,
+    "best_draw": 4.4,
+    "away": 4.14,
+    "best_away": 4.4,
+    "over": 1.77,
+    "best_over": 1.8,
+    "under": 1.89,
+    "best_under": 1.92,
+    "totals": {
+      "3.5": {
+        "over": 1.77,
+        "under": 1.89
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 3곳 북메이커)",
+    "event_id": "5b81cd2df3e19c274d7ffdd0519c5c16",
+    "sport": "soccer_efl_champ"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.602,
+    "away_goals": 1.242
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.308,
+      "xg_against": 0.816,
+      "raw_goals_for": 2.5,
+      "raw_goals_against": 0.7,
+      "played": 11,
+      "record": "9승 2무 0패",
+      "form": "WLDLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.13,
+      "xg_against": 1.836,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 1.9,
+      "played": 11,
+      "record": "1승 3무 7패",
+      "form": "LWDWW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1563378,
+    "home_team": 41,
+    "away_team": 43,
+    "league": 40,
+    "season": 2026
+  },
+  "table": "사우샘프턴 6위 35점 (11승6무5패, 득실 +13) / 카디프 16위 28점 (7승7무8패, 득실 -1)",
+  "head_to_head": [
+    "2026-12-12 카디프 4-1 사우샘프턴",
+    "2024-08-28 카디프 3-5 사우샘프턴",
+    "2024-04-20 카디프 2-1 사우샘프턴",
+    "2023-12-02 사우샘프턴 2-0 카디프",
+    "2021-07-27 카디프 0-4 사우샘프턴"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Championship",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-19 Championship",
+    "away_days_rest": 13
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-26 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.57,
+    "draw": 4.18,
+    "away": 4.14,
+    "over": 1.77,
+    "under": 1.89,
+    "totals": {
+      "3.5": {
+        "over": 1.77,
+        "under": 1.89
+      }
+    },
+    "event_id": "5b81cd2df3e19c274d7ffdd0519c5c16",
+    "sport": "soccer_efl_champ",
+    "at": "2026-12-26 06:04 KST"
+  }
+}

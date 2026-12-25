@@ -12,31 +12,31 @@
   "away_en": "Yokohama FC",
   "odds": {
     "line": 2.5,
-    "home": 1.66,
-    "best_home": 1.7,
-    "draw": 3.54,
-    "best_draw": 3.68,
-    "away": 4.61,
-    "best_away": 4.8,
-    "over": 1.76,
-    "best_over": 1.76,
-    "under": 1.99,
-    "best_under": 1.99,
+    "home": 1.6,
+    "best_home": 1.63,
+    "draw": 3.62,
+    "best_draw": 3.72,
+    "away": 5.03,
+    "best_away": 5.4,
+    "over": 1.8,
+    "best_over": 1.81,
+    "under": 1.92,
+    "best_under": 1.93,
     "totals": {
       "2.5": {
-        "over": 1.76,
-        "under": 1.99
+        "over": 1.8,
+        "under": 1.92
       },
       "3.5": {
-        "over": 2.74,
-        "under": 1.35
+        "over": 2.89,
+        "under": 1.33
       },
       "4.5": {
-        "over": 5.1,
-        "under": 1.1
+        "over": 5.7,
+        "under": 1.09
       }
     },
-    "source": "API-Football 평균 배당 (승무패 4곳, 언더/오버 2곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 5곳, 언더/오버 3곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -129,7 +129,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 요코하마 FC 원정 1경기",

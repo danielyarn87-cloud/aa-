@@ -12,11 +12,11 @@
   "away_en": "Charlton",
   "odds": {
     "line": 2.5,
-    "home": 1.42,
+    "home": 1.43,
     "best_home": 1.49,
-    "draw": 4.27,
+    "draw": 4.29,
     "best_draw": 4.7,
-    "away": 6.0,
+    "away": 6.03,
     "best_away": 6.75,
     "over": 1.53,
     "best_over": 1.55,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

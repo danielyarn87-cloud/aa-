@@ -12,23 +12,23 @@
   "away_en": "Derby",
   "odds": {
     "line": 2.5,
-    "home": 2.41,
-    "best_home": 2.54,
+    "home": 2.52,
+    "best_home": 2.68,
     "draw": 3.27,
-    "best_draw": 3.45,
-    "away": 2.87,
-    "best_away": 3.05,
-    "over": 1.94,
-    "best_over": 2.08,
-    "under": 1.8,
-    "best_under": 1.86,
+    "best_draw": 3.5,
+    "away": 2.7,
+    "best_away": 2.9,
+    "over": 1.92,
+    "best_over": 2.04,
+    "under": 1.83,
+    "best_under": 1.91,
     "totals": {
       "2.5": {
-        "over": 1.94,
-        "under": 1.8
+        "over": 1.92,
+        "under": 1.83
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 15곳 북메이커)",
     "event_id": "79dcbbbd67ed17ef1ca23339107867dc",
     "sport": "soccer_efl_champ"
   },
@@ -64,10 +64,12 @@
   },
   "lineup": {
     "home_absent": [
+      "A. McCann (Hamstring Injury)",
       "Pol Valentín (Hamstring Injury)"
     ],
     "home_doubtful": [],
     "away_absent": [
+      "R. Nyambe (Inactive)",
       "D. Murkin (Hamstring Injury)"
     ],
     "away_doubtful": [],
@@ -102,7 +104,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

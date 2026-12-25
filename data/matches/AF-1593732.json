@@ -12,12 +12,12 @@
   "away_en": "Melbourne City",
   "odds": {
     "line": 2.5,
-    "home": 3.8,
+    "home": 3.83,
     "best_home": 4.1,
-    "draw": 3.56,
-    "best_draw": 3.75,
+    "draw": 3.59,
+    "best_draw": 3.85,
     "away": 1.78,
-    "best_away": 1.84,
+    "best_away": 1.85,
     "over": 1.68,
     "best_over": 1.77,
     "under": 2.06,
@@ -28,7 +28,7 @@
         "under": 2.06
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 9곳 북메이커)",
     "event_id": "404759627d9353d918fa7f6c73843fc3",
     "sport": "soccer_australia_aleague"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

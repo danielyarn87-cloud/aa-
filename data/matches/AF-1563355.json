@@ -12,31 +12,31 @@
   "away_en": "Middlesbrough",
   "odds": {
     "line": 2.5,
-    "home": 3.17,
-    "best_home": 3.25,
-    "draw": 3.48,
-    "best_draw": 3.6,
+    "home": 3.15,
+    "best_home": 3.3,
+    "draw": 3.42,
+    "best_draw": 3.57,
     "away": 2.18,
     "best_away": 2.23,
-    "over": 1.85,
-    "best_over": 1.91,
+    "over": 1.87,
+    "best_over": 1.95,
     "under": 1.92,
     "best_under": 1.98,
     "totals": {
       "2.5": {
-        "over": 1.85,
+        "over": 1.87,
         "under": 1.92
       },
       "3.5": {
-        "over": 3.07,
+        "over": 3.09,
         "under": 1.34
       },
       "4.5": {
-        "over": 5.98,
+        "over": 6.11,
         "under": 1.1
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 7곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -70,13 +70,17 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "T. Chong (Inactive)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "W. Lankshear (Wound)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Bramall Lane",
@@ -105,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

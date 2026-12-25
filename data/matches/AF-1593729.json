@@ -12,12 +12,12 @@
   "away_en": "Macarthur",
   "odds": {
     "line": 2.5,
-    "home": 1.83,
+    "home": 1.85,
     "best_home": 1.94,
-    "draw": 3.61,
-    "best_draw": 3.85,
-    "away": 3.78,
-    "best_away": 4.0,
+    "draw": 3.62,
+    "best_draw": 3.9,
+    "away": 3.77,
+    "best_away": 4.1,
     "over": 1.68,
     "best_over": 1.75,
     "under": 2.06,
@@ -28,7 +28,7 @@
         "under": 2.06
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "0cf89bc44a5e92c98b186ef3bac0ef10",
     "sport": "soccer_australia_aleague"
   },
@@ -63,13 +63,22 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "V. Campuzano (Knee Injury - ACL)",
+      "A. Walatee (Ankle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "D. Bosnjak (Injury)",
+      "J. Hilton (Injury)",
+      "W. McKay (Injury)",
+      "B. Oliveira (Injury)",
+      "M. Toure (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Sydney Football Stadium",
@@ -98,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

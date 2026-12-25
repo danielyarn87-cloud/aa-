@@ -13,19 +13,19 @@
   "odds": {
     "line": 2.5,
     "home": 3.69,
-    "best_home": 4.1,
+    "best_home": 4.0,
     "draw": 3.68,
     "best_draw": 4.0,
-    "away": 1.87,
-    "best_away": 1.97,
+    "away": 1.88,
+    "best_away": 2.0,
     "over": 1.66,
     "best_over": 1.7,
-    "under": 2.11,
+    "under": 2.12,
     "best_under": 2.15,
     "totals": {
       "2.5": {
         "over": 1.66,
-        "under": 2.11
+        "under": 2.12
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
@@ -63,13 +63,18 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "H. Knibbs (Inactive)",
+      "C. Sichenje (Jumpers Knee)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "C. Jander (Red Card)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "The Valley",
@@ -95,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 16:01 KST",
+  "collected_at": "2026-12-26 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
