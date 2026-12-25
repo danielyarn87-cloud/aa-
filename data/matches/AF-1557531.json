@@ -12,11 +12,11 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 4.0,
+    "home": 4.03,
     "best_home": 4.3,
     "draw": 3.66,
     "best_draw": 3.9,
-    "away": 1.88,
+    "away": 1.87,
     "best_away": 1.97,
     "over": 1.79,
     "best_over": 1.84,
@@ -71,10 +71,7 @@
       "A. Robinson (Red Card)",
       "R. Sessegnon (Hamstring Injury)"
     ],
-    "home_doubtful": [
-      "H. Larsson (Muscle Injury)",
-      "E. Smith Rowe (Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "L. Dunk (Hip Injury)",
       "E. Ferguson (Ankle Injury)",
@@ -115,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

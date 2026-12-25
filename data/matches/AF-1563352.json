@@ -12,16 +12,16 @@
   "away_en": "Watford",
   "odds": {
     "line": 2.5,
-    "home": 1.9,
+    "home": 1.89,
     "best_home": 2.0,
     "draw": 3.43,
     "best_draw": 3.6,
-    "away": 3.89,
+    "away": 3.91,
     "best_away": 4.3,
     "over": 1.99,
-    "best_over": 2.09,
+    "best_over": 2.1,
     "under": 1.76,
-    "best_under": 1.82,
+    "best_under": 1.84,
     "totals": {
       "2.5": {
         "over": 1.99,
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

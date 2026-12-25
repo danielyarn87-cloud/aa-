@@ -11,28 +11,28 @@
   "home_en": "Auckland",
   "away_en": "Adelaide United",
   "odds": {
-    "line": 3.5,
-    "home": 1.56,
-    "best_home": 1.73,
-    "draw": 3.55,
+    "line": 2.5,
+    "home": 1.63,
+    "best_home": 1.83,
+    "draw": 3.54,
     "best_draw": 4.05,
     "away": 3.71,
     "best_away": 4.4,
-    "over": 2.27,
-    "best_over": 2.27,
-    "under": 1.59,
-    "best_under": 1.59,
+    "over": 1.51,
+    "best_over": 1.53,
+    "under": 2.33,
+    "best_under": 2.42,
     "totals": {
       "2.5": {
-        "over": 1.52,
-        "under": 2.42
+        "over": 1.51,
+        "under": 2.33
       },
       "3.5": {
         "over": 2.27,
         "under": 1.59
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 1곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 5곳 북메이커)",
     "event_id": "78cc63b9496334fc174f074da3dd75a8",
     "sport": "soccer_australia_aleague"
   },
@@ -46,22 +46,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "홈 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.177,
-      "xg_against": 0.969,
+      "xg_against": 0.998,
       "raw_goals_for": 1.0,
-      "raw_goals_against": 0.75,
+      "raw_goals_against": 0.8,
       "played": 4,
-      "record": "1승 2무 1패"
+      "record": "1승 2무 1패",
+      "form": "DDWLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.112,
       "xg_against": 2.32,
       "raw_goals_for": 1.0,
       "raw_goals_against": 3.0,
       "played": 4,
-      "record": "0승 0무 4패"
+      "record": "0승 0무 4패",
+      "form": "LLLLD"
     }
   },
   "lineup": {
@@ -70,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Go Media Stadium",
   "source_ids": {
     "api_football_fixture": 1593733,
@@ -83,11 +85,25 @@
     "season": 2026
   },
   "table": "오클랜드 FC 6위 12점 (3승3무2패, 득실 +1) / 애들레이드 유나이티드 12위 2점 (0승2무6패, 득실 -10)",
+  "head_to_head": [
+    "2026-05-15 애들레이드 유나이티드 0-3 오클랜드 FC",
+    "2026-05-09 오클랜드 FC 1-1 애들레이드 유나이티드",
+    "2026-04-03 애들레이드 유나이티드 1-1 오클랜드 FC",
+    "2025-11-01 오클랜드 FC 2-1 애들레이드 유나이티드",
+    "2025-03-01 오클랜드 FC 4-4 애들레이드 유나이티드"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-19 A-League",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-20 A-League",
+    "away_days_rest": 11
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.56,

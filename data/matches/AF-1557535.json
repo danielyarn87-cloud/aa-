@@ -12,7 +12,7 @@
   "away_en": "Manchester City",
   "odds": {
     "line": 3.5,
-    "home": 3.78,
+    "home": 3.77,
     "best_home": 4.0,
     "draw": 4.0,
     "best_draw": 4.26,
@@ -85,7 +85,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "St. James' Park",
+  "venue": "St James' Park",
   "source_ids": {
     "api_football_fixture": 1557535,
     "home_team": 34,
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

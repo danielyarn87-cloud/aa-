@@ -12,14 +12,14 @@
   "away_en": "Leeds",
   "odds": {
     "line": 2.5,
-    "home": 2.16,
-    "best_home": 2.31,
+    "home": 2.14,
+    "best_home": 2.22,
     "draw": 3.47,
-    "best_draw": 3.6,
-    "away": 3.3,
-    "best_away": 3.65,
+    "best_draw": 3.62,
+    "away": 3.35,
+    "best_away": 3.7,
     "over": 1.85,
-    "best_over": 1.95,
+    "best_over": 1.93,
     "under": 1.95,
     "best_under": 2.04,
     "totals": {
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -20,12 +20,12 @@
     "best_away": 1.48,
     "over": 1.57,
     "best_over": 1.66,
-    "under": 2.4,
-    "best_under": 2.54,
+    "under": 2.39,
+    "best_under": 2.52,
     "totals": {
       "2.5": {
         "over": 1.57,
-        "under": 2.4
+        "under": 2.39
       },
       "3.5": {
         "over": 2.4,
@@ -68,11 +68,24 @@
   },
   "lineup": {
     "home_absent": [
-      "C. Riad (Jumpers Knee)"
+      "H. Ahanor (Hamstring Injury)",
+      "B. Chilwell (Calf Injury)",
+      "C. Doucoure (Injury)",
+      "J. Larsen (Ankle Injury)",
+      "J. Mateta (Muscle Injury)",
+      "C. Riad (Knee Injury - ACL)",
+      "I. Sarr (Groin Injury)",
+      "Q. Timber (Ankle Injury)"
     ],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_doubtful": [
+      "T. Mitchell (Knee Injury)"
+    ],
+    "away_absent": [
+      "B. Saka (Thigh Injury)"
+    ],
+    "away_doubtful": [
+      "J. Porter (Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -104,7 +117,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

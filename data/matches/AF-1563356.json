@@ -13,7 +13,7 @@
   "odds": {
     "line": 2.5,
     "home": 2.19,
-    "best_home": 2.34,
+    "best_home": 2.32,
     "draw": 3.04,
     "best_draw": 3.25,
     "away": 3.47,
@@ -74,7 +74,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Bet365 Stadium",
+  "venue": "bet365 Stadium",
   "source_ids": {
     "api_football_fixture": 1563356,
     "home_team": 75,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

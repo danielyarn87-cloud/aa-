@@ -13,18 +13,18 @@
   "odds": {
     "line": 2.5,
     "home": 2.23,
-    "best_home": 2.32,
+    "best_home": 2.34,
     "draw": 3.52,
     "best_draw": 3.66,
-    "away": 3.08,
+    "away": 3.09,
     "best_away": 3.3,
-    "over": 1.75,
+    "over": 1.74,
     "best_over": 1.83,
     "under": 2.07,
     "best_under": 2.15,
     "totals": {
       "2.5": {
-        "over": 1.75,
+        "over": 1.74,
         "under": 2.07
       }
     },
@@ -73,7 +73,7 @@
     "home_doubtful": [],
     "away_absent": [
       "J. Sanchez (Ankle Injury)",
-      "A. Toth (Muscle Injury)"
+      "A. Toth (Hamstring Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

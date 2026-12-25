@@ -12,14 +12,14 @@
   "away_en": "Chelsea",
   "odds": {
     "line": 3.5,
-    "home": 4.7,
+    "home": 4.68,
     "best_home": 5.1,
-    "draw": 4.31,
+    "draw": 4.3,
     "best_draw": 4.6,
     "away": 1.64,
     "best_away": 1.72,
     "over": 2.29,
-    "best_over": 2.48,
+    "best_over": 2.5,
     "under": 1.61,
     "best_under": 1.67,
     "totals": {
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-25 06:04 KST",
+  "collected_at": "2026-12-25 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
