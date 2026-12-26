@@ -1,9 +1,9 @@
 {
  "pending": {
-  "msgbatch_01RE3VVJefVZ6zMv59kWfTiM": {
+  "msgbatch_01WMPzBpbjY5hsd3cBDeZj4t": {
    "date": "2026-12-29",
-   "count": 24,
-   "submitted_at": "2026-12-26T15:12:06.574304+00:00"
+   "count": 13,
+   "submitted_at": "2026-12-26T21:12:22.588534+00:00"
   }
  },
  "attempts": {
@@ -12,6 +12,6 @@
   "2026-12-26": 3,
   "2026-12-27": 3,
   "2026-12-28": 3,
-  "2026-12-29": 1
+  "2026-12-29": 2
  }
 }
