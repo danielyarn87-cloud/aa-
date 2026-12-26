@@ -540,7 +540,7 @@ def frame(fn, D, t, dur) -> Image.Image:
     return img.convert("RGB")
 
 
-def render_scene(fn, D, dur, out):
+def render_scene(fn, D, dur, out, frame=frame):
     tmp = out + ".part.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18",
@@ -571,14 +571,21 @@ def stills(D, outdir):
         frame(fn, D, dur - FADE - 0.05, dur).save(f"{outdir}/{name}.jpg", quality=90)
 
 
-def make(src: str, out: str) -> None:
-    D = load(src)
-    apply_theme(D.get("theme", 3))
+def make(src: str, out: str, fmt: str | None = None) -> None:
+    import short_formats as F   # 12/26: 모양 4가지 (토론·퀴즈·채점·한국 선수). 없으면 예전 모양
+    D = F.load(src, fmt)
+    if D:
+        apply_theme(3)
+        plan, fr = F.scenes(D), F.frame
+    else:
+        D = load(src)
+        apply_theme(D.get("theme", 3))
+        plan, fr = SCENES, frame
     with tempfile.TemporaryDirectory() as td:
         parts = []
-        for name, fn, dur in SCENES:
+        for name, fn, dur in plan:
             f = os.path.join(td, f"{name}.mp4")
-            render_scene(fn, D, dur, f)
+            render_scene(fn, D, dur, f, fr)
             parts.append(f)
         lst = os.path.join(td, "list.txt")
         open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
@@ -601,8 +608,9 @@ def main():
         stills(load(src), out)
         thumbnail(load(src)).save(os.path.join(out, "thumbnail.jpg"), quality=90)
         return
-    make(src, out)
+    make(src, out, sys.argv[sys.argv.index("--fmt") + 1] if "--fmt" in sys.argv else None)
 
 
 if __name__ == "__main__":
+    sys.modules["make_short"] = sys.modules["__main__"]   # short_formats 가 같은 모듈(테마·글꼴)을 쓰게
     main()

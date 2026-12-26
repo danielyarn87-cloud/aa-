@@ -22,6 +22,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import make_short  # noqa: E402
+import short_formats  # noqa: E402
 
 DESIGN = "v5"            # 영상 모양을 바꾸면 올린다 → 전부 다시 만들어짐
 THUMB = "t5"             # 썸네일 모양을 바꾸면 올린다 → 썸네일만 다시 (영상은 그대로)
@@ -66,6 +67,9 @@ NEW_LOOK_FROM = dt.datetime(2026, 12, 7, tzinfo=KST)   # 12/5: 이날(월) 킥�
 
 
 def design_of(rep: dict) -> str:
+    fmt = short_formats.choose(rep)
+    if fmt:   # 12/26: 모양 4가지 (12/28 킥오프부터)
+        return "f1" + fmt
     ko = kickoff_dt(rep["match"].get("kickoff", ""))
     if ko and ko.date() >= make_short.THEME_FROM:   # 12/11: 주마다 바뀌는 디자인 (테마가 바뀌면 파일 이름도 바뀜)
         return "w" + make_short.THEMES[make_short.week_theme(ko.date())]["name"]
@@ -142,6 +146,7 @@ def main() -> None:
             "id": m["id"], "file": name, "home": m.get("home"), "away": m.get("away"),
             "league": make_short.league_label(m.get("league", "")), "league_id": lid,
             "kickoff": m.get("kickoff"),
+            "fmt": short_formats.choose(rep),   # 영상 모양 (제목 문구도 이걸로 고름)
             "line": (rep.get("decision") or {}).get("line"),   # 이 영상의 언더/오버 기준점 (사이트 기준점과 다르면 '만드는 중')
             **({"_look": 1} if look else {}),
         })
@@ -161,7 +166,8 @@ def main() -> None:
         th = p.with_name(f"{p.stem}-{THUMB}.jpg")
         if not th.exists():   # 썸네일만 새로 (몇십 ms)
             try:
-                make_short.thumbnail(make_short.load(src)).save(th, quality=90)
+                D = short_formats.load(src)
+                (short_formats.thumbnail(D) if D else make_short.thumbnail(make_short.load(src))).save(th, quality=90)
             except Exception as e:
                 print("썸네일 실패", label, e, flush=True)
         it["bytes"] = p.stat().st_size

@@ -2373,7 +2373,15 @@ const WEEK_T = [
              it => `골 많을까 적을까 ⚽ ${it.home} vs ${it.away} #shorts`]},
   null,  /* 3 pitch: 예전 초록 영상과 예전 문구(T_POOL) */
 ];
-const shortTitleBase = it => { const w = weekNo(it); if (w >= 0 && WEEK_T[w]) return pickC(WEEK_T[w][copyKind(it)], it, 't' + w)(it);
+/* 12/26 영상 모양 4가지(tools/short_formats.py)에 맞춘 제목. '언더오버' 말은 안 씀. '홈 vs 원정'은 그대로 */
+const FMT_T = {
+  talk: [it => `분석가 셋이 붙었다 💬 ${it.home} vs ${it.away} #shorts`, it => `${it.home} vs ${it.away} 누구 말이 맞을까? 💬 #shorts`, it => `💬 ${it.home} vs ${it.away} 분석가 토론 엿보기 #shorts`],
+  quiz: [it => `축구 퀴즈 ❓ ${it.home} vs ${it.away} 맞대결, 몇 번 이겼을까? #shorts`, it => `❓ 3초 안에 맞혀 보세요 ${it.home} vs ${it.away} #shorts`, it => `${it.home} vs ${it.away} 퀴즈! 축구 팬이면 안다 #shorts`],
+  score: [it => `우리 예측 몇 개나 맞았을까? 다음은 ${it.home} vs ${it.away} #shorts`, it => `${lgShort(it)} 예측 채점 ⭕❌ 그리고 ${it.home} vs ${it.away} #shorts`, it => `틀린 것도 공개 ⭕❌ 이번엔 ${it.home} vs ${it.away} #shorts`],
+  korea: [it => `🇰🇷 ${krWho(it)} 팀 이길 수 있을까? ${it.home} vs ${it.away} #shorts`, it => `🇰🇷 ${krWho(it)} 출격! ${it.home} vs ${it.away} #shorts`],
+};
+const FMT_NAME = {talk: '💬 토론형', quiz: '❓ 퀴즈형', score: '⭕ 채점형', korea: '🇰🇷 한국 선수형'};
+const shortTitleBase = it => { if (FMT_T[it.fmt]) return pickC(FMT_T[it.fmt], it, 'f')(it); const w = weekNo(it); if (w >= 0 && WEEK_T[w]) return pickC(WEEK_T[w][copyKind(it)], it, 't' + w)(it);
   return newCopy(it) ? pickC(T_POOL[copyKind(it)], it, 't')(it) : shortTitleOld(it); };
 const shortTitle = it => {
   const t = shortTitleBase(it), kw = SEARCH_KW(it)[0];
