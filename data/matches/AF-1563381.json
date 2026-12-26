@@ -12,11 +12,11 @@
   "away_en": "Stoke City",
   "odds": {
     "line": 2.5,
-    "home": 1.8,
+    "home": 1.81,
     "best_home": 1.88,
     "draw": 3.25,
     "best_draw": 3.4,
-    "away": 3.79,
+    "away": 3.78,
     "best_away": 4.0,
     "over": 1.99,
     "best_over": 2.02,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 06:04 KST",
+  "collected_at": "2026-12-26 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

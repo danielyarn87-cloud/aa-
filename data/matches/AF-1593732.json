@@ -12,11 +12,11 @@
   "away_en": "Melbourne City",
   "odds": {
     "line": 2.5,
-    "home": 3.83,
+    "home": 3.67,
     "best_home": 4.1,
-    "draw": 3.59,
+    "draw": 3.44,
     "best_draw": 3.85,
-    "away": 1.78,
+    "away": 1.74,
     "best_away": 1.85,
     "over": 1.68,
     "best_over": 1.77,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 06:04 KST",
+  "collected_at": "2026-12-26 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

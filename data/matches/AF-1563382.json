@@ -12,23 +12,23 @@
   "away_en": "Bolton",
   "odds": {
     "line": 2.5,
-    "home": 1.71,
-    "best_home": 1.78,
-    "draw": 3.5,
-    "best_draw": 3.65,
+    "home": 1.73,
+    "best_home": 1.81,
+    "draw": 3.51,
+    "best_draw": 3.7,
     "away": 4.07,
-    "best_away": 4.3,
-    "over": 1.76,
+    "best_away": 4.25,
+    "over": 1.75,
     "best_over": 1.79,
     "under": 1.9,
     "best_under": 1.93,
     "totals": {
       "2.5": {
-        "over": 1.76,
+        "over": 1.75,
         "under": 1.9
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 9곳, 언더/오버 3곳 북메이커)",
     "event_id": "f965485de2969e890fa437e73a1855f3",
     "sport": "soccer_efl_champ"
   },
@@ -99,7 +99,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 06:04 KST",
+  "collected_at": "2026-12-26 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

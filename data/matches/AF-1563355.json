@@ -21,15 +21,15 @@
     "over": 1.87,
     "best_over": 1.95,
     "under": 1.92,
-    "best_under": 1.98,
+    "best_under": 1.95,
     "totals": {
       "2.5": {
         "over": 1.87,
         "under": 1.92
       },
       "3.5": {
-        "over": 3.09,
-        "under": 1.34
+        "over": 3.13,
+        "under": 1.33
       },
       "4.5": {
         "over": 6.11,
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 06:04 KST",
+  "collected_at": "2026-12-26 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

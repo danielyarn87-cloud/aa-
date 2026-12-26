@@ -12,12 +12,12 @@
   "away_en": "Wrexham",
   "odds": {
     "line": 2.5,
-    "home": 2.19,
-    "best_home": 2.34,
+    "home": 2.2,
+    "best_home": 2.32,
     "draw": 3.04,
     "best_draw": 3.25,
-    "away": 3.46,
-    "best_away": 3.75,
+    "away": 3.48,
+    "best_away": 3.85,
     "over": 2.36,
     "best_over": 2.5,
     "under": 1.53,
@@ -99,7 +99,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 06:04 KST",
+  "collected_at": "2026-12-26 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

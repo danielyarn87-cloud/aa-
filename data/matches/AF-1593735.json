@@ -12,27 +12,27 @@
   "away_en": "Newcastle Jets",
   "odds": {
     "line": 3.5,
-    "home": 1.66,
-    "best_home": 1.75,
-    "draw": 3.97,
+    "home": 1.69,
+    "best_home": 1.95,
+    "draw": 3.65,
     "best_draw": 4.15,
-    "away": 3.78,
-    "best_away": 4.25,
+    "away": 3.36,
+    "best_away": 3.95,
     "over": 2.06,
-    "best_over": 2.06,
-    "under": 1.71,
+    "best_over": 2.1,
+    "under": 1.64,
     "best_under": 1.71,
     "totals": {
       "2.5": {
-        "over": 1.43,
-        "under": 2.72
+        "over": 1.41,
+        "under": 2.75
       },
       "3.5": {
         "over": 2.06,
-        "under": 1.71
+        "under": 1.64
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 8곳, 언더/오버 1곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 4곳 북메이커)",
     "event_id": "783bd9ac57fbee242659f5756f14ec78",
     "sport": "soccer_australia_aleague"
   },
@@ -46,22 +46,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.53,
       "xg_against": 1.348,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.4,
       "played": 5,
-      "record": "3승 0무 2패"
+      "record": "3승 0무 2패",
+      "form": "DLWWL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.255,
-      "xg_against": 1.606,
-      "raw_goals_for": 1.25,
-      "raw_goals_against": 1.75,
+      "설명": "원정 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.283,
+      "xg_against": 1.634,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 1.8,
       "played": 4,
-      "record": "0승 2무 2패"
+      "record": "0승 2무 2패",
+      "form": "DLLLD"
     }
   },
   "lineup": {
@@ -70,10 +72,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Sky Stadium",
   "source_ids": {
     "api_football_fixture": 1593735,
@@ -83,11 +85,25 @@
     "season": 2026
   },
   "table": "웰링턴 피닉스 1위 16점 (5승1무2패, 득실 +9) / 뉴캐슬 제츠 11위 3점 (0승3무3패, 득실 -5)",
+  "head_to_head": [
+    "2026-10-31 뉴캐슬 제츠 0-3 웰링턴 피닉스",
+    "2026-01-23 뉴캐슬 제츠 4-1 웰링턴 피닉스",
+    "2025-12-14 웰링턴 피닉스 1-3 뉴캐슬 제츠",
+    "2025-04-06 뉴캐슬 제츠 1-2 웰링턴 피닉스",
+    "2024-12-28 웰링턴 피닉스 2-1 뉴캐슬 제츠"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-19 A-League",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-20 A-League",
+    "away_days_rest": 12
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 06:04 KST",
+  "collected_at": "2026-12-26 14:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
     "home": 1.66,
