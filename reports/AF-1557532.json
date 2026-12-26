@@ -7,15 +7,15 @@
     "home": "헐 시티",
     "away": "리버풀",
     "odds": {
-      "line": 2.5,
+      "line": 3.5,
       "home": 5.74,
       "best_home": 6.5,
       "draw": 4.48,
       "best_draw": 4.8,
       "away": 1.52,
       "best_away": 1.59,
-      "over": 1.59,
-      "under": 2.34,
+      "over": 2.38,
+      "under": 1.56,
       "totals": {
         "2.5": {
           "over": 1.59,
@@ -170,30 +170,28 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "over",
-      "share": 0.6692795915913634,
-      "tally": "2:1",
+      "pick": "under",
+      "share": 1.0,
+      "tally": "0:3",
       "probs": {
-        "over": 0.4895410821751904,
-        "under": 0.5104589178248096
+        "over": 0.31618684544245945,
+        "under": 0.6838131545575405
       },
       "market_probs": {
-        "over": 0.5954198473282442,
-        "under": 0.40458015267175573
+        "over": 0.39593908629441626,
+        "under": 0.6040609137055837
       },
       "edges": {
-        "over": -0.22162967934144728,
-        "under": 0.19447386771005437
+        "over": -0.2474753078469465,
+        "under": 0.06674852110976337
       },
-      "value_pick": false,
+      "value_pick": true,
       "value_alerts": [
         "under"
       ],
-      "dissent": [
-        "고광렬"
-      ]
+      "dissent": []
     },
-    "line": 2.5,
+    "line": 3.5,
     "weights": {
       "kim_data": 0.9921918664331447,
       "park_field": 1.003709418260984,
@@ -213,7 +211,7 @@
         "away": 0.39
       },
       "pick_1x2": "away",
-      "over_prob": 0.42,
+      "over_prob": 0.2,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -249,8 +247,8 @@
         "away": 0.55
       },
       "pick_1x2": "away",
-      "over_prob": 0.55,
-      "pick_ou": "over",
+      "over_prob": 0.3,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "헐 시티는 최다 득점 선수가 결장 처리됐고(영향 큼), 주장 코일은 뇌진탕 프로토콜로 빠집니다. 자료에는 부상자 목록에 C. Hughes(사타구니)만 올라 있어 뉴스와 차이가 있습니다. 7명 결장 가능성은 미확인이지만 수비 중심과 공격 마무리 모두 흔들릴 수 있습니다.",
@@ -284,8 +282,8 @@
         "away": 0.44
       },
       "pick_1x2": "draw",
-      "over_prob": 0.51,
-      "pick_ou": "over",
+      "over_prob": 0.26,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "리버풀이 이긴다고 모두가 말하지만, 배당은 리버풀 승리를 약 62%로 보고 있습니다. 우리 기초 모델은 헐 시티를 1순위로 봅니다. 두 쪽의 1순위가 엇갈린 박빙 경기는 우리 기록에서 무승부가 32~38%로 평균(24%)보다 훨씬 잦았습니다. 그래서 역전승 같은 이변보다 무승부를 먼저 따졌습니다.",
@@ -321,7 +319,7 @@
         "away": 0.32
       },
       "pick_1x2": "home",
-      "over_prob": 0.55,
+      "over_prob": 0.33,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -360,7 +358,7 @@
         "away": 0.38
       },
       "pick_1x2": "away",
-      "over_prob": 0.42,
+      "over_prob": 0.21,
       "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
@@ -394,8 +392,8 @@
         "away": 0.53
       },
       "pick_1x2": "away",
-      "over_prob": 0.53,
-      "pick_ou": "over",
+      "over_prob": 0.31,
+      "pick_ou": "under",
       "confidence": "medium",
       "key_reasons": [
         "헐 시티는 최다 득점 선수와 주장 코일의 결장 보도가 있습니다(뉴스 제목 기준, 부상자 목록에는 C. Hughes만 있어 미확인). 홈 무패 기록을 만든 공격 쪽이 약해질 가능성이 큽니다.",
@@ -428,8 +426,8 @@
         "away": 0.44
       },
       "pick_1x2": "draw",
-      "over_prob": 0.51,
-      "pick_ou": "over",
+      "over_prob": 0.29,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "우리 기초 모델은 헐 시티를, 시장은 리버풀을 앞서 봅니다. 이렇게 1순위가 엇갈린 박빙 경기는 우리 기록에서 무승부가 32~38%로 평균 24%보다 훨씬 잦았습니다.",
@@ -462,8 +460,8 @@
         "away": 0.37
       },
       "pick_1x2": "away",
-      "over_prob": 0.56,
-      "pick_ou": "over",
+      "over_prob": 0.31,
+      "pick_ou": "under",
       "confidence": "low",
       "key_reasons": [
         "리버풀 순위 4위 대 헐 시티 9위, 승점 29 대 24로 리버풀이 앞섭니다.",
@@ -494,7 +492,7 @@
       "draw": 0.2831834866218615,
       "away": 0.3352870682478402
     },
-    "over_prob": 0.4043547271720814,
+    "over_prob": 0.20095476994132194,
     "lambdas": [
       1.1975762175838076,
       1.1039080000000001
@@ -508,12 +506,18 @@
       "away": 0.6234048330165626
     },
     "ou": {
-      "over": 0.5954198473282442,
-      "under": 0.40458015267175573
+      "over": 0.39593908629441626,
+      "under": 0.6040609137055837
     },
     "margin_1x2": 0.05532505043095548
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-24 08:31 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 2.5,
+      "to": 3.5
+    }
+  ]
 }
