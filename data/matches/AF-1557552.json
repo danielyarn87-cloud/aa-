@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.581,
-    "away_goals": 1.25
+    "home_goals": 1.548,
+    "away_goals": 1.247
   },
   "stats": {
     "basis": "venue",
@@ -25,8 +25,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.813,
-      "xg_against": 0.705,
+      "xg_for": 1.804,
+      "xg_against": 0.704,
       "raw_goals_for": 1.9,
       "raw_goals_against": 0.5,
       "played": 8,
@@ -36,12 +36,12 @@
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 0.912,
-      "xg_against": 1.67,
+      "xg_against": 1.662,
       "raw_goals_for": 0.8,
       "raw_goals_against": 1.7,
       "played": 9,
       "record": "1승 3무 5패",
-      "form": "DLDLL"
+      "form": "LDLLL"
     }
   },
   "lineup": {
@@ -62,7 +62,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "리즈 5위 27점 (7승6무3패, 득실 +10) / 에버턴 14위 18점 (4승6무6패, 득실 -5)",
+  "table": "리즈 6위 27점 (7승6무4패, 득실 +8) / 에버턴 14위 18점 (4승6무7패, 득실 -7)",
   "head_to_head": [
     "2026-01-26 에버턴 1-1 리즈",
     "2025-08-18 리즈 1-0 에버턴",
@@ -71,16 +71,16 @@
     "2022-02-12 에버턴 3-0 리즈"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Premier League",
-    "home_days_rest": 13,
-    "away_prev": "2026-12-20 Premier League",
-    "away_days_rest": 12
+    "home_prev": "2026-12-26 Premier League",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-27 Premier League",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ]

@@ -12,23 +12,23 @@
   "away_en": "Preston",
   "odds": {
     "line": 2.5,
-    "home": 1.42,
-    "best_home": 1.47,
-    "draw": 4.24,
-    "best_draw": 4.6,
-    "away": 6.51,
-    "best_away": 7.5,
-    "over": 1.64,
-    "best_over": 1.66,
-    "under": 2.09,
-    "best_under": 2.12,
+    "home": 1.36,
+    "best_home": 1.43,
+    "draw": 4.65,
+    "best_draw": 5.0,
+    "away": 7.75,
+    "best_away": 9.6,
+    "over": 1.67,
+    "best_over": 1.74,
+    "under": 2.08,
+    "best_under": 2.14,
     "totals": {
       "2.5": {
-        "over": 1.64,
-        "under": 2.09
+        "over": 1.67,
+        "under": 2.08
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 4곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
     "event_id": "9ff1eae910f9d622906b6d019f1a6569",
     "sport": "soccer_efl_champ"
   },
@@ -91,8 +91,8 @@
     "2024-11-30 프레스턴 1-1 웨스트브로미치"
   ],
   "schedule": {
-    "home_prev": "2026-12-19 Championship",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-27 Championship",
+    "home_days_rest": 3,
     "away_prev": "2026-12-19 Championship",
     "away_days_rest": 10
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

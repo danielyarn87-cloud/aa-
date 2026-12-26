@@ -1,0 +1,120 @@
+{
+  "id": "AF-1550253",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 17",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2027-01-03 04:45 KST",
+  "kickoff_iso": "2027-01-03T04:45:00+09:00",
+  "home": "몬차",
+  "away": "AC 밀란",
+  "home_en": "Monza",
+  "away_en": "AC Milan",
+  "odds": {
+    "line": 2.5,
+    "home": 4.65,
+    "best_home": 5.1,
+    "draw": 3.76,
+    "best_draw": 3.99,
+    "away": 1.7,
+    "best_away": 1.78,
+    "over": 1.76,
+    "best_over": 1.86,
+    "under": 2.02,
+    "best_under": 2.09,
+    "totals": {
+      "2.5": {
+        "over": 1.76,
+        "under": 2.02
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
+    "event_id": "c56867f3f674ea9250a42bfb53903091",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.663,
+    "away_goals": 1.45
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.899,
+      "xg_against": 1.345,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.3,
+      "played": 7,
+      "record": "4승 0무 3패",
+      "form": "WLWWW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.486,
+      "xg_against": 1.108,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 0.9,
+      "played": 8,
+      "record": "4승 4무 0패",
+      "form": "WWWDD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1550253,
+    "home_team": 1579,
+    "away_team": 489,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "몬차 12위 19점 (6승1무9패, 득실 -5) / AC 밀란 3위 35점 (10승5무1패, 득실 +16)",
+  "head_to_head": [
+    "2025-05-24 AC 밀란 2-0 몬차",
+    "2024-11-02 몬차 0-1 AC 밀란",
+    "2024-08-13 AC 밀란 3-1 몬차",
+    "2024-02-18 몬차 4-2 AC 밀란",
+    "2023-12-17 AC 밀란 3-0 몬차"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Serie A",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-20 Serie A",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-27 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 4.65,
+    "draw": 3.76,
+    "away": 1.7,
+    "over": 1.76,
+    "under": 2.02,
+    "totals": {
+      "2.5": {
+        "over": 1.76,
+        "under": 2.02
+      }
+    },
+    "event_id": "c56867f3f674ea9250a42bfb53903091",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-27 06:04 KST"
+  }
+}

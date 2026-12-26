@@ -1,0 +1,136 @@
+{
+  "id": "AF-1550247",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 17",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2027-01-03 02:00 KST",
+  "kickoff_iso": "2027-01-03T02:00:00+09:00",
+  "home": "AS 로마",
+  "away": "프로시노네",
+  "home_en": "AS Roma",
+  "away_en": "Frosinone",
+  "odds": {
+    "line": 4.5,
+    "home": 1.41,
+    "best_home": 1.52,
+    "draw": 5.37,
+    "best_draw": 5.75,
+    "away": 5.74,
+    "best_away": 6.5,
+    "over": 2.27,
+    "best_over": 2.35,
+    "under": 1.62,
+    "best_under": 1.7,
+    "totals": {
+      "4.5": {
+        "over": 2.27,
+        "under": 1.62
+      },
+      "3.5": {
+        "over": 1.54,
+        "under": 2.29
+      },
+      "2.5": {
+        "over": 1.21,
+        "under": 4.33
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 5곳 북메이커)",
+    "event_id": "548e3a827dcbe0ca258fc8b87c6cf651",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.663,
+    "away_goals": 1.45
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.344,
+      "xg_against": 1.123,
+      "raw_goals_for": 2.6,
+      "raw_goals_against": 1.0,
+      "played": 8,
+      "record": "6승 1무 1패",
+      "form": "WWLLL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.625,
+      "xg_against": 2.109,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 2.3,
+      "played": 7,
+      "record": "2승 2무 3패",
+      "form": "LWDWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadio Olimpico",
+  "source_ids": {
+    "api_football_fixture": 1550247,
+    "home_team": 497,
+    "away_team": 512,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "AS 로마 4위 33점 (10승3무3패, 득실 +24) / 프로시노네 7위 27점 (8승3무5패, 득실 +5)",
+  "head_to_head": [
+    "2024-02-18 프로시노네 0-3 AS 로마",
+    "2023-10-01 AS 로마 2-0 프로시노네",
+    "2019-02-23 프로시노네 2-3 AS 로마",
+    "2018-09-26 AS 로마 4-0 프로시노네",
+    "2016-01-30 AS 로마 3-1 프로시노네"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Serie A",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-19 Serie A",
+    "away_days_rest": 14
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-27 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 4.5,
+    "home": 1.41,
+    "draw": 5.37,
+    "away": 5.74,
+    "over": 2.27,
+    "under": 1.62,
+    "totals": {
+      "4.5": {
+        "over": 2.27,
+        "under": 1.62
+      },
+      "3.5": {
+        "over": 1.54,
+        "under": 2.29
+      },
+      "2.5": {
+        "over": 1.21,
+        "under": 4.33
+      }
+    },
+    "event_id": "548e3a827dcbe0ca258fc8b87c6cf651",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-27 06:04 KST"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "AF-1557556",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 19",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2027-01-03 00:00 KST",
+  "kickoff_iso": "2027-01-03T00:00:00+09:00",
+  "home": "선덜랜드",
+  "away": "헐 시티",
+  "home_en": "Sunderland",
+  "away_en": "Hull City",
+  "odds": {
+    "line": 2.5,
+    "home": 1.98,
+    "best_home": 2.12,
+    "draw": 3.18,
+    "best_draw": 3.49,
+    "away": 3.47,
+    "best_away": 3.9,
+    "over": 2.0,
+    "best_over": 2.27,
+    "under": 1.59,
+    "best_under": 1.74,
+    "totals": {
+      "2.5": {
+        "over": 2.0,
+        "under": 1.59
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 11곳, 언더/오버 5곳 북메이커)",
+    "event_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+    "sport": "soccer_epl"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.548,
+    "away_goals": 1.247
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.004,
+      "xg_against": 1.286,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 1.3,
+      "played": 8,
+      "record": "2승 3무 3패",
+      "form": "LWDDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.286,
+      "xg_against": 1.368,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 1.3,
+      "played": 8,
+      "record": "3승 1무 4패",
+      "form": "WDWWL"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadium of Light",
+  "source_ids": {
+    "api_football_fixture": 1557556,
+    "home_team": 746,
+    "away_team": 64,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "선덜랜드 15위 17점 (4승5무8패, 득실 -9) / 헐 시티 8위 25점 (6승7무4패, 득실 +6)",
+  "head_to_head": [
+    "2026-09-08 선덜랜드 1-0 헐 시티",
+    "2025-02-22 선덜랜드 0-1 헐 시티",
+    "2024-10-20 헐 시티 0-1 선덜랜드",
+    "2024-01-19 선덜랜드 0-1 헐 시티",
+    "2023-12-26 헐 시티 0-1 선덜랜드"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-27 Premier League",
+    "home_days_rest": 7,
+    "away_prev": "2026-12-27 Premier League",
+    "away_days_rest": 6
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-27 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.98,
+    "draw": 3.18,
+    "away": 3.47,
+    "over": 2.0,
+    "under": 1.59,
+    "totals": {
+      "2.5": {
+        "over": 2.0,
+        "under": 1.59
+      }
+    },
+    "event_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+    "sport": "soccer_epl",
+    "at": "2026-12-27 06:04 KST"
+  }
+}

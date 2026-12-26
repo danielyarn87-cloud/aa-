@@ -14,17 +14,17 @@
     "line": 3.5,
     "home": 4.48,
     "best_home": 4.9,
-    "draw": 4.21,
+    "draw": 4.2,
     "best_draw": 4.5,
     "away": 1.66,
     "best_away": 1.73,
-    "over": 2.38,
+    "over": 2.36,
     "best_over": 2.49,
     "under": 1.57,
     "best_under": 1.63,
     "totals": {
       "3.5": {
-        "over": 2.38,
+        "over": 2.36,
         "under": 1.57
       },
       "2.5": {
@@ -32,14 +32,14 @@
         "under": 2.39
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 6곳 북메이커)",
     "event_id": "9c2249676e25040a6e28e430b8067ed3",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.581,
-    "away_goals": 1.25
+    "home_goals": 1.548,
+    "away_goals": 1.247
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.244,
-      "xg_against": 1.565,
+      "xg_for": 1.234,
+      "xg_against": 1.564,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.7,
       "played": 7,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.495,
-      "xg_against": 1.874,
+      "xg_for": 1.494,
+      "xg_against": 1.864,
       "raw_goals_for": 1.6,
       "raw_goals_against": 2.0,
       "played": 7,
@@ -84,14 +84,14 @@
     "league": 39,
     "season": 2026
   },
-  "table": "입스위치 19위 12점 (3승3무10패, 득실 -17) / 첼시 10위 23점 (7승2무7패, 득실 +1)",
+  "table": "입스위치 18위 13점 (3승4무10패, 득실 -17) / 첼시 10위 23점 (7승2무7패, 득실 +1)",
   "head_to_head": [
     "2025-04-13 첼시 2-2 입스위치",
     "2024-12-30 입스위치 2-0 첼시"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Premier League",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-27 Premier League",
+    "home_days_rest": 4,
     "away_prev": "2026-12-22 Premier League",
     "away_days_rest": 9
   },
@@ -99,7 +99,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

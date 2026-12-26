@@ -12,23 +12,23 @@
   "away_en": "Genoa",
   "odds": {
     "line": 2.5,
-    "home": 2.72,
+    "home": 2.73,
     "best_home": 2.88,
     "draw": 2.97,
     "best_draw": 3.15,
-    "away": 2.78,
-    "best_away": 3.05,
-    "over": 2.47,
-    "best_over": 2.6,
-    "under": 1.51,
+    "away": 2.79,
+    "best_away": 3.0,
+    "over": 2.49,
+    "best_over": 2.66,
+    "under": 1.52,
     "best_under": 1.6,
     "totals": {
       "2.5": {
-        "over": 2.47,
-        "under": 1.51
+        "over": 2.49,
+        "under": 1.52
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
     "event_id": "af77ba575e7ab544baf7f063b89d1d3c",
     "sport": "soccer_italy_serie_a"
   },
@@ -42,34 +42,38 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.799,
-      "xg_against": 0.935,
-      "raw_goals_for": 0.429,
-      "raw_goals_against": 0.714,
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.779,
+      "xg_against": 0.925,
+      "raw_goals_for": 0.4,
+      "raw_goals_against": 0.7,
       "played": 7,
-      "record": "2승 2무 3패"
+      "record": "2승 2무 3패",
+      "form": "LLLDL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.935,
-      "xg_against": 1.799,
-      "raw_goals_for": 0.714,
-      "raw_goals_against": 1.857,
+      "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.925,
+      "xg_against": 1.829,
+      "raw_goals_for": 0.7,
+      "raw_goals_against": 1.9,
       "played": 7,
-      "record": "2승 0무 5패"
+      "record": "2승 0무 5패",
+      "form": "WLDLL"
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "Riyad Idrissi (Jumpers Knee)"
+    ],
     "home_doubtful": [],
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Unipol Domus",
   "source_ids": {
     "api_football_fixture": 1550249,
@@ -79,11 +83,25 @@
     "season": 2026
   },
   "table": "칼리아리 13위 17점 (5승2무9패, 득실 -11) / 제노아 14위 17점 (5승2무9패, 득실 -12)",
+  "head_to_head": [
+    "2026-01-12 제노아 3-0 칼리아리",
+    "2025-11-22 칼리아리 3-3 제노아",
+    "2025-03-07 칼리아리 1-1 제노아",
+    "2024-11-24 제노아 2-2 칼리아리",
+    "2024-04-29 제노아 3-0 칼리아리"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Serie A",
+    "home_days_rest": 12,
+    "away_prev": "2026-12-21 Serie A",
+    "away_days_rest": 12
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 2.72,

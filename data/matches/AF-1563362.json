@@ -13,12 +13,30 @@
   "odds": {
     "line": 2.5,
     "home": 3.17,
-    "best_home": 3.17,
-    "draw": 3.3,
-    "best_draw": 3.3,
-    "away": 2.18,
-    "best_away": 2.18,
-    "source": "API-Football 평균 배당 (승무패 1곳, 언더/오버 0곳 북메이커)",
+    "best_home": 3.25,
+    "draw": 3.36,
+    "best_draw": 3.4,
+    "away": 2.19,
+    "best_away": 2.22,
+    "over": 1.92,
+    "best_over": 1.98,
+    "under": 1.83,
+    "best_under": 1.88,
+    "totals": {
+      "2.5": {
+        "over": 1.92,
+        "under": 1.83
+      },
+      "3.5": {
+        "over": 3.19,
+        "under": 1.29
+      },
+      "4.5": {
+        "over": 6.47,
+        "under": 1.07
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 5곳, 언더/오버 4곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -48,7 +66,7 @@
       "raw_goals_against": 1.5,
       "played": 11,
       "record": "3승 4무 4패",
-      "form": "DDDWL"
+      "form": "DDWLW"
     }
   },
   "lineup": {
@@ -82,14 +100,14 @@
   "schedule": {
     "home_prev": "2026-12-20 Championship",
     "home_days_rest": 10,
-    "away_prev": "2026-12-19 Championship",
-    "away_days_rest": 10
+    "away_prev": "2026-12-26 Championship",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

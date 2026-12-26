@@ -4,27 +4,27 @@
   "league": "A리그 Regular Season - 10",
   "league_id": 188,
   "league_name": "A리그",
-  "kickoff": "2026-12-29 17:00 KST",
-  "kickoff_iso": "2026-12-29T17:00:00+09:00",
+  "kickoff": "2026-12-29 17:45 KST",
+  "kickoff_iso": "2026-12-29T17:45:00+09:00",
   "home": "멜버른 빅토리",
   "away": "웰링턴 피닉스",
   "home_en": "Melbourne Victory",
   "away_en": "Wellington Phoenix",
   "odds": {
     "line": 2.5,
-    "home": 2.19,
+    "home": 2.2,
     "best_home": 2.34,
     "draw": 3.45,
     "best_draw": 3.62,
     "away": 2.92,
     "best_away": 3.05,
-    "over": 1.7,
-    "best_over": 1.75,
+    "over": 1.71,
+    "best_over": 1.77,
     "under": 2.03,
     "best_under": 2.1,
     "totals": {
       "2.5": {
-        "over": 1.7,
+        "over": 1.71,
         "under": 2.03
       },
       "3.5": {
@@ -32,7 +32,7 @@
         "under": 1.42
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "5bd0718ad7cf15ce06f974c5d07cab1d",
     "sport": "soccer_australia_aleague"
   },
@@ -67,13 +67,20 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "L. D'Arrigo (Injury)",
+      "T. Limberis (Injury)",
+      "F. Lino (Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "F. Conchie (Inactive)",
+      "A. Kelly-Heald (Concussion)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "AAMI Park",
@@ -94,7 +101,7 @@
   ],
   "schedule": {
     "home_prev": "2026-12-19 A-League",
-    "home_days_rest": 9,
+    "home_days_rest": 10,
     "away_prev": "2026-12-19 A-League",
     "away_days_rest": 10
   },
@@ -102,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

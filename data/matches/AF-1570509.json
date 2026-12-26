@@ -12,23 +12,23 @@
   "away_en": "Atletico Madrid",
   "odds": {
     "line": 2.5,
-    "home": 4.47,
-    "best_home": 4.8,
-    "draw": 3.87,
+    "home": 4.53,
+    "best_home": 4.9,
+    "draw": 3.9,
     "best_draw": 4.1,
-    "away": 1.73,
+    "away": 1.72,
     "best_away": 1.82,
-    "over": 1.69,
-    "best_over": 1.76,
-    "under": 2.11,
+    "over": 1.7,
+    "best_over": 1.78,
+    "under": 2.12,
     "best_under": 2.23,
     "totals": {
       "2.5": {
-        "over": 1.69,
-        "under": 2.11
+        "over": 1.7,
+        "under": 2.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 11곳 북메이커)",
     "event_id": "ff08e916069f446df13d7d0f27d89022",
     "sport": "soccer_spain_la_liga"
   },
@@ -42,22 +42,24 @@
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (9경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.573,
-      "xg_against": 1.69,
-      "raw_goals_for": 1.556,
-      "raw_goals_against": 1.778,
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.606,
+      "xg_against": 1.706,
+      "raw_goals_for": 1.6,
+      "raw_goals_against": 1.8,
       "played": 9,
-      "record": "5승 1무 3패"
+      "record": "5승 1무 3패",
+      "form": "WWLLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (10경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "설명": "원정 경기 경기당 득실 (10경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.867,
       "xg_against": 1.067,
       "raw_goals_for": 2.0,
       "raw_goals_against": 0.9,
       "played": 10,
-      "record": "8승 0무 2패"
+      "record": "8승 0무 2패",
+      "form": "WLLDW"
     }
   },
   "lineup": {
@@ -66,10 +68,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Campo de Futbol de Vallecas",
   "source_ids": {
     "api_football_fixture": 1570509,
@@ -79,11 +81,25 @@
     "season": 2026
   },
   "table": "라요 바예카노 11위 21점 (6승3무8패, 득실 -11) / 아틀레티코 마드리드 3위 38점 (12승2무4패, 득실 +17)",
+  "head_to_head": [
+    "2026-02-15 라요 바예카노 3-0 아틀레티코 마드리드",
+    "2025-09-24 아틀레티코 마드리드 3-2 라요 바예카노",
+    "2025-04-24 아틀레티코 마드리드 3-0 라요 바예카노",
+    "2024-09-22 라요 바예카노 1-1 아틀레티코 마드리드",
+    "2024-01-31 아틀레티코 마드리드 2-1 라요 바예카노"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 La Liga",
+    "home_days_rest": 13,
+    "away_prev": "2026-12-21 La Liga",
+    "away_days_rest": 12
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:04 KST",
+  "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
     "home": 4.47,

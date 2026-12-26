@@ -12,49 +12,49 @@
   "away_en": "Manchester City",
   "odds": {
     "line": 2.5,
-    "home": 4.68,
+    "home": 4.65,
     "best_home": 5.08,
     "draw": 4.1,
     "best_draw": 4.37,
     "away": 1.65,
-    "best_away": 1.72,
+    "best_away": 1.73,
     "over": 1.6,
     "best_over": 1.69,
-    "under": 2.32,
-    "best_under": 2.44,
+    "under": 2.29,
+    "best_under": 2.4,
     "totals": {
       "2.5": {
         "over": 1.6,
-        "under": 2.32
+        "under": 2.29
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 13곳 북메이커)",
     "event_id": "bcbe960e6a5b39536305f784e72be6c9",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.581,
-    "away_goals": 1.25
+    "home_goals": 1.548,
+    "away_goals": 1.247
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.594,
-      "xg_against": 1.145,
-      "raw_goals_for": 1.6,
-      "raw_goals_against": 1.1,
-      "played": 7,
-      "record": "3승 3무 1패",
-      "form": "DLDLL"
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.44,
+      "xg_against": 1.286,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.3,
+      "played": 8,
+      "record": "3승 3무 2패",
+      "form": "LDLLL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.705,
-      "xg_against": 1.384,
+      "xg_for": 1.704,
+      "xg_against": 1.374,
       "raw_goals_for": 1.9,
       "raw_goals_against": 1.3,
       "played": 7,
@@ -80,7 +80,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "에버턴 14위 18점 (4승6무6패, 득실 -5) / 맨체스터 시티 2위 31점 (9승4무3패, 득실 +11)",
+  "table": "에버턴 14위 18점 (4승6무7패, 득실 -7) / 맨체스터 시티 3위 31점 (9승4무3패, 득실 +11)",
   "head_to_head": [
     "2026-05-04 에버턴 3-3 맨체스터 시티",
     "2025-10-18 맨체스터 시티 2-0 에버턴",
@@ -89,16 +89,16 @@
     "2024-02-10 맨체스터 시티 2-0 에버턴"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Premier League",
-    "home_days_rest": 9,
-    "away_prev": "2026-12-20 Premier League",
-    "away_days_rest": 10
+    "home_prev": "2026-12-27 Premier League",
+    "home_days_rest": 3,
+    "away_prev": "2026-12-27 Premier League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-26 14:04 KST",
+  "collected_at": "2026-12-27 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
