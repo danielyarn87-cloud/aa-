@@ -12,28 +12,28 @@
   "away_en": "Al-Wasl FC",
   "odds": {
     "line": 3.5,
-    "home": 2.32,
+    "home": 2.33,
     "best_home": 2.6,
-    "draw": 3.82,
-    "best_draw": 3.98,
-    "away": 2.69,
+    "draw": 3.87,
+    "best_draw": 4.03,
+    "away": 2.64,
     "best_away": 3.4,
-    "over": 1.97,
-    "best_over": 2.0,
-    "under": 1.79,
-    "best_under": 1.84,
+    "over": 1.95,
+    "best_over": 1.98,
+    "under": 1.81,
+    "best_under": 1.85,
     "totals": {
       "2.5": {
-        "over": 1.39,
-        "under": 2.76
+        "over": 1.38,
+        "under": 2.8
       },
       "3.5": {
-        "over": 1.97,
-        "under": 1.79
+        "over": 1.95,
+        "under": 1.81
       },
       "4.5": {
-        "over": 3.12,
-        "under": 1.32
+        "over": 3.07,
+        "under": 1.33
       }
     },
     "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 6곳 북메이커)",
@@ -130,7 +130,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "API-Football (배당)"
   ],
-  "collected_at": "2026-12-27 06:05 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": [
     "결장자 (이 리그는 자료 제공 안 됨)",
     "홈·원정 기록 3경기 미만: 알나스르 홈 2경기, 알와슬 원정 2경기"

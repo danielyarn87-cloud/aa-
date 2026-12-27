@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -25,18 +25,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.365,
-      "xg_against": 1.523,
+      "xg_for": 1.361,
+      "xg_against": 1.524,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.6,
       "played": 11,
       "record": "0승 8무 3패",
-      "form": "WDDLD"
+      "form": "DDLDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.366,
-      "xg_against": 1.522,
+      "xg_for": 1.367,
+      "xg_against": 1.519,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.5,
       "played": 11,
@@ -62,7 +62,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "번리 23위 17점 (2승11무9패, 득실 -13) / 셰필드 유나이티드 10위 32점 (8승8무6패, 득실 +7)",
+  "table": "번리 23위 17점 (2승11무10패, 득실 -14) / 셰필드 유나이티드 9위 35점 (9승8무6패, 득실 +8)",
   "head_to_head": [
     "2026-12-12 셰필드 유나이티드 3-0 번리",
     "2025-04-21 번리 2-1 셰필드 유나이티드",
@@ -71,8 +71,8 @@
     "2023-12-02 번리 5-0 셰필드 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Championship",
-    "home_days_rest": 13,
+    "home_prev": "2026-12-26 Championship",
+    "home_days_rest": 6,
     "away_prev": "2026-12-26 Championship",
     "away_days_rest": 6
   },
@@ -80,7 +80,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ]

@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.072,
-      "xg_against": 1.445,
+      "xg_for": 2.069,
+      "xg_against": 1.446,
       "raw_goals_for": 2.2,
       "raw_goals_against": 1.5,
       "played": 11,
       "record": "4승 5무 2패",
-      "form": "LLDWL"
+      "form": "LDWLW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.816,
-      "xg_against": 0.893,
+      "xg_for": 0.817,
+      "xg_against": 0.89,
       "raw_goals_for": 0.7,
       "raw_goals_against": 0.7,
       "played": 11,
       "record": "3승 4무 4패",
-      "form": "LLWLL"
+      "form": "LWLLD"
     }
   },
   "lineup": {
@@ -84,7 +84,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "버밍엄 5위 36점 (10승6무6패, 득실 +11) / 포츠머스 14위 29점 (8승5무9패, 득실 -1)",
+  "table": "버밍엄 5위 39점 (11승6무6패, 득실 +13) / 포츠머스 14위 30점 (8승6무9패, 득실 -1)",
   "head_to_head": [
     "2026-12-12 포츠머스 0-1 버밍엄",
     "2026-05-02 포츠머스 1-1 버밍엄",
@@ -93,16 +93,16 @@
     "2012-03-20 포츠머스 4-1 버밍엄"
   ],
   "schedule": {
-    "home_prev": "2026-12-19 Championship",
-    "home_days_rest": 13,
-    "away_prev": "2026-12-20 Championship",
-    "away_days_rest": 13
+    "home_prev": "2026-12-27 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-27 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

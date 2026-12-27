@@ -12,7 +12,32 @@
   "away_en": "Everton",
   "odds": {
     "line": 2.5,
-    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+    "home": 1.77,
+    "best_home": 1.8,
+    "draw": 3.54,
+    "best_draw": 3.64,
+    "away": 4.67,
+    "best_away": 4.85,
+    "over": 2.09,
+    "best_over": 2.12,
+    "under": 1.72,
+    "best_under": 1.75,
+    "totals": {
+      "2.5": {
+        "over": 2.09,
+        "under": 1.72
+      },
+      "3.5": {
+        "over": 3.61,
+        "under": 1.25
+      },
+      "4.5": {
+        "over": 7.7,
+        "under": 1.06
+      }
+    },
+    "source": "API-Football 평균 배당 (승무패 4곳, 언더/오버 3곳 북메이커)",
+    "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
@@ -80,8 +105,30 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
-  "빠진 자료": [
-    "배당 (시장 예상과 비교 못 함)"
-  ]
+  "collected_at": "2026-12-27 14:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.77,
+    "draw": 3.54,
+    "away": 4.67,
+    "over": 2.09,
+    "under": 1.72,
+    "totals": {
+      "2.5": {
+        "over": 2.09,
+        "under": 1.72
+      },
+      "3.5": {
+        "over": 3.61,
+        "under": 1.25
+      },
+      "4.5": {
+        "over": 7.7,
+        "under": 1.06
+      }
+    },
+    "provider": "api_football",
+    "at": "2026-12-27 14:04 KST"
+  }
 }

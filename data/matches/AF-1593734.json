@@ -34,27 +34,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.413,
-    "away_goals": 1.261
+    "home_goals": 1.468,
+    "away_goals": 1.277
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.206,
-      "xg_against": 1.969,
-      "raw_goals_for": 2.8,
-      "raw_goals_against": 2.5,
-      "played": 4,
-      "record": "3승 0무 1패",
-      "form": "LWWLW"
+      "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.425,
+      "xg_against": 1.979,
+      "raw_goals_for": 3.0,
+      "raw_goals_against": 2.4,
+      "played": 5,
+      "record": "4승 0무 1패",
+      "form": "WWLWW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.28,
-      "xg_against": 1.056,
+      "xg_for": 1.288,
+      "xg_against": 1.084,
       "raw_goals_for": 1.3,
       "raw_goals_against": 0.7,
       "played": 3,
@@ -80,7 +80,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "웨스턴 시드니 원더러스 3위 14점 (4승2무2패, 득실 +3) / 맥아서 FC 4위 14점 (4승2무2패, 득실 +3)",
+  "table": "웨스턴 시드니 원더러스 1위 17점 (5승2무2패, 득실 +5) / 맥아서 FC 4위 14점 (4승2무2패, 득실 +3)",
   "head_to_head": [
     "2026-10-31 맥아서 FC 0-0 웨스턴 시드니 원더러스",
     "2026-02-28 맥아서 FC 0-4 웨스턴 시드니 원더러스",
@@ -89,8 +89,8 @@
     "2025-05-03 맥아서 FC 1-3 웨스턴 시드니 원더러스"
   ],
   "schedule": {
-    "home_prev": "2026-12-19 A-League",
-    "home_days_rest": 13,
+    "home_prev": "2026-12-26 A-League",
+    "home_days_rest": 5,
     "away_prev": "2026-12-21 A-League",
     "away_days_rest": 11
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:05 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

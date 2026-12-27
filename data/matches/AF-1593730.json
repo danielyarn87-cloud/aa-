@@ -13,7 +13,7 @@
   "odds": {
     "line": 2.5,
     "home": 2.2,
-    "best_home": 2.34,
+    "best_home": 2.36,
     "draw": 3.45,
     "best_draw": 3.62,
     "away": 2.92,
@@ -21,7 +21,7 @@
     "over": 1.71,
     "best_over": 1.77,
     "under": 2.03,
-    "best_under": 2.1,
+    "best_under": 2.08,
     "totals": {
       "2.5": {
         "over": 1.71,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.413,
-    "away_goals": 1.261
+    "home_goals": 1.468,
+    "away_goals": 1.277
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.356,
-      "xg_against": 1.13,
+      "xg_for": 1.384,
+      "xg_against": 1.138,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.0,
       "played": 3,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (3경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.131,
-      "xg_against": 0.856,
+      "xg_for": 2.139,
+      "xg_against": 0.884,
       "raw_goals_for": 3.0,
       "raw_goals_against": 0.3,
       "played": 3,
@@ -91,7 +91,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "멜버른 빅토리 8위 9점 (1승6무1패, 득실 +0) / 웰링턴 피닉스 1위 16점 (5승1무2패, 득실 +9)",
+  "table": "멜버른 빅토리 8위 9점 (1승6무1패, 득실 +0) / 웰링턴 피닉스 2위 16점 (5승1무2패, 득실 +9)",
   "head_to_head": [
     "2026-10-18 웰링턴 피닉스 2-1 멜버른 빅토리",
     "2026-04-05 멜버른 빅토리 0-1 웰링턴 피닉스",
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:05 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

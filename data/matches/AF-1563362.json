@@ -12,37 +12,37 @@
   "away_en": "Sheffield Utd",
   "odds": {
     "line": 2.5,
-    "home": 3.17,
-    "best_home": 3.25,
-    "draw": 3.36,
+    "home": 3.18,
+    "best_home": 3.31,
+    "draw": 3.3,
     "best_draw": 3.4,
-    "away": 2.19,
-    "best_away": 2.22,
-    "over": 1.92,
-    "best_over": 1.98,
-    "under": 1.83,
-    "best_under": 1.88,
+    "away": 2.18,
+    "best_away": 2.25,
+    "over": 1.95,
+    "best_over": 2.01,
+    "under": 1.82,
+    "best_under": 1.85,
     "totals": {
       "2.5": {
-        "over": 1.92,
-        "under": 1.83
+        "over": 1.95,
+        "under": 1.82
       },
       "3.5": {
-        "over": 3.19,
+        "over": 3.31,
         "under": 1.29
       },
       "4.5": {
-        "over": 6.47,
-        "under": 1.07
+        "over": 6.55,
+        "under": 1.08
       }
     },
-    "source": "API-Football 평균 배당 (승무패 5곳, 언더/오버 4곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -50,18 +50,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.129,
-      "xg_against": 1.445,
+      "xg_for": 1.126,
+      "xg_against": 1.446,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 11,
       "record": "2승 4무 5패",
-      "form": "DDWWD"
+      "form": "DWWDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.366,
-      "xg_against": 1.522,
+      "xg_for": 1.367,
+      "xg_against": 1.519,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.5,
       "played": 11,
@@ -89,7 +89,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "더비 21위 19점 (4승7무11패, 득실 -17) / 셰필드 유나이티드 10위 32점 (8승8무6패, 득실 +7)",
+  "table": "더비 21위 20점 (4승8무11패, 득실 -17) / 셰필드 유나이티드 9위 35점 (9승8무6패, 득실 +8)",
   "head_to_head": [
     "2026-10-24 셰필드 유나이티드 1-1 더비",
     "2026-05-02 더비 1-2 셰필드 유나이티드",
@@ -98,8 +98,8 @@
     "2024-09-21 셰필드 유나이티드 1-0 더비"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Championship",
-    "home_days_rest": 10,
+    "home_prev": "2026-12-27 Championship",
+    "home_days_rest": 3,
     "away_prev": "2026-12-26 Championship",
     "away_days_rest": 3
   },
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

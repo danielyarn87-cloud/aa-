@@ -12,12 +12,12 @@
   "away_en": "Brighton",
   "odds": {
     "line": 2.5,
-    "home": 2.71,
-    "best_home": 2.92,
-    "draw": 3.43,
-    "best_draw": 3.65,
-    "away": 2.49,
-    "best_away": 2.65,
+    "home": 2.76,
+    "best_home": 3.0,
+    "draw": 3.41,
+    "best_draw": 3.6,
+    "away": 2.46,
+    "best_away": 2.58,
     "over": 1.76,
     "best_over": 1.84,
     "under": 2.04,
@@ -63,12 +63,23 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
+    "home_absent": [
+      "T. Adarabioyo (Calf Injury)",
+      "M. Mudryk (Calf Injury)",
+      "W. Odobert (Knee Injury - ACL)",
+      "Savio (Muscle Injury)",
+      "X. Simons (Knee Injury - ACL)"
+    ],
+    "home_doubtful": [
+      "O. Marmoush (Lacking Match Fitness)"
+    ],
     "away_absent": [
+      "L. Dunk (Hip Injury)",
+      "E. Ferguson (Ankle Injury)",
       "K. Mitoma (Hamstring Injury)",
-      "E. Ferguson (Sprained Ankle)",
-      "S. Tzimas (Jumpers Knee)"
+      "S. Tzimas (Knee Injury)",
+      "M. Yalcouye (Knee Injury)",
+      "Z. Yohanna (Thigh Injury)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -102,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

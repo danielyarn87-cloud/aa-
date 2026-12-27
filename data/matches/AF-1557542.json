@@ -12,16 +12,16 @@
   "away_en": "Leeds",
   "odds": {
     "line": 2.5,
-    "home": 4.59,
-    "best_home": 5.1,
-    "draw": 3.56,
-    "best_draw": 3.8,
-    "away": 1.77,
-    "best_away": 1.86,
+    "home": 4.48,
+    "best_home": 4.83,
+    "draw": 3.54,
+    "best_draw": 3.75,
+    "away": 1.8,
+    "best_away": 1.89,
     "over": 2.06,
-    "best_over": 2.2,
+    "best_over": 2.17,
     "under": 1.75,
-    "best_under": 1.81,
+    "best_under": 1.84,
     "totals": {
       "2.5": {
         "over": 2.06,
@@ -63,13 +63,31 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "L. Coyle (Head Injury)",
+      "R. Giles (Calf Injury)",
+      "L. Gourna-Douath (Yellow Cards)",
+      "T. Iroegbunam (Hamstring Injury)",
+      "E. Matazo (Knee Injury)",
+      "O. McBurnie (Thigh Injury)",
+      "H. Morita (Muscle Injury)",
+      "B. Norton-Cuffy (Yellow Cards)",
+      "E. Stroud (Calf Injury)",
+      "M. Targett (Ankle Injury)"
+    ],
+    "home_doubtful": [
+      "N. Mendy (Injury)"
+    ],
+    "away_absent": [
+      "B. Aaronson (Foot Injury)",
+      "G. Gudmundsson (Groin Injury)",
+      "M. Joseph (Knee Injury - ACL)",
+      "A. Stach (Rib Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "MKM Stadium",
@@ -98,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

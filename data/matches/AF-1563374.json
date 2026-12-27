@@ -12,11 +12,11 @@
   "away_en": "Blackburn",
   "odds": {
     "line": 2.5,
-    "home": 2.05,
-    "best_home": 2.4,
+    "home": 2.03,
+    "best_home": 2.32,
     "draw": 3.09,
     "best_draw": 3.38,
-    "away": 2.92,
+    "away": 2.95,
     "best_away": 3.39,
     "over": 1.88,
     "best_over": 1.89,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.129,
-      "xg_against": 1.445,
+      "xg_for": 1.126,
+      "xg_against": 1.446,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 11,
       "record": "2승 4무 5패",
-      "form": "DDWWD"
+      "form": "DWWDD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.288,
-      "xg_against": 1.836,
+      "xg_against": 1.833,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.9,
       "played": 11,
       "record": "2승 4무 5패",
-      "form": "WLDLL"
+      "form": "LDLLL"
     }
   },
   "lineup": {
@@ -85,7 +85,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "더비 21위 19점 (4승7무11패, 득실 -17) / 블랙번 15위 29점 (8승5무9패, 득실 -3)",
+  "table": "더비 21위 20점 (4승8무11패, 득실 -17) / 블랙번 15위 29점 (8승5무10패, 득실 -5)",
   "head_to_head": [
     "2026-12-12 블랙번 0-1 더비",
     "2026-02-28 더비 3-1 블랙번",
@@ -94,16 +94,16 @@
     "2024-08-09 블랙번 4-2 더비"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Championship",
-    "home_days_rest": 13,
-    "away_prev": "2026-12-20 Championship",
-    "away_days_rest": 13
+    "home_prev": "2026-12-27 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-27 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

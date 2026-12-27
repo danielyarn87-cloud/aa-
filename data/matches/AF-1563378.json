@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.308,
-      "xg_against": 0.816,
+      "xg_for": 2.304,
+      "xg_against": 0.817,
       "raw_goals_for": 2.5,
       "raw_goals_against": 0.7,
       "played": 11,
       "record": "9승 2무 0패",
-      "form": "WLDLW"
+      "form": "LDLWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.13,
-      "xg_against": 1.836,
+      "xg_for": 1.131,
+      "xg_against": 1.833,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.9,
       "played": 11,
       "record": "1승 3무 7패",
-      "form": "LWDWW"
+      "form": "WDWWL"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "사우샘프턴 6위 35점 (11승6무5패, 득실 +13) / 카디프 16위 28점 (7승7무8패, 득실 -1)",
+  "table": "사우샘프턴 8위 35점 (11승6무6패, 득실 +12) / 카디프 16위 28점 (7승7무9패, 득실 -2)",
   "head_to_head": [
     "2026-12-12 카디프 4-1 사우샘프턴",
     "2024-08-28 카디프 3-5 사우샘프턴",
@@ -89,16 +89,16 @@
     "2021-07-27 카디프 0-4 사우샘프턴"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Championship",
-    "home_days_rest": 13,
-    "away_prev": "2026-12-19 Championship",
-    "away_days_rest": 13
+    "home_prev": "2026-12-27 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-27 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

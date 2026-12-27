@@ -13,29 +13,29 @@
   "odds": {
     "line": 2.5,
     "home": 1.36,
-    "best_home": 1.43,
-    "draw": 4.65,
-    "best_draw": 5.0,
-    "away": 7.75,
-    "best_away": 9.6,
+    "best_home": 1.41,
+    "draw": 4.71,
+    "best_draw": 5.1,
+    "away": 7.94,
+    "best_away": 10.0,
     "over": 1.67,
     "best_over": 1.74,
-    "under": 2.08,
-    "best_under": 2.14,
+    "under": 2.09,
+    "best_under": 2.17,
     "totals": {
       "2.5": {
         "over": 1.67,
-        "under": 2.08
+        "under": 2.09
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "9ff1eae910f9d622906b6d019f1a6569",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.522,
-      "xg_against": 0.816,
+      "xg_for": 1.519,
+      "xg_against": 0.817,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.7,
       "played": 11,
@@ -53,13 +53,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.13,
-      "xg_against": 1.758,
+      "xg_for": 1.131,
+      "xg_against": 1.754,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.8,
       "played": 11,
       "record": "1승 4무 6패",
-      "form": "DDLLD"
+      "form": "DLLDD"
     }
   },
   "lineup": {
@@ -82,7 +82,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "웨스트브로미치 3위 42점 (12승6무4패, 득실 +14) / 프레스턴 24위 15점 (3승6무13패, 득실 -16)",
+  "table": "웨스트브로미치 3위 43점 (12승7무4패, 득실 +14) / 프레스턴 24위 16점 (3승7무13패, 득실 -16)",
   "head_to_head": [
     "2026-10-24 프레스턴 1-1 웨스트브로미치",
     "2026-04-18 프레스턴 0-2 웨스트브로미치",
@@ -93,14 +93,14 @@
   "schedule": {
     "home_prev": "2026-12-27 Championship",
     "home_days_rest": 3,
-    "away_prev": "2026-12-19 Championship",
-    "away_days_rest": 10
+    "away_prev": "2026-12-27 Championship",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

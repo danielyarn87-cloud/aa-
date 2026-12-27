@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.893,
+      "xg_for": 0.89,
       "xg_against": 1.838,
       "raw_goals_for": 0.7,
       "raw_goals_against": 2.0,
       "played": 11,
       "record": "2승 1무 8패",
-      "form": "LLLLL"
+      "form": "LLLLD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
       "xg_for": 1.838,
-      "xg_against": 1.365,
+      "xg_against": 1.361,
       "raw_goals_for": 2.0,
       "raw_goals_against": 1.3,
       "played": 11,
       "record": "4승 5무 2패",
-      "form": "WDLWW"
+      "form": "DLWWD"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "브리스틀 시티 22위 19점 (5승4무13패, 득실 -21) / 웨스트햄 8위 34점 (9승7무6패, 득실 +16)",
+  "table": "브리스틀 시티 22위 20점 (5승5무13패, 득실 -21) / 웨스트햄 7위 35점 (9승8무6패, 득실 +16)",
   "head_to_head": [
     "2026-12-12 웨스트햄 2-0 브리스틀 시티",
     "2024-01-16 브리스틀 시티 1-0 웨스트햄",
@@ -89,16 +89,16 @@
     "2012-04-17 브리스틀 시티 1-1 웨스트햄"
   ],
   "schedule": {
-    "home_prev": "2026-12-19 Championship",
-    "home_days_rest": 13,
-    "away_prev": "2026-12-19 Championship",
-    "away_days_rest": 13
+    "home_prev": "2026-12-27 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-27 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

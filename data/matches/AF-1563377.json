@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.602,
-    "away_goals": 1.242
+    "home_goals": 1.587,
+    "away_goals": 1.246
   },
   "stats": {
     "basis": "venue",
@@ -43,23 +43,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.758,
-      "xg_against": 1.445,
+      "xg_for": 1.754,
+      "xg_against": 1.446,
       "raw_goals_for": 1.8,
       "raw_goals_against": 1.5,
       "played": 11,
       "record": "5승 2무 4패",
-      "form": "DDDDW"
+      "form": "DDDWD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.973,
-      "xg_against": 1.6,
+      "xg_for": 0.974,
+      "xg_against": 1.597,
       "raw_goals_for": 0.9,
       "raw_goals_against": 1.6,
       "played": 11,
       "record": "3승 2무 6패",
-      "form": "DLWDD"
+      "form": "LWDDD"
     }
   },
   "lineup": {
@@ -80,22 +80,22 @@
     "league": 40,
     "season": 2026
   },
-  "table": "노리치 9위 32점 (9승5무8패, 득실 +11) / 링컨 시티 19위 21점 (5승6무11패, 득실 -15)",
+  "table": "노리치 11위 33점 (9승6무8패, 득실 +11) / 링컨 시티 19위 22점 (5승7무11패, 득실 -15)",
   "head_to_head": [
     "2026-12-13 링컨 시티 2-2 노리치",
     "2021-07-20 노리치 1-0 링컨 시티"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Championship",
-    "home_days_rest": 13,
-    "away_prev": "2026-12-20 Championship",
-    "away_days_rest": 13
+    "home_prev": "2026-12-27 Championship",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-27 Championship",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 06:04 KST",
+  "collected_at": "2026-12-27 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
