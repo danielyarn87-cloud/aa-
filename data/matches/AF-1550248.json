@@ -1,0 +1,120 @@
+{
+  "id": "AF-1550248",
+  "sport": "soccer",
+  "league": "세리에A Regular Season - 17",
+  "league_id": 135,
+  "league_name": "세리에A",
+  "kickoff": "2027-01-04 04:45 KST",
+  "kickoff_iso": "2027-01-04T04:45:00+09:00",
+  "home": "볼로냐",
+  "away": "유벤투스",
+  "home_en": "Bologna",
+  "away_en": "Juventus",
+  "odds": {
+    "line": 2.5,
+    "home": 3.63,
+    "best_home": 3.95,
+    "draw": 3.27,
+    "best_draw": 3.48,
+    "away": 2.07,
+    "best_away": 2.18,
+    "over": 2.14,
+    "best_over": 2.22,
+    "under": 1.68,
+    "best_under": 1.81,
+    "totals": {
+      "2.5": {
+        "over": 2.14,
+        "under": 1.68
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "event_id": "b55726d50de69aed81b7f557d280e5fe",
+    "sport": "soccer_italy_serie_a"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.663,
+    "away_goals": 1.45
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.269,
+      "xg_against": 1.345,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 1.3,
+      "played": 7,
+      "record": "2승 3무 2패",
+      "form": "DDWLW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.414,
+      "xg_against": 1.472,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 1.4,
+      "played": 8,
+      "record": "3승 2무 3패",
+      "form": "WLWLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1550248,
+    "home_team": 500,
+    "away_team": 496,
+    "league": 135,
+    "season": 2026
+  },
+  "table": "볼로냐 8위 25점 (7승4무5패, 득실 +4) / 유벤투스 6위 27점 (8승3무5패, 득실 +10)",
+  "head_to_head": [
+    "2026-04-19 유벤투스 2-0 볼로냐",
+    "2025-12-14 볼로냐 0-1 유벤투스",
+    "2025-05-04 볼로냐 1-1 유벤투스",
+    "2024-12-07 유벤투스 2-2 볼로냐",
+    "2024-05-20 볼로냐 3-3 유벤투스"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Serie A",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-20 Serie A",
+    "away_days_rest": 15
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-28 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 3.63,
+    "draw": 3.27,
+    "away": 2.07,
+    "over": 2.14,
+    "under": 1.68,
+    "totals": {
+      "2.5": {
+        "over": 2.14,
+        "under": 1.68
+      }
+    },
+    "event_id": "b55726d50de69aed81b7f557d280e5fe",
+    "sport": "soccer_italy_serie_a",
+    "at": "2026-12-28 06:04 KST"
+  }
+}

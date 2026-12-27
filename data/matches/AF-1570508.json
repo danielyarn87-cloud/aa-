@@ -1,0 +1,128 @@
+{
+  "id": "AF-1570508",
+  "sport": "soccer",
+  "league": "라리가 Regular Season - 18",
+  "league_id": 140,
+  "league_name": "라리가",
+  "kickoff": "2027-01-04 02:30 KST",
+  "kickoff_iso": "2027-01-04T02:30:00+09:00",
+  "home": "라싱 산탄데르",
+  "away": "아틀레틱 빌바오",
+  "home_en": "Racing Santander",
+  "away_en": "Athletic Club",
+  "odds": {
+    "line": 3.5,
+    "home": 4.11,
+    "best_home": 4.4,
+    "draw": 4.15,
+    "best_draw": 4.6,
+    "away": 1.74,
+    "best_away": 1.81,
+    "over": 2.19,
+    "best_over": 2.28,
+    "under": 1.65,
+    "best_under": 1.75,
+    "totals": {
+      "3.5": {
+        "over": 2.19,
+        "under": 1.65
+      },
+      "2.5": {
+        "over": 1.48,
+        "under": 2.62
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
+    "event_id": "b5903f892ee330960d3215c42390d6af",
+    "sport": "soccer_spain_la_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.622,
+    "away_goals": 1.424
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.824,
+      "xg_against": 1.77,
+      "raw_goals_for": 1.9,
+      "raw_goals_against": 1.9,
+      "played": 8,
+      "record": "4승 2무 2패",
+      "form": "WWLDL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.697,
+      "xg_against": 1.388,
+      "raw_goals_for": 1.8,
+      "raw_goals_against": 1.3,
+      "played": 8,
+      "record": "3승 3무 2패",
+      "form": "WDWDW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Estadio El Sardinero",
+  "source_ids": {
+    "api_football_fixture": 1570508,
+    "home_team": 4665,
+    "away_team": 531,
+    "league": 140,
+    "season": 2026
+  },
+  "table": "라싱 산탄데르 12위 21점 (6승3무8패, 득실 -15) / 아틀레틱 빌바오 6위 27점 (7승6무4패, 득실 +10)",
+  "head_to_head": [
+    "2026-07-29 라싱 산탄데르 0-3 아틀레틱 빌바오",
+    "2024-07-24 라싱 산탄데르 1-2 아틀레틱 빌바오",
+    "2023-07-27 라싱 산탄데르 0-0 아틀레틱 빌바오",
+    "2012-04-22 라싱 산탄데르 0-1 아틀레틱 빌바오",
+    "2011-12-11 아틀레틱 빌바오 1-1 라싱 산탄데르"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-19 La Liga",
+    "home_days_rest": 15,
+    "away_prev": "2026-12-22 La Liga",
+    "away_days_rest": 12
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-28 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 3.5,
+    "home": 4.11,
+    "draw": 4.15,
+    "away": 1.74,
+    "over": 2.19,
+    "under": 1.65,
+    "totals": {
+      "3.5": {
+        "over": 2.19,
+        "under": 1.65
+      },
+      "2.5": {
+        "over": 1.48,
+        "under": 2.62
+      }
+    },
+    "event_id": "b5903f892ee330960d3215c42390d6af",
+    "sport": "soccer_spain_la_liga",
+    "at": "2026-12-28 06:04 KST"
+  }
+}

@@ -12,12 +12,12 @@
   "away_en": "Sheffield Utd",
   "odds": {
     "line": 2.5,
-    "home": 3.18,
+    "home": 3.19,
     "best_home": 3.31,
-    "draw": 3.3,
+    "draw": 3.31,
     "best_draw": 3.4,
     "away": 2.18,
-    "best_away": 2.25,
+    "best_away": 2.24,
     "over": 1.95,
     "best_over": 2.01,
     "under": 1.82,
@@ -81,7 +81,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Pride Park",
+  "venue": "Pride Park Stadium",
   "source_ids": {
     "api_football_fixture": 1563362,
     "home_team": 69,
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 14:04 KST",
+  "collected_at": "2026-12-28 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

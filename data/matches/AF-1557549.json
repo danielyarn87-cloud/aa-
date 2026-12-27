@@ -12,37 +12,34 @@
   "away_en": "Crystal Palace",
   "odds": {
     "line": 2.5,
-    "home": 1.6,
-    "best_home": 1.65,
-    "draw": 4.13,
-    "best_draw": 4.31,
-    "away": 5.36,
-    "best_away": 5.59,
-    "over": 1.61,
-    "best_over": 1.67,
-    "under": 2.3,
-    "best_under": 2.4,
+    "home": 1.61,
+    "best_home": 1.7,
+    "draw": 4.2,
+    "best_draw": 4.5,
+    "away": 4.88,
+    "best_away": 5.3,
+    "over": 1.58,
+    "best_over": 1.61,
+    "under": 2.25,
+    "best_under": 2.29,
     "totals": {
-      "2.5": {
-        "over": 1.61,
-        "under": 2.3
-      },
       "3.5": {
-        "over": 2.49,
-        "under": 1.53
+        "over": 2.38,
+        "under": 1.57
       },
-      "4.5": {
-        "over": 4.23,
-        "under": 1.2
+      "2.5": {
+        "over": 1.58,
+        "under": 2.25
       }
     },
-    "source": "API-Football 평균 배당 (승무패 6곳, 언더/오버 5곳 북메이커)",
-    "provider": "api_football"
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 4곳 북메이커)",
+    "event_id": "65fb374c9824e5fc73c075002d5bf2d9",
+    "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.548,
-    "away_goals": 1.247
+    "home_goals": 1.544,
+    "away_goals": 1.254
   },
   "stats": {
     "basis": "venue",
@@ -50,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.812,
-      "xg_against": 1.062,
+      "xg_for": 1.811,
+      "xg_against": 1.064,
       "raw_goals_for": 1.9,
       "raw_goals_against": 1.0,
       "played": 9,
@@ -60,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.212,
-      "xg_against": 2.112,
+      "xg_for": 1.214,
+      "xg_against": 2.111,
       "raw_goals_for": 1.2,
       "raw_goals_against": 2.3,
       "played": 9,
@@ -87,7 +84,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "브렌트퍼드 7위 26점 (6승8무3패, 득실 +12) / 크리스털 팰리스 19위 12점 (3승3무10패, 득실 -16)",
+  "table": "브렌트퍼드 7위 26점 (6승8무3패, 득실 +12) / 크리스털 팰리스 20위 12점 (3승3무10패, 득실 -16)",
   "head_to_head": [
     "2026-05-17 브렌트퍼드 2-2 크리스털 팰리스",
     "2025-11-01 크리스털 팰리스 2-0 브렌트퍼드",
@@ -98,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-27 Premier League",
     "home_days_rest": 7,
-    "away_prev": "2026-12-20 Premier League",
-    "away_days_rest": 13
+    "away_prev": "2026-12-28 Premier League",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 14:04 KST",
+  "collected_at": "2026-12-28 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

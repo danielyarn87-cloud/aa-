@@ -1,0 +1,124 @@
+{
+  "id": "AF-1552857",
+  "sport": "soccer",
+  "league": "리그1 Regular Season - 15",
+  "league_id": 61,
+  "league_name": "리그1",
+  "kickoff": "2027-01-04 01:15 KST",
+  "kickoff_iso": "2027-01-04T01:15:00+09:00",
+  "home": "릴",
+  "away": "스트라스부르",
+  "home_en": "Lille",
+  "away_en": "Strasbourg",
+  "odds": {
+    "line": 2.5,
+    "home": 1.91,
+    "best_home": 2.01,
+    "draw": 3.5,
+    "best_draw": 3.8,
+    "away": 3.92,
+    "best_away": 4.35,
+    "over": 1.86,
+    "best_over": 1.98,
+    "under": 1.91,
+    "best_under": 2.0,
+    "totals": {
+      "2.5": {
+        "over": 1.86,
+        "under": 1.91
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
+    "event_id": "98c1ced08a0ac8a0b3456f9d863eaae4",
+    "sport": "soccer_france_ligue_one"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.587,
+    "away_goals": 1.333
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.246,
+      "xg_against": 0.89,
+      "raw_goals_for": 1.1,
+      "raw_goals_against": 0.7,
+      "played": 7,
+      "record": "3승 3무 1패",
+      "form": "WLLDL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.454,
+      "xg_against": 2.106,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 2.3,
+      "played": 8,
+      "record": "2승 0무 6패",
+      "form": "LLWLL"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "H. Igamane (Jumpers Knee)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [
+      "J. Panichelli (Jumpers Knee)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stade Pierre-Mauroy",
+  "source_ids": {
+    "api_football_fixture": 1552857,
+    "home_team": 79,
+    "away_team": 95,
+    "league": 61,
+    "season": 2026
+  },
+  "table": "릴 7위 22점 (6승4무4패, 득실 +3) / 스트라스부르 15위 13점 (4승1무9패, 득실 -6)",
+  "head_to_head": [
+    "2026-01-25 릴 1-4 스트라스부르",
+    "2025-11-09 스트라스부르 2-0 릴",
+    "2025-01-25 스트라스부르 2-1 릴",
+    "2024-09-21 릴 3-3 스트라스부르",
+    "2024-04-21 릴 1-0 스트라스부르"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-20 Coupe de France",
+    "home_days_rest": 14,
+    "away_prev": "2026-12-19 Coupe de France",
+    "away_days_rest": 15
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-28 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 1.91,
+    "draw": 3.5,
+    "away": 3.92,
+    "over": 1.86,
+    "under": 1.91,
+    "totals": {
+      "2.5": {
+        "over": 1.86,
+        "under": 1.91
+      }
+    },
+    "event_id": "98c1ced08a0ac8a0b3456f9d863eaae4",
+    "sport": "soccer_france_ligue_one",
+    "at": "2026-12-28 06:04 KST"
+  }
+}

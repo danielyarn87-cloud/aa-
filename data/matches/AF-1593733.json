@@ -11,28 +11,28 @@
   "home_en": "Auckland",
   "away_en": "Adelaide United",
   "odds": {
-    "line": 2.5,
-    "home": 1.66,
-    "best_home": 1.75,
-    "draw": 3.66,
+    "line": 3.5,
+    "home": 1.83,
+    "best_home": 1.96,
+    "draw": 3.87,
     "best_draw": 4.2,
-    "away": 3.88,
-    "best_away": 4.4,
-    "over": 1.52,
-    "best_over": 1.54,
-    "under": 2.32,
-    "best_under": 2.42,
+    "away": 3.55,
+    "best_away": 3.85,
+    "over": 2.23,
+    "best_over": 2.29,
+    "under": 1.6,
+    "best_under": 1.61,
     "totals": {
       "2.5": {
-        "over": 1.52,
-        "under": 2.32
+        "over": 1.51,
+        "under": 2.34
       },
       "3.5": {
-        "over": 2.28,
+        "over": 2.23,
         "under": 1.6
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 14곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 3곳 북메이커)",
     "event_id": "78cc63b9496334fc174f074da3dd75a8",
     "sport": "soccer_australia_aleague"
   },
@@ -53,7 +53,7 @@
       "raw_goals_against": 0.8,
       "played": 4,
       "record": "1승 2무 1패",
-      "form": "DDWLW"
+      "form": "DWLWL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
@@ -93,8 +93,8 @@
     "2025-03-01 오클랜드 FC 4-4 애들레이드 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-12-19 A-League",
-    "home_days_rest": 13,
+    "home_prev": "2026-12-27 A-League",
+    "home_days_rest": 4,
     "away_prev": "2026-12-20 A-League",
     "away_days_rest": 11
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 14:04 KST",
+  "collected_at": "2026-12-28 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

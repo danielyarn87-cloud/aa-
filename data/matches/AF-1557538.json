@@ -12,49 +12,49 @@
   "away_en": "Brentford",
   "odds": {
     "line": 2.5,
-    "home": 3.82,
-    "best_home": 4.26,
-    "draw": 3.92,
-    "best_draw": 4.16,
-    "away": 1.83,
-    "best_away": 1.9,
-    "over": 1.58,
+    "home": 3.93,
+    "best_home": 4.3,
+    "draw": 3.98,
+    "best_draw": 4.22,
+    "away": 1.8,
+    "best_away": 1.88,
+    "over": 1.57,
     "best_over": 1.64,
     "under": 2.35,
-    "best_under": 2.46,
+    "best_under": 2.5,
     "totals": {
       "2.5": {
-        "over": 1.58,
+        "over": 1.57,
         "under": 2.35
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 12곳 북메이커)",
     "event_id": "59173e89b34c91bdb63264dfe7bc8d44",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.548,
-    "away_goals": 1.247
+    "home_goals": 1.544,
+    "away_goals": 1.254
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.513,
-      "xg_against": 1.867,
-      "raw_goals_for": 1.5,
-      "raw_goals_against": 2.1,
-      "played": 8,
-      "record": "4승 0무 4패",
-      "form": "LWLLD"
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.436,
+      "xg_against": 1.964,
+      "raw_goals_for": 1.4,
+      "raw_goals_against": 2.2,
+      "played": 9,
+      "record": "4승 0무 5패",
+      "form": "WLLDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.431,
-      "xg_against": 1.149,
+      "xg_for": 1.433,
+      "xg_against": 1.148,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.0,
       "played": 8,
@@ -80,7 +80,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "코번트리 16위 16점 (5승1무10패, 득실 -17) / 브렌트퍼드 7위 26점 (6승8무3패, 득실 +12)",
+  "table": "코번트리 16위 16점 (5승1무11패, 득실 -19) / 브렌트퍼드 7위 26점 (6승8무3패, 득실 +12)",
   "head_to_head": [
     "2021-02-20 코번트리 2-0 브렌트퍼드",
     "2020-10-17 브렌트퍼드 2-0 코번트리",
@@ -89,8 +89,8 @@
     "2013-04-06 코번트리 1-1 브렌트퍼드"
   ],
   "schedule": {
-    "home_prev": "2026-12-20 Premier League",
-    "home_days_rest": 11,
+    "home_prev": "2026-12-27 Premier League",
+    "home_days_rest": 3,
     "away_prev": "2026-12-27 Premier League",
     "away_days_rest": 4
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-27 14:04 KST",
+  "collected_at": "2026-12-28 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
