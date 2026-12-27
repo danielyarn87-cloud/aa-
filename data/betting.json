@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 236149,
+      "bankroll": 186149,
       "deposited": 2000000,
       "busts": [
         {
@@ -18,7 +18,7 @@
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 709498,
+      "bankroll": 659498,
       "deposited": 3000000,
       "busts": [
         {
@@ -48,7 +48,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 1061999,
+      "bankroll": 1011999,
       "deposited": 2000000,
       "busts": [
         {
@@ -45505,11 +45505,12 @@
           "prob": 0.55,
           "ev": 0.089,
           "reason": "기본 득점 모델은 가시와 레이솔 1.69골 대 감바 오사카 0.72골을 예상하고, 이 경우 가시와 승리 가능성은 60% 안팎입니다. 표본이 작아 무승부를 올리고 55%로 낮췄습니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-27 15:17 KST"
     },
     {
       "id": "202612251601-park_field-g8",
@@ -45658,7 +45659,7 @@
           "prob": 0.51,
           "ev": -0.0616,
           "reason": "득점은 맞대결에서 5-4, 5-0 같은 큰 점수가 나왔고 회사 기록상 평균 2.9골이라 오버를 소폭 우세로 봅니다.",
-          "hit": null
+          "hit": true
         }
       ],
       "status": "open",
@@ -45889,11 +45890,12 @@
           "prob": 0.5,
           "ev": -0.035,
           "reason": "득점은 양쪽 리그 득점·실점을 합치면 2.5골 안팎이고 회사 기록상 골이 많이 나오는 편이어서 오버를 근소하게 봅니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-27 15:17 KST"
     },
     {
       "id": "202612260117-lee_contra-g9",
@@ -46044,11 +46046,12 @@
           "prob": 0.5,
           "ev": -0.01,
           "reason": "가시와의 홈 경기 성적은 3경기 3승이지만 표본이 작아 보정 후에도 확신은 낮습니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-27 15:17 KST"
     },
     {
       "id": "202612262347-kim_data-g1",
@@ -46532,6 +46535,146 @@
       "status": "lost",
       "payout": 0,
       "settled_at": "2026-12-27 07:17 KST"
+    },
+    {
+      "id": "202612271517-kim_data-g2",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 2,
+      "size": 2,
+      "days": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "placed_at": "2026-12-27 15:17 KST",
+      "stake": 50000,
+      "combined_odds": 3.73,
+      "prob": 0.3068,
+      "expected": 7218,
+      "legs": [
+        {
+          "match_id": "AF-1593727",
+          "title": "멜버른 시티 vs 오클랜드 FC",
+          "kickoff": "2026-12-27 16:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.81,
+          "prob": 0.59,
+          "ev": 0.0679,
+          "reason": "기초 득점 모델은 멜버른 시티 1.84골, 오클랜드 FC 1.44골을 예상하고 승 47.1%, 무 22.6%, 패 30.3%를 냅니다. 표본이 작고 멜버른 시티의 홈 득점이 리그 평균보다 낮아 승리 가능성을 43%로 낮췄습니다."
+        },
+        {
+          "match_id": "AF-1593729",
+          "title": "시드니 FC vs 맥아서 FC",
+          "kickoff": "2026-12-28 17:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.06,
+          "prob": 0.52,
+          "ev": 0.0712,
+          "reason": "총 득점은 모델 44%, 리그 평균 기준 약 50%, 시장 55%로 갈립니다. 근소하게 언더 쪽인 48%로 봤고, 2.5골 기준은 사실상 반반입니다. 3.5골 이상은 26%, 4.5골 이상은 12% 안팎입니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612271517-park_field-g4",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 4,
+      "size": 2,
+      "days": [
+        "2026-12-27"
+      ],
+      "placed_at": "2026-12-27 15:17 KST",
+      "stake": 50000,
+      "combined_odds": 2.72,
+      "prob": 0.3538,
+      "expected": -1883,
+      "legs": [
+        {
+          "match_id": "AF-1593728",
+          "title": "애들레이드 유나이티드 vs 센트럴코스트 매리너스",
+          "kickoff": "2026-12-27 18:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.7,
+          "prob": 0.61,
+          "ev": 0.037,
+          "reason": "라인업도 결장자 정보도 아직 없어서, 흐름이 나쁜 애들레이드를 홈 이점 하나로 아주 조금 앞에 뒀을 뿐 승부는 박빙입니다. 두 팀 모두 수비가 불안해 2.5골 초과는 넘길 가능성이 높지만, 3.5골을 넘기려면 맞대결 0-4, 4-0처럼 한쪽이 크게 터져야 해서 언더로 봅니다. 확신은 낮습니다."
+        },
+        {
+          "match_id": "AF-1557528",
+          "title": "코번트리 vs 첼시",
+          "kickoff": "2026-12-27 23:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.6,
+          "prob": 0.58,
+          "ev": -0.072,
+          "reason": "양 팀 모두 실점이 많아 2.5골 초과는 충분히 가능합니다. 다만 4.03골이라는 모델 숫자는 표본이 작아 과하다고 보고, 3.5골 이상은 절반에 못 미치는 쪽으로 봤습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612271517-hogu-g3",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 3,
+      "size": 2,
+      "days": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "placed_at": "2026-12-27 15:17 KST",
+      "stake": 50000,
+      "combined_odds": 4.54,
+      "prob": 0.3016,
+      "expected": 18463,
+      "legs": [
+        {
+          "match_id": "AF-1629946",
+          "title": "알나스르 vs 알와슬",
+          "kickoff": "2026-12-28 01:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 3.5",
+          "line": 3.5,
+          "odds": 2.0,
+          "prob": 0.58,
+          "ev": 0.16,
+          "reason": "순위도 위고 홈에서 최근 흐름이 좋아서 알나스르 승리 쪽으로 봅니다. 시장 숫자보다는 낮게 잡았는데, 2경기 표본과 자국 리그 무승부 적음을 감안한 결과입니다. 골은 3골 안팎이 나올 것 같아서 3.5 오버를 약하게 골랐습니다."
+        },
+        {
+          "match_id": "AF-1557528",
+          "title": "코번트리 vs 첼시",
+          "kickoff": "2026-12-27 23:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 3.5",
+          "line": 3.5,
+          "odds": 2.27,
+          "prob": 0.52,
+          "ev": 0.1804,
+          "reason": "순위와 최근 흐름을 보면 첼시가 조금 앞선다고 보지만, 원정 4패를 생각하면 확신은 낮습니다. 두 팀 모두 골이 많이 나오는 편이라 3.5골 오버를 약하게 골랐습니다. 다만 시장 배당과 차이가 있는 부분이라 참고만 하셔도 좋겠습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
     }
   ],
   "applied_topups": [],
