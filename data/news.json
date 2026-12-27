@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:41:57+09:00",
+ "updated": "2026-12-27T12:42:08+09:00",
  "items": [
   {
    "id": "037ae22f260a",
@@ -27,6 +27,22 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNenhmS1B5RDNvZjRsZXRiMjdEUmphbGdIMWlCdzg4TzNic1lqREhxdUFyWUdJVDhzV1dlQ0Jhb0lLblBXYUh0emhIU3VXSUhBRmJ3enZGVmlzVEdWUTk0cVNtMnQzUjN1Tl85ckRMSGNOQ0tYZW5VNFlqODBQX2JOclN3MDg0c25Kb0ZCS3VyTkVZT0JIdGlla040akJtNmJDM3lPV0tha09MYmV1eUFOU2FRMHY?oc=5",
    "published": "2026-12-27T04:39:17+09:00",
    "found": "2026-12-27T09:41:57+09:00",
+   "team": "밀월",
+   "team_en": "Millwall",
+   "match_ids": [
+    "AF-1563364"
+   ]
+  },
+  {
+   "id": "efeb0cef7943",
+   "category": "injury",
+   "impact": "high",
+   "summary": "밀월의 주전 스타 선수가 몇 주 동안 결장하는 것으로 확정됐다.",
+   "title": "Millwall star ruled out for several weeks",
+   "source": "Hayters",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5taTVxZVZ6QzVDOWF5Mk50ZVAtUUNTZzJCckllOUIzZVpSaVBHbTl5cnRTazBUUWRMaTFlNm5rWFM0SkFKal9FUWpRTEsweGFDbG5TeWhrLW1ISU9rYU9lazZRSzF4NTJreTRRR0R3MNIBdEFVX3lxTE0wNDB4TlpBNDlEeG9ET01icHh5Z01rMmJjTTVldmJSWmRMQVlOOG5OQm1YSW9CRlJMYk1sdW1kd2E1c3VaX1kwalVIZWc5bkZ3UUxsaWY4cGdxelpTY2tzME9NS01sbWJJUkNjbXF6TjVadUJU?oc=5",
+   "published": "2026-12-27T04:23:56+09:00",
+   "found": "2026-12-27T12:42:08+09:00",
    "team": "밀월",
    "team_en": "Millwall",
    "match_ids": [
@@ -821,6 +837,22 @@
    "team_en": "Arsenal",
    "match_ids": [
     "AF-1557529"
+   ]
+  },
+  {
+   "id": "4641ec1b90fa",
+   "category": "injury",
+   "impact": "mid",
+   "summary": "브리스틀 시티 선수가 부상으로 5경기를 쉰 뒤 QPR전에 복귀할 예정이다.",
+   "title": "Bristol City man set for return against QPR after five games out injured",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWTRKV0s5NkVKc2JCZXJDU05sTEl4NUdqTElZdmNicHdReFVVN3BodTBWZHNtTVpUNDYxR2FROE8xMTZYTHp4UXlBcU84VVE2eGlqRXI3bUhfaWdqWXlqT29KcFZGYTZ5RzN4UHVZU2VpOUVneHpFWUtYdGJlRktoWA?oc=5",
+   "published": "2026-12-24T18:45:19+09:00",
+   "found": "2026-12-27T12:42:08+09:00",
+   "team": "브리스틀 시티",
+   "team_en": "Bristol City",
+   "match_ids": [
+    "AF-1563360"
    ]
   },
   {
@@ -3785,6 +3817,12 @@
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NbkhqejM1X3p1YjJrV1lXTEVFdE5OQXhtYmdoYjJmOEFnMjBOSFplWnNfeVJjR2dQS1JuZF9xZUFTN2taLWZxWE9tSDFES01mV1p1ZUIwc0M3VkF4NEdvR0hudGY3T0E?oc=5": "2026-12-27T09:41:57+09:00",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zLXZmTnluMFAzTmtvSmYxQUExQlYzd3RFTGdGRVBtaV8yaTJEdk9OMVJTajNpLTU3d2NlOThXYXNPcXpCODJadE1USjhfelNDRG95dGFEVHFIX0o2Y3pMTmtWNWJfWHYyMC1STldlaHFETTQwY2VGQWViZkJTdw?oc=5": "2026-12-27T09:41:57+09:00",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KdEEteV95MTkySXd0aVpGTWd5RUNTNWl2Z2RzUkNrTkREUmNGVS1iczhGOElrN01YRnJOckl4aFl3MEpwVk5NTVBEWnRkbHhDOUwtMjFXUDBSZmpPcHVzVlNWa2drenlrTGc?oc=5": "2026-12-27T09:41:57+09:00",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0VOZVhHN0dUYzVsY2xqZHpzLWtrUXVVeW5icktTdjItQTJRUWphLUNWVnJULXVvZmhtQ1YxV3R6S3Fza3pEN2h0SXZPWUtuaEVoOWJweGdLTk5xdm5CbXlmb3Y2SHhoamdHb1NUTlRsNjRLNmEzQTVNYmxpeGluUA?oc=5": "2026-12-27T09:41:57+09:00"
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0VOZVhHN0dUYzVsY2xqZHpzLWtrUXVVeW5icktTdjItQTJRUWphLUNWVnJULXVvZmhtQ1YxV3R6S3Fza3pEN2h0SXZPWUtuaEVoOWJweGdLTk5xdm5CbXlmb3Y2SHhoamdHb1NUTlRsNjRLNmEzQTVNYmxpeGluUA?oc=5": "2026-12-27T09:41:57+09:00",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kX1hOTkJUb1NwdzV4V0dvdmgtRTV3Skk3T241dUQwOWdpckFhcnczM05aQ19aUE9uM0pWU1dFX2RNWDFHMEEzd0ptTkVRVkg1LXhoM0c5MHhWQ3h5VUhsNHRDYTBWSHlRb1d2Ng?oc=5": "2026-12-27T12:42:08+09:00",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWTRKV0s5NkVKc2JCZXJDU05sTEl4NUdqTElZdmNicHdReFVVN3BodTBWZHNtTVpUNDYxR2FROE8xMTZYTHp4UXlBcU84VVE2eGlqRXI3bUhfaWdqWXlqT29KcFZGYTZ5RzN4UHVZU2VpOUVneHpFWUtYdGJlRktoWA?oc=5": "2026-12-27T12:42:08+09:00",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5taTVxZVZ6QzVDOWF5Mk50ZVAtUUNTZzJCckllOUIzZVpSaVBHbTl5cnRTazBUUWRMaTFlNm5rWFM0SkFKal9FUWpRTEsweGFDbG5TeWhrLW1ISU9rYU9lazZRSzF4NTJreTRRR0R3MNIBdEFVX3lxTE0wNDB4TlpBNDlEeG9ET01icHh5Z01rMmJjTTVldmJSWmRMQVlOOG5OQm1YSW9CRlJMYk1sdW1kd2E1c3VaX1kwalVIZWc5bkZ3UUxsaWY4cGdxelpTY2tzME9NS01sbWJJUkNjbXF6TjVadUJU?oc=5": "2026-12-27T12:42:08+09:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazdpNXZKMVc4aVZSNFBxcVZaeU1qaDVtdFlQLTViRUlVS01MTU1JcVNkMHlxTzFqbDZEbjBpYUhBUmJveHZPSXhZODNvT3ktNGJBWTR0NEhtMFRVSzlpOE9DLTdrVlJoZ1dUTExsWl9WS216bnVPUmttMF8xd2VPTGQ0UWJXNzR2QUpjNm9WR2ZMd0JuNnhBekRtWDE?oc=5": "2026-12-27T12:42:08+09:00",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwTWVMeFRsRDNPQXRlYmdsT0hrb2h2RENvbzZpNnhHbVVWWWFCZlVVeEdzeVJraXNVNVJoNy16TENlNWhuWl9BLVZJMmhUTFhyM3ZsN1c0S294UQ?oc=5": "2026-12-27T12:42:08+09:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQlNvMjJzSU1oeWhpd3J6RGR4cWlDV09ERGlneGJlRG96b2I4VEo3T3FzWHFQbGtxZHMzS1ZJSVJQUHlhOVJQYlczOEhiclpQc01OcEJEbmlIVkZ2cXRmU3dNa0o5dTJLVFZaNl9Oazgtc2tHdVF5V01EYkdPSVYtZUtRUUJaZzBFWW92UUZ4TmdGdXBpM3NDT3hyQXhpYlNlTDRINHBUNV96UktN?oc=5": "2026-12-27T12:42:08+09:00"
  }
 }
