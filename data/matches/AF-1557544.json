@@ -12,23 +12,23 @@
   "away_en": "Sunderland",
   "odds": {
     "line": 2.5,
-    "home": 1.59,
+    "home": 1.58,
     "best_home": 1.65,
-    "draw": 4.24,
+    "draw": 4.29,
     "best_draw": 4.6,
-    "away": 5.19,
-    "best_away": 5.8,
+    "away": 5.27,
+    "best_away": 6.0,
     "over": 1.66,
     "best_over": 1.72,
-    "under": 2.19,
+    "under": 2.2,
     "best_under": 2.35,
     "totals": {
       "2.5": {
         "over": 1.66,
-        "under": 2.19
+        "under": 2.2
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
     "event_id": "f75d58e41afc77de7f5e1fbf892a579d",
     "sport": "soccer_epl"
   },
@@ -63,13 +63,35 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "C. Baleba (Hamstring Injury)",
+      "M. Cunha (Illness)",
+      "M. de Ligt (Injury)",
+      "L. Martinez (Injury)",
+      "B. Sesko (Leg Injury)",
+      "M. Ugarte (Knee Injury - ACL)",
+      "L. Yoro (Hamstring Injury)"
+    ],
+    "home_doubtful": [
+      "P. Dorgu (Injury)"
+    ],
+    "away_absent": [
+      "O. Alderete (Personal Reasons)",
+      "N. Angulo (Yellow Cards)",
+      "B. Brobbey (Thigh Injury)",
+      "A. Browne (Ankle Injury)",
+      "T. Meunier (Muscle Injury)",
+      "R. Mundle (Knee Injury)",
+      "C. Talbi (Muscle Injury)",
+      "G. Xhaka (Calf Injury)"
+    ],
+    "away_doubtful": [
+      "E. Le Fee (Muscle Injury)",
+      "C. Rigg (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Old Trafford",
@@ -98,7 +120,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-28 08:51 KST",
+  "collected_at": "2026-12-28 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

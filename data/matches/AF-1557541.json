@@ -12,14 +12,14 @@
   "away_en": "Arsenal",
   "odds": {
     "line": 2.5,
-    "home": 6.32,
+    "home": 6.45,
     "best_home": 7.4,
-    "draw": 4.45,
+    "draw": 4.47,
     "best_draw": 4.7,
-    "away": 1.48,
+    "away": 1.47,
     "best_away": 1.53,
     "over": 1.71,
-    "best_over": 1.8,
+    "best_over": 1.81,
     "under": 2.12,
     "best_under": 2.21,
     "totals": {
@@ -28,7 +28,7 @@
         "under": 2.12
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 14곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 16곳 북메이커)",
     "event_id": "dd26c58d8d16d61459d2f466db206ed5",
     "sport": "soccer_epl"
   },
@@ -63,13 +63,21 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "O. Bobb (Groin Injury)",
+      "J. King (Ankle Injury)",
+      "B. Lecomte (Achilles Tendon Injury)",
+      "R. Sessegnon (Hamstring Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "K. Arrizabalaga (Personal Reasons)",
+      "B. Saka (Thigh Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Craven Cottage",
@@ -98,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-28 08:51 KST",
+  "collected_at": "2026-12-28 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

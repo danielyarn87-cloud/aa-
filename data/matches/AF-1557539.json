@@ -12,23 +12,23 @@
   "away_en": "Bournemouth",
   "odds": {
     "line": 2.5,
-    "home": 3.54,
-    "best_home": 3.78,
-    "draw": 3.74,
-    "best_draw": 3.96,
-    "away": 1.96,
+    "home": 3.45,
+    "best_home": 3.7,
+    "draw": 3.69,
+    "best_draw": 3.87,
+    "away": 2.01,
     "best_away": 2.1,
     "over": 1.65,
-    "best_over": 1.72,
-    "under": 2.2,
+    "best_over": 1.73,
+    "under": 2.19,
     "best_under": 2.32,
     "totals": {
       "2.5": {
         "over": 1.65,
-        "under": 2.2
+        "under": 2.19
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 13곳 북메이커)",
     "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
     "sport": "soccer_epl"
   },
@@ -63,10 +63,20 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "H. Ahanor (Hamstring Injury)",
+      "B. Chilwell (Calf Injury)",
+      "C. Doucoure (Injury)",
+      "J. Mateta (Hamstring Injury)",
+      "C. Riad (Knee Injury - ACL)",
+      "I. Sarr (Groin Injury)",
+      "Q. Timber (Ankle Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "J. Araujo (Thigh Problems)"
+      "J. Sanchez (Ankle Injury)",
+      "A. Toth (Hamstring Injury)",
+      "A. Truffert (Yellow Cards)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -100,7 +110,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-28 08:51 KST",
+  "collected_at": "2026-12-28 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
