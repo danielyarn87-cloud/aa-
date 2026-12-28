@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 836149,
+      "bankroll": 972649,
       "deposited": 3000000,
       "busts": [
         {
@@ -22,7 +22,7 @@
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 404498,
+      "bankroll": 354498,
       "deposited": 3000000,
       "busts": [
         {
@@ -41,7 +41,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 448500,
+      "bankroll": 398500,
       "deposited": 1000000,
       "busts": [
         {
@@ -52,7 +52,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 661999,
+      "bankroll": 611999,
       "deposited": 2000000,
       "busts": [
         {
@@ -46347,11 +46347,12 @@
           "prob": 0.54,
           "ev": -0.0928,
           "reason": "맥아서 FC는 원정 3경기에서 2승 1무 무패이고 경기당 1.3골을 넣고 있어 시드니 FC도 한 골 이상은 내줄 수 있습니다. 그래서 오버 가능성을 절반보다 약간 높게 봅니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-28 19:01 KST"
     },
     {
       "id": "202612270444-lee_contra-g2",
@@ -46494,11 +46495,12 @@
           "prob": 0.56,
           "ev": -0.0592,
           "reason": "회사 기록상 실제 경기는 평균 약 2.9골이 나와 언더보다 오버 쪽이 자주 맞았습니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-28 19:01 KST"
     },
     {
       "id": "202612270444-hogu-g3",
@@ -46592,11 +46594,12 @@
           "prob": 0.52,
           "ev": 0.0712,
           "reason": "총 득점은 모델 44%, 리그 평균 기준 약 50%, 시장 55%로 갈립니다. 근소하게 언더 쪽인 48%로 봤고, 2.5골 기준은 사실상 반반입니다. 3.5골 이상은 26%, 4.5골 이상은 12% 안팎입니다.",
-          "hit": null
+          "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "won",
+      "payout": 186500,
+      "settled_at": "2026-12-28 19:01 KST"
     },
     {
       "id": "202612271517-park_field-g4",
@@ -46790,11 +46793,12 @@
           "prob": 0.51,
           "ev": -0.1432,
           "reason": "맞대결 최근 5경기 평균 2.8골과 회사 기록상 평균 2.9골을 감안해 2.5골 오버를 근소하게 앞세웁니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-28 19:01 KST"
     },
     {
       "id": "202612280347-kim_data-g1",
@@ -48264,6 +48268,191 @@
           "ev": -0.116,
           "reason": "두 팀 합산 득점이 2.5골 안팎으로 나오고 회사 기록상 골이 많이 나오는 편이라 오버를 근소하게 골랐습니다",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612281901-kim_data-g2",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 2,
+      "size": 2,
+      "days": [
+        "2026-12-30"
+      ],
+      "placed_at": "2026-12-28 19:01 KST",
+      "stake": 50000,
+      "combined_odds": 4.05,
+      "prob": 0.265,
+      "expected": 3662,
+      "legs": [
+        {
+          "match_id": "AF-1593731",
+          "title": "브리즈번 로어 vs 퍼스 글로리",
+          "kickoff": "2026-12-30 17:40 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.13,
+          "prob": 0.53,
+          "ev": 0.1289,
+          "reason": "오버 2.5는 모델 30%와 리그 평균·맞대결 평균(2.8골)을 절충해 47%로 봅니다. 시장 56.5%보다는 낮습니다."
+        },
+        {
+          "match_id": "AF-1563361",
+          "title": "번리 vs 링컨 시티",
+          "kickoff": "2026-12-30 04:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.9,
+          "prob": 0.5,
+          "ev": -0.05,
+          "reason": "두 팀의 경기당 실점이 모두 1.6골로 리그 평균 이상입니다. 득점 모델의 오버 47.2%를 50%로 올렸고, 득점이 낮은 팀들이라 그 이상은 올리지 않았습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612281901-park_field-g3",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 3,
+      "size": 2,
+      "days": [
+        "2026-12-30"
+      ],
+      "placed_at": "2026-12-28 19:01 KST",
+      "stake": 50000,
+      "combined_odds": 3.75,
+      "prob": 0.25,
+      "expected": -3125,
+      "legs": [
+        {
+          "match_id": "AF-1593731",
+          "title": "브리즈번 로어 vs 퍼스 글로리",
+          "kickoff": "2026-12-30 17:40 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.13,
+          "prob": 0.5,
+          "ev": 0.065,
+          "reason": "브리즈번 로어는 거의 온전한 전력으로 홈에서 맞고, 퍼스 글로리는 원정 4패에 결장자 7명이라 브리즈번 로어 쪽으로 기울이되 무승부 가능성은 조금 더 열어 둡니다. 골은 득점이 낮아도 양쪽 수비가 흔들리고 맞대결에서 골이 자주 나와 2.5골 오버를 근소하게 앞에 둡니다. 확신이 큰 경기는 아닙니다."
+        },
+        {
+          "match_id": "AF-1563370",
+          "title": "렉섬 vs 블랙번",
+          "kickoff": "2026-12-30 03:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "렉섬 승",
+          "line": null,
+          "odds": 1.76,
+          "prob": 0.5,
+          "ev": -0.12,
+          "reason": "렉섬은 홈 11경기에서 6승 3무 2패, 경기당 1.6골 득점, 0.9골 실점으로 안정적입니다. 블랙번은 원정에서 5패, 경기당 1.9골을 내주고 최근 5경기 LDLLL입니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612281901-lee_contra-g2",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 2,
+      "size": 2,
+      "days": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "placed_at": "2026-12-28 19:01 KST",
+      "stake": 50000,
+      "combined_odds": 3.62,
+      "prob": 0.2862,
+      "expected": 1802,
+      "legs": [
+        {
+          "match_id": "AF-1593731",
+          "title": "브리즈번 로어 vs 퍼스 글로리",
+          "kickoff": "2026-12-30 17:40 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 2.13,
+          "prob": 0.54,
+          "ev": 0.1502,
+          "reason": "두 팀 실제 득점이 낮아 2.5골 기준 언더를 근소하게 앞에 둡니다. 맞대결 5경기 중 4경기가 3골 이상이어서 오버 가능성을 46%까지 올렸습니다."
+        },
+        {
+          "match_id": "AF-1593730",
+          "title": "멜버른 빅토리 vs 웰링턴 피닉스",
+          "kickoff": "2026-12-29 17:00 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.7,
+          "prob": 0.53,
+          "ev": -0.099,
+          "reason": "최근 맞대결 5경기 중 4경기가 3골 이상이었고, 웰링턴 피닉스의 원정 득점력이 높아 2.5골 초과를 근소하게 앞세웁니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612281901-hogu-g2",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 2,
+      "size": 2,
+      "days": [
+        "2026-12-30"
+      ],
+      "placed_at": "2026-12-28 19:01 KST",
+      "stake": 50000,
+      "combined_odds": 3.1,
+      "prob": 0.2704,
+      "expected": -8088,
+      "legs": [
+        {
+          "match_id": "AF-1593731",
+          "title": "브리즈번 로어 vs 퍼스 글로리",
+          "kickoff": "2026-12-30 17:40 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "브리즈번 로어 승",
+          "line": null,
+          "odds": 1.87,
+          "prob": 0.52,
+          "ev": -0.0276,
+          "reason": "퍼스 글로리는 원정 5경기 0승 1무 4패, 원정 경기당 실점 1.4골"
+        },
+        {
+          "match_id": "AF-1563369",
+          "title": "웨스트브로미치 vs 프레스턴",
+          "kickoff": "2026-12-30 04:45 KST",
+          "market": "ou",
+          "pick": "over",
+          "label": "오버 2.5",
+          "line": 2.5,
+          "odds": 1.66,
+          "prob": 0.52,
+          "ev": -0.1368,
+          "reason": "순위와 홈 경기 흐름을 보면 웨스트브로미치가 이길 가능성이 높아 보입니다. 다만 무승부 가능성도 적지 않게 열려 있습니다. 골 수는 2골 안팎에서 갈릴 것 같아 근거가 약하지만 언더에 아주 조금 무게를 두었습니다."
         }
       ],
       "status": "open",
