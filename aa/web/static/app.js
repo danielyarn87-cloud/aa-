@@ -1956,12 +1956,15 @@ async function renderBets() {
       a.n++; if (x.status === 'won') a.w++; a.st += x.stake; a.po += x.payout || 0; });
     const sizes = Object.keys(A).map(Number).sort((x, y) => x - y);
     if (!sizes.length) return '';
+    /* 12/28 폴더 수별 최고 당첨금: 한 장으로 받은 가장 큰 돈 (1등과 다른 사람일 수 있음) */
+    const topRow = k => { const t = (b.fold_top || {})[k]; if (!t) return '';
+      return `<tr class="fb-top"><td colspan="4"><div><span class="fb-tl">💰 최고 당첨금</span><b class="num">${W(t.payout)}</b><span class="fb-who" style="--mc:${esc(col(t.member_id))}"><span class="dot"></span>${esc((who[t.member_id] || {}).name || t.member_id)}</span><small class="mute num">${(t.payout / t.stake).toFixed(1)}배 · ${+t.placed_at.slice(5, 7)}/${+t.placed_at.slice(8, 10)}</small></div></td></tr>`; };
     const rows = sizes.map(k => {
       const L = Object.entries(A[k]).map(([id, a]) => ({id, ...a, pl: a.po - a.st})).sort((x, y) => y.pl - x.pl);
       const tot = L.reduce((t, a) => t + a.n, 0), anyWin = L.some(a => a.w);
       if (!anyWin) return `<tr class="fb-none"><th>${k}폴더</th><td colspan="3"><span class="mute">1등 없음 · ${tot}장 모두 빗나감</span></td></tr>`;
       const t = L[0], nm = (who[t.id] || {}).name || t.id, rr = t.st ? Math.round(t.pl * 100 / t.st) : 0, cls = t.pl > 0 ? 'pf' : t.pl < 0 ? 'ls' : '';
-      return `<tr><th>${k}폴더</th><td><span class="fb-who" style="--mc:${esc(col(t.id))}"><span class="dot"></span>${esc(nm)}</span></td><td class="num">${t.w}/${t.n} <small class="mute">${Math.round(t.w * 100 / t.n)}%</small></td><td class="num ${cls}">${t.pl > 0 ? '+' : ''}${W(t.pl)} <small>${rr > 0 ? '+' : rr < 0 ? '−' : ''}${Math.abs(rr)}%</small></td></tr>`;
+      return `<tr><th>${k}폴더</th><td><span class="fb-who" style="--mc:${esc(col(t.id))}"><span class="dot"></span>${esc(nm)}</span></td><td class="num">${t.w}/${t.n} <small class="mute">${Math.round(t.w * 100 / t.n)}%</small></td><td class="num ${cls}">${t.pl > 0 ? '+' : ''}${W(t.pl)} <small>${rr > 0 ? '+' : rr < 0 ? '−' : ''}${Math.abs(rr)}%</small></td></tr>${topRow(k)}`;
     }).join('');
     return `<div class="panel fold-best"><h3>🏆 폴더 수별 1등 <small class="mute">이번 시즌 · 끝난 묶음 · 손익 순</small></h3>
       <table><thead><tr><th>폴더</th><th>1등</th><th>적중</th><th>손익 · 수익률</th></tr></thead><tbody>${rows}</tbody></table></div>`;

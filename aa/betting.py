@@ -444,6 +444,7 @@ def summary(company: Company) -> dict:
                 l["reason"] = _reason(op, l["market"]) if op else ""
     # 12/13 폴더 수별 성적(이번 시즌 끝난 묶음 전체) — 화면의 '폴더 수별 1등' 표. slips 는 120장까지만 보내므로 여기서 센다
     fold: dict[str, dict[str, dict]] = {}
+    fold_top: dict[str, dict] = {}
     for s in book["slips"]:
         if s["status"] == "open" or season_of(s) != cur:
             continue
@@ -452,5 +453,9 @@ def summary(company: Company) -> dict:
         a["w"] += s["status"] == "won"
         a["st"] += s["stake"]
         a["po"] += s.get("payout") or 0
+        # 12/28 폴더 수별 최고 당첨금: 이번 시즌 한 장으로 받은 가장 큰 돈
+        t = fold_top.get(str(s["size"]))
+        if s["status"] == "won" and (not t or (s.get("payout") or 0) > t["payout"]):
+            fold_top[str(s["size"])] = {"payout": s.get("payout") or 0, "stake": s["stake"], "member_id": s["member_id"], "placed_at": s["placed_at"]}
     return {"start_bankroll": start, "min_stake": MIN_STAKE, "max_stake": MAX_STAKE, "sizes": list(SIZES),
-            "accounts": accs, "slips": slips[:120], "season": cur, "seasons": past, "by_fold": fold}
+            "accounts": accs, "slips": slips[:120], "season": cur, "seasons": past, "by_fold": fold, "fold_top": fold_top}
