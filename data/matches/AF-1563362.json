@@ -12,31 +12,31 @@
   "away_en": "Sheffield Utd",
   "odds": {
     "line": 2.5,
-    "home": 3.19,
-    "best_home": 3.31,
+    "home": 3.27,
+    "best_home": 3.48,
     "draw": 3.31,
-    "best_draw": 3.4,
-    "away": 2.18,
-    "best_away": 2.24,
-    "over": 1.95,
-    "best_over": 2.01,
+    "best_draw": 3.41,
+    "away": 2.17,
+    "best_away": 2.27,
+    "over": 1.97,
+    "best_over": 2.02,
     "under": 1.82,
     "best_under": 1.85,
     "totals": {
       "2.5": {
-        "over": 1.95,
+        "over": 1.97,
         "under": 1.82
       },
       "3.5": {
-        "over": 3.32,
+        "over": 3.35,
         "under": 1.29
       },
       "4.5": {
-        "over": 6.62,
-        "under": 1.08
+        "over": 6.72,
+        "under": 1.09
       }
     },
-    "source": "API-Football 평균 배당 (승무패 9곳, 언더/오버 8곳 북메이커)",
+    "source": "API-Football 평균 배당 (승무패 10곳, 언더/오버 8곳 북메이커)",
     "provider": "api_football"
   },
   "league_avg": {
@@ -71,10 +71,14 @@
   },
   "lineup": {
     "home_absent": [
+      "M. Clarke (Inactive)",
+      "P. Agyemang (Inactive)",
       "D. Murkin (Hamstring Injury)"
     ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "T. Chong (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -107,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-28 14:04 KST",
+  "collected_at": "2026-12-29 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

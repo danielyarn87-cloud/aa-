@@ -13,23 +13,23 @@
   "odds": {
     "line": 2.5,
     "home": 1.48,
-    "best_home": 1.56,
-    "draw": 4.4,
-    "best_draw": 4.75,
-    "away": 5.8,
-    "best_away": 6.75,
-    "over": 1.55,
-    "best_over": 1.6,
-    "under": 2.33,
-    "best_under": 2.4,
+    "best_home": 1.57,
+    "draw": 4.44,
+    "best_draw": 4.7,
+    "away": 5.76,
+    "best_away": 6.4,
+    "over": 1.56,
+    "best_over": 1.64,
+    "under": 2.35,
+    "best_under": 2.5,
     "totals": {
       "2.5": {
-        "over": 1.55,
-        "under": 2.33
+        "over": 1.56,
+        "under": 2.35
       },
       "3.5": {
         "over": 2.35,
-        "under": 1.58
+        "under": 1.51
       }
     },
     "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 10곳 북메이커)",
@@ -67,13 +67,20 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "M. Kvistgaarden (Red Card)",
+      "K. McLean (Red Card)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "H. Knibbs (Inactive)",
+      "Tyler Bindon (Red Card)",
+      "C. Sichenje (Jumpers Knee)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Carrow Road",
@@ -102,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-28 14:04 KST",
+  "collected_at": "2026-12-29 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

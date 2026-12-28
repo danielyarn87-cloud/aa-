@@ -13,26 +13,26 @@
   "odds": {
     "line": 3.5,
     "home": 1.94,
-    "best_home": 2.1,
-    "draw": 3.73,
-    "best_draw": 3.97,
-    "away": 3.29,
+    "best_home": 2.12,
+    "draw": 3.76,
+    "best_draw": 4.0,
+    "away": 3.26,
     "best_away": 3.55,
-    "over": 2.23,
+    "over": 2.2,
     "best_over": 2.29,
-    "under": 1.6,
-    "best_under": 1.61,
+    "under": 1.61,
+    "best_under": 1.64,
     "totals": {
       "2.5": {
         "over": 1.52,
         "under": 2.35
       },
       "3.5": {
-        "over": 2.23,
-        "under": 1.6
+        "over": 2.2,
+        "under": 1.61
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 3곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 4곳 북메이커)",
     "event_id": "78cc63b9496334fc174f074da3dd75a8",
     "sport": "soccer_australia_aleague"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-28 14:04 KST",
+  "collected_at": "2026-12-29 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,
