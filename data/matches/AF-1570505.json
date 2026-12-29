@@ -12,27 +12,27 @@
   "away_en": "Barcelona",
   "odds": {
     "line": 3.5,
-    "home": 12.57,
-    "best_home": 15.5,
-    "draw": 7.44,
+    "home": 12.39,
+    "best_home": 15.0,
+    "draw": 7.45,
     "best_draw": 8.8,
     "away": 1.19,
     "best_away": 1.24,
     "over": 1.74,
     "best_over": 1.83,
-    "under": 2.04,
+    "under": 2.03,
     "best_under": 2.14,
     "totals": {
       "3.5": {
         "over": 1.74,
-        "under": 2.04
+        "under": 2.03
       },
       "2.5": {
         "over": 1.27,
         "under": 3.69
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 11곳 북메이커)",
     "event_id": "4702c08839779282168d2aa43c5574e3",
     "sport": "soccer_spain_la_liga"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-29 06:04 KST",
+  "collected_at": "2026-12-29 14:46 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

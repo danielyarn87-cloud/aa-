@@ -12,10 +12,10 @@
   "away_en": "Arsenal",
   "odds": {
     "line": 2.5,
-    "home": 6.55,
-    "best_home": 7.5,
-    "draw": 4.48,
-    "best_draw": 4.8,
+    "home": 6.52,
+    "best_home": 7.4,
+    "draw": 4.44,
+    "best_draw": 4.62,
     "away": 1.48,
     "best_away": 1.53,
     "over": 1.73,
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-29 06:04 KST",
+  "collected_at": "2026-12-29 14:46 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
