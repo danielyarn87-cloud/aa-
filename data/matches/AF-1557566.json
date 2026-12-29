@@ -1,0 +1,90 @@
+{
+  "id": "AF-1557566",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 20",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2027-01-06 05:15 KST",
+  "kickoff_iso": "2027-01-06T05:15:00+09:00",
+  "home": "선덜랜드",
+  "away": "리버풀",
+  "home_en": "Sunderland",
+  "away_en": "Liverpool",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.541,
+    "away_goals": 1.253
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.002,
+      "xg_against": 1.287,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 1.3,
+      "played": 8,
+      "record": "2승 3무 3패",
+      "form": "LWDDW"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.433,
+      "xg_against": 1.22,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.1,
+      "played": 8,
+      "record": "4승 3무 1패",
+      "form": "WLDWD"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [
+      "G. Leoni (Jumpers Knee)",
+      "C. Bradley (Jumpers Knee)"
+    ],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "Stadium of Light",
+  "source_ids": {
+    "api_football_fixture": 1557566,
+    "home_team": 746,
+    "away_team": 40,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "선덜랜드 15위 17점 (4승5무8패, 득실 -9) / 리버풀 4위 30점 (8승6무3패, 득실 +7)",
+  "head_to_head": [
+    "2026-12-02 리버풀 2-1 선덜랜드",
+    "2026-07-25 리버풀 4-2 선덜랜드",
+    "2026-02-11 선덜랜드 0-1 리버풀",
+    "2025-12-03 리버풀 1-1 선덜랜드",
+    "2017-01-02 선덜랜드 2-2 리버풀"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-27 Premier League",
+    "home_days_rest": 10,
+    "away_prev": "2026-12-27 Premier League",
+    "away_days_rest": 10
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-30 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ]
+}

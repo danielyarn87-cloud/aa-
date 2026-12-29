@@ -12,23 +12,23 @@
   "away_en": "Cardiff",
   "odds": {
     "line": 3.5,
-    "home": 1.73,
-    "best_home": 1.89,
-    "draw": 4.04,
-    "best_draw": 4.25,
-    "away": 3.69,
-    "best_away": 4.1,
-    "over": 1.79,
-    "best_over": 1.83,
-    "under": 1.89,
-    "best_under": 1.96,
+    "home": 1.79,
+    "best_home": 1.92,
+    "draw": 4.16,
+    "best_draw": 4.6,
+    "away": 3.45,
+    "best_away": 3.8,
+    "over": 1.77,
+    "best_over": 1.85,
+    "under": 1.95,
+    "best_under": 2.06,
     "totals": {
       "3.5": {
-        "over": 1.79,
-        "under": 1.89
+        "over": 1.77,
+        "under": 1.95
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 10곳 북메이커)",
     "event_id": "5b81cd2df3e19c274d7ffdd0519c5c16",
     "sport": "soccer_efl_champ"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-29 14:46 KST",
+  "collected_at": "2026-12-30 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

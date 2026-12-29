@@ -1,0 +1,89 @@
+{
+  "id": "AF-1557565",
+  "sport": "soccer",
+  "league": "프리미어리그 Regular Season - 20",
+  "league_id": 39,
+  "league_name": "프리미어리그",
+  "kickoff": "2027-01-06 04:30 KST",
+  "kickoff_iso": "2027-01-06T04:30:00+09:00",
+  "home": "노팅엄 포리스트",
+  "away": "헐 시티",
+  "home_en": "Nottingham Forest",
+  "away_en": "Hull City",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.541,
+    "away_goals": 1.253
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.148,
+      "xg_against": 0.996,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 0.9,
+      "played": 8,
+      "record": "3승 2무 3패",
+      "form": "DDDWL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.287,
+      "xg_against": 1.366,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 1.3,
+      "played": 8,
+      "record": "3승 1무 4패",
+      "form": "DWWLD"
+    }
+  },
+  "lineup": {
+    "home_absent": [
+      "N. Savona (Jumpers Knee)"
+    ],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": "City Ground",
+  "source_ids": {
+    "api_football_fixture": 1557565,
+    "home_team": 65,
+    "away_team": 64,
+    "league": 39,
+    "season": 2026
+  },
+  "table": "노팅엄 포리스트 13위 18점 (4승6무7패, 득실 -6) / 헐 시티 9위 25점 (6승7무4패, 득실 +6)",
+  "head_to_head": [
+    "2026-12-02 헐 시티 1-1 노팅엄 포리스트",
+    "2022-05-07 헐 시티 1-1 노팅엄 포리스트",
+    "2021-12-18 노팅엄 포리스트 2-1 헐 시티",
+    "2019-12-26 헐 시티 0-2 노팅엄 포리스트",
+    "2019-10-23 노팅엄 포리스트 1-2 헐 시티"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-28 Premier League",
+    "home_days_rest": 9,
+    "away_prev": "2026-12-30 Premier League",
+    "away_days_rest": 7
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2026-12-30 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ]
+}

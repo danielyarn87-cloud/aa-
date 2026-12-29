@@ -12,11 +12,11 @@
   "away_en": "Adelaide United",
   "odds": {
     "line": 3.5,
-    "home": 1.97,
-    "best_home": 2.12,
+    "home": 1.99,
+    "best_home": 2.14,
     "draw": 3.72,
     "best_draw": 4.0,
-    "away": 3.21,
+    "away": 3.19,
     "best_away": 3.41,
     "over": 2.2,
     "best_over": 2.29,
@@ -25,7 +25,7 @@
     "totals": {
       "2.5": {
         "over": 1.52,
-        "under": 2.34
+        "under": 2.31
       },
       "3.5": {
         "over": 2.2,
@@ -67,13 +67,23 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Calver (Ankle Injury)",
+      "C. Elliot (Rib Injury)",
+      "N. Pijnaker (Muscle Injury)",
+      "L. Vicelich (Inactive)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "B. Burkitt (Injury)",
+      "J. Najdovski (Knee Injury)",
+      "F. Talladira (Injury)",
+      "R. White (Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Go Media Stadium",
@@ -102,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-29 14:46 KST",
+  "collected_at": "2026-12-30 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

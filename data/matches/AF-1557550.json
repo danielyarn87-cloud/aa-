@@ -12,20 +12,20 @@
   "away_en": "Manchester United",
   "odds": {
     "line": 3.5,
-    "home": 1.68,
-    "best_home": 1.77,
-    "draw": 4.13,
-    "best_draw": 4.36,
-    "away": 4.5,
+    "home": 1.67,
+    "best_home": 1.74,
+    "draw": 4.16,
+    "best_draw": 4.4,
+    "away": 4.53,
     "best_away": 4.92,
-    "over": 2.24,
+    "over": 2.23,
     "best_over": 2.36,
-    "under": 1.59,
+    "under": 1.6,
     "best_under": 1.65,
     "totals": {
       "3.5": {
-        "over": 2.24,
-        "under": 1.59
+        "over": 2.23,
+        "under": 1.6
       },
       "2.5": {
         "over": 1.53,
@@ -97,8 +97,8 @@
     "2025-01-19 맨체스터 유나이티드 1-3 브라이턴"
   ],
   "schedule": {
-    "home_prev": "2026-12-27 Premier League",
-    "home_days_rest": 6,
+    "home_prev": "2026-12-30 Premier League",
+    "home_days_rest": 3,
     "away_prev": "2026-12-28 Premier League",
     "away_days_rest": 5
   },
@@ -106,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-29 14:46 KST",
+  "collected_at": "2026-12-30 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

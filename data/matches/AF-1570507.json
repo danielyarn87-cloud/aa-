@@ -12,23 +12,23 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 2.52,
-    "best_home": 2.7,
+    "home": 2.51,
+    "best_home": 2.66,
     "draw": 3.52,
     "best_draw": 3.67,
-    "away": 2.64,
+    "away": 2.66,
     "best_away": 2.8,
-    "over": 1.73,
+    "over": 1.72,
     "best_over": 1.81,
-    "under": 2.07,
-    "best_under": 2.2,
+    "under": 2.08,
+    "best_under": 2.18,
     "totals": {
       "2.5": {
-        "over": 1.73,
-        "under": 2.07
+        "over": 1.72,
+        "under": 2.08
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
     "event_id": "b8be5d6fc3274b3e4ab7f0d8b405a186",
     "sport": "soccer_spain_la_liga"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-29 14:46 KST",
+  "collected_at": "2026-12-30 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
