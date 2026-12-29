@@ -47247,7 +47247,7 @@
           "prob": 0.52,
           "ev": -0.0848,
           "reason": "블랙번은 원정 11경기에서 2승 4무 5패이고 경기당 1.9골을 내줬습니다. 렉섬은 홈 11경기에서 6승 3무 2패입니다. 최근 5경기 흐름은 표본이 작아 보조로만 봤습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1563368",
@@ -47278,8 +47278,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-30 05:17 KST"
     },
     {
       "id": "202612280851-park_field-g1",
@@ -47908,7 +47909,7 @@
           "prob": 0.51,
           "ev": -0.1024,
           "reason": "렉섬은 홈 11경기에서 6승 3무 2패, 경기당 1.6골을 넣고 0.9골을 내줍니다. 블랙번은 원정에서 경기당 1.9골을 내주고 최근 LDLLL입니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1563367",
@@ -47939,8 +47940,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-30 05:17 KST"
     },
     {
       "id": "202612280851-hogu-g1",
@@ -48239,7 +48241,7 @@
           "prob": 0.52,
           "ev": -0.0848,
           "reason": "렉섬이 순위 10위로 블랙번 15위보다 위에 있고 홈 6승 3무 2패로 안정적입니다",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1557542",
@@ -48270,8 +48272,9 @@
           "hit": null
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-30 05:17 KST"
     },
     {
       "id": "202612281901-kim_data-g2",
@@ -48363,11 +48366,12 @@
           "prob": 0.5,
           "ev": -0.12,
           "reason": "렉섬은 홈 11경기에서 6승 3무 2패, 경기당 1.6골 득점, 0.9골 실점으로 안정적입니다. 블랙번은 원정에서 5패, 경기당 1.9골을 내주고 최근 5경기 LDLLL입니다.",
-          "hit": null
+          "hit": false
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-30 05:17 KST"
     },
     {
       "id": "202612281901-lee_contra-g2",
