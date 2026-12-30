@@ -12,20 +12,20 @@
   "away_en": "Bolton",
   "odds": {
     "line": 2.5,
-    "home": 1.85,
+    "home": 1.86,
     "best_home": 2.02,
-    "draw": 3.53,
+    "draw": 3.52,
     "best_draw": 3.7,
-    "away": 3.93,
+    "away": 3.87,
     "best_away": 4.3,
-    "over": 1.84,
-    "best_over": 1.97,
-    "under": 1.89,
+    "over": 1.83,
+    "best_over": 1.91,
+    "under": 1.91,
     "best_under": 1.96,
     "totals": {
       "2.5": {
-        "over": 1.84,
-        "under": 1.89
+        "over": 1.83,
+        "under": 1.91
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.587,
-    "away_goals": 1.246
+    "home_goals": 1.576,
+    "away_goals": 1.281
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.597,
-      "xg_against": 0.974,
+      "xg_for": 1.595,
+      "xg_against": 0.982,
       "raw_goals_for": 1.6,
       "raw_goals_against": 0.9,
       "played": 11,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.603,
-      "xg_against": 1.754,
+      "xg_for": 1.61,
+      "xg_against": 1.752,
       "raw_goals_for": 1.7,
       "raw_goals_against": 1.8,
       "played": 11,
@@ -83,7 +83,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "렉섬 10위 35점 (9승8무6패, 득실 +3) / 볼턴 13위 33점 (10승3무10패, 득실 -5)",
+  "table": "렉섬 11위 35점 (9승8무7패, 득실 +2) / 볼턴 13위 33점 (10승3무11패, 득실 -6)",
   "head_to_head": [
     "2026-12-11 볼턴 1-0 렉섬",
     "2025-03-01 렉섬 0-0 볼턴",
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:15 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

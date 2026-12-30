@@ -12,20 +12,20 @@
   "away_en": "Cardiff",
   "odds": {
     "line": 3.5,
-    "home": 1.89,
-    "best_home": 2.08,
-    "draw": 4.08,
+    "home": 1.88,
+    "best_home": 2.06,
+    "draw": 4.07,
     "best_draw": 4.38,
-    "away": 3.26,
-    "best_away": 3.55,
-    "over": 1.77,
-    "best_over": 1.87,
-    "under": 1.95,
+    "away": 3.27,
+    "best_away": 3.6,
+    "over": 1.75,
+    "best_over": 1.8,
+    "under": 1.97,
     "best_under": 2.03,
     "totals": {
       "3.5": {
-        "over": 1.77,
-        "under": 1.95
+        "over": 1.75,
+        "under": 1.97
       },
       "2.5": {
         "over": 1.29,
@@ -38,32 +38,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.587,
-    "away_goals": 1.246
+    "home_goals": 1.576,
+    "away_goals": 1.281
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.304,
-      "xg_against": 0.817,
-      "raw_goals_for": 2.5,
-      "raw_goals_against": 0.7,
-      "played": 11,
-      "record": "9승 2무 0패",
-      "form": "LDLWL"
+      "설명": "홈 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.155,
+      "xg_against": 0.976,
+      "raw_goals_for": 2.3,
+      "raw_goals_against": 0.9,
+      "played": 12,
+      "record": "9승 2무 1패",
+      "form": "DLWLL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.131,
-      "xg_against": 1.833,
-      "raw_goals_for": 1.1,
-      "raw_goals_against": 1.9,
-      "played": 11,
-      "record": "1승 3무 7패",
-      "form": "WDWWL"
+      "설명": "원정 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.296,
+      "xg_against": 1.915,
+      "raw_goals_for": 1.3,
+      "raw_goals_against": 2.0,
+      "played": 12,
+      "record": "2승 3무 7패",
+      "form": "DWWLW"
     }
   },
   "lineup": {
@@ -78,7 +78,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "St. Mary's Stadium",
   "source_ids": {
     "api_football_fixture": 1563378,
     "home_team": 41,
@@ -86,7 +86,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "사우샘프턴 8위 35점 (11승6무6패, 득실 +12) / 카디프 16위 28점 (7승7무9패, 득실 -2)",
+  "table": "사우샘프턴 10위 35점 (11승6무7패, 득실 +9) / 카디프 15위 31점 (8승7무9패, 득실 -1)",
   "head_to_head": [
     "2026-12-12 카디프 4-1 사우샘프턴",
     "2024-08-28 카디프 3-5 사우샘프턴",
@@ -95,16 +95,16 @@
     "2021-07-27 카디프 0-4 사우샘프턴"
   ],
   "schedule": {
-    "home_prev": "2026-12-27 Championship",
-    "home_days_rest": 6,
-    "away_prev": "2026-12-27 Championship",
-    "away_days_rest": 6
+    "home_prev": "2026-12-30 Championship",
+    "home_days_rest": 2,
+    "away_prev": "2026-12-30 Championship",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:15 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

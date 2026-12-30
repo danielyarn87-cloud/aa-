@@ -12,8 +12,8 @@
   "away_en": "Perth Glory",
   "odds": {
     "line": 2.5,
-    "home": 1.6,
-    "best_home": 1.68,
+    "home": 1.59,
+    "best_home": 1.67,
     "draw": 3.95,
     "best_draw": 4.2,
     "away": 4.73,
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.52,
-    "away_goals": 1.22
+    "home_goals": 1.51,
+    "away_goals": 1.235
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.394,
-      "xg_against": 1.266,
+      "xg_for": 1.39,
+      "xg_against": 1.272,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.3,
       "played": 4,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.833,
-      "xg_against": 1.445,
+      "xg_for": 0.838,
+      "xg_against": 1.441,
       "raw_goals_for": 0.6,
       "raw_goals_against": 1.4,
       "played": 5,
@@ -84,7 +84,7 @@
     "league": 188,
     "season": 2026
   },
-  "table": "멜버른 빅토리 8위 9점 (1승6무1패, 득실 +0) / 퍼스 글로리 9위 7점 (2승1무5패, 득실 +0)",
+  "table": "멜버른 빅토리 8위 9점 (1승6무2패, 득실 -1) / 퍼스 글로리 9위 7점 (2승1무5패, 득실 +0)",
   "head_to_head": [
     "2026-01-02 멜버른 빅토리 3-2 퍼스 글로리",
     "2025-10-31 퍼스 글로리 0-2 멜버른 빅토리",
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:15 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -14,9 +14,9 @@
     "line": 2.5,
     "home": 1.94,
     "best_home": 2.12,
-    "draw": 3.32,
+    "draw": 3.31,
     "best_draw": 3.45,
-    "away": 3.79,
+    "away": 3.8,
     "best_away": 4.03,
     "over": 2.05,
     "best_over": 2.1,
@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.587,
-    "away_goals": 1.246
+    "home_goals": 1.576,
+    "away_goals": 1.281
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.519,
-      "xg_against": 0.817,
+      "xg_for": 1.516,
+      "xg_against": 0.824,
       "raw_goals_for": 1.5,
       "raw_goals_against": 0.7,
       "played": 11,
@@ -52,14 +52,14 @@
       "form": "WDLWD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.367,
-      "xg_against": 1.597,
-      "raw_goals_for": 1.4,
-      "raw_goals_against": 1.6,
-      "played": 11,
-      "record": "5승 2무 4패",
-      "form": "WLWDL"
+      "설명": "원정 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.456,
+      "xg_against": 1.515,
+      "raw_goals_for": 1.5,
+      "raw_goals_against": 1.5,
+      "played": 12,
+      "record": "6승 2무 4패",
+      "form": "LWDLW"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "웨스트브로미치 3위 43점 (12승7무4패, 득실 +14) / 스토크 4위 42점 (13승3무7패, 득실 +6)",
+  "table": "웨스트브로미치 4위 43점 (12승7무5패, 득실 +8) / 스토크 2위 45점 (14승3무7패, 득실 +9)",
   "head_to_head": [
     "2026-12-12 스토크 1-0 웨스트브로미치",
     "2026-02-07 웨스트브로미치 0-0 스토크",
@@ -91,14 +91,14 @@
   "schedule": {
     "home_prev": "2026-12-30 Championship",
     "home_days_rest": 2,
-    "away_prev": "2026-12-27 Championship",
-    "away_days_rest": 6
+    "away_prev": "2026-12-30 Championship",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:15 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

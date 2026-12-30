@@ -12,9 +12,9 @@
   "away_en": "Brentford",
   "odds": {
     "line": 2.5,
-    "home": 4.38,
+    "home": 4.4,
     "best_home": 4.7,
-    "draw": 4.09,
+    "draw": 4.1,
     "best_draw": 4.35,
     "away": 1.73,
     "best_away": 1.79,
@@ -76,6 +76,7 @@
       "N. Collins (Knee Injury)",
       "R. Henry (Hip Injury)",
       "A. Hickey (Hamstring Injury)",
+      "M. Jensen (Injury)",
       "J. Schuster (Foot Injury)",
       "C. Wilson (Foot Injury)"
     ],
@@ -111,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:14 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

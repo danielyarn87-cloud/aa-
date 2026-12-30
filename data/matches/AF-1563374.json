@@ -12,20 +12,20 @@
   "away_en": "Blackburn",
   "odds": {
     "line": 2.5,
-    "home": 2.22,
+    "home": 2.23,
     "best_home": 2.32,
-    "draw": 3.36,
-    "best_draw": 3.58,
-    "away": 2.99,
-    "best_away": 3.21,
-    "over": 1.88,
-    "best_over": 1.94,
-    "under": 1.85,
-    "best_under": 1.92,
+    "draw": 3.41,
+    "best_draw": 3.67,
+    "away": 2.94,
+    "best_away": 3.05,
+    "over": 1.84,
+    "best_over": 1.89,
+    "under": 1.89,
+    "best_under": 2.01,
     "totals": {
       "2.5": {
-        "over": 1.88,
-        "under": 1.85
+        "over": 1.84,
+        "under": 1.89
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 14곳 북메이커)",
@@ -34,32 +34,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.587,
-    "away_goals": 1.246
+    "home_goals": 1.576,
+    "away_goals": 1.281
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.126,
-      "xg_against": 1.446,
-      "raw_goals_for": 1.0,
+      "설명": "홈 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.195,
+      "xg_against": 1.456,
+      "raw_goals_for": 1.1,
       "raw_goals_against": 1.5,
-      "played": 11,
-      "record": "2승 4무 5패",
-      "form": "DWWDD"
+      "played": 12,
+      "record": "2승 5무 5패",
+      "form": "WWDDD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.288,
-      "xg_against": 1.833,
+      "설명": "원정 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.296,
+      "xg_against": 1.755,
       "raw_goals_for": 1.3,
-      "raw_goals_against": 1.9,
-      "played": 11,
-      "record": "2승 4무 5패",
-      "form": "LDLLL"
+      "raw_goals_against": 1.8,
+      "played": 12,
+      "record": "3승 4무 5패",
+      "form": "DLLLW"
     }
   },
   "lineup": {
@@ -77,7 +77,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Pride Park",
+  "venue": "Pride Park Stadium",
   "source_ids": {
     "api_football_fixture": 1563374,
     "home_team": 69,
@@ -85,7 +85,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "더비 21위 20점 (4승8무11패, 득실 -17) / 블랙번 15위 29점 (8승5무10패, 득실 -5)",
+  "table": "더비 21위 21점 (4승9무11패, 득실 -17) / 블랙번 14위 32점 (9승5무10패, 득실 -4)",
   "head_to_head": [
     "2026-12-12 블랙번 0-1 더비",
     "2026-02-28 더비 3-1 블랙번",
@@ -94,16 +94,16 @@
     "2024-08-09 블랙번 4-2 더비"
   ],
   "schedule": {
-    "home_prev": "2026-12-27 Championship",
-    "home_days_rest": 6,
-    "away_prev": "2026-12-27 Championship",
-    "away_days_rest": 6
+    "home_prev": "2026-12-30 Championship",
+    "home_days_rest": 2,
+    "away_prev": "2026-12-30 Championship",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:15 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

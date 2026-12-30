@@ -12,19 +12,19 @@
   "away_en": "Liverpool",
   "odds": {
     "line": 3.5,
-    "home": 2.5,
-    "best_home": 2.64,
-    "draw": 3.86,
-    "best_draw": 4.06,
-    "away": 2.54,
+    "home": 2.49,
+    "best_home": 2.6,
+    "draw": 3.83,
+    "best_draw": 4.0,
+    "away": 2.57,
     "best_away": 2.72,
-    "over": 2.04,
+    "over": 2.05,
     "best_over": 2.15,
     "under": 1.75,
-    "best_under": 1.84,
+    "best_under": 1.83,
     "totals": {
       "3.5": {
-        "over": 2.04,
+        "over": 2.05,
         "under": 1.75
       },
       "2.5": {
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:14 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

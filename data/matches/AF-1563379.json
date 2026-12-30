@@ -12,12 +12,12 @@
   "away_en": "Charlton",
   "odds": {
     "line": 2.5,
-    "home": 1.54,
-    "best_home": 1.63,
-    "draw": 4.13,
+    "home": 1.53,
+    "best_home": 1.6,
+    "draw": 4.14,
     "best_draw": 4.4,
-    "away": 5.33,
-    "best_away": 6.0,
+    "away": 5.25,
+    "best_away": 5.84,
     "over": 1.67,
     "best_over": 1.72,
     "under": 2.1,
@@ -28,38 +28,38 @@
         "under": 2.1
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
     "event_id": "5fb2429c81f14e98a729e6f7f5019f53",
     "sport": "soccer_efl_champ"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.587,
-    "away_goals": 1.246
+    "home_goals": 1.576,
+    "away_goals": 1.281
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.597,
-      "xg_against": 0.817,
-      "raw_goals_for": 1.6,
-      "raw_goals_against": 0.7,
-      "played": 11,
-      "record": "5승 4무 2패",
-      "form": "WLDDD"
+      "설명": "홈 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.675,
+      "xg_against": 0.896,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 0.8,
+      "played": 12,
+      "record": "5승 5무 2패",
+      "form": "LDDDD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.817,
-      "xg_against": 1.911,
+      "설명": "원정 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.816,
+      "xg_against": 1.835,
       "raw_goals_for": 0.7,
-      "raw_goals_against": 2.0,
-      "played": 11,
-      "record": "1승 3무 7패",
-      "form": "WLDDW"
+      "raw_goals_against": 1.9,
+      "played": 12,
+      "record": "1승 3무 8패",
+      "form": "LDDWL"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 40,
     "season": 2026
   },
-  "table": "스완지 6위 36점 (10승6무7패, 득실 +7) / 찰턴 17위 28점 (7승7무9패, 득실 -8)",
+  "table": "스완지 7위 37점 (10승7무7패, 득실 +7) / 찰턴 18위 28점 (7승7무10패, 득실 -9)",
   "head_to_head": [
     "2026-12-12 찰턴 1-1 스완지",
     "2026-05-02 스완지 3-1 찰턴",
@@ -89,16 +89,16 @@
     "2020-01-02 스완지 1-0 찰턴"
   ],
   "schedule": {
-    "home_prev": "2026-12-27 Championship",
-    "home_days_rest": 6,
-    "away_prev": "2026-12-27 Championship",
-    "away_days_rest": 6
+    "home_prev": "2026-12-30 Championship",
+    "home_days_rest": 2,
+    "away_prev": "2026-12-30 Championship",
+    "away_days_rest": 2
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:15 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

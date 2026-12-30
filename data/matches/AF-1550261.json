@@ -12,19 +12,19 @@
   "away_en": "Torino",
   "odds": {
     "line": 2.5,
-    "home": 1.49,
-    "best_home": 1.56,
-    "draw": 4.25,
+    "home": 1.48,
+    "best_home": 1.54,
+    "draw": 4.27,
     "best_draw": 4.53,
-    "away": 6.31,
+    "away": 6.4,
     "best_away": 7.6,
-    "over": 1.84,
+    "over": 1.83,
     "best_over": 1.89,
     "under": 1.92,
     "best_under": 2.06,
     "totals": {
       "2.5": {
-        "over": 1.84,
+        "over": 1.83,
         "under": 1.92
       }
     },
@@ -83,7 +83,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 09:15 KST",
+  "collected_at": "2026-12-30 14:04 KST",
   "odds_first": {
     "line": 2.5,
     "home": 1.49,
