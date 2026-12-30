@@ -7,15 +7,15 @@
     "home": "입스위치",
     "away": "첼시",
     "odds": {
-      "line": 3.5,
+      "line": 2.5,
       "home": 4.99,
       "best_home": 5.5,
       "draw": 4.4,
       "best_draw": 4.8,
       "away": 1.58,
       "best_away": 1.66,
-      "over": 2.37,
-      "under": 1.58,
+      "over": 1.52,
+      "under": 2.42,
       "totals": {
         "3.5": {
           "over": 2.37,
@@ -162,26 +162,26 @@
     },
     "over_under": {
       "market": "over_under",
-      "pick": "under",
+      "pick": "over",
       "share": 1.0,
-      "tally": "0:3",
+      "tally": "3:0",
       "probs": {
-        "over": 0.43067733923142476,
-        "under": 0.5693226607685753
+        "over": 0.5879710143181932,
+        "under": 0.4120289856818068
       },
       "market_probs": {
-        "over": 0.39999999999999997,
-        "under": 0.6
+        "over": 0.6142131979695432,
+        "under": 0.38578680203045684
       },
       "edges": {
-        "over": 0.020705293978476647,
-        "under": -0.10047019598565099
+        "over": -0.10628405823634635,
+        "under": -0.002889854650027557
       },
       "value_pick": false,
       "value_alerts": [],
       "dissent": []
     },
-    "line": 3.5,
+    "line": 2.5,
     "weights": {
       "kim_data": 0.9925916756969899,
       "park_field": 1.0034616085902044,
@@ -201,8 +201,8 @@
         "away": 0.5
       },
       "pick_1x2": "away",
-      "over_prob": 0.39,
-      "pick_ou": "under",
+      "over_prob": 0.59,
+      "pick_ou": "over",
       "confidence": "medium",
       "key_reasons": [
         "기초 득점 모델은 입스위치 1.34골, 첼시 1.89골을 예상하고 승리 가능성을 입스위치 27%, 무승부 22%, 첼시 50%로 봅니다. 첼시의 원정 경기당 득점(보정 1.65)이 입스위치의 홈 경기당 득점(보정 1.15)보다 0.5골 높아 이 격차가 방향을 만듭니다.",
@@ -235,8 +235,8 @@
         "away": 0.55
       },
       "pick_1x2": "away",
-      "over_prob": 0.4,
-      "pick_ou": "under",
+      "over_prob": 0.6,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "입스위치는 19위로 홈 8경기에서 경기당 1.0골밖에 못 넣었고 최근 흐름도 LLLLD입니다. 공격이 풀리지 않는 팀이라 3골 이상 경기를 혼자 만들기는 어렵습니다.",
@@ -270,8 +270,8 @@
         "away": 0.49
       },
       "pick_1x2": "away",
-      "over_prob": 0.42,
-      "pick_ou": "under",
+      "over_prob": 0.6,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "첼시가 이길 가능성은 시장 약 60%, 득점 모델 약 50%로 둘 다 60% 안팎이라 압도적이지 않습니다. 그래서 무승부와 이변 경로를 따져 봤고, 이 경기의 무승부 가능성은 27%, 입스위치 승리는 24%로 봤습니다. 첼시 승리 가능성은 49%로 시장보다 약 11%p 낮습니다.",
@@ -306,7 +306,7 @@
         "away": 0.43
       },
       "pick_1x2": "away",
-      "over_prob": 0.56,
+      "over_prob": 0.66,
       "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
@@ -344,8 +344,8 @@
         "away": 0.5
       },
       "pick_1x2": "away",
-      "over_prob": 0.41,
-      "pick_ou": "under",
+      "over_prob": 0.62,
+      "pick_ou": "over",
       "confidence": "medium",
       "key_reasons": [
         "득점 모델은 입스위치 1.34골, 첼시 1.89골을 예상합니다. 첼시의 원정 득점(보정 1.65골)이 입스위치의 홈 득점(보정 1.15골)보다 0.5골 높아 첼시 승리가 가장 높은 가능성입니다.",
@@ -377,8 +377,8 @@
         "away": 0.54
       },
       "pick_1x2": "away",
-      "over_prob": 0.41,
-      "pick_ou": "under",
+      "over_prob": 0.6,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "입스위치는 19위로 홈 8경기에서 경기당 1.0골밖에 못 넣었고 최근 5경기도 LLLLD라, 홈에서 직접 만들어 낼 득점이 많지 않습니다.",
@@ -412,8 +412,8 @@
         "away": 0.5
       },
       "pick_1x2": "away",
-      "over_prob": 0.42,
-      "pick_ou": "under",
+      "over_prob": 0.61,
+      "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
         "첼시 승리는 시장이 약 60%로 보지만, 득점 모델은 50% 안팎이라 시장이 다소 앞서 있습니다. 첼시 승리를 50%로 두고 시장보다 낮게 봤습니다.",
@@ -445,7 +445,7 @@
         "away": 0.49
       },
       "pick_1x2": "away",
-      "over_prob": 0.5,
+      "over_prob": 0.6,
       "pick_ou": "over",
       "confidence": "low",
       "key_reasons": [
@@ -477,7 +477,7 @@
       "draw": 0.22438051002608944,
       "away": 0.5027441388245821
     },
-    "over_prob": 0.40353924690934856,
+    "over_prob": 0.6257525300414118,
     "lambdas": [
       1.3405725388601035,
       1.8866690590111643
@@ -491,12 +491,18 @@
       "away": 0.5967569213039721
     },
     "ou": {
-      "over": 0.39999999999999997,
-      "under": 0.6
+      "over": 0.6142131979695432,
+      "under": 0.38578680203045684
     },
     "margin_1x2": 0.060584921280996795
   },
   "engine": "Claude API (claude-sonnet-5-5)",
   "analyzed_at": "2026-12-28 09:05 KST",
-  "pick_history": []
+  "pick_history": [],
+  "line_history": [
+    {
+      "from": 3.5,
+      "to": 2.5
+    }
+  ]
 }
