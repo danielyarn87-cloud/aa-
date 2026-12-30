@@ -3,7 +3,7 @@
   "accounts": {
     "kim_data": {
       "name": "김데이터",
-      "bankroll": 988149,
+      "bankroll": 938149,
       "deposited": 3000000,
       "busts": [
         {
@@ -22,7 +22,7 @@
     },
     "park_field": {
       "name": "박현장",
-      "bankroll": 638498,
+      "bankroll": 588498,
       "deposited": 3000000,
       "busts": [
         {
@@ -41,7 +41,7 @@
     },
     "lee_contra": {
       "name": "이역발",
-      "bankroll": 414000,
+      "bankroll": 364000,
       "deposited": 1000000,
       "busts": [
         {
@@ -52,7 +52,7 @@
     },
     "hogu": {
       "name": "호구형",
-      "bankroll": 627499,
+      "bankroll": 577499,
       "deposited": 2000000,
       "busts": [
         {
@@ -49094,6 +49094,190 @@
           "ev": 0.055,
           "reason": "순위와 최근 흐름을 보면 멜버른 시티가 조금 앞서 보여서 원정승 쪽으로 봤습니다. 다만 두 팀 모두 득점이 적고 박빙 경기가 많아 확신은 낮습니다. 총 득점은 회사 기록을 감안해 오버를 아주 근소하게 골랐습니다.",
           "hit": null
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612301347-kim_data-g1",
+      "member_id": "kim_data",
+      "member_name": "고광렬",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2027-01-01"
+      ],
+      "placed_at": "2026-12-30 13:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.84,
+      "prob": 0.3025,
+      "expected": 8080,
+      "legs": [
+        {
+          "match_id": "AF-1593733",
+          "title": "오클랜드 FC vs 애들레이드 유나이티드",
+          "kickoff": "2027-01-01 13:00 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "오클랜드 FC 승",
+          "line": null,
+          "odds": 1.99,
+          "prob": 0.55,
+          "ev": 0.0945,
+          "reason": "득점 모델은 오클랜드 FC 1.90골, 애들레이드 유나이티드 0.88골을 예상하고 승 61.5%, 무 21.8%, 패 16.8%를 냅니다. 표본이 4경기뿐이라 오클랜드 FC 승리 가능성은 55%로 낮췄습니다."
+        },
+        {
+          "match_id": "AF-1667380",
+          "title": "가시마 앤틀러스 vs 감바 오사카",
+          "kickoff": "2027-01-01 13:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.93,
+          "prob": 0.55,
+          "ev": 0.0615,
+          "reason": "가시마의 승리 가능성을 49% 안팎으로 보고 예측은 가시마 승리입니다. 예상 득점 합계가 약 2.3골이라 2.5골 기준은 근소하게 언더로 봅니다. 표본이 작고 결장자 자료가 없어 확신은 낮습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612301347-park_field-g1",
+      "member_id": "park_field",
+      "member_name": "고니",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2027-01-01"
+      ],
+      "placed_at": "2026-12-30 13:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.11,
+      "prob": 0.3286,
+      "expected": 1097,
+      "legs": [
+        {
+          "match_id": "AF-1593733",
+          "title": "오클랜드 FC vs 애들레이드 유나이티드",
+          "kickoff": "2027-01-01 13:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.61,
+          "prob": 0.62,
+          "ev": -0.0018,
+          "reason": "오클랜드 FC가 애들레이드 유나이티드의 원정 수비 불안을 노려 약간 우세하다고 봅니다. 다만 결장자 4명의 포지션이 확인되지 않아 무승부도 크게 열어 둡니다. 총 득점은 오클랜드 FC 홈 경기가 평소 골이 적어 3.5골 기준 언더로 봅니다."
+        },
+        {
+          "match_id": "AF-1667380",
+          "title": "가시마 앤틀러스 vs 감바 오사카",
+          "kickoff": "2027-01-01 13:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.93,
+          "prob": 0.53,
+          "ev": 0.0229,
+          "reason": "모델 예상 득점 합계는 약 2.3골이고 맞대결 5경기 중 2.5골을 넘은 경기는 1번(2-1)뿐입니다. 회사 기록상 실제 골이 더 많이 나오는 편이라 오버 가능성은 0.47까지 올려 두었고, 언더는 아주 근소하게만 앞섭니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612301347-lee_contra-g1",
+      "member_id": "lee_contra",
+      "member_name": "아귀",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2027-01-01"
+      ],
+      "placed_at": "2026-12-30 13:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.11,
+      "prob": 0.318,
+      "expected": -551,
+      "legs": [
+        {
+          "match_id": "AF-1593733",
+          "title": "오클랜드 FC vs 애들레이드 유나이티드",
+          "kickoff": "2027-01-01 13:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.61,
+          "prob": 0.6,
+          "ev": -0.034,
+          "reason": "오클랜드 FC 홈 경기는 평균 1.8골로 적게 나왔고 최근 맞대결 5경기 중 4경기가 3골 이하여서 3.5골 기준은 언더가 약간 우세합니다."
+        },
+        {
+          "match_id": "AF-1667380",
+          "title": "가시마 앤틀러스 vs 감바 오사카",
+          "kickoff": "2027-01-01 13:45 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 2.5",
+          "line": 2.5,
+          "odds": 1.93,
+          "prob": 0.53,
+          "ev": 0.0229,
+          "reason": "모델이 보는 합계 득점은 약 2.3골입니다. 맞대결 득점도 낮아 2.5 기준은 근소하게 언더로 봅니다. 다만 회사 기록상 골이 많이 나오는 경향이 있어 오버를 47%로 높게 잡았습니다."
+        }
+      ],
+      "status": "open",
+      "payout": null
+    },
+    {
+      "id": "202612301347-hogu-g1",
+      "member_id": "hogu",
+      "member_name": "호구형",
+      "season": "2026-12",
+      "game": 1,
+      "size": 2,
+      "days": [
+        "2027-01-01"
+      ],
+      "placed_at": "2026-12-30 13:47 KST",
+      "stake": 50000,
+      "combined_odds": 3.22,
+      "prob": 0.3,
+      "expected": -1700,
+      "legs": [
+        {
+          "match_id": "AF-1593733",
+          "title": "오클랜드 FC vs 애들레이드 유나이티드",
+          "kickoff": "2027-01-01 13:00 KST",
+          "market": "ou",
+          "pick": "under",
+          "label": "언더 3.5",
+          "line": 3.5,
+          "odds": 1.61,
+          "prob": 0.6,
+          "ev": -0.034,
+          "reason": "순위와 애들레이드 유나이티드의 원정 전패 흐름을 보면 오클랜드 FC가 이길 가능성이 조금 높다고 생각합니다. 다만 양 팀 모두 결장자가 많고 홈 득점도 적어서 확신은 낮습니다. 3.5골 기준은 언더 쪽으로 보지만 회사 기록상 골이 많이 나오는 편이라 가능성은 반반에 가깝다고 봅니다."
+        },
+        {
+          "match_id": "AF-1667380",
+          "title": "가시마 앤틀러스 vs 감바 오사카",
+          "kickoff": "2027-01-01 13:45 KST",
+          "market": "1x2",
+          "pick": "home",
+          "label": "가시마 앤틀러스 승",
+          "line": null,
+          "odds": 2.0,
+          "prob": 0.5,
+          "ev": 0.0,
+          "reason": "감바는 J1 경기당 득점 1.05로 득점력이 낮고 무승부가 7번이라 비길 가능성이 있습니다"
         }
       ],
       "status": "open",
