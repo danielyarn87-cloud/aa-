@@ -16,30 +16,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.784,
-      "xg_against": 0.705,
-      "raw_goals_for": 1.875,
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.796,
+      "xg_against": 0.709,
+      "raw_goals_for": 1.9,
       "raw_goals_against": 0.5,
       "played": 8,
-      "record": "5승 3무 0패"
+      "record": "5승 3무 0패",
+      "form": "WDWLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.705,
-      "xg_against": 1.329,
-      "raw_goals_for": 1.875,
-      "raw_goals_against": 1.25,
-      "played": 8,
-      "record": "4승 2무 2패"
+      "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.591,
+      "xg_against": 1.205,
+      "raw_goals_for": 1.7,
+      "raw_goals_against": 1.1,
+      "played": 9,
+      "record": "4승 3무 2패",
+      "form": "DDWWD"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Elland Road",
   "source_ids": {
     "api_football_fixture": 1557563,
@@ -60,10 +62,26 @@
     "league": 39,
     "season": 2026
   },
-  "table": "리즈 6위 27점 (7승6무4패, 득실 +8) / 맨체스터 시티 2위 34점 (10승4무3패, 득실 +12)",
+  "table": "리즈 4위 30점 (8승6무4패, 득실 +13) / 맨체스터 시티 2위 35점 (10승5무3패, 득실 +12)",
+  "head_to_head": [
+    "2026-12-02 맨체스터 시티 2-0 리즈",
+    "2026-02-28 리즈 0-1 맨체스터 시티",
+    "2025-11-29 맨체스터 시티 3-2 리즈",
+    "2023-05-06 맨체스터 시티 2-1 리즈",
+    "2022-12-28 리즈 1-3 맨체스터 시티"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-30 Premier League",
+    "home_days_rest": 8,
+    "away_prev": "2026-12-30 Premier League",
+    "away_days_rest": 8
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST"
+  "collected_at": "2026-12-31 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ]
 }

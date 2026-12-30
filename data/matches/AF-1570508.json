@@ -12,20 +12,20 @@
   "away_en": "Athletic Club",
   "odds": {
     "line": 3.5,
-    "home": 4.27,
+    "home": 4.23,
     "best_home": 4.6,
     "draw": 4.22,
     "best_draw": 4.54,
     "away": 1.71,
     "best_away": 1.81,
-    "over": 2.15,
+    "over": 2.14,
     "best_over": 2.25,
-    "under": 1.66,
+    "under": 1.67,
     "best_under": 1.75,
     "totals": {
       "3.5": {
-        "over": 2.15,
-        "under": 1.66
+        "over": 2.14,
+        "under": 1.67
       },
       "2.5": {
         "over": 1.44,
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

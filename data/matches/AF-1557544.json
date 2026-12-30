@@ -12,30 +12,30 @@
   "away_en": "Sunderland",
   "odds": {
     "line": 2.5,
-    "home": 1.55,
-    "best_home": 1.6,
-    "draw": 4.32,
-    "best_draw": 4.53,
-    "away": 5.81,
-    "best_away": 6.4,
-    "over": 1.72,
-    "best_over": 1.79,
-    "under": 2.11,
-    "best_under": 2.24,
+    "home": 1.02,
+    "best_home": 1.14,
+    "draw": 33.4,
+    "best_draw": 70.0,
+    "away": 126.5,
+    "best_away": 200.0,
+    "over": 1.96,
+    "best_over": 2.2,
+    "under": 1.77,
+    "best_under": 1.97,
     "totals": {
       "2.5": {
-        "over": 1.72,
-        "under": 2.11
+        "over": 1.96,
+        "under": 1.77
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 16곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 12곳, 언더/오버 11곳 북메이커)",
     "event_id": "f75d58e41afc77de7f5e1fbf892a579d",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.802,
-      "xg_against": 1.796,
+      "xg_for": 1.796,
+      "xg_against": 1.8,
       "raw_goals_for": 1.9,
       "raw_goals_against": 2.0,
       "played": 8,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.138,
-      "xg_against": 1.66,
+      "xg_for": 1.141,
+      "xg_against": 1.655,
       "raw_goals_for": 1.1,
       "raw_goals_against": 1.7,
       "played": 9,
@@ -111,16 +111,16 @@
     "2016-02-13 선덜랜드 2-1 맨체스터 유나이티드"
   ],
   "schedule": {
-    "home_prev": "2026-12-28 Premier League",
-    "home_days_rest": 3,
-    "away_prev": "2026-12-27 Premier League",
-    "away_days_rest": 4
+    "home_prev": "2026-12-31 Premier League",
+    "home_days_rest": 0,
+    "away_prev": "2026-12-31 Premier League",
+    "away_days_rest": 0
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

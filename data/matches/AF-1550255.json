@@ -64,10 +64,23 @@
   },
   "lineup": {
     "home_absent": [
-      "P. Pellegri (Jumpers Knee)"
+      "R. Belghali (Shoulder Injury)",
+      "F. Israel (Shoulder Injury)",
+      "R. Mandragora (Thigh Injury)",
+      "R. Rodriguez (Inactive)",
+      "D. Zapata (Muscle Injury)"
     ],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_doubtful": [
+      "A. Ismajli (Thigh Injury)"
+    ],
+    "away_absent": [
+      "B. Franjic (Shoulder Injury)",
+      "Juan Jesus (Yellow Cards)",
+      "K. Perez (Illness)",
+      "S. Sohm (Muscle Injury)",
+      "M. Sverko (Hip Injury)",
+      "J. Yeboah (Illness)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -99,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

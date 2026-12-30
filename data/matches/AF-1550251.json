@@ -13,7 +13,7 @@
   "odds": {
     "line": 2.5,
     "home": 3.37,
-    "best_home": 3.65,
+    "best_home": 3.6,
     "draw": 3.76,
     "best_draw": 4.0,
     "away": 2.01,
@@ -68,11 +68,25 @@
   },
   "lineup": {
     "home_absent": [
-      "R. Sottil (Back Injury)"
+      "C. Inao Oulai (Red Card)",
+      "M. Pongracic (Muscle Injury)",
+      "R. Sottil (Back Injury)",
+      "V. Valdepenas (Thigh Injury)"
     ],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_doubtful": [
+      "P. Goncalves (Ankle Injury)",
+      "F. Parisi (Knee Injury - ACL)"
+    ],
+    "away_absent": [
+      "D. Doekhi (Calf Injury)",
+      "A. Furlanetto (Knee Injury)",
+      "A. Przyborek (Inactive)"
+    ],
+    "away_doubtful": [
+      "M. Cancellieri (Leg Injury)",
+      "N. Rovella (Inactive)",
+      "J. Sutalo (Muscle Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -104,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

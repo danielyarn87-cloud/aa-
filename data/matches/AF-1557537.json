@@ -11,35 +11,31 @@
   "home_en": "Aston Villa",
   "away_en": "Liverpool",
   "odds": {
-    "line": 3.5,
-    "home": 2.5,
-    "best_home": 2.6,
-    "draw": 3.83,
-    "best_draw": 4.06,
-    "away": 2.58,
-    "best_away": 2.72,
-    "over": 1.97,
-    "best_over": 2.06,
-    "under": 1.81,
-    "best_under": 1.9,
+    "line": 4.5,
+    "home": 1.56,
+    "best_home": 1.65,
+    "draw": 4.11,
+    "best_draw": 6.0,
+    "away": 5.4,
+    "best_away": 11.5,
+    "over": 2.0,
+    "best_over": 2.23,
+    "under": 1.73,
+    "best_under": 1.85,
     "totals": {
-      "3.5": {
-        "over": 1.97,
-        "under": 1.81
-      },
-      "2.5": {
-        "over": 1.4,
-        "under": 2.94
+      "4.5": {
+        "over": 2.0,
+        "under": 1.73
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 9곳 북메이커)",
     "event_id": "3a22512dccf13c475e6592e80fc898e3",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.435,
-      "xg_against": 1.213,
+      "xg_for": 1.43,
+      "xg_against": 1.216,
       "raw_goals_for": 1.4,
       "raw_goals_against": 1.2,
       "played": 9,
@@ -57,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.433,
-      "xg_against": 1.22,
+      "xg_for": 1.436,
+      "xg_against": 1.215,
       "raw_goals_for": 1.5,
       "raw_goals_against": 1.1,
       "played": 8,
@@ -68,25 +64,27 @@
   },
   "lineup": {
     "home_absent": [
-      "A. da Rocha (Personal Reasons)",
       "L. Goretzka (Muscle Injury)",
       "Joao Gomes (Red Card)",
-      "V. Lindelof (Hamstring Injury)",
       "A. Onana (Knee Injury - ACL)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "A. da Rocha (Personal Reasons)",
+      "V. Lindelof (Hamstring Injury)"
+    ],
     "away_absent": [
-      "B. Barcola (Injury)",
       "C. Bradley (Knee Injury)",
       "H. Ekitike (Achilles Tendon Injury)",
       "W. Endo (Calf Injury)",
+      "M. Kerkez (Yellow Cards)",
+      "A. Nallo (Leg Injury)"
+    ],
+    "away_doubtful": [
+      "B. Barcola (Injury)",
       "C. Gakpo (Injury)",
       "R. Gravenberch (Heel Injury)",
-      "M. Kerkez (Yellow Cards)",
-      "A. Nallo (Leg Injury)",
       "V. van Dijk (Knee Injury)"
     ],
-    "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -100,7 +98,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "애스턴 빌라 5위 28점 (7승7무3패, 득실 +8) / 리버풀 4위 30점 (8승6무3패, 득실 +7)",
+  "table": "애스턴 빌라 6위 28점 (7승7무3패, 득실 +8) / 리버풀 5위 30점 (8승6무3패, 득실 +7)",
   "head_to_head": [
     "2026-05-15 애스턴 빌라 4-2 리버풀",
     "2025-11-01 리버풀 2-0 애스턴 빌라",
@@ -109,16 +107,16 @@
     "2024-05-13 애스턴 빌라 3-3 리버풀"
   ],
   "schedule": {
-    "home_prev": "2026-12-26 Premier League",
-    "home_days_rest": 4,
-    "away_prev": "2026-12-27 Premier League",
-    "away_days_rest": 4
+    "home_prev": "2026-12-31 Premier League",
+    "home_days_rest": 0,
+    "away_prev": "2026-12-31 Premier League",
+    "away_days_rest": 0
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

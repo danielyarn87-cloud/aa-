@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
@@ -25,8 +25,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.148,
-      "xg_against": 0.996,
+      "xg_for": 1.142,
+      "xg_against": 1.0,
       "raw_goals_for": 1.0,
       "raw_goals_against": 0.9,
       "played": 8,
@@ -35,13 +35,13 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.287,
-      "xg_against": 1.366,
+      "xg_for": 1.291,
+      "xg_against": 1.36,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.3,
       "played": 8,
       "record": "3승 1무 4패",
-      "form": "DWWLD"
+      "form": "WWLDL"
     }
   },
   "lineup": {
@@ -64,7 +64,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "노팅엄 포리스트 13위 18점 (4승6무7패, 득실 -6) / 헐 시티 9위 25점 (6승7무4패, 득실 +6)",
+  "table": "노팅엄 포리스트 14위 18점 (4승6무7패, 득실 -6) / 헐 시티 10위 25점 (6승7무5패, 득실 +1)",
   "head_to_head": [
     "2026-12-02 헐 시티 1-1 노팅엄 포리스트",
     "2022-05-07 헐 시티 1-1 노팅엄 포리스트",
@@ -73,8 +73,8 @@
     "2019-10-23 노팅엄 포리스트 1-2 헐 시티"
   ],
   "schedule": {
-    "home_prev": "2026-12-28 Premier League",
-    "home_days_rest": 9,
+    "home_prev": "2026-12-31 Premier League",
+    "home_days_rest": 6,
     "away_prev": "2026-12-30 Premier League",
     "away_days_rest": 7
   },
@@ -82,7 +82,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ]

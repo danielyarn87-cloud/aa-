@@ -12,30 +12,20 @@
   "away_en": "Bournemouth",
   "odds": {
     "line": 2.5,
-    "home": 3.63,
-    "best_home": 3.9,
-    "draw": 3.59,
-    "best_draw": 3.8,
-    "away": 2.01,
-    "best_away": 2.12,
-    "over": 1.77,
-    "best_over": 1.86,
-    "under": 2.03,
-    "best_under": 2.12,
-    "totals": {
-      "2.5": {
-        "over": 1.77,
-        "under": 2.03
-      }
-    },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 15곳 북메이커)",
+    "home": 5.01,
+    "best_home": 5.8,
+    "draw": 1.86,
+    "best_draw": 2.02,
+    "away": 2.9,
+    "best_away": 3.15,
+    "source": "The Odds API 평균 배당 (승무패 18곳, 언더/오버 0곳 북메이커)",
     "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +33,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.511,
-      "xg_against": 2.014,
+      "xg_for": 1.505,
+      "xg_against": 2.018,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.3,
       "played": 8,
@@ -53,8 +43,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.433,
-      "xg_against": 1.875,
+      "xg_for": 1.436,
+      "xg_against": 1.869,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.0,
       "played": 8,
@@ -65,14 +55,15 @@
   "lineup": {
     "home_absent": [
       "H. Ahanor (Hamstring Injury)",
-      "B. Chilwell (Calf Injury)",
-      "C. Doucoure (Injury)",
       "J. Mateta (Hamstring Injury)",
       "C. Riad (Knee Injury - ACL)",
       "I. Sarr (Groin Injury)",
       "Q. Timber (Ankle Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "B. Chilwell (Calf Injury)",
+      "C. Doucoure (Injury)"
+    ],
     "away_absent": [
       "J. Sanchez (Ankle Injury)",
       "A. Toth (Hamstring Injury)",
@@ -101,16 +92,16 @@
     "2024-04-02 본머스 1-0 크리스털 팰리스"
   ],
   "schedule": {
-    "home_prev": "2026-12-28 Premier League",
-    "home_days_rest": 3,
-    "away_prev": "2026-12-27 Premier League",
-    "away_days_rest": 4
+    "home_prev": "2026-12-31 Premier League",
+    "home_days_rest": 0,
+    "away_prev": "2026-12-31 Premier League",
+    "away_days_rest": 0
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

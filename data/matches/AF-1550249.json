@@ -13,13 +13,13 @@
   "odds": {
     "line": 2.5,
     "home": 2.71,
-    "best_home": 2.85,
+    "best_home": 2.88,
     "draw": 2.99,
-    "best_draw": 3.15,
-    "away": 2.82,
-    "best_away": 3.0,
+    "best_draw": 3.13,
+    "away": 2.83,
+    "best_away": 3.05,
     "over": 2.46,
-    "best_over": 2.64,
+    "best_over": 2.62,
     "under": 1.53,
     "best_under": 1.6,
     "totals": {
@@ -64,10 +64,19 @@
   },
   "lineup": {
     "home_absent": [
-      "Riyad Idrissi (Jumpers Knee)"
+      "M. Felici (Knee Injury - ACL)",
+      "R. Kofler (Knee Injury)",
+      "J. Liteta (Knee Injury)",
+      "Y. Mina (Calf Injury)"
     ],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_doubtful": [
+      "K. Carlos (Thigh Injury)"
+    ],
+    "away_absent": [
+      "L. Colombo (Knee Injury - ACL)",
+      "Junior Messias (Calf Injury)",
+      "J. Nuredini (Surgery)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
     "status": "listed",
@@ -100,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

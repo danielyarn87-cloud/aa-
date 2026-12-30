@@ -16,27 +16,27 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.438,
-      "xg_against": 1.287,
-      "raw_goals_for": 1.4,
-      "raw_goals_against": 1.3,
-      "played": 8,
-      "record": "3승 3무 2패",
-      "form": "LDLLL"
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.28,
+      "xg_against": 1.141,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 1.1,
+      "played": 9,
+      "record": "3승 4무 2패",
+      "form": "DLLLD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.014,
-      "xg_against": 1.511,
+      "xg_for": 2.018,
+      "xg_against": 1.505,
       "raw_goals_for": 2.3,
       "raw_goals_against": 1.5,
       "played": 8,
@@ -64,7 +64,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "에버턴 14위 18점 (4승6무7패, 득실 -7) / 애스턴 빌라 5위 28점 (7승7무3패, 득실 +8)",
+  "table": "에버턴 13위 19점 (4승7무7패, 득실 -7) / 애스턴 빌라 6위 28점 (7승7무3패, 득실 +8)",
   "head_to_head": [
     "2026-12-02 애스턴 빌라 2-1 에버턴",
     "2026-01-18 애스턴 빌라 0-1 에버턴",
@@ -75,14 +75,14 @@
   "schedule": {
     "home_prev": "2026-12-30 Premier League",
     "home_days_rest": 6,
-    "away_prev": "2026-12-26 Premier League",
-    "away_days_rest": 10
+    "away_prev": "2026-12-31 Premier League",
+    "away_days_rest": 5
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ]

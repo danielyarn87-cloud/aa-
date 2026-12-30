@@ -16,8 +16,8 @@
     "best_home": 1.74,
     "draw": 3.85,
     "best_draw": 4.09,
-    "away": 4.43,
-    "best_away": 4.75,
+    "away": 4.4,
+    "best_away": 4.7,
     "over": 1.65,
     "best_over": 1.68,
     "under": 2.14,
@@ -56,14 +56,14 @@
       "form": "DDWDL"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.838,
-      "xg_against": 1.441,
-      "raw_goals_for": 0.6,
-      "raw_goals_against": 1.4,
-      "played": 5,
-      "record": "0승 1무 4패",
-      "form": "WDLLL"
+      "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.078,
+      "xg_against": 1.37,
+      "raw_goals_for": 1.0,
+      "raw_goals_against": 1.3,
+      "played": 6,
+      "record": "1승 1무 4패",
+      "form": "DLLLW"
     }
   },
   "lineup": {
@@ -95,14 +95,14 @@
   "schedule": {
     "home_prev": "2026-12-29 A-League",
     "home_days_rest": 4,
-    "away_prev": "2026-12-18 A-League",
-    "away_days_rest": 15
+    "away_prev": "2026-12-30 A-League",
+    "away_days_rest": 3
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:26 KST",
+  "collected_at": "2026-12-31 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

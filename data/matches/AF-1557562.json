@@ -16,30 +16,32 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.148,
-      "xg_against": 1.433,
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.142,
+      "xg_against": 1.436,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.5,
       "played": 8,
-      "record": "2승 3무 3패"
+      "record": "2승 3무 3패",
+      "form": "LLLLD"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (8경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.796,
-      "xg_against": 1.966,
-      "raw_goals_for": 0.625,
-      "raw_goals_against": 2.125,
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.782,
+      "xg_against": 1.942,
+      "raw_goals_for": 0.6,
+      "raw_goals_against": 2.1,
       "played": 8,
-      "record": "1승 1무 6패"
+      "record": "1승 1무 6패",
+      "form": "WLLDL"
     }
   },
   "lineup": {
@@ -48,10 +50,10 @@
     "away_absent": [],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "skipped",
-    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
   },
-  "collected_detail": "light",
+  "collected_detail": "full",
   "venue": "Portman Road",
   "source_ids": {
     "api_football_fixture": 1557562,
@@ -61,9 +63,25 @@
     "season": 2026
   },
   "table": "입스위치 20위 13점 (3승4무10패, 득실 -17) / 코번트리 16위 16점 (5승1무11패, 득실 -19)",
+  "head_to_head": [
+    "2026-12-01 코번트리 2-0 입스위치",
+    "2025-12-29 코번트리 0-2 입스위치",
+    "2025-12-06 입스위치 3-0 코번트리",
+    "2025-02-08 코번트리 1-4 입스위치",
+    "2024-04-30 코번트리 1-2 입스위치"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-31 Premier League",
+    "home_days_rest": 6,
+    "away_prev": "2026-12-31 Premier League",
+    "away_days_rest": 7
+  },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST"
+  "collected_at": "2026-12-31 06:04 KST",
+  "빠진 자료": [
+    "배당 (시장 예상과 비교 못 함)"
+  ]
 }

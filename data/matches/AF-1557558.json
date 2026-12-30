@@ -16,8 +16,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.541,
-    "away_goals": 1.253
+    "home_goals": 1.52,
+    "away_goals": 1.266
   },
   "stats": {
     "basis": "venue",
@@ -25,18 +25,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.311,
-      "xg_against": 0.633,
+      "xg_for": 2.305,
+      "xg_against": 0.636,
       "raw_goals_for": 2.6,
       "raw_goals_against": 0.4,
       "played": 8,
       "record": "6승 1무 1패",
-      "form": "DDWWW"
+      "form": "DWWWD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.433,
-      "xg_against": 1.875,
+      "xg_for": 1.436,
+      "xg_against": 1.869,
       "raw_goals_for": 1.5,
       "raw_goals_against": 2.0,
       "played": 8,
@@ -66,7 +66,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "브라이턴 3위 33점 (10승3무4패, 득실 +25) / 본머스 12위 23점 (6승5무6패, 득실 -1)",
+  "table": "브라이턴 3위 34점 (10승4무4패, 득실 +25) / 본머스 12위 23점 (6승5무6패, 득실 -1)",
   "head_to_head": [
     "2026-12-02 본머스 0-0 브라이턴",
     "2026-01-19 브라이턴 1-1 본머스",
@@ -77,14 +77,14 @@
   "schedule": {
     "home_prev": "2026-12-30 Premier League",
     "home_days_rest": 7,
-    "away_prev": "2026-12-27 Premier League",
-    "away_days_rest": 10
+    "away_prev": "2026-12-31 Premier League",
+    "away_days_rest": 6
   },
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:25 KST",
+  "collected_at": "2026-12-31 06:04 KST",
   "빠진 자료": [
     "배당 (시장 예상과 비교 못 함)"
   ]

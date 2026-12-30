@@ -59,14 +59,14 @@
       "form": "DLDLW"
     },
     "away": {
-      "설명": "원정 경기 경기당 득실 (11경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.374,
-      "xg_against": 1.516,
+      "설명": "원정 경기 경기당 득실 (12경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.376,
+      "xg_against": 1.595,
       "raw_goals_for": 1.4,
-      "raw_goals_against": 1.5,
-      "played": 11,
-      "record": "3승 4무 4패",
-      "form": "DDWLW"
+      "raw_goals_against": 1.6,
+      "played": 12,
+      "record": "3승 5무 4패",
+      "form": "DWLWD"
     }
   },
   "lineup": {
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 00:26 KST",
+  "collected_at": "2026-12-31 06:05 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
