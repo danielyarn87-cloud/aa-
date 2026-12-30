@@ -191,13 +191,22 @@ section{scroll-margin-top:48px;padding-top:18px}
 .my-b .chip.win{background:var(--gold);color:#1b2133}
 .my-b .chip.wait{background:transparent;border:1px solid var(--line)}
 .my-b .body{padding:4px 10px 10px;display:flex;flex-direction:column;gap:6px}
-.my-g{display:flex;align-items:center;gap:6px}
-.my-g .balls{gap:3px;flex:1}
-.my-g .rk{flex:none;width:40px;text-align:right;font-size:12px;font-weight:800;color:var(--ink3)}
-.my-g .rk.win{color:var(--gold)}
-.ball.miss{opacity:.28}
-.ball.bon{box-shadow:inset 0 -3px 0 rgba(0,0,0,.12),0 0 0 2px var(--card),0 0 0 4px var(--ink3);margin:0 2px}
-.my-draw{font-size:12px;color:var(--ink2);display:flex;align-items:center;gap:4px;flex-wrap:wrap;padding:4px 0 2px}
+.my-g{display:grid;grid-template-columns:20px max-content minmax(36px,1fr);align-items:center;gap:8px;padding:6px 4px;border-top:1px solid var(--line)}
+.my-g.won{background:var(--gold-soft);border-radius:10px;border-top-color:transparent}
+.my-g .no{font-size:12px;font-weight:800;color:var(--ink3);text-align:right;font-variant-numeric:tabular-nums}
+.my-g .balls{gap:4px;flex-wrap:nowrap}
+.my-g .ball{--s:min(30px,calc((100vw - 172px) / 6.5))}
+.my-g .rk{text-align:right;font-size:12px;font-weight:700;color:var(--ink3);white-space:nowrap}
+.my-g .rk.win{font-size:14px;font-weight:900;color:var(--gold)}
+.my-head{display:grid;grid-template-columns:20px max-content minmax(36px,1fr);gap:8px;padding:2px 4px 4px;font-size:11px;color:var(--ink3)}
+.my-head span:last-child{text-align:right}
+.ball.miss{opacity:.3}
+.ball.bon{opacity:.6;box-shadow:inset 0 -3px 0 rgba(0,0,0,.12),0 0 0 2px var(--card),0 0 0 3.5px var(--ink3)}
+.my-draw{background:var(--chip);border-radius:12px;padding:10px 12px;margin:2px 0 6px}
+.my-draw .lbl{display:block;font-size:12px;font-weight:700;color:var(--ink2);margin-bottom:6px}
+.my-draw .balls{gap:4px;flex-wrap:nowrap}
+.my-draw .ball{--s:min(30px,calc((100vw - 150px) / 7.6))}
+.my-key{font-size:11px;color:var(--ink3);margin-top:6px}
 .my-del{align-self:flex-end;font-size:12px;color:var(--ink3);text-decoration:underline;padding:4px}
 .my-clear{display:block;margin:12px auto 0;color:var(--ink3);text-decoration:underline}
 .hb .tag{font-size:10px;color:var(--gold);font-weight:800;margin-left:4px}
@@ -736,22 +745,25 @@ function renderMy() {
     const when = kst(b.t);
     if (D) {
       let bPrize = 0, best = 0, wins = 0;
-      const lines = b.games.map(g => {
-        const r = rankOf(g, D), pz = prizeOf(r, D);
+      const lines = b.games.map((g, i) => {
+        const r = rankOf(g, D), pz = prizeOf(r, D), hit = g.filter(n => D.nums.includes(n)).length;
         checked++; rankCnt[r]++; bPrize += pz; if (r) { wins++; if (!best || r < best) best = r; }
-        const balls = g.map(n => ball(n, 'xs' + (D.nums.includes(n) ? '' : n === D.bonus ? ' bon' : ' miss'))).join('');
-        return `<div class="my-g"><div class="balls">${balls}</div><span class="rk${r ? ' win' : ''}">${r ? r + '등' : '-'}</span></div>`;
+        const balls = g.map(n => ball(n, D.nums.includes(n) ? '' : n === D.bonus ? 'bon' : 'miss')).join('');
+        return `<div class="my-g${r ? ' won' : ''}"><span class="no">${i + 1}</span><div class="balls">${balls}</div><span class="rk${r ? ' win' : ''}">${r ? r + '등' : hit + '개'}</span></div>`;
       }).join('');
       total += bPrize;
       if (b.draw === latestNo) { latestWins.games += b.games.length; latestWins.wins += wins; latestWins.prize += bPrize; if (best && (!latestWins.best || best < latestWins.best)) latestWins.best = best; }
       chip = wins ? `${best}등${wins > 1 ? ` 외 ${wins - 1}` : ''} · ${won(bPrize) || '당첨'}` : '낙첨';
       chipCls = wins ? ' win' : '';
-      body = `<div class="my-draw">${b.draw}회 당첨번호 ${D.nums.map(n => ball(n, 'xs')).join('')}<span class="plus">+</span>${ball(D.bonus, 'xs')}</div>` + lines;
+      body = `<div class="my-draw"><span class="lbl">${b.draw}회 당첨번호</span><div class="balls">${D.nums.map(n => ball(n)).join('')}<span class="plus">+</span>${ball(D.bonus)}</div>`
+        + `<div class="my-key">진한 공 = 맞은 번호 · 회색 테두리 = 보너스 번호</div></div>`
+        + `<div class="my-head"><span></span><span>내 번호</span><span>결과</span></div>` + lines;
     } else {
       const waiting = b.draw > latestNo && b.draw === nextNo;
       chip = waiting ? '추첨 전' : b.draw <= latestNo + 1 ? '결과 집계 중' : '추첨 전';
       chipCls = ' wait';
-      body = b.games.map(g => `<div class="my-g"><div class="balls">${g.map(n => ball(n, 'xs')).join('')}</div><span class="rk"></span></div>`).join('');
+      body = `<div class="my-head"><span></span><span>내 번호</span><span>결과</span></div>`
+        + b.games.map((g, i) => `<div class="my-g"><span class="no">${i + 1}</span><div class="balls">${g.map(n => ball(n)).join('')}</div><span class="rk">대기</span></div>`).join('');
     }
     return `<details class="my-b"><summary><span class="w"><b>${b.draw}회 · ${escapeHtml(b.label || '')}</b><small>${when.m}/${when.d} ${pad(when.h)}:${pad(when.mi)} 저장 · ${b.games.length}게임</small></span><span class="chip${chipCls}">${chip}</span></summary>
       <div class="body">${body}<button class="my-del" data-del="${escapeHtml(b.id)}">이 기록 삭제</button></div></details>`;
