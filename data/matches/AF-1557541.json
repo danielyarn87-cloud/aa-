@@ -12,20 +12,20 @@
   "away_en": "Arsenal",
   "odds": {
     "line": 2.5,
-    "home": 6.52,
+    "home": 6.76,
     "best_home": 7.6,
-    "draw": 4.3,
-    "best_draw": 4.52,
+    "draw": 4.23,
+    "best_draw": 4.41,
     "away": 1.51,
-    "best_away": 1.54,
-    "over": 1.82,
-    "best_over": 1.95,
-    "under": 1.98,
-    "best_under": 2.1,
+    "best_away": 1.56,
+    "over": 1.88,
+    "best_over": 1.97,
+    "under": 1.92,
+    "best_under": 2.0,
     "totals": {
       "2.5": {
-        "over": 1.82,
-        "under": 1.98
+        "over": 1.88,
+        "under": 1.92
       }
     },
     "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 17곳 북메이커)",
@@ -70,12 +70,10 @@
       "R. Sessegnon (Hamstring Injury)"
     ],
     "home_doubtful": [],
-    "away_absent": [
+    "away_absent": [],
+    "away_doubtful": [
       "K. Arrizabalaga (Personal Reasons)",
       "B. Saka (Thigh Injury)"
-    ],
-    "away_doubtful": [
-      "J. Timber (Injury)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -108,7 +106,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 14:04 KST",
+  "collected_at": "2026-12-31 00:25 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

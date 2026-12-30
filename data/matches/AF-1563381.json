@@ -12,23 +12,23 @@
   "away_en": "Stoke City",
   "odds": {
     "line": 2.5,
-    "home": 1.94,
-    "best_home": 2.12,
-    "draw": 3.31,
-    "best_draw": 3.45,
-    "away": 3.8,
-    "best_away": 4.03,
-    "over": 2.05,
-    "best_over": 2.1,
-    "under": 1.7,
+    "home": 2.17,
+    "best_home": 2.3,
+    "draw": 3.26,
+    "best_draw": 3.5,
+    "away": 3.26,
+    "best_away": 3.5,
+    "over": 2.07,
+    "best_over": 2.2,
+    "under": 1.69,
     "best_under": 1.74,
     "totals": {
       "2.5": {
-        "over": 2.05,
-        "under": 1.7
+        "over": 2.07,
+        "under": 1.69
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 14곳 북메이커)",
     "event_id": "1bc2adecf74f1d68e8e32c5d96fdba5b",
     "sport": "soccer_efl_champ"
   },
@@ -63,13 +63,20 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "C. Townsend (Inactive)",
+      "R. Nzingoula (Red Card)",
+      "T. Bany (Hamstring Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "E. Bocat (Inactive)",
+      "S. Ingelsson (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "The Hawthorns",
@@ -98,7 +105,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 14:04 KST",
+  "collected_at": "2026-12-31 00:26 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

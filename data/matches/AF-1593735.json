@@ -12,12 +12,12 @@
   "away_en": "Newcastle Jets",
   "odds": {
     "line": 3.5,
-    "home": 1.78,
+    "home": 1.81,
     "best_home": 1.9,
     "draw": 3.98,
-    "best_draw": 4.2,
-    "away": 3.61,
-    "best_away": 3.9,
+    "best_draw": 4.3,
+    "away": 3.53,
+    "best_away": 3.75,
     "over": 2.04,
     "best_over": 2.12,
     "under": 1.7,
@@ -67,13 +67,23 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "F. Conchie (Inactive)",
+      "A. Kelly-Heald (Concussion)",
+      "K. Nagasawa (Red Card)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "O. Cockle (Inactive)",
+      "J. Hill (Inactive)",
+      "W. Kennedy (Foot Injury)",
+      "C. Prestwidge (Inactive)",
+      "K. Walshe (Inactive)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Sky Stadium",
@@ -102,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 14:04 KST",
+  "collected_at": "2026-12-31 00:26 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

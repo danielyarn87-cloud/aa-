@@ -12,23 +12,23 @@
   "away_en": "Fulham",
   "odds": {
     "line": 2.5,
-    "home": 1.9,
+    "home": 1.91,
     "best_home": 1.99,
-    "draw": 3.49,
+    "draw": 3.48,
     "best_draw": 3.73,
-    "away": 4.07,
+    "away": 4.06,
     "best_away": 4.4,
     "over": 2.01,
     "best_over": 2.12,
-    "under": 1.79,
+    "under": 1.78,
     "best_under": 1.88,
     "totals": {
       "2.5": {
         "over": 2.01,
-        "under": 1.79
+        "under": 1.78
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 15곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 16곳 북메이커)",
     "event_id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
     "sport": "soccer_epl"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 14:04 KST",
+  "collected_at": "2026-12-31 00:25 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -12,10 +12,10 @@
   "away_en": "Napoli",
   "odds": {
     "line": 2.5,
-    "home": 7.41,
+    "home": 7.43,
     "best_home": 8.5,
     "draw": 4.83,
-    "best_draw": 5.1,
+    "best_draw": 5.04,
     "away": 1.4,
     "best_away": 1.44,
     "over": 1.62,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 14:04 KST",
+  "collected_at": "2026-12-31 00:25 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
