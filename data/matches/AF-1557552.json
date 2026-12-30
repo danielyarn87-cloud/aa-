@@ -12,11 +12,11 @@
   "away_en": "Everton",
   "odds": {
     "line": 2.5,
-    "home": 1.84,
+    "home": 1.83,
     "best_home": 1.91,
-    "draw": 3.53,
+    "draw": 3.54,
     "best_draw": 3.74,
-    "away": 4.32,
+    "away": 4.34,
     "best_away": 4.8,
     "over": 2.06,
     "best_over": 2.2,
@@ -63,13 +63,18 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "B. Aaronson (Foot Injury)",
+      "M. Joseph (Knee Injury - ACL)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "C. Norgaard (Achilles Tendon Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Elland Road",
@@ -98,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-30 06:04 KST",
+  "collected_at": "2026-12-30 09:14 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
