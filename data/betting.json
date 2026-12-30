@@ -48325,7 +48325,7 @@
           "prob": 0.53,
           "ev": 0.1289,
           "reason": "오버 2.5는 모델 30%와 리그 평균·맞대결 평균(2.8골)을 절충해 47%로 봅니다. 시장 56.5%보다는 낮습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1563361",
@@ -48342,8 +48342,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-30 19:47 KST"
     },
     {
       "id": "202612281901-park_field-g3",
@@ -48423,7 +48424,7 @@
           "prob": 0.54,
           "ev": 0.1502,
           "reason": "두 팀 실제 득점이 낮아 2.5골 기준 언더를 근소하게 앞에 둡니다. 맞대결 5경기 중 4경기가 3골 이상이어서 오버 가능성을 46%까지 올렸습니다.",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1593730",
@@ -48440,8 +48441,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-30 19:47 KST"
     },
     {
       "id": "202612281901-hogu-g2",
@@ -48471,7 +48473,7 @@
           "prob": 0.52,
           "ev": -0.0276,
           "reason": "퍼스 글로리는 원정 5경기 0승 1무 4패, 원정 경기당 실점 1.4골",
-          "hit": null
+          "hit": false
         },
         {
           "match_id": "AF-1563369",
@@ -48488,8 +48490,9 @@
           "hit": true
         }
       ],
-      "status": "open",
-      "payout": null
+      "status": "lost",
+      "payout": 0,
+      "settled_at": "2026-12-30 19:47 KST"
     },
     {
       "id": "202612290447-kim_data-g8",
