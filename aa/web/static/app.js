@@ -1106,9 +1106,11 @@ const krBadge = m => krOf(m).map(k => `<span class="krb" title="${esc(k.team)} �
 /* 12/8: '자료 부족' 태그에 쓰는 짧은 이름 (옛 문구 '이번 대회 기록…'도 같은 이름으로) */
 const missLabel = x => x.startsWith('배당') ? '배당' : x.startsWith('결장자') ? '결장자'
   : /^(이번 대회 기록|홈·원정 기록)/.test(x) ? '홈·원정 기록 적음' : x.startsWith('자국 리그') ? '자국 리그 기록' : x.startsWith('순위표') ? '순위표' : x.split(/[ (:]/)[0];
+/* 신뢰 높음 자리 (12/31 사장님 지정): PC 는 팀 이름 바로 옆, 폰은 부상·결장 아래 줄 */
+const trustBadge = (m, where) => trust1(m) ? `<span class="tag trust ${where}" title="4명 일치 + 시장 55% 이상 · 지난 기록 ${TRUST.h}/${TRUST.n}">🎯 신뢰 높음${trustPct(TRUST.h, TRUST.n)}</span>` : '';
 function rowHtml(m) {
   const N = names(m.home, m.away, m.line);
-  const head = `<span class="time">${favStar(m.id)}${esc(timeOf(m.kickoff))}${krBadge(m)}</span><span class="teams">${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}${newsBadge(m)}${oddsLine(m)}<span class="lg">${esc(m.league)}</span></span>`;
+  const head = `<span class="time">${favStar(m.id)}${esc(timeOf(m.kickoff))}${krBadge(m)}</span><span class="teams">${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}${trustBadge(m, 't-pc')}${newsBadge(m)}${trustBadge(m, 't-ph')}${oddsLine(m)}<span class="lg">${esc(m.league)}</span></span>`;
   if (m.status !== 'analyzed') {
     return `<div class="row">${head}<span class="mid"></span><span class="tags">${m.picked && !MEMBER ? '<span class="tag value">분석 요청함</span>' : STATIC && !MEMBER ? `<button type="button" class="pk-toggle" data-pick="${esc(m.id)}" aria-pressed="${pickSet().has(m.id)}">${pickSet().has(m.id) ? '✓ 분석에 담음' : '＋ 분석하기'}</button>` : '<span class="tag wait">분석 대기</span>'}</span></div>`;
   }
@@ -1130,7 +1132,6 @@ function rowHtml(m) {
   tags.push(`<span class="tag ${both(m.pick_1x2) ? 'pick both' : 'pick'}${m.pick_1x2 ? '' : ' hold'}">${m.pick_1x2 ? (both(m.pick_1x2) ? star : '예측 ') + esc(N[m.pick_1x2]) + at(m.pick_1x2) : '승패 판단 보류'}</span>`);
   /* 12/11: 우리 확률 45% 미만인 승무패 예측은 '박빙' (지난 기록 88/190 46% — 확신 낮음) */
   const shownP = mixProbs(m.probs, m.market_probs);   // 운영자는 보정 확률, 회원은 그대로
-  if (trust1(m)) tags.push(`<span class="tag trust" title="4명 일치 + 시장 55% 이상 · 지난 기록 ${TRUST.h}/${TRUST.n}">🎯 신뢰 높음${trustPct(TRUST.h, TRUST.n)}</span>`);
   if (m.pick_1x2 && (shownP || {})[m.pick_1x2] < .45) tags.push('<span class="tag tight" title="우리 확률 45% 미만 · 어느 쪽도 확신하기 어려운 경기">⚖️ 박빙</span>');
   tags.push(`<span class="tag ${both(m.pick_ou) ? 'both' : ''}${m.pick_ou ? '' : ' hold'}">${m.pick_ou ? (both(m.pick_ou) ? star : '') + lab(m.pick_ou) + at(m.pick_ou) : '골 수 판단 보류'}</span>`);
   if (trustOU(m)) tags.push(`<span class="tag trust tou" title="기준점 3.5 · 4명 일치 · 지난 기록 ${TRUST.oh}/${TRUST.on}">🎯 골 수${trustPct(TRUST.oh, TRUST.on)}</span>`);
