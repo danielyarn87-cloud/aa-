@@ -158,6 +158,19 @@ function drawPossible(m) {
 
 /* ---------- 경기 목록 ---------- */
 let listFilter = 'all';
+/* 신뢰 높음 (12/31, 운영자 화면만): 4명 일치 + 분석 때 시장 확률 55% 이상. 골 수는 기준점 3.5 에서 4명 일치.
+   지난 기록 시험(544경기): 승무패 123/186 66% (앞 64% · 뒤 69%), 골 수 80/129 62%. 숫자는 끝난 경기로 매번 다시 셈. */
+const trust1 = m => !MEMBER && m.status === 'analyzed' && !!m.pick_1x2 && (m.agree || {}).n === 4 && m.agree['1x2'] === 4 && ((m.market_probs || {})[m.pick_1x2] || 0) >= .55;
+const trustOU = m => !MEMBER && m.status === 'analyzed' && !!m.pick_ou && (m.agree || {}).n === 4 && m.agree.ou === 4 && +m.line === 3.5;
+let TRUST = {h: 0, n: 0, oh: 0, on: 0};
+function trustCount(all) {
+  const a = all.filter(m => m.result && !m.mock), x = a.filter(m => trust1(m) && m.result.hit_1x2 != null), o = a.filter(m => trustOU(m) && m.result.hit_ou != null);
+  TRUST = {h: x.filter(m => m.result.hit_1x2).length, n: x.length, oh: o.filter(m => m.result.hit_ou).length, on: o.length};
+}
+const trustPct = (h, n) => n >= 30 ? ` <span class="num">${Math.round(h / n * 100)}%</span>` : '';
+/* 보정 확률 (12/31, 운영자 화면만): 시장 70% + 분석가 30%. 예측(승·무·패)은 그대로, 화면 %만 실제 적중률에 가깝게 */
+const MIX_W = .7;
+const mixProbs = (p, q) => !MEMBER && p && q && q.home != null ? Object.fromEntries(['home', 'draw', 'away'].map(k => [k, MIX_W * q[k] + (1 - MIX_W) * p[k]])) : p;
 let leagueFilter = store.get('aa_league') || 'all';
 let resQuery = '', resDate = '', resHit = 'all';
 let lgOpen = !!store.get('aa_lg_open');
@@ -245,6 +258,7 @@ async function renderList() {
   const lgCount = {};
   all.forEach(m => { lgCount[lgName(m)] = (lgCount[lgName(m)] || 0) + 1; });
   if (leagueFilter !== 'all' && !lgCount[leagueFilter]) leagueFilter = 'all';
+  if (!MEMBER) trustCount(all);
   const inLg = all.filter(m => leagueFilter === 'all' || lgName(m) === leagueFilter);
   const finished = inLg.filter(m => m.result);                // 결과가 나온 경기는 '경기 결과' 탭으로
   /* 분석 안 한 경기는 시작하면 보류: 목록에서 뺀다 (실시간 점수도 붙이지 않음) */
@@ -254,7 +268,7 @@ async function renderList() {
   const isRes = listFilter === 'results', isReq = listFilter === 'lgreq';   // lgreq = 리그 신청 (11/30)
   /* 끝난 경기는 회원·운영자 모두 바로 목록에서 뺀다 (11/28). 결과는 '경기 결과' 탭에서 */
   const recent = [];
-  const shown = isRes || isReq ? [] : [...ms, ...recent].sort((a, b) => kickMs(a) - kickMs(b)).filter(m => !favOnly || FAVS.has(m.id)).filter(m => listFilter === 'all' || (listFilter === 'analyzed' ? m.status === 'analyzed' : listFilter === 'pending' ? m.status === 'pending' : (m.value_alerts || []).length));
+  const shown = isRes || isReq ? [] : [...ms, ...recent].sort((a, b) => kickMs(a) - kickMs(b)).filter(m => !favOnly || FAVS.has(m.id)).filter(m => listFilter === 'all' || (listFilter === 'analyzed' ? m.status === 'analyzed' : listFilter === 'pending' ? m.status === 'pending' : listFilter === 'trust' ? trust1(m) : (m.value_alerts || []).length));
   const days = [...new Set(shown.map(m => dayOf(m.kickoff)))];
   /* 끝난 관심 경기: 회원이 별을 풀 때까지 관심 경기 아래 칸에 남긴다 (11/29) */
   const favEnded = favOnly && !isRes ? inLg.filter(m => FAVS.has(m.id) && !ms.includes(m)).sort((x, y) => (x.kickoff < y.kickoff ? 1 : -1)) : [];
@@ -281,6 +295,7 @@ async function renderList() {
     ${riskLine()}${legendHtml()}
     ${isRes ? '' : '<div id="ytStrip" class="ytstrip" hidden></div>'}
     ${!isRes ? bandHtml(all.filter(m => m.result), MEMBER) : ''}
+    ${!MEMBER && !isRes && !isReq ? `<div class="trustbar"><b>🎯 신뢰 높은 경기 <span class="num">${ms.filter(trust1).length}</span></b><span class="tb-s">지난 기록 ${TRUST.n ? Math.round(TRUST.h / TRUST.n * 100) : '-'}% 적중 (${TRUST.h}/${TRUST.n})</span><button type="button" data-f="${listFilter === 'trust' ? 'all' : 'trust'}">${listFilter === 'trust' ? '전체 보기' : '이것만 보기'}</button></div>` : ''}
     ${isRes ? `<div class="ressearch">
         <input type="search" id="rq" placeholder="팀 이름·리그로 검색 (예: 대전, 챔피언스리그)" value="${esc(resQuery)}">
         <input type="date" id="rd" value="${esc(resDate)}" title="날짜">
@@ -1114,8 +1129,11 @@ function rowHtml(m) {
   const star = `<span class="star">${STAR_T}</span> `;
   tags.push(`<span class="tag ${both(m.pick_1x2) ? 'pick both' : 'pick'}${m.pick_1x2 ? '' : ' hold'}">${m.pick_1x2 ? (both(m.pick_1x2) ? star : '예측 ') + esc(N[m.pick_1x2]) + at(m.pick_1x2) : '승패 판단 보류'}</span>`);
   /* 12/11: 우리 확률 45% 미만인 승무패 예측은 '박빙' (지난 기록 88/190 46% — 확신 낮음) */
-  if (m.pick_1x2 && (m.probs || {})[m.pick_1x2] < .45) tags.push('<span class="tag tight" title="우리 확률 45% 미만 · 어느 쪽도 확신하기 어려운 경기">⚖️ 박빙</span>');
+  const shownP = mixProbs(m.probs, m.market_probs);   // 운영자는 보정 확률, 회원은 그대로
+  if (trust1(m)) tags.push(`<span class="tag trust" title="4명 일치 + 시장 55% 이상 · 지난 기록 ${TRUST.h}/${TRUST.n}">🎯 신뢰 높음${trustPct(TRUST.h, TRUST.n)}</span>`);
+  if (m.pick_1x2 && (shownP || {})[m.pick_1x2] < .45) tags.push('<span class="tag tight" title="우리 확률 45% 미만 · 어느 쪽도 확신하기 어려운 경기">⚖️ 박빙</span>');
   tags.push(`<span class="tag ${both(m.pick_ou) ? 'both' : ''}${m.pick_ou ? '' : ' hold'}">${m.pick_ou ? (both(m.pick_ou) ? star : '') + lab(m.pick_ou) + at(m.pick_ou) : '골 수 판단 보류'}</span>`);
+  if (trustOU(m)) tags.push(`<span class="tag trust tou" title="기준점 3.5 · 4명 일치 · 지난 기록 ${TRUST.oh}/${TRUST.on}">🎯 골 수${trustPct(TRUST.oh, TRUST.on)}</span>`);
   const rest = va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou);
   if (rest.length) tags.push(`<span class="tag value">${GAIN} ${rest.map(k => lab(k) + at(k)).join(' · ')}</span>`);
   // 12/6: 이득이 예측의 반대팀이면 '엇갈림(박빙)' 표시 — 이런 경기는 무승부가 잦은지 12/13 점검에서 따로 셈
@@ -1133,7 +1151,7 @@ function rowHtml(m) {
   const hot = both(m.pick_1x2) || both(m.pick_ou);   /* 예측+이득(★) 경기는 줄 전체를 진한 회색으로 */
   const val = !hot && (m.value_alerts || []).length > 0;   /* 이득만 있는 경기는 연분홍 */
   const dp = drawPossible(m);
-  return `<a class="row${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${head}<span class="mid">${m.result ? finalSlot(m) : liveSlot(m)}${tri(m.probs, m.pick_1x2)}</span><span class="tags${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${tags.join('')}</span></a>`;
+  return `<a class="row${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${head}<span class="mid">${m.result ? finalSlot(m) : liveSlot(m)}${tri(shownP, m.pick_1x2)}</span><span class="tags${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${tags.join('')}</span></a>`;
 }
 
 /* ---------- 실시간 스코어 ----------
@@ -1209,11 +1227,12 @@ function legendHtml() {
   const it = (k, t) => `<span class="lgd-i">${k}<span>${t}</span></span>`;
   return `<div class="lgd small mute" role="note">
     ${it('<span class="tag pick">예측</span>', '가장 유력한 결과')}
+    ${MEMBER ? '' : it('<span class="tag trust">🎯 신뢰 높음</span>', '4명 일치 + 시장 55% 이상')}
     ${it('<span class="tag tight">⚖️ 박빙</span>', '예측 확률 45% 미만 · 확신 낮음')}
     ${it(`<span class="tag value">${G}</span>`, MEMBER ? '시장보다 우리가 높게 본 선택' : '우리 가능성에 비해 배당이 후한 선택')}
     ${it(`<span class="tag both"><span class="star">${S}</span></span>`, '둘 다 해당')}
     ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd hot">초록</span> ${S.slice(2)} · <span class="lgnd val">분홍</span> ${G}`)}
-    ${it(`<span class="lgd-k">막대</span>`, '<span class="trilegend"><span><i class="h"></i>홈 승</span><span><i class="d"></i>무</span><span><i class="a"></i>원정 승</span></span>')}
+    ${it(`<span class="lgd-k">막대</span>`, '<span class="trilegend"><span><i class="h"></i>홈 승</span><span><i class="d"></i>무</span><span><i class="a"></i>원정 승</span></span>' + (MEMBER ? '' : ' · 시장 70% + 분석가 30%'))}
   </div>`;
 }
 /* ---------- 쿠팡 파트너스 배너 (회원 주소만) ----------
@@ -1483,12 +1502,14 @@ async function renderMatch(id) {
 
   const rows = [
     {who: '기본 계산', sub: '득점 통계로 계산', p: r.base.probs, over: r.base.over_prob, c: 'var(--mute)'},
+    ...(!MEMBER && r.base_new ? [{who: '새 기본 계산', sub: '시즌 성적까지 섞음', p: r.base_new.probs, over: r.base_new.over_prob, c: '#0f7a3d'}] : []),
     ...r.final.map((o, i) => ({who: o.member_name, sub: `${N[o.pick_1x2]} · ${CONF[o.confidence]}`, p: o.probs, pick: o.pick_1x2, over: o.over_prob, c: color(o.member_id, i)})),
     {sep: true},
     {who: '회사 종합', sub: one.pick ? `${N[one.pick]} · ${voteText(one.tally)}` : '판단 보류', p: one.probs, pick: one.pick, over: ou.probs.over, c: 'var(--ink)', cls: 'co'},
   ];
   if (hasMarket) rows.push({who: '시장', sub: MEMBER ? '시장 예상' : '배당에 담긴 가능성', p: one.market_probs, over: ou.market_probs && ou.market_probs.over, c: 'var(--mute)', cls: 'mk'});
 
+  if (hasMarket && !MEMBER) rows.push({who: '보정 확률', sub: '시장 70% + 회사 30%', p: mixProbs(one.probs, one.market_probs), pick: one.pick, c: '#0f7a3d', cls: 'mk'});
   const seg = (p, k, pk) => `<i class="${k[0]}${pk === k ? ' pk' : ''}" style="flex:0 0 calc(${p[k] * 100}% - 2px)" title="${esc(N[k])} ${pct(p[k], 1)}">${p[k] >= .09 ? pct(p[k]) : ''}</i>`;
   const ladder = rows.map(x => x.sep ? '<div class="sep"></div>' :
     `<div class="who ${x.cls || ''}"><span class="dot" style="--c:${x.c}"></span><span>${esc(x.who)}<small>${esc(x.sub)}</small></span></div>

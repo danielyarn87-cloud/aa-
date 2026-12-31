@@ -268,3 +268,19 @@ def test_hold_without_majority():
     assert hold_without_majority(one, ["away", "away", "draw", "home"]).pick is None
     one, _ = decide(ops, {}, Policy(), ODDS, {}, {})
     assert hold_without_majority(one, ["away", "away", "draw", "away"]).pick == "away"
+
+
+def test_season_model_uses_table():
+    """새 기초 계산: 시즌 득실차가 좋은 팀 쪽으로 움직이고 확률 합은 1."""
+    from aa.models import Match
+    from aa.sports import get_sport
+
+    t = {"xg_for": 1.4, "xg_against": 1.4, "raw_goals_for": 1.4, "raw_goals_against": 1.4, "played": 10}
+    d = {"stats": {"basis": "venue", "home": t, "away": t}, "league_avg": {"home_goals": 1.4, "away_goals": 1.4},
+         "table": "가 1위 40점 (12승4무4패, 득실 +20) / 나 18위 15점 (3승6무11패, 득실 -20)"}
+    s = get_sport("soccer")
+    mk = lambda data: Match(id="x", sport="soccer", league="", kickoff="", home="가", away="나", odds={}, data=data)
+    r = s.season_model(mk(d), 2.5)
+    assert abs(sum(r["probs"].values()) - 1) < 1e-9 and 0 < r["over_prob"] < 1
+    assert r["probs"]["home"] > s.base_model(mk(d), 2.5)["probs"]["home"]
+    assert s.season_model(mk({**d, "table": ""}), 2.5) is None

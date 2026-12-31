@@ -278,6 +278,15 @@ def create_app(company: Company) -> Flask:
             mm = json.loads(mp.read_text(encoding="utf-8"))
             run["odds_first"], run["odds_now"] = mm.get("odds_first"), mm.get("odds", {})
             run["odds_now_at"] = mm.get("collected_at")
+        try:   # 12/31: 새 기초 계산 (운영자 화면 비교용)
+            from ..sports import get_sport
+
+            mm = run["match"]
+            run["base_new"] = get_sport(mm["sport"]).season_model(
+                Match(id=mm["id"], sport=mm["sport"], league=mm["league"], kickoff=mm["kickoff"], home=mm["home"],
+                      away=mm["away"], odds=mm.get("odds") or {}, data=mm.get("data") or {}), float(run["decision"].get("line") or 2.5))
+        except (AttributeError, KeyError, TypeError, ValueError):
+            run["base_new"] = None
         run["members"] = {m.id: {"name": m.name, "title": m.title, "color": getattr(m, "color", None)} for m in company.members}
         if r:  # 결과가 나왔으면 분석가마다 처음(1차)·최종 예측이 맞았는지
             res = outcome_of(r["home_goals"], r["away_goals"])
