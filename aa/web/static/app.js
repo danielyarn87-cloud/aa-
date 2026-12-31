@@ -1893,14 +1893,14 @@ async function renderBets() {
   })();
   const pastHtml = (b.seasons || []).length ? `<details class="past-seasons"><summary>지난 시즌 우승 기록 <span class="num">(${b.seasons.length})</span></summary>
     ${b.seasons.map(x => `<div class="ps-row"><b>${+x.season.slice(5, 7)}월 시즌</b> <span class="small mute">${esc(x.season.slice(0, 4))}</span>
-      ${x.final ? `<span class="ps-win">🏆 ${x.winners.map(w => esc(nm(w))).join(' · ')}${x.winners.length > 1 ? ' (공동)' : ''}</span>` : `<span class="small mute nw">결과 대기 ${x.open}장</span> <span class="small mute nw">끝나면 우승 확정</span>`}
-      <ol class="ps-list">${x.standings.map(r => `<li><span>${esc(r.name)}${skullChip(r.busts)}</span><b class="num">${r.profit >= 0 ? '+' : ''}${W(r.profit)}</b></li>`).join('')}</ol></div>`).join('')}</details>` : '';
+      ${x.final ? `<span class="ps-win">🏆 ${x.winners.map(w => esc(nm(w))).join(' · ')}${x.winners.length > 1 ? ' (공동)' : ''}</span>` : `<span class="ps-win now">⏳ 지금 1위 ${esc(x.standings[0].name)}</span> <span class="small mute nw">${x.until ? `${+x.until.slice(5, 7)}월 ${+x.until.slice(8, 10)}일 ${esc(x.until.slice(11, 16))} 경기까지 끝나면 우승 확정` : '끝나면 우승 확정'}</span> <span class="small mute nw">(남은 표 ${x.open}장)</span>`}
+      <ol class="ps-list">${x.standings.map(r => `<li><span>${esc(r.name)}${skullChip(r.busts)}</span><b class="num ${r.profit > 0 ? 'pf' : r.profit < 0 ? 'ls' : ''}">${r.profit >= 0 ? '+' : ''}${W(r.profit)}</b></li>`).join('')}</ol></div>`).join('')}</details>` : '';
   view.innerHTML = `<section class="band"><div class="wrap"><h1>배팅 게임</h1>${seaLabel}<span class="suit-legend">월간 우승 <span class="suit-chip"><span class="b">\u2663\uFE0E</span></span>×4 → <span class="suit-chip"><span class="r">\u2665\uFE0E</span></span>×4 → <span class="suit-chip"><span class="r">\u2666\uFE0E</span></span>×4 → <span class="suit-chip"><span class="b">\u2660\uFE0E</span></span></span>
     <p class="lead mute"><b>매달 1일</b> 모두 ${W(b.start_bankroll)}으로 다시 시작해서 그 달 손익 1위가 우승합니다. 분석가들이 각자 가상 자금 <b>${W(b.start_bankroll)}</b>으로 자기 예측만 믿고 배팅표를 <b>최대 10장</b> 들고 갑니다. 한 경기라도 틀리면 그 장은 바로 끝나고 다음 경기로 새로 겁니다. 10장은 <b>2경기 4장 · 3경기 3장 · 4경기 2장 · 5경기 1장</b>으로 나눠 듭니다. 맞을 가능성이 높은 경기부터 2경기 표에 먼저 넣고, 남은 경기로 3·4·5경기 표를 채웁니다. 장끼리는 서로 다른 경기로 채웁니다. 한 장에 ${W(b.min_stake)}~${W(b.max_stake)}, 경기는 이틀 안에서만 고릅니다. 실제 돈이 아닌 실력 비교용입니다.</p>
     <div class="grid4 acc-grid">${b.accounts.map(a => { const bs = a.by_size || {}; return `<div class="panel acc-card" aria-pressed="${pick === a.member_id}" style="--mc:${esc(col(a.member_id))}">
       <span class="acc-head"><span class="who-badge">${esc(a.name)}</span>${suitChip(a.wins)}${skullChip(a.busts)}</span><span class="small mute acc-title">${esc(a.title)}</span>
       <span class="num acc-value">${W(a.bankroll)}</span>
-      <span class="small" style="display:block;margin:2px 0 8px">손익 <b class="num">${a.profit >= 0 ? '+' : ''}${W(a.profit)}</b> (${((a.profit / (b.start_bankroll + (a.deposited || 0))) * 100).toFixed(1)}%)</span>
+      <span class="small" style="display:block;margin:2px 0 8px">손익 <b class="num ${a.profit > 0 ? 'pf' : a.profit < 0 ? 'ls' : ''}">${a.profit >= 0 ? '+' : ''}${W(a.profit)}</b> (${((a.profit / (b.start_bankroll + (a.deposited || 0))) * 100).toFixed(1)}%)</span>
       <span class="acc-dep${a.deposited ? ' on' : ''}">충전 <b class="num">${W(a.deposited || 0)}</b></span>
       <div class="acc-rates">
         <div><span>배팅 적중</span><b class="num">${rate(a.won, a.settled)}</b></div>

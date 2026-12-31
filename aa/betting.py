@@ -424,11 +424,14 @@ def summary(company: Company) -> dict:
             finals[(r["match"]["id"], op["member_id"])] = op
     past = []
     for x in reversed(book.get("seasons", [])):
+        # 1/1: 결과 안 난 표에 걸어 둔 돈은 아직 잃은 게 아니라서 중간 손익에 되돌려 셈
+        wait = [s for s in book["slips"] if s["status"] == "open" and season_of(s) == x["season"]]
         rows = [{"member_id": mid, "name": a.get("name", mid), "bankroll": a["bankroll"],
-                 "profit": a["bankroll"] - start - a.get("deposited", 0), "busts": len(a.get("busts", []))} for mid, a in x["accounts"].items()]
+                 "profit": a["bankroll"] + sum(s["stake"] for s in wait if s["member_id"] == mid) - start - a.get("deposited", 0),
+                 "busts": len(a.get("busts", []))} for mid, a in x["accounts"].items()]
         rows.sort(key=lambda r: -r["profit"])
         past.append({"season": x["season"], "final": bool(x.get("final")), "winners": x.get("winners", []), "standings": rows,
-                     "open": sum(1 for s in book["slips"] if s["status"] == "open" and season_of(s) == x["season"])})
+                     "open": len(wait), "until": max((l.get("kickoff") or "" for s in wait for l in s["legs"]), default="")})
     leagues = sorted(company.data_sources.get("leagues", []), key=lambda x: -len(x["name"]))
     for s in slips:
         b = s["combined_odds"] - 1
