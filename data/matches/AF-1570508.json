@@ -14,22 +14,22 @@
     "line": 3.5,
     "home": 4.26,
     "best_home": 4.6,
-    "draw": 4.26,
-    "best_draw": 4.7,
+    "draw": 4.3,
+    "best_draw": 4.8,
     "away": 1.71,
     "best_away": 1.81,
-    "over": 2.14,
+    "over": 2.13,
     "best_over": 2.25,
-    "under": 1.67,
-    "best_under": 1.75,
+    "under": 1.68,
+    "best_under": 1.77,
     "totals": {
       "3.5": {
-        "over": 2.14,
-        "under": 1.67
+        "over": 2.13,
+        "under": 1.68
       },
       "2.5": {
-        "over": 1.46,
-        "under": 2.74
+        "over": 1.44,
+        "under": 2.77
       }
     },
     "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 10곳 북메이커)",
@@ -67,13 +67,31 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "P. Garcia (Muscle Injury)",
+      "A. Mantilla (Knee Injury - ACL)",
+      "A. Martin (Hamstring Injury)",
+      "P. Ramon (Muscle Injury)",
+      "I. Vicente (Yellow Cards)"
+    ],
+    "home_doubtful": [
+      "M. Gueye (Hamstring Injury)"
+    ],
+    "away_absent": [
+      "Y. Alvarez (Calf Injury)",
+      "A. Berenguer (Calf Injury)",
+      "U. Egiluz (Knee Injury)",
+      "B. Gerenabarrena (Knee Injury)",
+      "G. Guruzeta (Knee Injury - ACL)",
+      "A. Laporte (Knee Injury)",
+      "B. Prados Diaz (Knee Injury - ACL)",
+      "I. Ruiz de Galarreta (Hamstring Injury)",
+      "I. Williams (Red Card)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Estadio El Sardinero",
@@ -102,7 +120,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

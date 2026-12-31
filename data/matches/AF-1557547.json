@@ -12,34 +12,34 @@
   "away_en": "Ipswich",
   "odds": {
     "line": 3.5,
-    "home": 1.17,
-    "best_home": 1.2,
-    "draw": 7.69,
-    "best_draw": 8.6,
-    "away": 14.98,
-    "best_away": 18.5,
-    "over": 2.08,
-    "best_over": 2.2,
-    "under": 1.72,
-    "best_under": 1.81,
+    "home": 1.16,
+    "best_home": 1.19,
+    "draw": 8.06,
+    "best_draw": 9.2,
+    "away": 15.91,
+    "best_away": 20.0,
+    "over": 2.04,
+    "best_over": 2.17,
+    "under": 1.75,
+    "best_under": 1.82,
     "totals": {
       "3.5": {
-        "over": 2.08,
-        "under": 1.72
+        "over": 2.04,
+        "under": 1.75
       },
       "2.5": {
-        "over": 1.42,
-        "under": 2.88
+        "over": 1.4,
+        "under": 2.94
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 12곳 북메이커)",
     "event_id": "b8a1f873d3951ef7d81eac51e422e5e3",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.52,
-    "away_goals": 1.266
+    "home_goals": 1.506,
+    "away_goals": 1.317
   },
   "stats": {
     "basis": "venue",
@@ -47,23 +47,23 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 2.16,
-      "xg_against": 1.0,
+      "xg_for": 2.156,
+      "xg_against": 1.014,
       "raw_goals_for": 2.4,
       "raw_goals_against": 0.9,
       "played": 8,
       "record": "7승 1무 0패",
-      "form": "DDWWD"
+      "form": "DWWDW"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.141,
-      "xg_against": 2.33,
+      "xg_for": 1.154,
+      "xg_against": 2.327,
       "raw_goals_for": 1.1,
       "raw_goals_against": 2.6,
       "played": 9,
       "record": "1승 1무 7패",
-      "form": "LLLLD"
+      "form": "LLLDL"
     }
   },
   "lineup": {
@@ -76,7 +76,7 @@
       "E. Palacios (Hamstring Injury)"
     ],
     "away_doubtful": [
-      "S. Lukic (Injury)"
+      "S. Lukic (Hamstring Injury)"
     ],
     "confirmed": false,
     "status": "listed",
@@ -91,7 +91,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "아스널 1위 38점 (11승5무1패, 득실 +14) / 입스위치 20위 13점 (3승4무10패, 득실 -17)",
+  "table": "아스널 1위 41점 (12승5무1패, 득실 +15) / 입스위치 20위 13점 (3승4무11패, 득실 -21)",
   "head_to_head": [
     "2026-09-15 입스위치 2-4 아스널",
     "2025-04-20 입스위치 0-4 아스널",
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

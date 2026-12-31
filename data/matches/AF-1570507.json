@@ -12,11 +12,11 @@
   "away_en": "Elche",
   "odds": {
     "line": 2.5,
-    "home": 2.52,
-    "best_home": 2.66,
-    "draw": 3.52,
+    "home": 2.5,
+    "best_home": 2.61,
+    "draw": 3.51,
     "best_draw": 3.67,
-    "away": 2.66,
+    "away": 2.71,
     "best_away": 2.85,
     "over": 1.73,
     "best_over": 1.81,
@@ -63,13 +63,28 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "H. Abaida (Inactive)",
+      "R. Enriquez (Knee Injury)",
+      "R. Garrido (Hamstring Injury)",
+      "J. Lobete (Knee Injury - ACL)",
+      "A. Ochoa (Knee Injury)",
+      "J. Salinas (Broken Nose)"
+    ],
+    "home_doubtful": [
+      "C. Dotor (Hamstring Injury)",
+      "D. Lorenzo (Calf Injury)"
+    ],
+    "away_absent": [
+      "T. Lemar (Muscle Injury)",
+      "Y. Santiago (Knee Injury)"
+    ],
+    "away_doubtful": [
+      "P. Bigas (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Estadio La Rosaleda",
@@ -98,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

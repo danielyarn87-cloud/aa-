@@ -12,54 +12,54 @@
   "away_en": "Coventry",
   "odds": {
     "line": 2.5,
-    "home": 2.1,
+    "home": 2.11,
     "best_home": 2.21,
     "draw": 3.52,
     "best_draw": 3.73,
-    "away": 3.19,
-    "best_away": 3.39,
+    "away": 3.22,
+    "best_away": 3.4,
     "over": 1.73,
     "best_over": 1.81,
-    "under": 2.08,
+    "under": 2.05,
     "best_under": 2.15,
     "totals": {
       "2.5": {
         "over": 1.73,
-        "under": 2.08
+        "under": 2.05
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 7곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
     "event_id": "b26692ad46335f7642e4b2f472207ab9",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.52,
-    "away_goals": 1.266
+    "home_goals": 1.506,
+    "away_goals": 1.317
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.142,
-      "xg_against": 1.436,
-      "raw_goals_for": 1.0,
-      "raw_goals_against": 1.5,
-      "played": 8,
-      "record": "2승 3무 3패",
-      "form": "LLLLD"
+      "설명": "홈 경기 경기당 득실 (9경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.051,
+      "xg_against": 1.679,
+      "raw_goals_for": 0.9,
+      "raw_goals_against": 1.8,
+      "played": 9,
+      "record": "2승 3무 4패",
+      "form": "LLLDL"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 0.782,
-      "xg_against": 1.942,
+      "xg_for": 0.796,
+      "xg_against": 1.938,
       "raw_goals_for": 0.6,
       "raw_goals_against": 2.1,
       "played": 8,
       "record": "1승 1무 6패",
-      "form": "WLLDL"
+      "form": "LLDLL"
     }
   },
   "lineup": {
@@ -80,7 +80,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "입스위치 20위 13점 (3승4무10패, 득실 -17) / 코번트리 16위 16점 (5승1무11패, 득실 -19)",
+  "table": "입스위치 20위 13점 (3승4무11패, 득실 -21) / 코번트리 17위 16점 (5승1무12패, 득실 -21)",
   "head_to_head": [
     "2026-12-01 코번트리 2-0 입스위치",
     "2025-12-29 코번트리 0-2 입스위치",
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

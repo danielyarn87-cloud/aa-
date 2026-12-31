@@ -12,14 +12,14 @@
   "away_en": "Genoa",
   "odds": {
     "line": 2.5,
-    "home": 2.71,
+    "home": 2.72,
     "best_home": 2.88,
-    "draw": 2.99,
+    "draw": 2.98,
     "best_draw": 3.13,
-    "away": 2.84,
+    "away": 2.85,
     "best_away": 3.05,
     "over": 2.46,
-    "best_over": 2.62,
+    "best_over": 2.66,
     "under": 1.53,
     "best_under": 1.6,
     "totals": {
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

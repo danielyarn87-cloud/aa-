@@ -12,11 +12,11 @@
   "away_en": "Monza",
   "odds": {
     "line": 2.5,
-    "home": 2.31,
+    "home": 2.32,
     "best_home": 2.46,
-    "draw": 3.29,
+    "draw": 3.3,
     "best_draw": 3.45,
-    "away": 3.04,
+    "away": 3.05,
     "best_away": 3.4,
     "over": 2.06,
     "best_over": 2.16,
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

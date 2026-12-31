@@ -12,30 +12,30 @@
   "away_en": "Hull City",
   "odds": {
     "line": 2.5,
-    "home": 1.64,
-    "best_home": 1.7,
-    "draw": 3.86,
-    "best_draw": 4.16,
-    "away": 5.04,
-    "best_away": 5.6,
-    "over": 1.87,
-    "best_over": 1.96,
-    "under": 1.91,
-    "best_under": 1.98,
+    "home": 1.57,
+    "best_home": 1.65,
+    "draw": 4.01,
+    "best_draw": 4.26,
+    "away": 5.61,
+    "best_away": 6.25,
+    "over": 1.83,
+    "best_over": 1.94,
+    "under": 1.93,
+    "best_under": 2.0,
     "totals": {
       "2.5": {
-        "over": 1.87,
-        "under": 1.91
+        "over": 1.83,
+        "under": 1.93
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 15곳, 언더/오버 8곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
     "event_id": "75c97460d6ed0fafc38f640b2cee35ff",
     "sport": "soccer_epl"
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.52,
-    "away_goals": 1.266
+    "home_goals": 1.506,
+    "away_goals": 1.317
   },
   "stats": {
     "basis": "venue",
@@ -43,18 +43,18 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.142,
-      "xg_against": 1.0,
+      "xg_for": 1.138,
+      "xg_against": 1.014,
       "raw_goals_for": 1.0,
       "raw_goals_against": 0.9,
       "played": 8,
       "record": "3승 2무 3패",
-      "form": "DDDWL"
+      "form": "DDWLD"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.291,
-      "xg_against": 1.36,
+      "xg_for": 1.305,
+      "xg_against": 1.356,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.3,
       "played": 8,
@@ -82,7 +82,7 @@
     "league": 39,
     "season": 2026
   },
-  "table": "노팅엄 포리스트 14위 18점 (4승6무7패, 득실 -6) / 헐 시티 10위 25점 (6승7무5패, 득실 +1)",
+  "table": "노팅엄 포리스트 13위 19점 (4승7무7패, 득실 -6) / 헐 시티 11위 25점 (6승7무5패, 득실 +1)",
   "head_to_head": [
     "2026-12-02 헐 시티 1-1 노팅엄 포리스트",
     "2022-05-07 헐 시티 1-1 노팅엄 포리스트",
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -12,20 +12,20 @@
   "away_en": "Angers",
   "odds": {
     "line": 2.5,
-    "home": 1.48,
+    "home": 1.49,
     "best_home": 1.55,
-    "draw": 4.52,
+    "draw": 4.54,
     "best_draw": 4.8,
-    "away": 6.11,
-    "best_away": 6.8,
-    "over": 1.58,
+    "away": 6.14,
+    "best_away": 7.0,
+    "over": 1.59,
     "best_over": 1.66,
-    "under": 2.31,
+    "under": 2.3,
     "best_under": 2.42,
     "totals": {
       "2.5": {
-        "over": 1.58,
-        "under": 2.31
+        "over": 1.59,
+        "under": 2.3
       },
       "3.5": {
         "over": 2.49,
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 14:04 KST",
+  "collected_at": "2027-01-01 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
