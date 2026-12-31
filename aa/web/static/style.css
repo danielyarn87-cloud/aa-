@@ -1790,3 +1790,5 @@ h2.who-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.who-ti
 /* 폰에서 손가락이 닿은 줄이 회색으로 남지 않게 (마우스가 있을 때만 색 변화) */
 @media(hover:none){a.row:hover{background:transparent}a.row.whyr:hover{background:#BFE5CB}a.row.hot:hover{background:#0D5C35}a.row.val:hover{background:#D6457A}}
 @media(max-width:370px){.why{padding:9px 9px}.why .rec{font-size:11.8px;letter-spacing:-.2px}.why .rec span{white-space:normal}}
+@media(max-width:720px){.row.tidy .mid>.tri-w,.row.tidy .mid:has(>.lv:not([hidden]))>.tri-w{min-width:0}}@media(max-width:370px){.row.tidy{column-gap:8px}.row.tidy .time{font-size:20px}}
+.row.tidy .mid:has(>.lv:not([hidden]))>.tri-w{min-width:0!important}@media(min-width:721px) and (max-width:860px){.row.tidy,.trustbar~.dayg .row.tidy{grid-template-columns:max-content minmax(0,1fr) 170px 180px;gap:10px}.row.tidy .mid>.tri-w{min-width:0}}
