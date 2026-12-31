@@ -4,9 +4,9 @@
    COLOUR 흰 시트(밤에는 검은 잔디), 잔디 초록이 주도, 원정은 깊은 파랑, 가치 표시는 옐로카드 노랑
    TYPE 제목 Black Han Sans(전광판 글씨), 숫자 Barlow Condensed(등번호), 본문 Noto Sans KR
    LAYOUT 노트북: 전광판 띠 아래 왼쪽 사다리 60%, 오른쪽 결론·가치 패널. 휴대폰: 전광판, 사다리, 결론 순, 아래쪽 탭 */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a110d);--ink:light-dark(#0e1a14,#e8efe9);--mute:light-dark(#56655d,#9fb2a7);--line:light-dark(#dde4df,#22302a);--panel:light-dark(#f2f6f3,#111c16);--pitch:#0d5c35;--pitch2:#0b5130;--chalk:#ffffff;--home:light-dark(#dc2626,#f87171);--draw:light-dark(#facc15,#fde047);--away:light-dark(#2563eb,#60a5fa);--card:#ffd60a;--cardink:#1d1a00;--miss:light-dark(#c8281c,#ff6b5e);--hit:light-dark(#0d7a43,#41c47f);--disp:"Black Han Sans","Noto Sans KR",system-ui,sans-serif;--num:"Barlow Condensed","Noto Sans KR",system-ui,sans-serif}
+:root{color-scheme:only light;--bg:light-dark(#ffffff,#0a110d);--ink:light-dark(#0e1a14,#e8efe9);--mute:light-dark(#56655d,#9fb2a7);--line:light-dark(#dde4df,#22302a);--panel:light-dark(#f2f6f3,#111c16);--pitch:#0d5c35;--pitch2:#0b5130;--chalk:#ffffff;--home:light-dark(#dc2626,#f87171);--draw:light-dark(#facc15,#fde047);--away:light-dark(#2563eb,#60a5fa);--card:#ffd60a;--cardink:#1d1a00;--miss:light-dark(#c8281c,#ff6b5e);--hit:light-dark(#0d7a43,#41c47f);--disp:"Black Han Sans","Noto Sans KR",system-ui,sans-serif;--num:"Barlow Condensed","Noto Sans KR",system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+/* 1/1 다크 모드 폰에서 흰 상자 위 글자가 안 보이던 문제: 화면이 밝은 색으로만 만들어져 있어 항상 밝게 */
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
