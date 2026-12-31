@@ -12,23 +12,23 @@
   "away_en": "Newcastle Jets",
   "odds": {
     "line": 3.5,
-    "home": 1.81,
-    "best_home": 1.9,
-    "draw": 3.98,
-    "best_draw": 4.3,
-    "away": 3.52,
-    "best_away": 3.73,
-    "over": 2.04,
-    "best_over": 2.12,
+    "home": 1.87,
+    "best_home": 2.0,
+    "draw": 3.93,
+    "best_draw": 4.2,
+    "away": 3.37,
+    "best_away": 3.65,
+    "over": 2.05,
+    "best_over": 2.16,
     "under": 1.7,
-    "best_under": 1.78,
+    "best_under": 1.76,
     "totals": {
       "2.5": {
         "over": 1.44,
         "under": 2.72
       },
       "3.5": {
-        "over": 2.04,
+        "over": 2.05,
         "under": 1.7
       }
     },
@@ -38,8 +38,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.51,
-    "away_goals": 1.235
+    "home_goals": 1.5,
+    "away_goals": 1.269
   },
   "stats": {
     "basis": "venue",
@@ -47,8 +47,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.566,
-      "xg_against": 1.338,
+      "xg_for": 1.562,
+      "xg_against": 1.351,
       "raw_goals_for": 1.6,
       "raw_goals_against": 1.4,
       "played": 5,
@@ -57,8 +57,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (5경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.338,
-      "xg_against": 1.941,
+      "xg_for": 1.351,
+      "xg_against": 1.938,
       "raw_goals_for": 1.4,
       "raw_goals_against": 2.2,
       "played": 5,
@@ -86,7 +86,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Sky Stadium",
+  "venue": "Hnry Stadium",
   "source_ids": {
     "api_football_fixture": 1593735,
     "home_team": 942,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:05 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

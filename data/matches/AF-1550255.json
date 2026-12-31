@@ -14,12 +14,12 @@
     "line": 2.5,
     "home": 2.27,
     "best_home": 2.37,
-    "draw": 3.25,
+    "draw": 3.24,
     "best_draw": 3.4,
-    "away": 3.22,
-    "best_away": 3.44,
+    "away": 3.23,
+    "best_away": 3.41,
     "over": 1.98,
-    "best_over": 2.08,
+    "best_over": 2.1,
     "under": 1.8,
     "best_under": 1.87,
     "totals": {
@@ -87,7 +87,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadio Olimpico di Torino",
+  "venue": "Stadio Olimpico Grande Torino",
   "source_ids": {
     "api_football_fixture": 1550255,
     "home_team": 503,
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:04 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

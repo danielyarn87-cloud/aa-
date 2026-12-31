@@ -14,14 +14,14 @@
     "line": 2.5,
     "home": 1.63,
     "best_home": 1.69,
-    "draw": 4.18,
-    "best_draw": 4.42,
-    "away": 4.91,
+    "draw": 4.19,
+    "best_draw": 4.4,
+    "away": 4.89,
     "best_away": 5.3,
     "over": 1.62,
     "best_over": 1.7,
     "under": 2.26,
-    "best_under": 2.4,
+    "best_under": 2.44,
     "totals": {
       "2.5": {
         "over": 1.62,
@@ -63,16 +63,26 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
+    "home_absent": [
+      "A. Barrenetxea (Hamstring Injury)",
+      "J. Ochieng (Ankle Injury)",
+      "A. Odriozola (Knee Injury - ACL)"
+    ],
+    "home_doubtful": [
+      "J. Gorrotxategi (Broken Nose)",
+      "C. Soler (Muscle Injury)"
+    ],
+    "away_absent": [
+      "F. Boyomo (Red Card)",
+      "J. Moncayola (Yellow Cards)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Anoeta",
+  "venue": "Anoeta Stadium",
   "source_ids": {
     "api_football_fixture": 1570511,
     "home_team": 548,
@@ -98,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:04 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

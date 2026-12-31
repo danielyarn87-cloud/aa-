@@ -14,9 +14,9 @@
     "line": 2.5,
     "home": 1.48,
     "best_home": 1.55,
-    "draw": 4.5,
+    "draw": 4.52,
     "best_draw": 4.8,
-    "away": 6.08,
+    "away": 6.11,
     "best_away": 6.8,
     "over": 1.58,
     "best_over": 1.66,
@@ -67,16 +67,25 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "G. Bakhouche Piernas (Inactive)",
+      "R. Nicolaisen (Knee Injury)",
+      "D. Odogu (Inactive)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "B. Diatta (Ankle Injury)",
+      "M. Gernigon (Muscle Injury)"
+    ],
+    "away_doubtful": [
+      "E. Biumla (Muscle Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadium de Toulouse",
+  "venue": "Stadium Municipal",
   "source_ids": {
     "api_football_fixture": 1552861,
     "home_team": 96,
@@ -102,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:05 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

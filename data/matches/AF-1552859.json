@@ -14,9 +14,9 @@
     "line": 2.5,
     "home": 1.93,
     "best_home": 2.02,
-    "draw": 3.69,
+    "draw": 3.68,
     "best_draw": 3.9,
-    "away": 3.68,
+    "away": 3.7,
     "best_away": 4.0,
     "over": 1.64,
     "best_over": 1.75,
@@ -67,13 +67,19 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "P. Brunner (Muscle Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "L. Abergel (Knee Injury - ACL)",
+      "M. Bombito (Leg Injury)",
+      "A. Mendy (Knee Injury - ACL)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
   "venue": "Stade Louis II",
@@ -102,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:05 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -11,28 +11,28 @@
   "home_en": "Brentford",
   "away_en": "Crystal Palace",
   "odds": {
-    "line": 2.5,
-    "home": 1.63,
-    "best_home": 1.72,
-    "draw": 4.16,
-    "best_draw": 4.37,
-    "away": 4.88,
-    "best_away": 5.4,
-    "over": 1.56,
-    "best_over": 1.66,
-    "under": 2.35,
-    "best_under": 2.46,
+    "line": 3.5,
+    "home": 1.61,
+    "best_home": 1.7,
+    "draw": 4.22,
+    "best_draw": 4.45,
+    "away": 5.0,
+    "best_away": 5.5,
+    "over": 2.36,
+    "best_over": 2.49,
+    "under": 1.57,
+    "best_under": 1.63,
     "totals": {
       "2.5": {
         "over": 1.56,
-        "under": 2.35
+        "under": 2.39
       },
       "3.5": {
-        "over": 2.45,
-        "under": 1.6
+        "over": 2.36,
+        "under": 1.57
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 5곳 북메이커)",
     "event_id": "65fb374c9824e5fc73c075002d5bf2d9",
     "sport": "soccer_epl"
   },
@@ -67,16 +67,33 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "N. Collins (Knee Injury)",
+      "R. Henry (Hip Injury)",
+      "A. Hickey (Hamstring Injury)",
+      "M. Jensen (Injury)",
+      "J. Schuster (Foot Injury)",
+      "C. Wilson (Foot Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "away_absent": [
+      "H. Ahanor (Hamstring Injury)",
+      "D. Kamada (Yellow Cards)",
+      "J. Mateta (Hamstring Injury)",
+      "C. Riad (Knee Injury - ACL)",
+      "I. Sarr (Groin Injury)",
+      "Q. Timber (Ankle Injury)"
+    ],
+    "away_doubtful": [
+      "B. Chilwell (Calf Injury)",
+      "C. Doucoure (Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Brentford Community Stadium",
+  "venue": "Gtech Community Stadium",
   "source_ids": {
     "api_football_fixture": 1557549,
     "home_team": 55,
@@ -102,7 +119,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:04 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

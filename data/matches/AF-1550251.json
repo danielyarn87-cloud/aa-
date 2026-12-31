@@ -12,23 +12,23 @@
   "away_en": "Lazio",
   "odds": {
     "line": 2.5,
-    "home": 3.37,
-    "best_home": 3.6,
-    "draw": 3.76,
-    "best_draw": 4.0,
-    "away": 2.01,
-    "best_away": 2.15,
-    "over": 1.61,
-    "best_over": 1.69,
-    "under": 2.26,
-    "best_under": 2.37,
+    "home": 3.4,
+    "best_home": 3.7,
+    "draw": 3.79,
+    "best_draw": 3.96,
+    "away": 1.99,
+    "best_away": 2.1,
+    "over": 1.6,
+    "best_over": 1.66,
+    "under": 2.27,
+    "best_under": 2.43,
     "totals": {
       "2.5": {
-        "over": 1.61,
-        "under": 2.26
+        "over": 1.6,
+        "under": 2.27
       },
       "3.5": {
-        "over": 2.35,
+        "over": 2.3,
         "under": 1.55
       }
     },
@@ -69,12 +69,12 @@
   "lineup": {
     "home_absent": [
       "C. Inao Oulai (Red Card)",
-      "M. Pongracic (Muscle Injury)",
       "R. Sottil (Back Injury)",
       "V. Valdepenas (Thigh Injury)"
     ],
     "home_doubtful": [
       "P. Goncalves (Ankle Injury)",
+      "Joao Mario (Injury)",
       "F. Parisi (Knee Injury - ACL)"
     ],
     "away_absent": [
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:04 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

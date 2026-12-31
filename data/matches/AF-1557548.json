@@ -12,23 +12,27 @@
   "away_en": "Aston Villa",
   "odds": {
     "line": 2.5,
-    "home": 2.26,
-    "best_home": 2.4,
-    "draw": 3.59,
-    "best_draw": 3.85,
-    "away": 2.98,
-    "best_away": 3.17,
+    "home": 2.29,
+    "best_home": 2.38,
+    "draw": 3.61,
+    "best_draw": 3.81,
+    "away": 2.89,
+    "best_away": 3.1,
     "over": 1.61,
-    "best_over": 1.7,
-    "under": 2.28,
-    "best_under": 2.38,
+    "best_over": 1.69,
+    "under": 2.3,
+    "best_under": 2.48,
     "totals": {
       "2.5": {
         "over": 1.61,
-        "under": 2.28
+        "under": 2.3
+      },
+      "3.5": {
+        "over": 2.35,
+        "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 12곳 북메이커)",
     "event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
     "sport": "soccer_epl"
   },
@@ -63,10 +67,18 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "A. Adli (Injury)",
+      "R. Christie (Yellow Cards)",
+      "J. Hill (Head Injury)",
+      "J. Sanchez (Ankle Injury)",
+      "A. Toth (Hamstring Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "A. Onana (Jumpers Knee)"
+      "L. Goretzka (Muscle Injury)",
+      "T. Mings (Red Card)",
+      "A. Onana (Knee Injury - ACL)"
     ],
     "away_doubtful": [],
     "confirmed": false,
@@ -100,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:04 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

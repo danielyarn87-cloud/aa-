@@ -12,12 +12,12 @@
   "away_en": "AC Milan",
   "odds": {
     "line": 2.5,
-    "home": 4.69,
+    "home": 4.61,
     "best_home": 5.1,
-    "draw": 3.82,
+    "draw": 3.8,
     "best_draw": 4.0,
-    "away": 1.71,
-    "best_away": 1.78,
+    "away": 1.73,
+    "best_away": 1.8,
     "over": 1.74,
     "best_over": 1.86,
     "under": 2.06,
@@ -63,16 +63,32 @@
     }
   },
   "lineup": {
-    "home_absent": [],
-    "home_doubtful": [],
-    "away_absent": [],
-    "away_doubtful": [],
+    "home_absent": [
+      "S. Birindelli (Broken Foot)",
+      "P. Ciurria (Injury)",
+      "M. Folorunsho (Injury)",
+      "C. Ngonge (Injury)"
+    ],
+    "home_doubtful": [
+      "E. Akinsanmiro (Leg Injury)"
+    ],
+    "away_absent": [
+      "S. Chukwueze (Hip Injury)",
+      "P. Estupinan (Knee Injury)",
+      "M. Gabbia (Thigh Injury)",
+      "M. Gila (Knee Injury)",
+      "A. Rabiot (Thigh Injury)",
+      "A. Saelemaekers (Ankle Injury)"
+    ],
+    "away_doubtful": [
+      "P. Terracciano (Shoulder Injury)"
+    ],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Stadio Brianteo",
   "source_ids": {
     "api_football_fixture": 1550253,
     "home_team": 1579,
@@ -98,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:04 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

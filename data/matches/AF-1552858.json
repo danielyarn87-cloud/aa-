@@ -12,12 +12,12 @@
   "away_en": "Auxerre",
   "odds": {
     "line": 2.5,
-    "home": 1.7,
+    "home": 1.69,
     "best_home": 1.77,
-    "draw": 3.71,
-    "best_draw": 3.9,
-    "away": 4.92,
-    "best_away": 5.5,
+    "draw": 3.72,
+    "best_draw": 3.95,
+    "away": 4.98,
+    "best_away": 5.6,
     "over": 2.0,
     "best_over": 2.08,
     "under": 1.79,
@@ -63,12 +63,19 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "I. Balde (Heel Injury)"
+    ],
     "home_doubtful": [],
     "away_absent": [
-      "B. Okoh (Jumpers Knee)"
+      "K. Danois (Hip Injury)",
+      "A. Diousse (Knee Injury)",
+      "S. Fofana (Groin Injury)",
+      "L. Sy (Knee Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "D. Namaso (Ankle Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -100,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2026-12-31 06:05 KST",
+  "collected_at": "2026-12-31 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
