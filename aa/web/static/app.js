@@ -167,12 +167,16 @@ const trustKey = m => {   // 'top' 시장 70% 이상 · 'home' 홈 승 55~70% ·
   return q >= .7 ? 'top' : q >= .55 && m.pick_1x2 === 'home' ? 'home' : '';
 };
 const trust1 = m => !!trustKey(m);
+/* 원정 주의 (1/1 사장님, 운영자 화면만): 원정팀이 정배이고 분석 때 해외 배당 1.40~1.69.
+   지난 기록 43경기: 원정 승 44%(배당 예상 60%) · 무 35%(예상 22%) · 홈 승 21%. 같은 배당 홈 정배는 90경기 68% 로 정상. 숫자는 매번 다시 셈 */
+const awayRisk = m => { const o = m.odds || {}; return !MEMBER && m.status === 'analyzed' && +o.away >= 1.4 && +o.away < 1.7 && +o.away < +o.home; };
 const trustOU = m => !MEMBER && m.status === 'analyzed' && !!m.pick_ou && (m.agree || {}).n === 4 && m.agree.ou === 4 && +m.line === 3.5;
-let TRUST = {h: 0, n: 0, oh: 0, on: 0, top: [0, 0], home: [0, 0]};
+let TRUST = {h: 0, n: 0, oh: 0, on: 0, top: [0, 0], home: [0, 0], ar: [0, 0, 0]};
 function trustCount(all) {
   const a = all.filter(m => m.result && !m.mock), x = a.filter(m => trust1(m) && m.result.hit_1x2 != null), o = a.filter(m => trustOU(m) && m.result.hit_ou != null);
   TRUST = {h: x.filter(m => m.result.hit_1x2).length, n: x.length, oh: o.filter(m => m.result.hit_ou).length, on: o.length};
   ['top', 'home'].forEach(k => { const g = x.filter(m => trustKey(m) === k); TRUST[k] = [g.filter(m => m.result.hit_1x2).length, g.length]; });
+  const r = a.filter(awayRisk); TRUST.ar = [r.filter(m => m.result.outcome === 'draw').length, r.filter(m => m.result.outcome === 'away').length, r.length];
 }
 const trustPct = (h, n) => n >= 30 ? ` <span class="num">${Math.round(h / n * 100)}%</span>` : '';
 /* 보정 확률 (12/31, 운영자 화면만): 시장 70% + 분석가 30%. 예측(승·무·패)은 그대로, 화면 %만 실제 적중률에 가깝게 */
@@ -1114,7 +1118,8 @@ const krBadge = m => krOf(m).map(k => `<span class="krb" title="${esc(k.team)} �
 const missLabel = x => x.startsWith('배당') ? '배당' : x.startsWith('결장자') ? '결장자'
   : /^(이번 대회 기록|홈·원정 기록)/.test(x) ? '홈·원정 기록 적음' : x.startsWith('자국 리그') ? '자국 리그 기록' : x.startsWith('순위표') ? '순위표' : x.split(/[ (:]/)[0];
 /* 신뢰 높음 자리 (12/31 사장님 지정): PC 는 팀 이름 바로 옆, 폰은 부상·결장 아래 줄 */
-const trustBadge = (m, where) => trust1(m) ? `<span class="tag trust ${where}" title="4명 일치 + ${trustKey(m) === 'top' ? '시장 70% 이상' : '홈 승 · 시장 55~70%'} · 지난 기록 ${TRUST[trustKey(m)].join('/')}">🎯 신뢰 높음${trustPct(...TRUST[trustKey(m)])}</span>` : '';
+const trustBadge = (m, where) => trust1(m) ? `<span class="tag trust ${where}" title="4명 일치 + ${trustKey(m) === 'top' ? '시장 70% 이상' : '홈 승 · 시장 55~70%'} · 지난 기록 ${TRUST[trustKey(m)].join('/')}">🎯 신뢰 높음${trustPct(...TRUST[trustKey(m)])}</span>`
+  : awayRisk(m) ? `<span class="tag trust warn ${where}" title="원정 정배 1.40~1.69배 · 지난 ${TRUST.ar[2]}경기 원정 승 ${TRUST.ar[1]} · 무 ${TRUST.ar[0]}">⚠️ 원정 주의${TRUST.ar[2] >= 20 ? ` · 무 <span class="num">${Math.round(TRUST.ar[0] / TRUST.ar[2] * 100)}%</span>` : ''}</span>` : '';
 function rowHtml(m) {
   const N = names(m.home, m.away, m.line);
   const head = `<span class="time">${favStar(m.id)}${esc(timeOf(m.kickoff))}${krBadge(m)}</span><span class="teams">${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}${trustBadge(m, 't-pc')}${newsBadge(m)}${trustBadge(m, 't-ph')}${oddsLine(m)}<span class="lg">${esc(m.league)}</span></span>`;
@@ -1236,6 +1241,7 @@ function legendHtml() {
   return `<div class="lgd small mute" role="note">
     ${it('<span class="tag pick">예측</span>', '가장 유력한 결과')}
     ${MEMBER ? '' : it('<span class="tag trust">🎯 신뢰 높음</span>', '4명 일치 + 시장 55% 이상 (원정 승은 70% 이상)')}
+    ${MEMBER ? '' : it('<span class="tag trust warn">⚠️ 원정 주의</span>', '원정 정배 1.4~1.6배대 · 무승부가 잦음')}
     ${it('<span class="tag tight">⚖️ 박빙</span>', '예측 확률 45% 미만 · 확신 낮음')}
     ${it(`<span class="tag value">${G}</span>`, MEMBER ? '시장보다 우리가 높게 본 선택' : '우리 가능성에 비해 배당이 후한 선택')}
     ${it(`<span class="tag both"><span class="star">${S}</span></span>`, '둘 다 해당')}

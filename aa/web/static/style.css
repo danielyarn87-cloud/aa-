@@ -1757,3 +1757,4 @@ h2.who-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.who-ti
 @media(max-width:720px){.teams .t-pc{display:none}.teams .t-ph{display:block;width:max-content;margin:5px 0 4px}}
 @media(min-width:721px){.trustbar~.dayg .row{grid-template-columns:max-content minmax(0,1fr) 170px 168px;gap:14px}.trustbar~.dayg .tags .tag{white-space:normal}
   .teams .tag.trust{font-size:12px;padding:2px 7px}.teams .t-pc{margin-left:6px}}
+.tag.trust.warn,.row.hot .tag.trust.warn,.row.val .tag.trust.warn{background:#FFF3E0 !important;color:#B45309 !important;border:1.5px solid #F59E0B !important}
