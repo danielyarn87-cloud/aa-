@@ -268,7 +268,7 @@ async function renderList() {
   const lgCount = {};
   all.forEach(m => { lgCount[lgName(m)] = (lgCount[lgName(m)] || 0) + 1; });
   if (leagueFilter !== 'all' && !lgCount[leagueFilter]) leagueFilter = 'all';
-  if (!MEMBER) trustCount(all);
+  if (!MEMBER) trustCount(all); else whyCount(all);
   const inLg = all.filter(m => leagueFilter === 'all' || lgName(m) === leagueFilter);
   const finished = inLg.filter(m => m.result);                // 결과가 나온 경기는 '경기 결과' 탭으로
   /* 분석 안 한 경기는 시작하면 보류: 목록에서 뺀다 (실시간 점수도 붙이지 않음) */
@@ -1120,6 +1120,26 @@ function rowUnder(m) {   // 막대 밑 한 줄
   const q = MEMBER ? mkt(o, ['home', 'draw', 'away']) : null;
   return `<div class="tb-o${MEMBER ? ' mk' : ''}">${MEMBER ? '<span class="tb-k">시장 예상</span>' : ''}${K.map(([k, t]) => `<span class="${m.pick_1x2 === k ? 'on' : ''}"><em>${t}</em> <span class="t-od num">${MEMBER ? pct(q[k]) : od2(o[k]) + (m.result ? '' : mvArrow(o[k], b[k]))}</span></span>`).join('')}</div>`;
 }
+/* 회원 화면 초록 줄 (1/1 사장님: 근거 없이 '높게 봤다'만 쓰지 말 것):
+   승무패 예측을 시장보다 높게 본 경기만. 두 팀 홈·원정 성적과 우리 지난 적중률(리그·같은 경우)을 같이 보여 준다.
+   지난 기록: 승무패 21/45 47%(시장 예상 37%). 언오버·예측 밖 결과는 시장과 차이가 없어 회원 화면에서 뺌 */
+let WHY = {lg: {}, s: [0, 0]};
+const isWhy = m => MEMBER && !!m.pick_1x2 && (m.value_alerts || []).includes(m.pick_1x2);
+function whyCount(all) {
+  WHY = {lg: {}, s: [0, 0]};
+  all.filter(m => m.result && !m.mock && m.result.hit_1x2 != null).forEach(m => {
+    const h = m.result.hit_1x2 ? 1 : 0, g = WHY.lg[lgName(m)] ||= [0, 0]; g[0] += h; g[1]++;
+    if (isWhy(m)) { WHY.s[0] += h; WHY.s[1]++; } });
+}
+function whyBox(m, nm) {
+  const o = oddsNow(m), k = m.pick_1x2, w = m.why; if (!w || !o || !o.home) return '';
+  const u = Math.round(m.probs[k] * 100), now = Math.round(mkt(o, ['home', 'draw', 'away'])[k] * 100), was = Math.round(((m.market_probs || {})[k] || 0) * 100);
+  const f = (t, side, x) => `<li><b>${esc(t)} ${side} ${esc(x[0])}경기 ${esc(x[1])}</b> <span>평균 ${esc(x[2])}골 넣고 ${esc(x[3])}골 내줌</span></li>`;
+  const rec = (t, a) => a && a[1] >= 10 ? `<span>${t} <b class="num">${Math.round(a[0] / a[1] * 100)}%</b> 적중 (${a[0]}/${a[1]})</span>` : a && a[1] ? `<span>${t} 아직 ${a[1]}경기뿐</span>` : '';
+  const recs = [rec(esc(lgName(m)) + ' 승무패', WHY.lg[lgName(m)]), rec('이렇게 더 높게 본 경기', WHY.s)].filter(Boolean);
+  return `<span class="why"><span class="wt">★ ${nm}${k === 'draw' ? '를' : '을'} 더 높게 본 이유<span>우리 <b class="num">${u}%</b> · 시장 <b class="num">${now}%</b></span></span>
+    ${u - now < 3 ? `<span class="wn">분석할 땐 시장이 ${was}%였고, 그 뒤 비슷해졌어요</span>` : ''}<ul>${f(m.home, '홈', w[0])}${f(m.away, '원정', w[1])}</ul>${recs.length ? `<span class="rec"><em>지난 기록</em>${recs.join('')}</span>` : ''}</span>`;
+}
 function rowHtml(m) {
   const time = `<span class="time">${favStar(m.id)}${esc(timeOf(m.kickoff))}${krBadge(m)}</span>`;
   const teams = `<span class="teams">${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}${trustBadge(m, 't-pc')}${newsBadge(m)}${trustBadge(m, 't-ph')}<span class="lg">${lgText(m)}</span></span>`;
@@ -1134,12 +1154,13 @@ function rowHtml(m) {
   const nm = k => esc(isOu(k) ? (k === 'over' ? '오버 ' : '언더 ') + m.line : N[k]);
   const res = h => h == null ? '' : `<span class="t-r ${h ? 'ok' : 'no'}">${h ? '적중' : '빗나감'}</span>`;
   const line = (lab, body, cls = '') => `<span class="pl ${cls}"><em>${lab}</em><span class="pb">${body}</span></span>`;
-  const star = k => va.includes(k) ? `<span class="t-star">★${GAIN}</span>` : '';
+  const star = k => !MEMBER && va.includes(k) ? `<span class="t-star">★${GAIN}</span>` : '';
   const L = [line('승무패', m.pick_1x2 ? `<b>${nm(m.pick_1x2)}</b>${star(m.pick_1x2)}${res((R || {}).hit_1x2)}` : '<span class="t-hold">판단 보류</span>'),
     line('언오버', m.pick_ou ? `<b>${nm(m.pick_ou)}</b>${cur(m.pick_ou)}${star(m.pick_ou)}${trustOU(m) ? `<span class="t-ok" title="기준점 3.5 · 4명 일치 · 지난 기록 ${TRUST.oh}/${TRUST.on}">🎯${trustPct(TRUST.oh, TRUST.on)}</span>` : ''}${res((R || {}).hit_ou)}` : '<span class="t-hold">판단 보류</span>')];
-  va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou).forEach(k => L.push(line(MEMBER ? '기회' : GAIN, `<b>${nm(k)}</b>${cur(k)}`, 'gain')));
+  if (!MEMBER) va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou).forEach(k => L.push(line(GAIN, `<b>${nm(k)}</b>${cur(k)}`, 'gain')));
   const dp = drawPossible(m), nt = [];
-  if (dp) nt.push(`예측·${GAIN} 엇갈림 · 박빙`); else if (m.pick_1x2 && P[m.pick_1x2] < .45) nt.push('⚖️ 박빙');
+  if (isWhy(m) && R) nt.push('★ 시장보다 높게 본 예측');
+  if (dp) nt.push(MEMBER ? '⚖️ 박빙' : `예측·${GAIN} 엇갈림 · 박빙`); else if (m.pick_1x2 && P[m.pick_1x2] < .45) nt.push('⚖️ 박빙');
   const chg = pickChange(m); if (chg) nt.push(chg);
   if (!MEMBER) {
     if (m.missing && m.missing.length) nt.push(`<span title="${esc(m.missing.join(' / '))}"${m.missing.some(x => x.startsWith('배당')) ? ' class="hard"' : ''}>자료 부족(${esc([...new Set(m.missing.map(missLabel))].join('·'))})</span>`);
@@ -1147,8 +1168,9 @@ function rowHtml(m) {
     if (ck && ck.diff >= .05) nt.push(`<span class="hard" title="API-Football 승 ${esc(ck.af.home)} · 무 ${esc(ck.af.draw)} · 패 ${esc(ck.af.away)}">⚠️ 배당 확인 필요 · 두 곳 ${Math.round(ck.diff * 100)}%p 차이</span>`);
   }
   if (m.mock) nt.push('모의');
-  const hot = va.includes(m.pick_1x2) || va.includes(m.pick_ou), val = !hot && va.length > 0;   // 예측+이득은 초록, 이득만은 분홍
-  return `<a class="row tidy${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${time}${teams}<span class="mid">${R ? finalSlot(m) : liveSlot(m)}${bar}</span><span class="tags picks${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${L.join('')}${nt.length ? `<span class="t-nt">${nt.join(' · ')}</span>` : ''}</span></a>`;
+  const hot = !MEMBER && (va.includes(m.pick_1x2) || va.includes(m.pick_ou)), val = !MEMBER && !hot && va.length > 0;   // 운영자만: 예측+이득은 초록, 이득만은 분홍
+  const why = isWhy(m) && !R ? whyBox(m, nm(m.pick_1x2)) : '';
+  return `<a class="row tidy${hot ? ' hot' : val ? ' val' : why ? ' whyr' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${time}${teams}<span class="mid">${R ? finalSlot(m) : liveSlot(m)}${bar}</span><span class="tags picks${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${L.join('')}${nt.length ? `<span class="t-nt">${nt.join(' · ')}</span>` : ''}</span>${why}</a>`;
 }
 
 /* ---------- 실시간 스코어 ----------
@@ -1227,9 +1249,9 @@ function legendHtml() {
     ${MEMBER ? '' : it('<span class="tag trust">🎯 신뢰 높음</span>', '4명 일치 + 시장 55% 이상 (원정 승은 70% 이상)')}
     ${MEMBER ? '' : it('<span class="tag trust warn">⚠️ 원정 주의</span>', '원정 정배 1.4~1.6배대 · 무승부가 잦음')}
     ${it('<span class="lgd-k">⚖️ 박빙</span>', '예측 확률 45% 미만 · 확신 낮음')}
-    ${it(`<span class="lgd-k">${MEMBER ? '기회' : G}</span>`, MEMBER ? '시장보다 우리가 높게 본 선택' : '우리 가능성에 비해 배당이 후한 선택')}
+    ${MEMBER ? it('<span class="lgnd whyg">초록</span>', '우리가 시장보다 높게 본 예측 · 이유는 경기 아래에') : `${it(`<span class="lgd-k">${G}</span>`, '우리 가능성에 비해 배당이 후한 선택')}
     ${it(`<span class="lgd-k t-star">★${G}</span>`, `예측이면서 ${G}`)}
-    ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd hot">초록</span> ★${G} · <span class="lgnd val">분홍</span> ${G}`)}
+    ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd hot">초록</span> ★${G} · <span class="lgnd val">분홍</span> ${G}`)}`}
     ${it(`<span class="lgd-k">막대</span>`, '<span class="trilegend"><span><i class="h"></i>홈 승</span><span><i class="d"></i>무</span><span><i class="a"></i>원정 승</span></span>' + (MEMBER ? ' · 밑은 시장 예상' : ' · 시장 70% + 분석가 30% · 밑은 지금 배당(3% 넘게 움직이면 ▲▼)'))}
   </div>`;
 }

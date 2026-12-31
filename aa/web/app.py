@@ -103,6 +103,12 @@ def _summary(run: dict, result: dict | None, policy=None) -> dict:
         "reline": can_reline(run),   # 운영자가 기준점(2.5·3.5·4.5)을 바꿀 수 있는 분석인지 (aa/lines.py)
         "kickoff_iso": (run["match"].get("data") or {}).get("kickoff_iso"),
     }
+    # 1/1: 시장보다 높게 본 예측(회원 화면 초록 줄)의 근거 — 홈팀 홈 성적·원정팀 원정 성적 [경기, 승무패, 득점, 실점]
+    st = (run["match"].get("data") or {}).get("stats") or {}
+    if not result and one["pick"] and one["pick"] in out["value_alerts"] and st.get("basis") == "venue":
+        rec = [st.get(k) or {} for k in ("home", "away")]
+        if all(r.get("record") and r.get("played") and r.get("raw_goals_for") is not None and r.get("raw_goals_against") is not None for r in rec):
+            out["why"] = [[r["played"], r["record"], r["raw_goals_for"], r["raw_goals_against"]] for r in rec]
     miss = (run["match"].get("data") or {}).get("빠진 자료")   # 12/8: 분석할 때 빠졌던 자료 (운영자 화면 '자료 부족')
     if isinstance(miss, list) and miss:
         out["missing"] = miss
