@@ -1789,3 +1789,4 @@ h2.who-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.who-ti
 .why .rec em{flex:0 0 auto}@media(max-width:600px){.why .rec em{flex:1 0 100%}}
 /* 폰에서 손가락이 닿은 줄이 회색으로 남지 않게 (마우스가 있을 때만 색 변화) */
 @media(hover:none){a.row:hover{background:transparent}a.row.whyr:hover{background:#BFE5CB}a.row.hot:hover{background:#0D5C35}a.row.val:hover{background:#D6457A}}
+@media(max-width:370px){.why{padding:9px 9px}.why .rec{font-size:11.8px;letter-spacing:-.2px}.why .rec span{white-space:normal}}
