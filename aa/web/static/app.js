@@ -139,7 +139,7 @@ function dayGroup(d, inner) {
 function dpPlace() {
   const mob = matchMedia('(max-width:600px)').matches;
   document.querySelectorAll('a.row .dp-stamp').forEach(s => {
-    const row = s.closest('a.row'), tm = row.querySelector('.time'), pk = row.querySelector('.tags .tag');
+    const row = s.closest('a.row'), tm = row.querySelector('.time'), pk = row.querySelector('.tags .pl, .tags .tag:not(.yt)');
     if (!mob || !tm || !pk) { s.style.cssText = ''; return; }
     // 위: 시간 바로 아래 · 아래: 첫 예측 칸 아래 끝 · 가로: 시간 칸 가운데 (12/6 사장님이 노란 선으로 정해 줌)
     const r = row.getBoundingClientRect(), t = tm.getBoundingClientRect(), p = pk.getBoundingClientRect();
@@ -256,7 +256,6 @@ const OPERATOR = !MEMBER && /(^|\.)raise-bet\.com$|(^|\.)aa-2kp\.pages\.dev$/.te
 let ME = {user: null, admin: false, ready: {}};
 let FAVS = new Set();
 let favOnly = false;
-const STAR_T = MEMBER ? '★ 예측+기회' : '★ 예측+이득';
 /* 시장 예상: 배당을 가능성으로 바꾸고(1÷배당) 북메이커 몫을 빼서 합이 100%가 되게 맞춘다 */
 const mkt = (o, keys) => { const s = keys.reduce((a, k) => a + (o[k] ? 1 / o[k] : 0), 0); return Object.fromEntries(keys.map(k => [k, o[k] && s ? 1 / o[k] / s : null])); };
 async function renderList() {
@@ -1006,18 +1005,6 @@ function arrow(now, base) {
   if (now == null || base == null || Math.abs(now - base) < 0.005) return '';
   return now > base ? `<i class="oa up" title="${esc(base)} → ${esc(now)}">▲</i>` : `<i class="oa dn" title="${esc(base)} → ${esc(now)}">▼</i>`;
 }
-function oddsLine(m) {
-  const o = oddsNow(m), b = oddsBase(m);
-  if (!o || !o.home) return `<span class="oddsline mute">${MEMBER ? '시장 예상 없음' : '배당 없음'}</span>`;
-  if (MEMBER) { const q = mkt(o, ['home', 'draw', 'away']); return `<span class="oddsline mk1"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`; }
-  const c = (lab, k) => `${lab} <b class="num">${esc(o[k])}</b>${arrow(o[k], b[k])}`;
-  const q = mkt(o, ['home', 'draw', 'away']);   // 12/6: 운영자도 시장 예상 % (주황)
-  /* 12/8: 배당 출처(OA The Odds API / AF API-Football) + 두 곳 시장 예상이 5%p 넘게 다르면 '배당 확인 필요' (운영자만) */
-  const af = o.src === 'af' || (!histOf(m.id).length && (m.odds_now || m.odds || {}).provider === 'api_football');
-  const ck = ((ODDS_H && ODDS_H.check) || {})[m.id];
-  const warn = ck && ck.diff >= 0.05 ? `<span class="oddchk" title="API-Football 승 ${esc(ck.af.home)} · 무 ${esc(ck.af.draw)} · 패 ${esc(ck.af.away)}">⚠️ 배당 확인 필요 · 두 곳 ${Math.round(ck.diff * 100)}%p 차이</span>` : '';
-  return `${warn}<span class="oddsline mk1 opo"><span class="mk">배당 <i class="osrc">${af ? 'AF' : 'OA'}</i></span><span class="mv">${c('승', 'home')}<i>·</i>${c('무', 'draw')}<i>·</i>${c('패', 'away')}</span></span><span class="oddsline mk1 opq"><span class="mk">시장 예상</span><span class="mv">승 <b class="num">${pct(q.home)}</b><i>·</i>무 <b class="num">${pct(q.draw)}</b><i>·</i>패 <b class="num">${pct(q.away)}</b></span></span>`;
-}
 function oddsTable(r) {
   const rows = [];
   const lab = {hour: '1시간 갱신', final: '마감 30분 전'};
@@ -1120,51 +1107,48 @@ const missLabel = x => x.startsWith('배당') ? '배당' : x.startsWith('결장�
 /* 신뢰 높음 자리 (12/31 사장님 지정): PC 는 팀 이름 바로 옆, 폰은 부상·결장 아래 줄 */
 const trustBadge = (m, where) => trust1(m) ? `<span class="tag trust ${where}" title="4명 일치 + ${trustKey(m) === 'top' ? '시장 70% 이상' : '홈 승 · 시장 55~70%'} · 지난 기록 ${TRUST[trustKey(m)].join('/')}">🎯 신뢰 높음${trustPct(...TRUST[trustKey(m)])}</span>`
   : awayRisk(m) ? `<span class="tag trust warn ${where}" title="원정 정배 1.40~1.69배 · 지난 ${TRUST.ar[2]}경기 원정 승 ${TRUST.ar[1]} · 무 ${TRUST.ar[0]}">⚠️ 원정 주의${TRUST.ar[2] >= 20 ? ` · 무 <span class="num">${Math.round(TRUST.ar[0] / TRUST.ar[2] * 100)}%</span>` : ''}</span>` : '';
+/* ---------- 경기 줄 정리 (1/1 사장님 B안, 회원·운영자 공통 모양) ----------
+   막대 바로 밑 한 줄: 운영자는 지금 배당, 회원은 시장 예상 %. 화살표는 분석 때보다 3% 이상 움직였을 때만(운영자).
+   고른 것은 승무패·언오버·이득(회원은 숨은 기회) 줄로 나눠 세우고, 나머지 알림은 맨 아래 작은 글씨 한 줄 */
+const mvArrow = (v, b) => v && b && Math.abs(v - b) / b >= .03 ? arrow(v, b) : '';
+const od2 = v => v ? (+v).toFixed(2) : '-';
+const lgText = m => esc(m.league).replace(/ Regular Season - (\d+)/, ' $1라운드');
+function rowUnder(m) {   // 막대 밑 한 줄
+  /* 끝난 경기는 경기 중에 크게 뛴 마지막 배당 대신 분석할 때 배당 */
+  const o = m.result && (m.odds || {}).home ? m.odds : oddsNow(m), b = oddsBase(m) || {}, K = [['home', '승'], ['draw', '무'], ['away', '패']];
+  if (!o || !o.home) return `<div class="tb-o none">${MEMBER ? '시장 예상 없음' : '배당 없음'}</div>`;
+  const q = MEMBER ? mkt(o, ['home', 'draw', 'away']) : null;
+  return `<div class="tb-o${MEMBER ? ' mk' : ''}">${MEMBER ? '<span class="tb-k">시장 예상</span>' : ''}${K.map(([k, t]) => `<span class="${m.pick_1x2 === k ? 'on' : ''}"><em>${t}</em> <span class="t-od num">${MEMBER ? pct(q[k]) : od2(o[k]) + (m.result ? '' : mvArrow(o[k], b[k]))}</span></span>`).join('')}</div>`;
+}
 function rowHtml(m) {
-  const N = names(m.home, m.away, m.line);
-  const head = `<span class="time">${favStar(m.id)}${esc(timeOf(m.kickoff))}${krBadge(m)}</span><span class="teams">${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}${trustBadge(m, 't-pc')}${newsBadge(m)}${trustBadge(m, 't-ph')}${oddsLine(m)}<span class="lg">${esc(m.league)}</span></span>`;
+  const time = `<span class="time">${favStar(m.id)}${esc(timeOf(m.kickoff))}${krBadge(m)}</span>`;
+  const teams = `<span class="teams">${esc(m.home)} <span class="mute">vs</span> ${esc(m.away)}${trustBadge(m, 't-pc')}${newsBadge(m)}${trustBadge(m, 't-ph')}<span class="lg">${lgText(m)}</span></span>`;
   if (m.status !== 'analyzed') {
-    return `<div class="row">${head}<span class="mid"></span><span class="tags">${m.picked && !MEMBER ? '<span class="tag value">분석 요청함</span>' : STATIC && !MEMBER ? `<button type="button" class="pk-toggle" data-pick="${esc(m.id)}" aria-pressed="${pickSet().has(m.id)}">${pickSet().has(m.id) ? '✓ 분석에 담음' : '＋ 분석하기'}</button>` : '<span class="tag wait">분석 대기</span>'}</span></div>`;
+    return `<div class="row tidy">${time}${teams}<span class="mid"><div class="tb">${rowUnder(m)}</div></span><span class="tags">${m.picked && !MEMBER ? '<span class="tag value">분석 요청함</span>' : STATIC && !MEMBER ? `<button type="button" class="pk-toggle" data-pick="${esc(m.id)}" aria-pressed="${pickSet().has(m.id)}">${pickSet().has(m.id) ? '✓ 분석에 담음' : '＋ 분석하기'}</button>` : '<span class="tag wait">분석 대기</span>'}</span></div>`;
   }
-  const tags = [];
-  const od = m.odds || {};
-  const now = oddsNow(m);
-  /* 그 선택의 평균 배당(분석할 때). 지금 배당이 달라졌으면 '2.11→1.86▼' 처럼 붙인다 (골 수는 기준점이 같을 때만) */
-  const at = k => {
-    if (MEMBER || !od[k]) return '';
-    const ou = k === 'over' || k === 'under';
-    const nv = now && (!ou || +now.line === +m.line) ? now[k] : null;
-    const ch = nv != null && Math.abs(nv - od[k]) >= 0.005;
-    return ` <b class="num">${esc(od[k])}</b>` + (ch ? `<span class="oc">→<b class="num">${esc(nv)}</b>${arrow(nv, od[k])}</span>` : '');
-  };
-  const lab = k => esc(k === 'over' || k === 'under' ? N[k + 'S'] + ' ' + m.line : N[k]);
-  const va = m.value_alerts || [];
-  const both = k => k && va.includes(k);   // 가장 유력하면서 배당도 후한 선택 → 한 번만, 눈에 띄게
-  const star = `<span class="star">${STAR_T}</span> `;
-  tags.push(`<span class="tag ${both(m.pick_1x2) ? 'pick both' : 'pick'}${m.pick_1x2 ? '' : ' hold'}">${m.pick_1x2 ? (both(m.pick_1x2) ? star : '예측 ') + esc(N[m.pick_1x2]) + at(m.pick_1x2) : '승패 판단 보류'}</span>`);
-  /* 12/11: 우리 확률 45% 미만인 승무패 예측은 '박빙' (지난 기록 88/190 46% — 확신 낮음) */
-  const shownP = mixProbs(m.probs, m.market_probs);   // 운영자는 보정 확률, 회원은 그대로
-  if (m.pick_1x2 && (shownP || {})[m.pick_1x2] < .45) tags.push('<span class="tag tight" title="우리 확률 45% 미만 · 어느 쪽도 확신하기 어려운 경기">⚖️ 박빙</span>');
-  tags.push(`<span class="tag ${both(m.pick_ou) ? 'both' : ''}${m.pick_ou ? '' : ' hold'}">${m.pick_ou ? (both(m.pick_ou) ? star : '') + lab(m.pick_ou) + at(m.pick_ou) : '골 수 판단 보류'}</span>`);
-  if (trustOU(m)) tags.push(`<span class="tag trust tou" title="기준점 3.5 · 4명 일치 · 지난 기록 ${TRUST.oh}/${TRUST.on}">🎯 골 수${trustPct(TRUST.oh, TRUST.on)}</span>`);
-  const rest = va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou);
-  if (rest.length) tags.push(`<span class="tag value">${GAIN} ${rest.map(k => lab(k) + at(k)).join(' · ')}</span>`);
-  // 12/6: 이득이 예측의 반대팀이면 '엇갈림(박빙)' 표시 — 이런 경기는 무승부가 잦은지 12/13 점검에서 따로 셈
-  if ({home: 'away', away: 'home'}[m.pick_1x2] && va.includes({home: 'away', away: 'home'}[m.pick_1x2]))
-    tags.push(`<span class="tag split" title="우리 예측과 시장이 반대팀을 봄 — 전력이 비슷한 경기일 수 있어요">⚠️ ${MEMBER ? '박빙 · 예측·숨은 기회 엇갈림' : '예측·이득 엇갈림 · 박빙'}</span>`);
-  const chg = pickChange(m);
-  if (chg) tags.push(`<span class="tag chg" title="다시 분석하면서 예측이 바뀜">${chg}</span>`);
-  /* 12/8: 분석할 때 빠졌던 자료 (운영자만). 배당이 빠졌으면 진하게 */
-  if (!MEMBER && m.missing && m.missing.length) tags.push(`<span class="tag miss${m.missing.some(x => x.startsWith('배당')) ? ' hard' : ''}" title="${esc(m.missing.join(' / '))}">자료 부족 · ${esc([...new Set(m.missing.map(missLabel))].join(' · '))}</span>`);
-  if (m.result) {
-    tags.push(`<span class="tag ${m.result.hit_1x2 ? 'hit' : m.result.hit_1x2 === false ? 'miss' : ''}">${esc(m.result.score)} 승무패 ${m.result.hit_1x2 ? '적중' : m.result.hit_1x2 === false ? '빗나감' : '보류'}</span>`);
-    if (m.result.hit_ou != null) tags.push(`<span class="tag ${m.result.hit_ou ? 'hit' : 'miss'}">언오버 ${m.result.hit_ou ? '적중' : '빗나감'}</span>`);
+  const N = names(m.home, m.away, m.line), o = (m.result ? m.odds : oddsNow(m)) || {}, od = m.odds || {}, va = m.value_alerts || [];
+  const P = mixProbs(m.probs, m.market_probs) || {}, R = m.result;   // 운영자는 보정 확률, 회원은 그대로
+  const bar = `<div class="tb tri-w"><div class="tri" aria-label="홈 승 ${pct(P.home)}, 무 ${pct(P.draw)}, 원정 승 ${pct(P.away)}">${[['home', 'h'], ['draw', 'd'], ['away', 'a']].map(([k, c]) => `<i class="${c}" style="width:${(P[k] || 0) * 100}%">${(P[k] || 0) >= .12 ? Math.round(P[k] * 100) + '%' : ''}</i>`).join('')}</div>${rowUnder(m)}</div>`;
+  const isOu = k => k === 'over' || k === 'under';
+  const cur = k => { if (MEMBER) return ''; const same = !isOu(k) || +o.line === +m.line, v = same && o[k] ? o[k] : od[k]; return v ? `<span class="t-od num">${od2(v)}${same ? mvArrow(v, od[k]) : ''}</span>` : ''; };
+  const nm = k => esc(isOu(k) ? (k === 'over' ? '오버 ' : '언더 ') + m.line : N[k]);
+  const res = h => h == null ? '' : `<span class="t-r ${h ? 'ok' : 'no'}">${h ? '적중' : '빗나감'}</span>`;
+  const line = (lab, body, cls = '') => `<span class="pl ${cls}"><em>${lab}</em><span class="pb">${body}</span></span>`;
+  const star = k => va.includes(k) ? `<span class="t-star">★${GAIN}</span>` : '';
+  const L = [line('승무패', m.pick_1x2 ? `<b>${nm(m.pick_1x2)}</b>${star(m.pick_1x2)}${res((R || {}).hit_1x2)}` : '<span class="t-hold">판단 보류</span>'),
+    line('언오버', m.pick_ou ? `<b>${nm(m.pick_ou)}</b>${cur(m.pick_ou)}${star(m.pick_ou)}${trustOU(m) ? `<span class="t-ok" title="기준점 3.5 · 4명 일치 · 지난 기록 ${TRUST.oh}/${TRUST.on}">🎯${trustPct(TRUST.oh, TRUST.on)}</span>` : ''}${res((R || {}).hit_ou)}` : '<span class="t-hold">판단 보류</span>')];
+  va.filter(k => k !== m.pick_1x2 && k !== m.pick_ou).forEach(k => L.push(line(MEMBER ? '기회' : GAIN, `<b>${nm(k)}</b>${cur(k)}`, 'gain')));
+  const dp = drawPossible(m), nt = [];
+  if (dp) nt.push(`예측·${GAIN} 엇갈림 · 박빙`); else if (m.pick_1x2 && P[m.pick_1x2] < .45) nt.push('⚖️ 박빙');
+  const chg = pickChange(m); if (chg) nt.push(chg);
+  if (!MEMBER) {
+    if (m.missing && m.missing.length) nt.push(`<span title="${esc(m.missing.join(' / '))}"${m.missing.some(x => x.startsWith('배당')) ? ' class="hard"' : ''}>자료 부족(${esc([...new Set(m.missing.map(missLabel))].join('·'))})</span>`);
+    const ck = ((ODDS_H && ODDS_H.check) || {})[m.id];
+    if (ck && ck.diff >= .05) nt.push(`<span class="hard" title="API-Football 승 ${esc(ck.af.home)} · 무 ${esc(ck.af.draw)} · 패 ${esc(ck.af.away)}">⚠️ 배당 확인 필요 · 두 곳 ${Math.round(ck.diff * 100)}%p 차이</span>`);
   }
-  if (m.mock) tags.push('<span class="tag wait">모의</span>');
-  const hot = both(m.pick_1x2) || both(m.pick_ou);   /* 예측+이득(★) 경기는 줄 전체를 진한 회색으로 */
-  const val = !hot && (m.value_alerts || []).length > 0;   /* 이득만 있는 경기는 연분홍 */
-  const dp = drawPossible(m);
-  return `<a class="row${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${head}<span class="mid">${m.result ? finalSlot(m) : liveSlot(m)}${tri(shownP, m.pick_1x2)}</span><span class="tags${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${tags.join('')}</span></a>`;
+  if (m.mock) nt.push('모의');
+  const hot = va.includes(m.pick_1x2) || va.includes(m.pick_ou), val = !hot && va.length > 0;   // 예측+이득은 초록, 이득만은 분홍
+  return `<a class="row tidy${hot ? ' hot' : val ? ' val' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${time}${teams}<span class="mid">${R ? finalSlot(m) : liveSlot(m)}${bar}</span><span class="tags picks${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${L.join('')}${nt.length ? `<span class="t-nt">${nt.join(' · ')}</span>` : ''}</span></a>`;
 }
 
 /* ---------- 실시간 스코어 ----------
@@ -1236,17 +1220,17 @@ function riskLine() {   // 경기 목록 맨 위 한 줄 (닫으면 다시 안 �
   return `<div class="risk-line" id="riskLine"><span>RAISE의 예측은 참고용이에요. 맹신하지 말고 경기 자체를 즐겨 주세요.</span><button type="button" aria-label="안내 닫기" onclick="this.parentNode.remove();try{localStorage.setItem('aa_risk','1')}catch(e){}">×</button></div>`;
 }
 function legendHtml() {
-  const G = MEMBER ? '숨은 기회' : '이득', S = MEMBER ? '★ 예측+기회' : '★ 예측+이득';
+  const G = MEMBER ? '숨은 기회' : '이득';
   const it = (k, t) => `<span class="lgd-i">${k}<span>${t}</span></span>`;
   return `<div class="lgd small mute" role="note">
-    ${it('<span class="tag pick">예측</span>', '가장 유력한 결과')}
+    ${it('<span class="lgd-k">승무패 · 언오버</span>', '가장 유력한 결과')}
     ${MEMBER ? '' : it('<span class="tag trust">🎯 신뢰 높음</span>', '4명 일치 + 시장 55% 이상 (원정 승은 70% 이상)')}
     ${MEMBER ? '' : it('<span class="tag trust warn">⚠️ 원정 주의</span>', '원정 정배 1.4~1.6배대 · 무승부가 잦음')}
-    ${it('<span class="tag tight">⚖️ 박빙</span>', '예측 확률 45% 미만 · 확신 낮음')}
-    ${it(`<span class="tag value">${G}</span>`, MEMBER ? '시장보다 우리가 높게 본 선택' : '우리 가능성에 비해 배당이 후한 선택')}
-    ${it(`<span class="tag both"><span class="star">${S}</span></span>`, '둘 다 해당')}
-    ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd hot">초록</span> ${S.slice(2)} · <span class="lgnd val">분홍</span> ${G}`)}
-    ${it(`<span class="lgd-k">막대</span>`, '<span class="trilegend"><span><i class="h"></i>홈 승</span><span><i class="d"></i>무</span><span><i class="a"></i>원정 승</span></span>' + (MEMBER ? '' : ' · 시장 70% + 분석가 30%'))}
+    ${it('<span class="lgd-k">⚖️ 박빙</span>', '예측 확률 45% 미만 · 확신 낮음')}
+    ${it(`<span class="lgd-k">${MEMBER ? '기회' : G}</span>`, MEMBER ? '시장보다 우리가 높게 본 선택' : '우리 가능성에 비해 배당이 후한 선택')}
+    ${it(`<span class="lgd-k t-star">★${G}</span>`, `예측이면서 ${G}`)}
+    ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd hot">초록</span> ★${G} · <span class="lgnd val">분홍</span> ${G}`)}
+    ${it(`<span class="lgd-k">막대</span>`, '<span class="trilegend"><span><i class="h"></i>홈 승</span><span><i class="d"></i>무</span><span><i class="a"></i>원정 승</span></span>' + (MEMBER ? ' · 밑은 시장 예상' : ' · 시장 70% + 분석가 30% · 밑은 지금 배당(3% 넘게 움직이면 ▲▼)'))}
   </div>`;
 }
 /* ---------- 쿠팡 파트너스 배너 (회원 주소만) ----------
