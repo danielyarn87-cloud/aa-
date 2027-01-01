@@ -11,28 +11,28 @@
   "home_en": "Villarreal",
   "away_en": "Sevilla",
   "odds": {
-    "line": 2.5,
-    "home": 1.91,
+    "line": 3.5,
+    "home": 1.9,
     "best_home": 1.99,
-    "draw": 3.82,
-    "best_draw": 4.0,
-    "away": 3.71,
-    "best_away": 3.95,
-    "over": 1.59,
-    "best_over": 1.68,
-    "under": 2.31,
-    "best_under": 2.41,
+    "draw": 3.87,
+    "best_draw": 4.01,
+    "away": 3.73,
+    "best_away": 4.0,
+    "over": 2.27,
+    "best_over": 2.3,
+    "under": 1.55,
+    "best_under": 1.57,
     "totals": {
       "2.5": {
-        "over": 1.59,
-        "under": 2.31
+        "over": 1.58,
+        "under": 2.34
       },
       "3.5": {
-        "over": 2.3,
+        "over": 2.27,
         "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 3곳 북메이커)",
     "event_id": "53155e04237a95a51fdf43b877839d10",
     "sport": "soccer_spain_la_liga"
   },
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 14:04 KST",
+  "collected_at": "2027-01-02 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

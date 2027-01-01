@@ -12,27 +12,27 @@
   "away_en": "Rennes",
   "odds": {
     "line": 2.5,
-    "home": 3.52,
-    "best_home": 3.77,
-    "draw": 3.75,
+    "home": 3.54,
+    "best_home": 3.8,
+    "draw": 3.77,
     "best_draw": 4.0,
-    "away": 1.97,
+    "away": 1.96,
     "best_away": 2.06,
-    "over": 1.6,
-    "best_over": 1.72,
-    "under": 2.27,
-    "best_under": 2.36,
+    "over": 1.58,
+    "best_over": 1.65,
+    "under": 2.31,
+    "best_under": 2.44,
     "totals": {
       "2.5": {
-        "over": 1.6,
-        "under": 2.27
+        "over": 1.58,
+        "under": 2.31
       },
       "3.5": {
-        "over": 2.46,
-        "under": 1.54
+        "over": 2.35,
+        "under": 1.56
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 8곳 북메이커)",
     "event_id": "906346f7b6b9a79b8e1995cdcbfc8120",
     "sport": "soccer_france_ligue_one"
   },
@@ -70,21 +70,17 @@
     "home_absent": [
       "I. Boura (Muscle Injury)",
       "N. Donkor (Injury)",
-      "P. Gozzi (Hamstring Injury)",
       "Y. Kone (Knee Injury)",
       "J. Le Douaron (Calf Injury)",
       "A. Phliponeau (Hip Injury)",
       "Y. Titi (Muscle Injury)"
     ],
-    "home_doubtful": [
-      "R. Ripart (Muscle Injury)"
-    ],
+    "home_doubtful": [],
     "away_absent": [
       "Q. Merlin (Groin Injury)",
       "B. Samba (Hip Injury)"
     ],
     "away_doubtful": [
-      "M. Camara (Ankle Injury)",
       "H. Do Marcolino (Ankle Injury)"
     ],
     "confirmed": false,
@@ -118,7 +114,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 14:04 KST",
+  "collected_at": "2027-01-02 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

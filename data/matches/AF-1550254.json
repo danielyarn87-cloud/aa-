@@ -12,23 +12,23 @@
   "away_en": "Napoli",
   "odds": {
     "line": 2.5,
-    "home": 7.42,
+    "home": 7.41,
     "best_home": 8.5,
-    "draw": 4.82,
+    "draw": 4.83,
     "best_draw": 5.1,
     "away": 1.4,
-    "best_away": 1.45,
-    "over": 1.61,
+    "best_away": 1.46,
+    "over": 1.62,
     "best_over": 1.7,
-    "under": 2.24,
+    "under": 2.23,
     "best_under": 2.35,
     "totals": {
       "2.5": {
-        "over": 1.61,
-        "under": 2.24
+        "over": 1.62,
+        "under": 2.23
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 25곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 11곳 북메이커)",
     "event_id": "a4b6f876d00cf267fe28f4bca33b3f4e",
     "sport": "soccer_italy_serie_a"
   },
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 14:04 KST",
+  "collected_at": "2027-01-02 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -1,0 +1,112 @@
+{
+  "id": "AF-1575269",
+  "sport": "soccer",
+  "league": "분데스리가 Regular Season - 15",
+  "league_id": 78,
+  "league_name": "분데스리가",
+  "kickoff": "2027-01-09 23:30 KST",
+  "kickoff_iso": "2027-01-09T23:30:00+09:00",
+  "home": "프랑크푸르트",
+  "away": "샬케",
+  "home_en": "Eintracht Frankfurt",
+  "away_en": "FC Schalke 04",
+  "odds": {
+    "line": 3.5,
+    "home": 1.57,
+    "best_home": 1.67,
+    "draw": 4.47,
+    "best_draw": 4.9,
+    "away": 4.79,
+    "best_away": 5.25,
+    "over": 2.05,
+    "best_over": 2.22,
+    "under": 1.71,
+    "best_under": 1.77,
+    "totals": {
+      "3.5": {
+        "over": 2.05,
+        "under": 1.71
+      },
+      "2.5": {
+        "over": 1.43,
+        "under": 2.78
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 9곳 북메이커)",
+    "event_id": "3bdf7c83e4ff46b90b26ac63815eebb5",
+    "sport": "soccer_germany_bundesliga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.079,
+    "away_goals": 1.421
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (6경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.804,
+      "xg_against": 1.362,
+      "raw_goals_for": 1.667,
+      "raw_goals_against": 1.333,
+      "played": 6,
+      "record": "4승 1무 1패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.327,
+      "xg_against": 2.324,
+      "raw_goals_for": 1.286,
+      "raw_goals_against": 2.429,
+      "played": 7,
+      "record": "2승 1무 4패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "Deutsche Bank Park",
+  "source_ids": {
+    "api_football_fixture": 1575269,
+    "home_team": 169,
+    "away_team": 174,
+    "league": 78,
+    "season": 2026
+  },
+  "table": "프랑크푸르트 8위 20점 (5승5무4패, 득실 -6) / 샬케 16위 13점 (3승4무7패, 득실 -11)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2027-01-02 06:04 KST",
+  "odds_first": {
+    "line": 3.5,
+    "home": 1.57,
+    "draw": 4.47,
+    "away": 4.79,
+    "over": 2.05,
+    "under": 1.71,
+    "totals": {
+      "3.5": {
+        "over": 2.05,
+        "under": 1.71
+      },
+      "2.5": {
+        "over": 1.43,
+        "under": 2.78
+      }
+    },
+    "event_id": "3bdf7c83e4ff46b90b26ac63815eebb5",
+    "sport": "soccer_germany_bundesliga",
+    "at": "2027-01-02 06:04 KST"
+  }
+}

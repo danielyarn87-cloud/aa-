@@ -12,7 +12,7 @@
   "away_en": "Udinese",
   "odds": {
     "line": 2.5,
-    "home": 2.24,
+    "home": 2.23,
     "best_home": 2.36,
     "draw": 3.43,
     "best_draw": 3.58,
@@ -28,7 +28,7 @@
         "under": 1.89
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 12곳 북메이커)",
     "event_id": "b742c95cedca6239c2bef06a7f07c182",
     "sport": "soccer_italy_serie_a"
   },
@@ -103,7 +103,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 14:04 KST",
+  "collected_at": "2027-01-02 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -1,0 +1,120 @@
+{
+  "id": "AF-1570517",
+  "sport": "soccer",
+  "league": "라리가 Regular Season - 19",
+  "league_id": 140,
+  "league_name": "라리가",
+  "kickoff": "2027-01-09 05:00 KST",
+  "kickoff_iso": "2027-01-09T05:00:00+09:00",
+  "home": "엘체",
+  "away": "헤타페",
+  "home_en": "Elche",
+  "away_en": "Getafe",
+  "odds": {
+    "line": 2.5,
+    "home": 2.5,
+    "best_home": 2.66,
+    "draw": 3.05,
+    "best_draw": 3.25,
+    "away": 3.03,
+    "best_away": 3.3,
+    "over": 2.36,
+    "best_over": 2.54,
+    "under": 1.56,
+    "best_under": 1.66,
+    "totals": {
+      "2.5": {
+        "over": 2.36,
+        "under": 1.56
+      }
+    },
+    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 9곳 북메이커)",
+    "event_id": "291ea6f31719303791854ea42c92d209",
+    "sport": "soccer_spain_la_liga"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 1.622,
+    "away_goals": 1.424
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.024,
+      "xg_against": 1.916,
+      "raw_goals_for": 0.8,
+      "raw_goals_against": 2.1,
+      "played": 8,
+      "record": "0승 2무 6패",
+      "form": "DLLDL"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (8경기, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 0.388,
+      "xg_against": 1.897,
+      "raw_goals_for": 0.0,
+      "raw_goals_against": 2.0,
+      "played": 8,
+      "record": "0승 1무 7패",
+      "form": "LDLLW"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "none",
+    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+  },
+  "collected_detail": "full",
+  "venue": null,
+  "source_ids": {
+    "api_football_fixture": 1570517,
+    "home_team": 797,
+    "away_team": 546,
+    "league": 140,
+    "season": 2026
+  },
+  "table": "엘체 19위 12점 (2승6무9패, 득실 -11) / 헤타페 16위 16점 (4승4무9패, 득실 -17)",
+  "head_to_head": [
+    "2026-05-17 엘체 1-0 헤타페",
+    "2025-11-28 헤타페 1-0 엘체",
+    "2023-05-20 헤타페 1-1 엘체",
+    "2022-10-31 엘체 0-1 헤타페",
+    "2022-07-27 헤타페 0-1 엘체"
+  ],
+  "schedule": {
+    "home_prev": "2026-12-21 La Liga",
+    "home_days_rest": 19,
+    "away_prev": "2026-12-21 La Liga",
+    "away_days_rest": 19
+  },
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2027-01-02 06:04 KST",
+  "빠진 자료": "없음",
+  "odds_first": {
+    "line": 2.5,
+    "home": 2.5,
+    "draw": 3.05,
+    "away": 3.03,
+    "over": 2.36,
+    "under": 1.56,
+    "totals": {
+      "2.5": {
+        "over": 2.36,
+        "under": 1.56
+      }
+    },
+    "event_id": "291ea6f31719303791854ea42c92d209",
+    "sport": "soccer_spain_la_liga",
+    "at": "2027-01-02 06:04 KST"
+  }
+}

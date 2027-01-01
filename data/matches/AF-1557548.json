@@ -11,28 +11,28 @@
   "home_en": "Bournemouth",
   "away_en": "Aston Villa",
   "odds": {
-    "line": 2.5,
-    "home": 2.29,
-    "best_home": 2.38,
-    "draw": 3.65,
+    "line": 3.5,
+    "home": 2.2,
+    "best_home": 2.29,
+    "draw": 3.66,
     "best_draw": 3.8,
-    "away": 2.9,
-    "best_away": 3.1,
-    "over": 1.6,
-    "best_over": 1.69,
-    "under": 2.3,
-    "best_under": 2.36,
+    "away": 3.07,
+    "best_away": 3.35,
+    "over": 2.28,
+    "best_over": 2.33,
+    "under": 1.57,
+    "best_under": 1.6,
     "totals": {
       "2.5": {
-        "over": 1.6,
-        "under": 2.3
+        "over": 1.59,
+        "under": 2.34
       },
       "3.5": {
-        "over": 2.3,
-        "under": 1.55
+        "over": 2.28,
+        "under": 1.57
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 4곳 북메이커)",
     "event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
     "sport": "soccer_epl"
   },
@@ -82,7 +82,9 @@
       "T. Mings (Red Card)",
       "A. Onana (Knee Injury - ACL)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "L. Lynch (Inactive)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
@@ -114,7 +116,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 14:04 KST",
+  "collected_at": "2027-01-02 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

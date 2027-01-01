@@ -12,27 +12,27 @@
   "away_en": "Lazio",
   "odds": {
     "line": 2.5,
-    "home": 3.55,
-    "best_home": 3.75,
-    "draw": 3.84,
-    "best_draw": 4.02,
-    "away": 1.95,
-    "best_away": 2.07,
+    "home": 3.42,
+    "best_home": 3.6,
+    "draw": 3.79,
+    "best_draw": 3.95,
+    "away": 2.01,
+    "best_away": 2.1,
     "over": 1.58,
     "best_over": 1.66,
-    "under": 2.33,
+    "under": 2.31,
     "best_under": 2.43,
     "totals": {
       "2.5": {
         "over": 1.58,
-        "under": 2.33
+        "under": 2.31
       },
       "3.5": {
         "over": 2.3,
         "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 9곳 북메이커)",
     "event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
     "sport": "soccer_italy_serie_a"
   },
@@ -69,22 +69,22 @@
   "lineup": {
     "home_absent": [
       "C. Inao Oulai (Red Card)",
+      "F. Parisi (Knee Injury - ACL)",
       "R. Sottil (Back Injury)",
       "V. Valdepenas (Thigh Injury)"
     ],
     "home_doubtful": [
       "P. Goncalves (Ankle Injury)",
-      "Joao Mario (Injury)",
-      "F. Parisi (Knee Injury - ACL)"
+      "Joao Mario (Injury)"
     ],
     "away_absent": [
       "D. Doekhi (Calf Injury)",
       "A. Furlanetto (Knee Injury)",
-      "A. Przyborek (Inactive)"
+      "A. Przyborek (Inactive)",
+      "N. Rovella (Muscle Injury)"
     ],
     "away_doubtful": [
       "M. Cancellieri (Leg Injury)",
-      "N. Rovella (Inactive)",
       "J. Sutalo (Muscle Injury)"
     ],
     "confirmed": false,
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 14:04 KST",
+  "collected_at": "2027-01-02 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

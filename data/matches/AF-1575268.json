@@ -1,0 +1,69 @@
+{
+  "id": "AF-1575268",
+  "sport": "soccer",
+  "league": "분데스리가 Regular Season - 15",
+  "league_id": 78,
+  "league_name": "분데스리가",
+  "kickoff": "2027-01-09 23:30 KST",
+  "kickoff_iso": "2027-01-09T23:30:00+09:00",
+  "home": "호펜하임",
+  "away": "엘버스베르크",
+  "home_en": "1899 Hoffenheim",
+  "away_en": "SV Elversberg",
+  "odds": {
+    "line": 2.5,
+    "note": "The Odds API 에서 이 경기를 찾지 못함 (팀 이름 별칭을 확인하세요)"
+  },
+  "league_avg": {
+    "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
+    "home_goals": 2.079,
+    "away_goals": 1.421
+  },
+  "stats": {
+    "basis": "venue",
+    "metric": "goals",
+    "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
+    "home": {
+      "설명": "홈 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 2.024,
+      "xg_against": 1.726,
+      "raw_goals_for": 2.0,
+      "raw_goals_against": 1.857,
+      "played": 7,
+      "record": "4승 0무 3패"
+    },
+    "away": {
+      "설명": "원정 경기 경기당 득실 (7경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.327,
+      "xg_against": 2.224,
+      "raw_goals_for": 1.286,
+      "raw_goals_against": 2.286,
+      "played": 7,
+      "record": "2승 1무 4패"
+    }
+  },
+  "lineup": {
+    "home_absent": [],
+    "home_doubtful": [],
+    "away_absent": [],
+    "away_doubtful": [],
+    "confirmed": false,
+    "status": "skipped",
+    "설명": "호출 절약 수집이라 부상자 목록을 받지 않음"
+  },
+  "collected_detail": "light",
+  "venue": "SNP Arena",
+  "source_ids": {
+    "api_football_fixture": 1575268,
+    "home_team": 167,
+    "away_team": 1660,
+    "league": 78,
+    "season": 2026
+  },
+  "table": "호펜하임 9위 19점 (6승1무7패, 득실 +0) / 엘버스베르크 7위 20점 (6승2무6패, 득실 -1)",
+  "sources": [
+    "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
+    "The Odds API (배당)"
+  ],
+  "collected_at": "2027-01-02 06:04 KST"
+}

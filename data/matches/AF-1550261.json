@@ -12,11 +12,11 @@
   "away_en": "Torino",
   "odds": {
     "line": 2.5,
-    "home": 1.49,
+    "home": 1.48,
     "best_home": 1.54,
-    "draw": 4.28,
+    "draw": 4.3,
     "best_draw": 4.53,
-    "away": 6.45,
+    "away": 6.46,
     "best_away": 7.2,
     "over": 1.83,
     "best_over": 1.89,
@@ -28,7 +28,7 @@
         "under": 1.93
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "4884d49402c0dbdbce082a080b94d2eb",
     "sport": "soccer_italy_serie_a"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 14:04 KST",
+  "collected_at": "2027-01-02 06:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
