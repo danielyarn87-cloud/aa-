@@ -12,20 +12,20 @@
   "away_en": "Athletic Club",
   "odds": {
     "line": 3.5,
-    "home": 4.26,
+    "home": 4.28,
     "best_home": 4.6,
-    "draw": 4.3,
-    "best_draw": 4.8,
+    "draw": 4.29,
+    "best_draw": 4.7,
     "away": 1.71,
     "best_away": 1.81,
     "over": 2.13,
     "best_over": 2.25,
-    "under": 1.68,
+    "under": 1.69,
     "best_under": 1.77,
     "totals": {
       "3.5": {
         "over": 2.13,
-        "under": 1.68
+        "under": 1.69
       },
       "2.5": {
         "over": 1.44,
@@ -94,7 +94,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Estadio El Sardinero",
+  "venue": "El Sardinero",
   "source_ids": {
     "api_football_fixture": 1570508,
     "home_team": 4665,
@@ -120,7 +120,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

@@ -12,11 +12,11 @@
   "away_en": "Fulham",
   "odds": {
     "line": 2.5,
-    "home": 1.88,
+    "home": 1.89,
     "best_home": 1.94,
-    "draw": 3.54,
+    "draw": 3.53,
     "best_draw": 3.75,
-    "away": 4.17,
+    "away": 4.19,
     "best_away": 4.6,
     "over": 1.98,
     "best_over": 2.07,
@@ -108,7 +108,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

@@ -16,26 +16,26 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.5,
-    "away_goals": 1.269
+    "home_goals": 1.509,
+    "away_goals": 1.34
   },
   "stats": {
     "basis": "venue",
     "metric": "goals",
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
-      "설명": "홈 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.214,
-      "xg_against": 1.401,
-      "raw_goals_for": 1.0,
-      "raw_goals_against": 1.5,
-      "played": 4,
-      "record": "0승 2무 2패"
+      "설명": "홈 경기 경기당 득실 (5경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
+      "xg_for": 1.316,
+      "xg_against": 1.877,
+      "raw_goals_for": 1.2,
+      "raw_goals_against": 2.2,
+      "played": 5,
+      "record": "0승 2무 3패"
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (4경기, 순위표 기준, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.115,
-      "xg_against": 0.929,
+      "xg_for": 1.146,
+      "xg_against": 0.932,
       "raw_goals_for": 1.0,
       "raw_goals_against": 0.5,
       "played": 4,
@@ -60,10 +60,10 @@
     "league": 188,
     "season": 2026
   },
-  "table": "센트럴코스트 매리너스 10위 6점 (1승3무5패, 득실 -9) / 웨스턴 시드니 원더러스 2위 17점 (5승2무2패, 득실 +5)",
+  "table": "센트럴코스트 매리너스 10위 6점 (1승3무6패, 득실 -12) / 웨스턴 시드니 원더러스 2위 17점 (5승2무2패, 득실 +5)",
   "sources": [
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:05 KST"
+  "collected_at": "2027-01-01 14:04 KST"
 }

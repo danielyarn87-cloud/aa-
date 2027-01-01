@@ -14,9 +14,9 @@
     "line": 3.5,
     "home": 1.22,
     "best_home": 1.25,
-    "draw": 7.16,
-    "best_draw": 8.2,
-    "away": 10.64,
+    "draw": 7.19,
+    "best_draw": 8.4,
+    "away": 10.67,
     "best_away": 12.5,
     "over": 1.81,
     "best_over": 1.92,
@@ -28,8 +28,8 @@
         "under": 1.97
       },
       "2.5": {
-        "over": 1.29,
-        "under": 3.54
+        "over": 1.31,
+        "under": 3.48
       }
     },
     "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 15곳 북메이커)",
@@ -85,7 +85,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "San Siro/Giuseppe Meazza",
   "source_ids": {
     "api_football_fixture": 1550252,
     "home_team": 505,
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

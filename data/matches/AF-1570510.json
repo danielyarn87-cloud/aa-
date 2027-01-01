@@ -14,18 +14,18 @@
     "line": 3.5,
     "home": 1.08,
     "best_home": 1.11,
-    "draw": 12.09,
+    "draw": 12.01,
     "best_draw": 14.0,
-    "away": 25.35,
+    "away": 25.59,
     "best_away": 33.0,
-    "over": 1.79,
+    "over": 1.8,
     "best_over": 1.91,
-    "under": 2.01,
+    "under": 2.0,
     "best_under": 2.1,
     "totals": {
       "3.5": {
-        "over": 1.79,
-        "under": 2.01
+        "over": 1.8,
+        "under": 2.0
       },
       "2.5": {
         "over": 1.31,
@@ -70,11 +70,11 @@
     "home_absent": [
       "R. Asencio (Broken Leg)",
       "T. Courtois (Ankle Injury)",
+      "Endrick (Foot Injury)",
       "D. Huijsen (Knee Injury)"
     ],
     "home_doubtful": [
       "T. Alexander-Arnold (Muscle Injury)",
-      "Endrick (Injury)",
       "Rodrygo (Knee Injury - ACL)"
     ],
     "away_absent": [
@@ -92,7 +92,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Santiago Bernabéu Stadium",
   "source_ids": {
     "api_football_fixture": 1570510,
     "home_team": 541,
@@ -118,7 +118,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

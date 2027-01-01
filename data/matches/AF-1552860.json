@@ -14,10 +14,10 @@
     "line": 3.5,
     "home": 1.33,
     "best_home": 1.37,
-    "draw": 5.27,
+    "draw": 5.28,
     "best_draw": 5.6,
     "away": 8.43,
-    "best_away": 9.6,
+    "best_away": 9.5,
     "over": 2.32,
     "best_over": 2.45,
     "under": 1.57,
@@ -68,20 +68,28 @@
   },
   "lineup": {
     "home_absent": [
-      "N. Sangui (Muscle Bruise)"
+      "S. Chergui (Thigh Injury)"
     ],
-    "home_doubtful": [],
+    "home_doubtful": [
+      "A. Camara (Shoulder Injury)"
+    ],
     "away_absent": [
-      "F. Mambimbi (Achilles Tendon Problems)",
-      "Stephan Zagadou (Jumpers Knee)"
+      "G. Gallon (Illness)",
+      "F. Mambimbi (Achilles Tendon Injury)",
+      "L. Mpasi-Nzau (Achilles Tendon Injury)",
+      "T. Pembele (Groin Injury)",
+      "A. Touba (Abdominal Strain)",
+      "S. Zagadou (Knee Injury)"
     ],
-    "away_doubtful": [],
+    "away_doubtful": [
+      "D. Mosengo (Ankle Injury)"
+    ],
     "confirmed": false,
     "status": "listed",
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stade Jean Bouin",
+  "venue": "Stade Jean-Bouin",
   "source_ids": {
     "api_football_fixture": 1552860,
     "home_team": 114,
@@ -107,7 +115,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

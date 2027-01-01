@@ -14,9 +14,9 @@
     "line": 2.5,
     "home": 1.4,
     "best_home": 1.44,
-    "draw": 4.76,
+    "draw": 4.74,
     "best_draw": 5.2,
-    "away": 7.42,
+    "away": 7.43,
     "best_away": 8.35,
     "over": 1.7,
     "best_over": 1.78,
@@ -28,7 +28,7 @@
         "under": 2.11
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 11곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
     "event_id": "1c1e591f0ac6bf2c661abd7b9fc1de5f",
     "sport": "soccer_italy_serie_a"
   },
@@ -100,7 +100,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

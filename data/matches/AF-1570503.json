@@ -12,11 +12,11 @@
   "away_en": "Alaves",
   "odds": {
     "line": 2.5,
-    "home": 1.67,
-    "best_home": 1.73,
-    "draw": 4.11,
+    "home": 1.68,
+    "best_home": 1.74,
+    "draw": 4.1,
     "best_draw": 4.36,
-    "away": 4.68,
+    "away": 4.67,
     "best_away": 5.0,
     "over": 1.62,
     "best_over": 1.7,
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

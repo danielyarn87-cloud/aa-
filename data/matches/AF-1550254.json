@@ -12,9 +12,9 @@
   "away_en": "Napoli",
   "odds": {
     "line": 2.5,
-    "home": 7.44,
+    "home": 7.42,
     "best_home": 8.5,
-    "draw": 4.83,
+    "draw": 4.82,
     "best_draw": 5.1,
     "away": 1.4,
     "best_away": 1.45,
@@ -85,7 +85,7 @@
     "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": "Stadio Ennio Tardini",
+  "venue": "Ennio Tardini",
   "source_ids": {
     "api_football_fixture": 1550254,
     "home_team": 523,
@@ -111,7 +111,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

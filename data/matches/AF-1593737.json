@@ -34,8 +34,8 @@
   },
   "league_avg": {
     "설명": "이번 시즌 리그 평균 경기당 득점 (순위표 기준)",
-    "home_goals": 1.5,
-    "away_goals": 1.269
+    "home_goals": 1.509,
+    "away_goals": 1.34
   },
   "stats": {
     "basis": "venue",
@@ -43,8 +43,8 @@
     "설명": "API-Football 홈/원정 경기당 득실 (xG 아님)",
     "home": {
       "설명": "홈 경기 경기당 득실 (4경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.386,
-      "xg_against": 1.287,
+      "xg_for": 1.39,
+      "xg_against": 1.317,
       "raw_goals_for": 1.3,
       "raw_goals_against": 1.3,
       "played": 4,
@@ -53,8 +53,8 @@
     },
     "away": {
       "설명": "원정 경기 경기당 득실 (6경기, 리그 평균 쪽으로 3경기만큼 보정)",
-      "xg_for": 1.09,
-      "xg_against": 1.367,
+      "xg_for": 1.113,
+      "xg_against": 1.37,
       "raw_goals_for": 1.0,
       "raw_goals_against": 1.3,
       "played": 6,
@@ -109,7 +109,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:05 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

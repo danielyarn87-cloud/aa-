@@ -13,15 +13,15 @@
   "odds": {
     "line": 2.5,
     "home": 3.92,
-    "best_home": 4.11,
-    "draw": 3.39,
+    "best_home": 4.1,
+    "draw": 3.38,
     "best_draw": 3.65,
     "away": 1.99,
     "best_away": 2.09,
     "over": 2.12,
     "best_over": 2.25,
     "under": 1.7,
-    "best_under": 1.78,
+    "best_under": 1.79,
     "totals": {
       "2.5": {
         "over": 2.12,
@@ -63,16 +63,30 @@
     }
   },
   "lineup": {
-    "home_absent": [],
+    "home_absent": [
+      "R. Alhassane (Illness)",
+      "A. Dovbyk (Muscle Injury)",
+      "J. Enem (Achilles Tendon Injury)",
+      "L. Ferguson (Thigh Injury)",
+      "T. Gillier (Upper-Body Injury)",
+      "E. Holm (Thigh Injury)",
+      "R. Orsolini (Chest Injury)"
+    ],
     "home_doubtful": [],
-    "away_absent": [],
+    "away_absent": [
+      "J. Cabal (Thigh Injury)",
+      "K. Grabara (Knee Injury - ACL)",
+      "M. Locatelli (Knee Injury)",
+      "A. Milik (Inactive)",
+      "K. Thuram (Knee Injury)"
+    ],
     "away_doubtful": [],
     "confirmed": false,
-    "status": "none",
-    "설명": "API-Football 부상자 목록 기준 보고된 결장자 없음, 라인업 미발표"
+    "status": "listed",
+    "설명": "API-Football 부상자 목록 기준, 라인업 미발표"
   },
   "collected_detail": "full",
-  "venue": null,
+  "venue": "Stadio Renato Dall'Ara",
   "source_ids": {
     "api_football_fixture": 1550248,
     "home_team": 500,
@@ -98,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-01 06:04 KST",
+  "collected_at": "2027-01-01 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
