@@ -1167,9 +1167,9 @@ function rowHtml(m) {
     if (ck && ck.diff >= .05) nt.push(`<span class="hard" title="API-Football 승 ${esc(ck.af.home)} · 무 ${esc(ck.af.draw)} · 패 ${esc(ck.af.away)}">⚠️ 배당 확인 필요 · 두 곳 ${Math.round(ck.diff * 100)}%p 차이</span>`);
   }
   if (m.mock) nt.push('모의');
-  /* 1/1: 회원·운영자 같은 색. 초록 = 승무패 예측을 시장보다 높게 봄(근거 상자), 운영자만 연분홍 = 그 밖의 이득(언오버·예측과 다른 결과) */
-  const why = isWhy(m) && !R ? whyBox(m, nm(m.pick_1x2)) : '', green = why || (!MEMBER && isWhy(m)), pink = !MEMBER && !green && va.length > 0;
-  return `<a class="row tidy${green ? ' whyr' : pink ? ' pinkr' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${time}${teams}<span class="mid">${R ? finalSlot(m) : liveSlot(m)}${bar}</span><span class="tags picks${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${L.join('')}${nt.length ? `<span class="t-nt">${nt.join(' · ')}</span>` : ''}</span>${why}</a>`;
+  /* 1/1: 회원·운영자 같은 색. 초록 = 승무패 예측을 시장보다 높게 봄(근거 상자), 그 밖의 이득은 운영자 화면에 글자로만(연분홍은 1/1 사장님이 뺌) */
+  const why = isWhy(m) && !R ? whyBox(m, nm(m.pick_1x2)) : '', green = why || (!MEMBER && isWhy(m));
+  return `<a class="row tidy${green ? ' whyr' : ''}" data-mid="${esc(m.id)}" data-home="${esc(m.home)}" data-away="${esc(m.away)}" href="${matchHref(m.id, m.slug)}">${time}${teams}<span class="mid">${R ? finalSlot(m) : liveSlot(m)}${bar}</span><span class="tags picks${dp ? ' dp-host' : ''}">${dp ? `<span class="dp-stamp" title="${esc(dp)}" aria-label="무승부 가능: ${esc(dp)}"><small>RAISE</small>무승부<br>가능</span>` : ''}${L.join('')}${nt.length ? `<span class="t-nt">${nt.join(' · ')}</span>` : ''}</span>${why}</a>`;
 }
 
 /* ---------- 실시간 스코어 ----------
@@ -1250,7 +1250,7 @@ function legendHtml() {
     ${it('<span class="lgd-k">⚖️ 박빙</span>', '예측 확률 45% 미만 · 확신 낮음')}
     ${MEMBER ? it('<span class="lgnd whyg">초록</span>', '우리가 시장보다 높게 본 예측 · 이유는 경기 아래에') : `${it(`<span class="lgd-k">${G}</span>`, '우리 가능성에 비해 배당이 후한 선택')}
     ${it(`<span class="lgd-k t-star">★${G}</span>`, `예측이면서 ${G}`)}
-    ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd whyg">초록</span> 승무패 ★${G} · <span class="lgnd pinkg">분홍</span> 그 밖의 ${G}`)}`}
+    ${it(`<span class="lgd-k">줄 색</span>`, `<span class="lgnd whyg">초록</span> 승무패 ★${G}`)}`}
     ${it(`<span class="lgd-k">막대</span>`, '<span class="trilegend"><span><i class="h"></i>홈 승</span><span><i class="d"></i>무</span><span><i class="a"></i>원정 승</span></span>' + (MEMBER ? ' · 밑은 시장 예상' : ' · 시장 70% + 분석가 30% · 밑은 지금 배당(3% 넘게 움직이면 ▲▼)'))}
   </div>`;
 }
