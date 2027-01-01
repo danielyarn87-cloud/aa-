@@ -1794,3 +1794,10 @@ h2.who-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.who-ti
 .row.tidy .mid:has(>.lv:not([hidden]))>.tri-w{min-width:0!important}@media(min-width:721px) and (max-width:860px){.row.tidy,.trustbar~.dayg .row.tidy{grid-template-columns:max-content minmax(0,1fr) 170px 180px;gap:10px}.row.tidy .mid>.tri-w{min-width:0}}
 @media(min-width:721px) and (max-width:860px){.row.tidy:has(.mid>.lv:not([hidden])),.trustbar~.dayg .row.tidy:has(.mid>.lv:not([hidden])){grid-template-columns:max-content minmax(0,1fr) 200px 165px!important}}
 .ps-list .pf,.acc-card .pf{color:#C62828}.ps-list .ls,.acc-card .ls{color:#1565C0}.ps-win.now{color:#8a5a00}
+/* 1/1 운영자 연분홍 줄 */
+.row.pinkr{background:#FBD5E2;border:2px solid #d6457a;border-left-width:8px;border-radius:12px;padding-inline:10px;margin-block:10px}a.row.pinkr:hover{background:#F8C6D7}
+@media(hover:none){a.row.pinkr:hover{background:#FBD5E2}}
+.row.pinkr .lg,.row.pinkr .mute,.row.pinkr .pl em,.row.pinkr .tb-o,.row.pinkr .pb .t-od,.row.whyr .pb .t-od{color:#46373d}.row.whyr .pb .t-od{color:#3b4a41}.row.pinkr .tb-o .on{color:#14201a}.row.pinkr .t-nt{color:#6b4300}
+.row.pinkr .pl.gain b,.row.pinkr .pl.gain em{color:#a61e4d}.row.whyr .t-star{color:#0b5f2f}.row.pinkr .t-star{color:#a61e4d}
+.lgnd.pinkg{background:#FBD5E2;color:#a61e4d;border-left:4px solid #d6457a;font-weight:700}
+.dayg>.row.whyr:last-child{border-bottom:2px solid #0f7a3d}.dayg>.row.pinkr:last-child{border-bottom:2px solid #d6457a}
