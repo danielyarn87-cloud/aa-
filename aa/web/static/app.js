@@ -292,7 +292,7 @@ async function renderList() {
     ${riskLine()}${legendHtml()}
     ${isRes ? '' : '<div id="ytStrip" class="ytstrip" hidden></div>'}
     ${!isRes ? bandHtml(all.filter(m => m.result), MEMBER) : ''}
-    ${!MEMBER && !isRes && !isReq ? `<div class="trustbar"><b>🎯 신뢰 높은 경기</b><span class="tb-n"><span class="num">${ms.filter(trust1).length}</span>경기</span><span class="tb-s">지난 기록 ${TRUST.n ? Math.round(TRUST.h / TRUST.n * 100) : '-'}% 적중 (${TRUST.h}/${TRUST.n})</span><button type="button" data-f="${listFilter === 'trust' ? 'all' : 'trust'}">${listFilter === 'trust' ? '전체 보기' : '이것만 보기'}</button></div>` : ''}
+    ${!MEMBER && !isRes && !isReq ? `<div class="trustbar" aria-hidden="true"></div>` : ''}
     ${isRes ? `<div class="ressearch">
         <input type="search" id="rq" placeholder="팀 이름·리그로 검색 (예: 대전, 챔피언스리그)" value="${esc(resQuery)}">
         <input type="date" id="rd" value="${esc(resDate)}" title="날짜">
@@ -328,7 +328,7 @@ async function renderList() {
   }
   noticeBar();   // 목록을 다시 그려도 공지 띠 유지
   if (STATIC && !isRes && !isReq) mountShortsList(shown);
-  view.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { listFilter = b.dataset.f; renderList(); });
+  view.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { const go = b.classList.contains('kt-go') && b.dataset.f === 'trust'; listFilter = b.dataset.f; renderList(); if (go) view.querySelector('.trustbar')?.scrollIntoView(); });   // 1/2: 카드에서 누르면 바로 경기 목록으로
   view.querySelectorAll('[data-lg]').forEach(b => b.onclick = () => { leagueFilter = b.dataset.lg; store.set('aa_league', leagueFilter); renderList(); });
   const lt = document.getElementById('lgtoggle');
   if (lt) lt.onclick = () => { lgOpen = !lgOpen; store.set('aa_lg_open', lgOpen ? '1' : ''); renderList(); };
@@ -922,7 +922,7 @@ function trustCard(all, pc, delta) {
   return `<div class="kpi kt"><span class="kl">🎯 신뢰 높은 경기</span>
     <span class="kn"><span class="nw">${pc(h, x.length)}${d.badge}</span></span>
     <span class="ks">${h} / ${x.length}경기${d.sub}<span class="kd-lines">${ln('시장 70%↑', 'top')}${ln('홈 승 55~70%', 'home')}</span></span>
-    <button type="button" class="kt-go" data-f="trust"><span>지금</span><b class="num">${now}</b><span>경기 보기 ›</span></button></div>`;
+    <button type="button" class="kt-go" data-f="${listFilter === 'trust' ? 'all' : 'trust'}">${listFilter === 'trust' ? '<span>전체 경기 보기</span>' : `<span>지금</span><b class="num">${now}</b><span>경기 보기 ›</span>`}</button></div>`;
 }
 /* Claude 크레딧: Console 잔액은 밖에서 못 읽어서, 입력한 잔액에서 분석할 때 쓴 만큼(실제 토큰 수 × 가격)을 뺀 추정값 */
 const usd = v => '$' + (+v).toFixed(2);
