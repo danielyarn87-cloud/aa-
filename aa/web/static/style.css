@@ -1343,20 +1343,8 @@ h3.sh-day.dhd{font-family:inherit;font-size:36px;font-weight:400;color:var(--ink
 .ap-mt b{font-size:20px}.ap-mt small{font-size:13px;margin-top:2px}
 /* PC: 가운데 열이 좁아 배당·시장 예상 숫자가 옆 칸을 덮던 것 고침 (12/6) */
 @media(min-width:601px){.oddsline.mk1 .mv{font-size:12px}.oddsline.mk1 b{font-size:14px}.oddsline.mk1 i{margin:0 2px}.oddsline.opo .mv{font-size:11px}.oddsline.opo b{font-size:12px}.oddsline.opo .oa{font-size:8px}.oddsline.opo i{margin:0 1px}}
-/* '무승부 가능' 빨간 도장 (12/6): 예측 칸 뒤에 찍혀 글씨를 가리지 않음 */
-.tags.dp-host{position:relative}.tags.dp-host>*:not(.dp-stamp){position:relative;z-index:1}
-.dp-stamp{position:absolute;z-index:0;pointer-events:none;right:-10px;top:50%;width:96px;height:96px;margin-top:-48px;border:5px double #e03131;border-radius:50%;color:#e03131;background:rgba(255,255,255,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:17px;line-height:1.15;transform:rotate(-14deg);box-shadow:0 0 0 2px rgba(224,49,49,.25)}
-.dp-stamp small{font-size:10px;font-weight:800;letter-spacing:1px}
-@media(min-width:601px){.dp-stamp{right:-4px}}
-@media(min-width:1100px){.tags.dp-host{padding-right:70px}.dp-stamp{width:72px;height:72px;margin-top:-36px;font-size:13px;right:-4px;background:rgba(255,255,255,.95)}.dp-stamp small{font-size:8px}}
-/* 폰: 도장은 시간 아래 왼쪽 빈칸, 위쪽을 승무패 막대에 맞춤 (top 은 dpPlace 가 넣음) (12/6) */
-@media(max-width:600px){a.row:has(.dp-stamp){position:relative}.tags.dp-host{position:static}
- .dp-stamp{right:auto;left:10px;top:auto;margin-top:0;width:82px;height:82px;font-size:15px}.dp-stamp small{font-size:9px}}
 /* 채점·분석 대기 칸 줄이고 '박빙 무승부' 카드 (12/6) */
-.k8{background:#FDE7E7;color:#8A1F1F}.k8 .ks{color:#9B2C2C}.k8 .kl small{font-size:11px;font-weight:800;margin-left:6px;padding:1px 7px;border-radius:999px;border:1.5px solid #e03131;color:#e03131;background:#fff}
-.k8 .k8-sub{display:block;margin-top:2px;opacity:.85}
-@media(min-width:721px){.kpis>.k3,.kpis>.k4,.kpis>.k7{grid-column:span 2}.kpis>.k8,.kpis>.k6{grid-column:span 3}.kpis>.k3 .kn,.kpis>.k4 .kn{font-size:clamp(24px,2.2vw,34px)}}
-@media(max-width:720px){.kpis>.k8{order:1;grid-column:1/-1}}
+@media(min-width:721px){.kpis>.k3,.kpis>.k4,.kpis>.k7{grid-column:span 2}.kpis>.k6{grid-column:span 3}.kpis>.k3 .kn,.kpis>.k4 .kn{font-size:clamp(24px,2.2vw,34px)}}
 /* 로그인 연장 창 (12/6) */
 #aa-ext{z-index:10000}
 .ext-md{text-align:center;max-width:340px}.ext-md .ext-ic{font-size:34px}.ext-md h2{margin:6px 0 4px;font-size:20px}
@@ -1775,7 +1763,6 @@ h2.who-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.who-ti
 @media(min-width:721px){.row.tidy,.trustbar~.dayg .row.tidy{grid-template-columns:max-content minmax(0,1fr) 190px 215px;gap:14px}.tb-o,.tb-o.mk{font-size:12px}.tb-o.mk{flex-wrap:wrap}.tb-o.mk .tb-k{flex:1 0 100%}.tags.picks{font-size:14px}.pl{grid-template-columns:42px minmax(0,1fr)}.row.tidy .mid>.tb{min-width:170px}}
 @media(min-width:721px){.row.tidy .mid:has(>.lv:not([hidden]))>.tri-w{min-width:0;grid-column:1/-1;grid-area:auto/1/auto/-1}}
 @media(max-width:370px){.tb-o{font-size:12px;gap:2px 4px}.tidy .tb-o .oa{font-size:7px;margin-left:1px}.tb-o.mk{flex-wrap:wrap;gap:0 6px}.tb-o.mk .tb-k{flex:1 0 100%}}
-@media(min-width:721px) and (max-width:1099px){.tags.picks.dp-host{padding-right:66px}.picks .dp-stamp{width:68px;height:68px;margin-top:-34px;font-size:12px;right:-4px}.picks .dp-stamp small{font-size:8px}}
 
 /* 1/1 회원 초록 줄: 시장보다 높게 본 예측 + 근거 */
 .row.whyr{background:#BFE5CB;border:2px solid #0f7a3d;border-left-width:8px;border-radius:12px;padding-inline:10px;margin-block:10px}a.row.whyr:hover{background:#B2DEC0}
@@ -1801,3 +1788,12 @@ h2.who-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.who-ti
 .row.pinkr .pl.gain b,.row.pinkr .pl.gain em{color:#a61e4d}.row.whyr .t-star{color:#0b5f2f}.row.pinkr .t-star{color:#a61e4d}
 .lgnd.pinkg{background:#FBD5E2;color:#a61e4d;border-left:4px solid #d6457a;font-weight:700}
 .dayg>.row.whyr:last-child{border-bottom:2px solid #0f7a3d}.dayg>.row.pinkr:last-child{border-bottom:2px solid #d6457a}
+
+/* 신뢰 높은 경기 카드 + 경기 수 크게 (1/2) */
+.kt{background:#DDF5E5;color:#0b5f2f;container-type:inline-size;box-shadow:inset 0 0 0 2px #0f7a3d}.kt .ks{color:#1c6b3d}.kt .kn{font-size:clamp(22px,calc((100cqi - 95px) / 2.9),40px)}
+.kt-go{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;border:0;border-radius:12px;padding:8px 10px;background:#0f7a3d;color:#fff;font:inherit;font-size:15px;font-weight:700;white-space:nowrap;cursor:pointer}.kt-go b{font-size:28px;line-height:1;color:#FFE45C}
+.trustbar .tb-n{display:inline-flex;align-items:baseline;gap:3px;background:#0f7a3d;color:#fff;border-radius:12px;padding:4px 14px;font-size:16px;font-weight:800;white-space:nowrap}.trustbar .tb-n .num{font-size:30px;line-height:1.1;color:#FFE45C}
+@media(min-width:721px){.kpis>.k1,.kpis>.kt,.kpis>.k5,.kpis>.k2{grid-column:span 6}.kpis>.k3,.kpis>.k4,.kpis>.k7,.kpis>.k6{grid-column:span 3}}
+@media(max-width:720px){.kpis>.kt{order:1;grid-column:1/-1}}
+
+.t-nt .dp-t{color:#C62828;font-weight:800}
