@@ -16,7 +16,7 @@
     "best_home": 1.37,
     "draw": 5.3,
     "best_draw": 5.6,
-    "away": 8.5,
+    "away": 8.45,
     "best_away": 9.5,
     "over": 2.32,
     "best_over": 2.45,
@@ -28,11 +28,11 @@
         "under": 1.57
       },
       "2.5": {
-        "over": 1.5,
-        "under": 2.48
+        "over": 1.55,
+        "under": 2.46
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 9곳 북메이커)",
     "event_id": "21a1e2ea6ee3772f08e760905c541ce9",
     "sport": "soccer_france_ligue_one"
   },
@@ -113,7 +113,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-02 06:04 KST",
+  "collected_at": "2027-01-02 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

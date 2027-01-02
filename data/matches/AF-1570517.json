@@ -12,23 +12,23 @@
   "away_en": "Getafe",
   "odds": {
     "line": 2.5,
-    "home": 2.5,
-    "best_home": 2.66,
-    "draw": 3.05,
-    "best_draw": 3.25,
-    "away": 3.03,
-    "best_away": 3.3,
-    "over": 2.36,
-    "best_over": 2.54,
-    "under": 1.56,
-    "best_under": 1.66,
+    "home": 2.54,
+    "best_home": 2.72,
+    "draw": 3.04,
+    "best_draw": 3.2,
+    "away": 2.99,
+    "best_away": 3.15,
+    "over": 2.41,
+    "best_over": 2.58,
+    "under": 1.55,
+    "best_under": 1.6,
     "totals": {
       "2.5": {
-        "over": 2.36,
-        "under": 1.56
+        "over": 2.41,
+        "under": 1.55
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 16곳, 언더/오버 9곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 17곳, 언더/오버 10곳 북메이커)",
     "event_id": "291ea6f31719303791854ea42c92d209",
     "sport": "soccer_spain_la_liga"
   },
@@ -98,7 +98,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-02 06:04 KST",
+  "collected_at": "2027-01-02 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

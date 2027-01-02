@@ -14,10 +14,10 @@
     "line": 2.5,
     "home": 2.49,
     "best_home": 2.61,
-    "draw": 3.52,
-    "best_draw": 3.67,
-    "away": 2.73,
-    "best_away": 2.94,
+    "draw": 3.51,
+    "best_draw": 3.7,
+    "away": 2.74,
+    "best_away": 2.86,
     "over": 1.74,
     "best_over": 1.81,
     "under": 2.07,
@@ -28,7 +28,7 @@
         "under": 2.07
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 13곳 북메이커)",
     "event_id": "b8be5d6fc3274b3e4ab7f0d8b405a186",
     "sport": "soccer_spain_la_liga"
   },
@@ -112,7 +112,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-02 06:04 KST",
+  "collected_at": "2027-01-02 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,

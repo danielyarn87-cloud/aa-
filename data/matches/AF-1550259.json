@@ -12,7 +12,7 @@
   "away_en": "Bologna",
   "odds": {
     "line": 3.5,
-    "home": 2.32,
+    "home": 2.33,
     "best_home": 2.5,
     "draw": 3.75,
     "best_draw": 4.0,
@@ -28,11 +28,11 @@
         "under": 1.6
       },
       "2.5": {
-        "over": 1.5,
-        "under": 2.52
+        "over": 1.51,
+        "under": 2.54
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 19곳, 언더/오버 10곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 20곳, 언더/오버 10곳 북메이커)",
     "event_id": "08cff1d61a4e243b19aa2953d8cae7d2",
     "sport": "soccer_italy_serie_a"
   },
@@ -102,7 +102,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-02 06:04 KST",
+  "collected_at": "2027-01-02 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

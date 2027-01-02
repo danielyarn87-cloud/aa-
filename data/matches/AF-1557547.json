@@ -12,27 +12,27 @@
   "away_en": "Ipswich",
   "odds": {
     "line": 3.5,
-    "home": 1.15,
+    "home": 1.14,
     "best_home": 1.17,
-    "draw": 8.49,
+    "draw": 8.52,
     "best_draw": 9.8,
-    "away": 18.17,
-    "best_away": 24.0,
-    "over": 2.03,
+    "away": 18.9,
+    "best_away": 26.0,
+    "over": 2.04,
     "best_over": 2.2,
-    "under": 1.77,
+    "under": 1.76,
     "best_under": 1.84,
     "totals": {
       "3.5": {
-        "over": 2.03,
-        "under": 1.77
+        "over": 2.04,
+        "under": 1.76
       },
       "2.5": {
-        "over": 1.41,
-        "under": 2.9
+        "over": 1.42,
+        "under": 2.91
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 23곳, 언더/오버 13곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 24곳, 언더/오버 13곳 북메이커)",
     "event_id": "b8a1f873d3951ef7d81eac51e422e5e3",
     "sport": "soccer_epl"
   },
@@ -107,7 +107,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-02 06:04 KST",
+  "collected_at": "2027-01-02 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

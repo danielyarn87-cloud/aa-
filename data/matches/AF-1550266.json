@@ -12,9 +12,9 @@
   "away_en": "AS Roma",
   "odds": {
     "line": 3.5,
-    "home": 5.82,
+    "home": 5.83,
     "best_home": 6.6,
-    "draw": 4.5,
+    "draw": 4.51,
     "best_draw": 4.74,
     "away": 1.49,
     "best_away": 1.57,
@@ -24,15 +24,15 @@
     "best_under": 1.55,
     "totals": {
       "2.5": {
-        "over": 1.58,
-        "under": 2.41
+        "over": 1.57,
+        "under": 2.42
       },
       "3.5": {
         "over": 2.33,
         "under": 1.52
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 5곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 5곳 북메이커)",
     "event_id": "50a4b42d2076075a7c8685b5faa5409d",
     "sport": "soccer_italy_serie_a"
   },
@@ -101,7 +101,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-02 06:04 KST",
+  "collected_at": "2027-01-02 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 3.5,

@@ -12,7 +12,7 @@
   "away_en": "Monza",
   "odds": {
     "line": 2.5,
-    "home": 2.32,
+    "home": 2.33,
     "best_home": 2.44,
     "draw": 3.29,
     "best_draw": 3.44,
@@ -20,15 +20,15 @@
     "best_away": 3.25,
     "over": 2.06,
     "best_over": 2.16,
-    "under": 1.72,
+    "under": 1.73,
     "best_under": 1.81,
     "totals": {
       "2.5": {
         "over": 2.06,
-        "under": 1.72
+        "under": 1.73
       }
     },
-    "source": "The Odds API 평균 배당 (승무패 21곳, 언더/오버 12곳 북메이커)",
+    "source": "The Odds API 평균 배당 (승무패 22곳, 언더/오버 13곳 북메이커)",
     "event_id": "b124ae60cde9ff40726f7eba2d907def",
     "sport": "soccer_italy_serie_a"
   },
@@ -97,7 +97,7 @@
     "API-Football (일정·순위·팀 통계·부상자·상대 전적)",
     "The Odds API (배당)"
   ],
-  "collected_at": "2027-01-02 06:04 KST",
+  "collected_at": "2027-01-02 14:04 KST",
   "빠진 자료": "없음",
   "odds_first": {
     "line": 2.5,
